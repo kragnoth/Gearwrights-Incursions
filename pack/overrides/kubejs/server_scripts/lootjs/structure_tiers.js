@@ -4,13 +4,13 @@
 //
 // Your create_drops.js seeds Create parts into vanilla chests, and the
 // global chest pool adds cogs/nuggets everywhere. Nothing seeds the
-// Industry tier (IE, Caverns & Chasms metals, oil) and your own
+// Industry tier (Creative Engineering, Caverns & Chasms metals, oil) and your own
 // gearwrights landmark/abandoned chests are vanilla-only. This adds:
 //
-//   TIER A  abandoned homes, camps, cabins, villages  -> lead/nickel/tin
-//           ore and nuggets (lets players start the IE line)
-//   TIER B  landmarks (chapel, mine, crypt, tower...) -> silver, IE plates,
-//           IE hammer, core sample
+//   TIER A  abandoned homes, camps, cabins, villages  -> cast iron/steel
+//           nuggets, carbon-packed iron, tin, silver (starts the CE steel line)
+//   TIER B  landmarks (chapel, mine, crypt, tower...) -> silver, blister/
+//           steel sheet, steel rod, oil can
 //   OIL     Tarbound research sites                    -> seismic survey,
 //           core sample, paraffin (points players at Creative Engineering's oil)
 //

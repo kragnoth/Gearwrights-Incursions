@@ -413,3 +413,11 @@ Kragnoth: a diving-suit layer with a bell helmet on the drowned, several variati
   always loaded; the deer textures + creeper.properties were already there). The CF pack stays in manifest + options.
 - Rebuilt: build.py data/check/lint/validate OK; dist/Gearwrights_Incursions_0.1.2_Dev.zip (+ server). Verified in the
   zip: Coke and Steel chapter present, no immersiveengineering/immersivepetroleum refs in quests or skills.
+
+## Pass I-26 (2026-11-30) - KubeJS IE leftovers tidied, client 0.1.3 Dev
+Kragnoth: the scripts need fixing for the IE change - were they live? (His last loaded zip didn't have them; the
+I-17 script changes were in 0.1.1/0.1.2, the stale 1.0.7 Alpha zip in dist predated them.)
+- No script referenced IE/IP ids any more (I-17). Stale comments updated (gh_progression_config ladder + void chassis,
+  structure_tiers header now lists the CE loot). Dead `removeKilnBrass` switch removed (CE has no alloy-kiln brass).
+- DELETED: kubejs/server_scripts/progression/40_brass.js (empty handler; harmless if left behind by an unzip-over).
+- dist cleaned to only 0.1.3 Dev zips.
