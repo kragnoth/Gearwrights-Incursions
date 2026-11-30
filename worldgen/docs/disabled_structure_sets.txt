@@ -33,6 +33,8 @@ tarbound:charnel_crypt
 tarbound:drowned_radio
 tarbound:researcher_cabin
 tarbound:wayside_shrine
+windswept:chestnut_weathered_house
 windswept:frozen_villages
+windswept:grove_weathered_house
 windswept:pine_totem
 windswept:snowy_pine_totem

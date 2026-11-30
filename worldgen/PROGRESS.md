@@ -61,7 +61,7 @@ Generators need `reference/*.zip` (`tools/make_reference.py`). Superseded, don't
 1, 3b, 3b2, 3c4, 3c5, 4_1, 4_2a, 4_2b, 9_9, 4_2c, 4_2e, 4_2s, 4_3a, 5_1, 6_1,
 8_2, 8_3, 8_4, 8_5, 8_6, 7_1, 7_2, 8_8, 8_11, 9_1, 9_2, 9_3, 9_4, 9_5, 9_6, 9_7, 9_8, 9_10,
 9_11, 9_12, 9_34, 9_35, 9_36, 9_44, 9_13, 9_15, 9_18, 9_23, 9_21, 9_24, 9_29, 9_25, 9_27, 9_26, 9_28,
-9_14, 9_20, 9_19, 9_22, 9_16, 9_33, 9_76, 9_78, 9_82, 9_83, 9_91, 9_92, 9_93, 9_95, 9_96, 9_98, 8_9, build, coherence_audit, theme_audit
+9_14, 9_20, 9_19, 9_22, 9_16, 9_33, 9_76, 9_78, 9_82, 9_83, 9_91, 9_92, 9_93, 9_95, 9_96, 9_98, 9_99, 8_9, build, coherence_audit, theme_audit
 ```
 - Independent of the structure chain (any order after the above): 9_43, 9_45 to 9_53 (uniques, skill tree, vision config,
   mobrules, sets, Hollow Sight).
@@ -70,8 +70,9 @@ Generators need `reference/*.zip` (`tools/make_reference.py`). Superseded, don't
 
 ## Open items
 **Verify in game** (none of these could be checked on a headless server):
-- 9-98: `/locate structure reality_incursions:derelict_conservatory` (plains/forest/savanna/taiga/swamp/meadow), chest
-  loot; Windswept chestnut/grove weathered houses generate again (chestnut forests, groves).
+- 9-98/9-99: `/locate structure reality_incursions:derelict_conservatory` (plains/forest/savanna/taiga/swamp/meadow),
+  `reality_incursions:chestnut_weathered_house` (chestnut forests), `reality_incursions:grove_weathered_house` (grove,
+  frozen/jagged peaks); chest + suspicious-snow loot.
 - Incision (9-96 + kskills_perks 1.3.0): no Eroded Yards in new Nether chunks; flesh pockets in Crimson Forest / Soul
   Sand Valley (density OK?); Purger/See/Seer spawn; no Thump, no Mooch, no weatherrack pillars.
 - Nether stations (9-95): world loads (Lithostitched structure codecs); stations stand on cavern floors, none above
@@ -430,3 +431,13 @@ re-add Windswept's weathered houses; every other disabled set stays disabled.
   user_overrides/removed.txt; removed from docs/disabled_structure_sets.txt), so Windswept's own sets spawn as shipped.
 - validate.py + root build.py check structure sets, pools and biome tags in both namespaces (and read delegating
   structures). CLAUDE.md: namespace rule. coherence_audit still only scores dying_world.
+
+## Pass 9-99 (2026-11-30) - Windswept weathered houses into reality_incursions (9-98's re-enable undone)
+Kragnoth: the Windswept houses were meant to come into our namespace, under our own rules, not be re-enabled as shipped.
+- Restored the two empty windswept overrides (chestnut/grove_weathered_house; back in docs/disabled_structure_sets.txt,
+  out of user_overrides/removed.txt).
+- NEW `tools/gen_pass9_99.py [windswept jar]`: copies template, pool, biome tag, chest + archaeology loot (random_sequence
+  renamed) into reality_incursions:chestnut_weathered_house / grove_weathered_house, own salts, Windswept's spacing
+  (28/8, 24/6), beard_thin and empty spawn overrides; 3 + 15 loot containers re-pointed. Each pool element runs our own
+  processor list reality_incursions:<name> (empty `{"processors": []}`; the script never overwrites it once edited) =
+  the place for our rules. Windswept's Blueprint ladder/bookshelf repaletters don't follow (they key on Windswept's ids).

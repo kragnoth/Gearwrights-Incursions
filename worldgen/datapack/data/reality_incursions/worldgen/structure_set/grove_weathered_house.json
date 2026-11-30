@@ -1,0 +1,14 @@
+{
+  "structures": [
+    {
+      "structure": "reality_incursions:grove_weathered_house",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "salt": 820431163,
+    "spacing": 24,
+    "separation": 6
+  }
+}

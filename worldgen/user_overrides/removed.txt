@@ -26,5 +26,3 @@ towns_and_towers/worldgen/structure_set/towers.json
 towns_and_towers/worldgen/structure_set/towns.json
 watchtower_building/worldgen/structure_set/abandoned_watchtower.json
 watchtower_building/worldgen/structure_set/fresh_watchtower.json
-windswept/worldgen/structure_set/chestnut_weathered_house.json
-windswept/worldgen/structure_set/grove_weathered_house.json
