@@ -375,6 +375,9 @@
 	quest.1D12C7F2B8996F30.title: "Biplane"
 	quest.1D12C7F2B8996F30.quest_subtitle: "Immersive Aircraft"
 	quest.1D12C7F2B8996F30.quest_desc: ["Hull, engine, propeller, wings. A biplane flies on coal and carries two. Airships are slower and carry more."]
+	quest.7E22D5FFB030228D.title: "On the Road"
+	quest.7E22D5FFB030228D.quest_subtitle: "Offroad"
+	quest.7E22D5FFB030228D.quest_desc: ["Tires and wheel mounts for Create vehicles that actually drive."]
 	quest.1F1A8EFA4F4B56C7.title: "Electrified"
 	quest.1F1A8EFA4F4B56C7.quest_subtitle: "Power, enchantment and flight"
 	quest.1F1A8EFA4F4B56C7.quest_desc: ["Electric motors, enchanting machines and something that flies."]

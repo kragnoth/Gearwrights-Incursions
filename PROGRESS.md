@@ -299,8 +299,12 @@ Kragnoth: before staging a working client copy, look for anything completely bro
   4 structure quests used Tarbound advancements for Tarbound's own structures, whose sets are empty (the dying_world
   copies spawn) -> now structure tasks on dying_world:researcher_cabin / wayside_shrine / drowned_radio / charnel_crypt;
   Seed and Sprocket's Derelict Conservatory quest pointed at cultivar:derelict_conservatory (set emptied in I-2) ->
-  reality_incursions:derelict_conservatory; Sparks and Sails' 'On the Road' needed offroad:tire, a mod never in the pack
-  -> quest removed (Electrified re-linked to its parent).
+  reality_incursions:derelict_conservatory (I-15 also removed Sparks and Sails' 'On the Road'
+  for offroad:tire; wrong, see I-16).
 - Not broken, noted: coherence_audit doesn't know the reality_incursions hamlets yet (lists their extra biomes as
   unsettled); unifier/structure_tiers name absent mods (harmless, guarded or loot-id only).
 - Client build `Gearwrights_Incursions_0.1.0_Dev.zip` (dist/, not committed). Thaumaturge to be added locally.
+
+## Pass I-16 (2026-11-30) - 'On the Road' quest restored
+Kragnoth: Offroad ships inside the Create Aeronautics jar (create-aeronautics-bundled), so offroad:tire exists. The I-15
+removal is reverted (chapter 156f61f3859c6d15 + its 3 lang lines back as before I-15). 0.1.0 Dev client rebuilt.
