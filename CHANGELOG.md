@@ -1,6 +1,7 @@
 # Changelog - Gearwright's Incursions
 
 ## Unreleased
+- Biomes get their normal colours back (no more washed-out grass, foliage, water, sky and fog, no ash in the air) and trees are as common as their mods intend; river, ice spikes, meadow and mushroom field trees are back. New chunks only.
 - Derelict Conservatories (Cog & Cultivar greenhouses) now generate, as Reality Incursions structures. Windswept's weathered houses are back as Reality Incursions structures.
 - Neko's Deer Creeper gets an Excalibur-style recolour (kubejs/assets).
 - Crop Growth perk now also speeds Cog & Cultivar trellis crops, My Nether's Delight crops and fungus colonies (kskills_perks growable tag, in kubejs/data).

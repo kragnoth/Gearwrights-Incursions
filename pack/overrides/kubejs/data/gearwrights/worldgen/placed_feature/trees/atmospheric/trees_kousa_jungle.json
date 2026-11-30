@@ -1,19 +1,5 @@
 {
-  "feature": {
-    "type": "minecraft:random_selector",
-    "config": {
-      "features": [
-        {
-          "chance": 0.2,
-          "feature": "gearwrights:util/nothing"
-        }
-      ],
-      "default": {
-        "feature": "atmospheric:trees_kousa_jungle",
-        "placement": []
-      }
-    }
-  },
+  "feature": "atmospheric:trees_kousa_jungle",
   "placement": [
     {
       "type": "minecraft:count",

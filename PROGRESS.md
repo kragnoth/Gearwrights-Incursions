@@ -70,6 +70,8 @@ repo's data dir), `gen_i3` (needs the Windswept jar), `gen_i5` (Incision scrub),
 - I-2/I-3: `/locate structure reality_incursions:derelict_conservatory` (plains/forest/savanna/taiga/swamp/meadow),
   `reality_incursions:chestnut_weathered_house` (chestnut forests), `reality_incursions:grove_weathered_house` (grove,
   frozen/jagged peaks); chest + suspicious-snow loot; Windswept's and Cultivar's own copies never spawn.
+- I-6: new chunks show normal biome colours (no grey-green grass, brown fog, ash motes); forests/plains/rivers
+  back to their full tree counts; meadow trees, river/ice-spikes trees and mushroom-field huge mushrooms are back.
 - I-5: world loads without Incision; Hollow boss summons + foundry haunting + Foundry Revenant residue use wither
   skeletons; the Incursion quest chapter opens cleanly (3 Eroded Yard quests gone).
 - Inherited from the Hollow and still untested: Nether stations on cavern floors (Lithostitched codecs: world loads), softened terrain, house plinths, Cultivar scaffold,
@@ -87,6 +89,11 @@ repo's data dir), `gen_i3` (needs the Windswept jar), `gen_i5` (Incision scrub),
   in-game texts that name Gearwright's Hollow (final quest "Thank you for playing Gearwright's Hollow.").
 - Magic side of the skill tree: magic_proficiency stacking is multiplicative with Lodestone's on-hit magic damage
   (overpowered); 13 cooldown_reduction nodes do nothing (no mod reads Apothic's ability cooldowns).
+- Biome follow-ups from I-6 (Kragnoth to decide): vanilla biomes still use the Hollow's RU-style tree sets (Geophilic's
+  trees, tree ornaments, rocks, logs, moss, mushroom/pumpkin/cane patches replaced; many RU sets are "rare"/"sparse");
+  desert lost flowers/dead bush/cactus, badlands lost grass/dead bush/cactus; `ore_diamond_medium` removed from 48
+  vanilla biomes; spawners (no armadillo/turtle/bogged, grove + meadow farm animals), beach + meadow temperature/downfall
+  (these now tint grass since the colour overrides are gone). `gearwrights:util/nothing` is now unused.
 - coherence/theme audits: score reality_incursions structures too.
 - Carried over from the Hollow: scrambled journals (designed, not built); Excalibur textures for the Hollow items;
   kskills_perks HollowCommands stale javadoc; WV `installExamples=false` option; strip orphan namespaces of removed jars;
@@ -153,3 +160,18 @@ Kragnoth: Incision is out (Thaumaturge will bring the magic/corruption side); re
   Biome Spawn Point list. kskills_perks-common.toml gets `[worldgen] nether_biome_swaps = []` (the 1.3.x swap only
   matched Incision's biome; it never needed Incision installed).
 - Left as is: reference indices and generated audit reports (rebuilt from a fresh instance export later).
+
+## Pass I-6 (2026-11-30) - biomes lose the dying-world look
+Kragnoth: first prequel stage - remove the biome colour changes that made the world washed out, and any tree changes that
+made trees less common.
+- NEW `tools/gen_i6.py` (one-shot migration of kubejs_base, idempotent; not in the regen order; needs the instance mods
+  dir + the vanilla server resources jar): compares the 147 biome overrides with what they override (vanilla + Vanilla
+  Backport + Geophilic's 1.21 overlay + Geophilic Backport; the RU/Atmospheric/Environmental/Windswept/Autumnity jars).
+- `effects` restored in all 48 vanilla biome overrides that had them changed (sky/fog/water/grass/foliage colours, the
+  ash particle, dropped biome music). Modded biome overrides never changed effects.
+- All 152 `gearwrights:trees/*` placed features lose their 20% skip roll (same tree, same placement); this covers the
+  biome overrides and the Atmospheric/Autumnity/Environmental/Windswept/RU biome modifiers that point at them.
+- Tree features dropped with no replacement put back: `trees_water` (river, frozen_river), `trees_snowy` (ice_spikes),
+  `geophilic:meadow/trees` (meadow), `mushroom_island_vegetation` (mushroom_fields).
+- Left alone (not colour/tree reductions; listed in Open items): RU-style tree sets in vanilla biomes, desert/badlands
+  ground cover, diamond ore, spawners, beach/meadow climate. No files deleted.
