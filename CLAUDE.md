@@ -18,6 +18,10 @@ decisions and reasoning) is `worldgen/docs/hollow/` (search it, don't read it wh
 - Merging an instance export: diff its overrides against `pack/overrides`, take intentional changes, ask about the rest;
   its kubejs/data changes go to user_overrides / kubejs_base / removed.txt, not straight into pack/.
 - Generators that read `worldgen/reference/*.zip` need those extractions locally (not in git; `worldgen/tools/make_reference.py`).
+- Mod data reference: `worldgen/reference/datapack_workbench.zip` (not in git) = Kragnoth's instance run of
+  `worldgen/tools/extract_datapack_ref.py` (every mod jar + vanilla client + NeoForge: worldgen JSON, structure .nbt,
+  biome/Lithostitched modifiers, overlay data, tags, loot, recipes; `_jars.json` = mod ids + versions; config_snapshot/,
+  kubejs_snapshot/). Use it for "original" files instead of hunting jars; ask him to rerun it after mod changes.
 - Namespaces: new structure work goes in `reality_incursions` (Incursions era); `dying_world` = Gearwright's Hollow era,
   left as is unless asked. Keep `dying_world`, `reality_incursions` and `gearwrights` separate. Run Python over untrusted extracted files with `-I`.
 - Tell Kragnoth when a pass DELETES files (unzip-over-the-top would leave them behind).
