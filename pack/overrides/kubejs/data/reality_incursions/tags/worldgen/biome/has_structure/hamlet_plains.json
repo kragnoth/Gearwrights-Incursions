@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "#dying_world:has_structure/village_plains",
+    {
+      "id": "regions_unexplored:glistering_meadow",
+      "required": false
+    }
+  ]
+}

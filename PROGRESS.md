@@ -63,13 +63,15 @@ PROGRESS_hollow.md for superseded scripts and the independent ones):
 9_14, 9_20, 9_19, 9_22, 9_16, 9_33, 9_76, 9_78, 9_82, 9_83, 9_91, 9_92, 9_93, 9_95, 8_9
 ```
 (`N` = `tools/gen_passN.py`; 9_96 retired in I-5), then the Incursions generators: `gen_i2` (needs the cog-and-cultivar
-repo's data dir), `gen_i3` (needs the Windswept jar), `gen_i5` (Incision scrub), `gen_i10` (pre-corruption settlements), then `python3 build.py data` from the root.
+repo's data dir), `gen_i3` (needs the Windswept jar), `gen_i5` (Incision scrub), `gen_i10` (pre-corruption settlements), `gen_i13` (living hamlets), then `python3 build.py data` from the root.
 
 ## Open items
 **Verify in game**
 - I-2/I-3: `/locate structure reality_incursions:derelict_conservatory` (plains/forest/savanna/taiga/swamp/meadow),
   `reality_incursions:chestnut_weathered_house` (chestnut forests), `reality_incursions:grove_weathered_house` (grove,
   frozen/jagged peaks); chest + suspicious-snow loot; Windswept's and Cultivar's own copies never spawn.
+- I-13: `/place structure reality_incursions:hamlet_plains` (and taiga/savanna/desert/snowy): one short street of
+  lived houses with villagers, ends closed; `/locate` one from a dark forest, glistering meadow, sparse jungle.
 - I-10: `/place structure dying_world:village_plains` (no ruined houses), `dying_world:scavenger_stronghold_taiga`
   (lived fortified houses with villagers, keep with 2 golems + 2 villagers, treasure chest); Fortified Hold quest still
   completes.
@@ -247,3 +249,16 @@ were not meant to come back (wild Nether piglins are fine; Thaumaturge flavourin
 Kragnoth: remove the abandoned outpost (the scavenger outposts are active raider camps).
 - `tools/gen_i10.py` step 6. **DELETED (1 file)**: `dying_world/worldgen/structure/scavenger_outpost_abandoned.json`
   (weight 3 out of the landmarks set; its camps pool is shared with the live outposts, so no templates go).
+
+## Pass I-13 (2026-11-30) - living hamlets
+Kragnoth: lived-in hamlets next to the abandoned ones, some in overlooked biomes that fit; 80% living / 20% abandoned;
+no living swamp hamlet for now.
+- NEW `tools/gen_i13.py` (regen order: after gen_i10): reality_incursions:hamlet_<fam> for plains/taiga/savanna/desert/
+  snowy = a middle street (copies of the family's straight16_1/2 / straight10_1 village streets) with an arm at each end
+  (end_1 dead end or corner_1 bend closed by the family's street_end), houses from the lived-only village houses pool
+  (villagers included); size 2, ~4-10 houses. Templates in `reality_incursions/structure/<fam>/hamlet/`, pools
+  `reality_incursions:<fam>/hamlet/{start,arms}`.
+- Biomes = the family's survivor-village tag + flat biomes nothing settled: plains + RU glistering_meadow; taiga + dark
+  forest; savanna + sparse jungle, Atmospheric and RU sparse rainforest (9-92's steep biomes stay out).
+- Settlements set: living hamlets weight 8, abandoned 2 (per biome 80/20; swamps only have the abandoned one); listed in
+  #minecraft:village. Per settlement slot in a plains-family biome: village 55%, living hamlet 36%, abandoned 9%.

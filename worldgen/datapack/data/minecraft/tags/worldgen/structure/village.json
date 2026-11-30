@@ -5,6 +5,11 @@
     "dying_world:village_taiga",
     "dying_world:village_snowy",
     "dying_world:village_desert",
-    "dying_world:village_savanna"
+    "dying_world:village_savanna",
+    "reality_incursions:hamlet_plains",
+    "reality_incursions:hamlet_taiga",
+    "reality_incursions:hamlet_savanna",
+    "reality_incursions:hamlet_desert",
+    "reality_incursions:hamlet_snowy"
   ]
 }

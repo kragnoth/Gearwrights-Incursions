@@ -67,6 +67,26 @@
     {
       "structure": "dying_world:scavenger_stronghold_snowy",
       "weight": 6
+    },
+    {
+      "structure": "reality_incursions:hamlet_plains",
+      "weight": 8
+    },
+    {
+      "structure": "reality_incursions:hamlet_taiga",
+      "weight": 8
+    },
+    {
+      "structure": "reality_incursions:hamlet_savanna",
+      "weight": 8
+    },
+    {
+      "structure": "reality_incursions:hamlet_desert",
+      "weight": 8
+    },
+    {
+      "structure": "reality_incursions:hamlet_snowy",
+      "weight": 8
     }
   ],
   "placement": {

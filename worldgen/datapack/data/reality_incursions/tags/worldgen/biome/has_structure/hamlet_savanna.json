@@ -1,0 +1,18 @@
+{
+  "replace": false,
+  "values": [
+    "#dying_world:has_structure/village_savanna",
+    {
+      "id": "minecraft:sparse_jungle",
+      "required": false
+    },
+    {
+      "id": "atmospheric:sparse_rainforest",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:sparse_rainforest",
+      "required": false
+    }
+  ]
+}
