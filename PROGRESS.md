@@ -70,6 +70,8 @@ repo's data dir), `gen_i3` (needs the Windswept jar), `gen_i5` (Incision scrub),
 - I-2/I-3: `/locate structure reality_incursions:derelict_conservatory` (plains/forest/savanna/taiga/swamp/meadow),
   `reality_incursions:chestnut_weathered_house` (chestnut forests), `reality_incursions:grove_weathered_house` (grove,
   frozen/jagged peaks); chest + suspicious-snow loot; Windswept's and Cultivar's own copies never spawn.
+- I-9: granite/diorite/andesite blobs generate again; swamp/cherry/forest/meadow/birch ground cover, sand/clay/gravel
+  disks, firefly bushes, dry grass, bushes, azalea/cherry/plum trees at vanilla / Vanilla Backport / Environmental rates.
 - I-8: every biome is exactly its mod's (no biome overrides left; RU grass/flowers/shrubs gone from vanilla biomes).
 - I-7: vanilla biomes look like Geophilic again (its trees, rocks, logs, moss, tree ornaments); desert/badlands
   ground cover, diamonds, armadillos/turtles/bogged back.
@@ -92,11 +94,7 @@ repo's data dir), `gen_i3` (needs the Windswept jar), `gen_i5` (Incision scrub),
   in-game texts that name Gearwright's Hollow (final quest "Thank you for playing Gearwright's Hollow.").
 - Magic side of the skill tree: magic_proficiency stacking is multiplicative with Lodestone's on-hit magic damage
   (overpowered); 13 cooldown_reduction nodes do nothing (no mod reads Apothic's ability cooldowns).
-- **Feature-level edits still in kubejs_base (found in I-8, Kragnoth to decide):** vanilla placed/configured
-  features changed by the Hollow - more swamp mushrooms (count 8), more swamp flowers, flat 4 cherry flowers, forest
-  grass 5 (from 2), forest_rock 0-2 (from 2), azalea_tree, plum blossom valleys trees 2-3 (from 1-3) + birch-sapling
-  check, trees_cherry also on snow blocks; clay/gravel/sand disks rarer; granite/diorite/andesite blobs off; lava lakes
-  -> Caverns & Chasms magma lakes; Nether lava springs off; canyon carver retuned.
+- Kept on purpose (I-9): lava lakes -> Caverns & Chasms magma lakes, Nether lava springs off, canyon carver retune.
 - coherence/theme audits: score reality_incursions structures too.
 - Carried over from the Hollow: scrambled journals (designed, not built); Excalibur textures for the Hollow items;
   kskills_perks HollowCommands stale javadoc; WV `installExamples=false` option; strip orphan namespaces of removed jars;
@@ -205,3 +203,13 @@ Kragnoth: strip the remaining Hollow additions; start from the world as the biom
 - **DELETED (28 files)**: every remaining `minecraft/worldgen/biome/*.json` override in kubejs_base. kubejs_base now has
   no biome overrides at all (only biome tags and NeoForge villager data maps).
 - Not touched: feature-level edits (listed in Open items).
+
+## Pass I-9 (2026-11-30) - cosmetic feature overrides reset
+Kragnoth: reset the cosmetic feature edits, keep the lava changes; granite/diorite/andesite back to defaults.
+- **DELETED (26 files)** from kubejs_base (and kubejs/data): `minecraft/worldgen/placed_feature/` - ore_granite/diorite/
+  andesite upper+lower (were count 0), disk_clay/gravel/sand, brown/red_mushroom_swamp, flower_swamp, flower_cherry,
+  patch_grass_forest, forest_rock, trees_cherry, and the Vanilla Backport ones patch_bush, patch_dry_grass_badlands/desert,
+  patch_firefly_bush_near_water/swamp, wildflowers_birch_forest/meadow; `minecraft/worldgen/configured_feature/azalea_tree`;
+  `environmental/worldgen/placed_feature/plum_tree_blossom_valleys` + `_woods`. No generator (plain deletion).
+- Kept: configured_feature lake_lava (C&C magma lake), spring_lava_nether / spring_nether_closed / spring_nether_open
+  (no_op), configured_carver canyon.
