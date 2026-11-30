@@ -376,3 +376,9 @@ Kragnoth: skull-looking ones -> mask/helmet/hair layer; fully dead ones removed.
   renumbered consecutively, .properties ranges updated, marauders_manifest.csv in the pack maps old -> new.
 - Known: a few bodies/arms from Excalibur zombies keep a faint grey-teal cast (low saturation, outside the usual skin
   spots).
+
+## Pass I-22 (2026-11-30) - Marauders: rough-and-tumble grime
+Kragnoth: make them look like they've lived in their clothes in the wild, out of an abandoned castle, for a week.
+- marauders.py grime(): clothes ~7% darker and 15% less saturated; mud/soot/dust blotches (value noise, seeded per skin)
+  that rise from the boots - legs heaviest, hems, cuffs and hands next, light face smudges - placed through the .jem box
+  UVs (uv_map) so 'down' is down on the model. Skin takes about half strength. Tune base/rise/strength in grime().

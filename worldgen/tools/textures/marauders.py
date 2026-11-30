@@ -19,10 +19,12 @@ How a dead combo becomes a living one:
    pack maps old -> new). Skins whose HEAD came from a zombie-only source get a living face from one of their villager
    sources' twin, and the dead head moves onto the outer head layer (texture 96,0) as a hood/helmet; a bone-white one
    keeps its front too, as a skull mask.
-4. Glowing-eye emissive textures (*_e, *_emit) are dropped. Models (.jem), random-texture .properties and file names are
+4. Rough-and-tumble pass (grime): clothes a shade duller/darker, mud and dust in blotches rising from boots, hems,
+   cuffs and hands, light soot on faces; placed with the .jem box UVs so it climbs from the feet. Seeded per skin.
+5. Glowing-eye emissive textures (*_e, *_emit) are dropped. Models (.jem), random-texture .properties and file names are
    copied unchanged, so variant numbers match the combo pack. Clothes, tatters, kelp and dust stay.
 """
-import colorsys, csv, io, re, sys, zipfile
+import colorsys, csv, io, re, sys, zipfile, zlib
 from collections import Counter
 from pathlib import Path
 from PIL import Image
@@ -136,6 +138,63 @@ def living(im, pairs, stats, mask):
     return im
 
 
+def uv_map(jem_bytes):
+    """texture pixel -> (part, t) where t = 0 at the top of that box face and 1 at its bottom (tops/bottoms: 0 / 1)."""
+    import json
+    j = json.loads(jem_bytes); m = {}
+    def walk(node, part):
+        for b in node.get("boxes", []):
+            u, v = b["textureOffset"]; w, h, d = (int(round(x)) for x in b["coordinates"][3:6])
+            for x in range(u + d, u + d + w):                      # top, bottom
+                for y in range(v, v + d): m.setdefault((x, y), (part, 0.0)); m.setdefault((x + w, y), (part, 1.0))
+            for x in range(u, u + 2 * (d + w)):                    # four sides
+                for y in range(v + d, v + d + h): m.setdefault((x, y), (part, (y - v - d) / max(1, h - 1)))
+        for sub in node.get("submodels", []): walk(sub, part)
+    for node in j["models"]: walk(node, node.get("part", ""))
+    return m
+
+
+DIRT = [(74, 56, 40), (58, 46, 36), (92, 74, 54), (48, 40, 34)]     # mud, soot, dust, grime
+
+
+def noise(size, seed, scale):
+    """Blotchy value noise in 0..1 (bilinear-upscaled random grid), so dirt comes in patches, not single pixels."""
+    import random
+    r = random.Random(seed)
+    g = Image.new("L", (max(2, size[0] // scale), max(2, size[1] // scale)))
+    g.putdata([r.randrange(256) for _ in range(g.size[0] * g.size[1])])
+    return g.resize(size, Image.BILINEAR).load()
+
+
+def grime(im, uv, seed):
+    """A week living rough: clothes a shade duller and darker, mud and dust rising from the boots, grubby cuffs and
+    hands, soot smudges on the face. Deterministic per skin (seed)."""
+    import random
+    r = random.Random(seed)
+    px = im.load(); W, H = im.size
+    n1, n2 = noise(im.size, seed, 4), noise(im.size, seed * 7 + 1, 2)
+    base = {"right_leg": .5, "left_leg": .5, "body": .3, "right_arm": .32, "left_arm": .32, "head": .12}
+    rise = {"right_leg": .55, "left_leg": .55, "body": .35, "right_arm": .45, "left_arm": .45, "head": .1}
+    for y in range(H):
+        for x in range(W):
+            c = px[x, y]
+            if c[3] == 0: continue
+            part, t = uv.get((x, y), ("body", .5))
+            h_, l_, s_ = hls(c[:3])
+            if l_ < .08: continue                                         # eyes, outlines
+            # worn cloth: a touch duller and darker everywhere but skin
+            if not human_skin(c[:3]):
+                rr, gg, bb = colorsys.hls_to_rgb(h_, l_ * .93, s_ * .85)
+                c = (round(rr * 255), round(gg * 255), round(bb * 255), c[3])
+            amt = base.get(part, .2) + rise.get(part, .3) * t                # dirtier towards boots, hems and hands
+            blot = n1[x, y] / 255 * .7 + n2[x, y] / 255 * .3
+            if blot < 1 - amt: px[x, y] = c; continue
+            strength = min(.55, .12 + (blot - (1 - amt)) * 1.8) * (.55 if human_skin(c[:3]) else 1)
+            d = DIRT[(x * 7 + y * 13 + seed) % len(DIRT)]
+            px[x, y] = tuple(round(c[i] * (1 - strength) + d[i] * strength) for i in range(3)) + (c[3],)
+    return im
+
+
 def classify(recipe):
     """keep | mask | remove, from the recipe's sources (Human Era zombie villagers have living twins; Human Era plain
     zombies and Excalibur zombies don't)."""
@@ -181,7 +240,7 @@ def main():
     out.mkdir(parents=True, exist_ok=True)
     recipes = {f"{r['texture']}{'' if r['variant'] == '1' else r['variant']}": r["recipe"]
                for r in csv.DictReader(io.StringIO(combo.read("skins_manifest.csv").decode()))}
-    stats = Counter(); masks = {}; done = {}; cls = {}
+    stats = Counter(); masks = {}; done = {}; cls = {}; uvs = {}
     RND = "assets/minecraft/optifine/random/entity/zombie/"
     BASE = "assets/minecraft/textures/entity/zombie/"
     for n in combo.namelist():
@@ -199,7 +258,10 @@ def main():
             if m is None: c = "remove"
             else: live = m
         cls[key] = c; stats[c] += 1
-        if c != "remove": done[n] = live
+        if c != "remove":
+            mob = re.match(r"[a-z]+", key).group(0)
+            if mob not in uvs: uvs[mob] = uv_map(combo.read(f"assets/minecraft/optifine/cem/{mob}.jem"))
+            done[n] = grime(live, uvs[mob], zlib.crc32(key.encode()))
     # renumber each mob's variants so the kept ones stay consecutive; the base (variant 1) is refilled if removed
     plan = {}
     for mob in ("zombie", "husk", "drowned"):
