@@ -3,10 +3,6 @@
     {
       "structure": "dying_world:research_end",
       "weight": 4
-    },
-    {
-      "structure": "dying_world:research_end_derelict",
-      "weight": 1
     }
   ],
   "placement": {

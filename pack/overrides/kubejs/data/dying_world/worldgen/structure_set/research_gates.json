@@ -7,14 +7,6 @@
     {
       "structure": "dying_world:research_gate_end",
       "weight": 5
-    },
-    {
-      "structure": "dying_world:research_gate_nether_derelict",
-      "weight": 1
-    },
-    {
-      "structure": "dying_world:research_gate_end_derelict",
-      "weight": 1
     }
   ],
   "placement": {

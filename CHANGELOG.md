@@ -1,6 +1,7 @@
 # Changelog - Gearwright's Incursions
 
 ## Unreleased
+- The Gearwright's Hollow storyline is out: The Incursion and Master of the Hollow chapters, the Hollow structure quests and the lore journals. The quest book now covers the mods. Research stations are staffed and active (no derelict ones); the sunken lab is dry, with specimens in tanks and a roof hatch.
 - Before the corruption: villages are fully lived in (no ruined houses), abandoned villages are gone and abandoned hamlets are rare. New living hamlets (a short street of lived-in houses) in the village biomes plus dark forests, glistering meadows and sparse jungles/rainforests. Scavenger outposts are always manned (the abandoned variant is gone). Scavenger strongholds are now fortified human settlements (villagers and iron golems) that still keep bastion treasure. 462 files removed from kubejs/data.
 - Granite, diorite and andesite patches generate again; flowers, grass, mushrooms, firefly bushes and sand/clay/gravel patches back to their normal amounts (26 more files removed from kubejs/data).
 - Vanilla biomes are Geophilic's again (trees, rocks, logs, moss); deserts and badlands get their cactus, dead bushes and grass back; diamonds, armadillos, turtles and bogged are back; beach and meadow climate back to normal. Every biome is now exactly as its own mod makes it. Delete kubejs/data before installing (312 files removed).

@@ -3,10 +3,6 @@
     {
       "structure": "dying_world:research_nether",
       "weight": 4
-    },
-    {
-      "structure": "dying_world:research_nether_derelict",
-      "weight": 1
     }
   ],
   "placement": {

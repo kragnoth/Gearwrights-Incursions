@@ -63,13 +63,17 @@ PROGRESS_hollow.md for superseded scripts and the independent ones):
 9_14, 9_20, 9_19, 9_22, 9_16, 9_33, 9_76, 9_78, 9_82, 9_83, 9_91, 9_92, 9_93, 9_95, 8_9
 ```
 (`N` = `tools/gen_passN.py`; 9_96 retired in I-5), then the Incursions generators: `gen_i2` (needs the cog-and-cultivar
-repo's data dir), `gen_i3` (needs the Windswept jar), `gen_i5` (Incision scrub), `gen_i10` (pre-corruption settlements), `gen_i13` (living hamlets), then `python3 build.py data` from the root.
+repo's data dir), `gen_i3` (needs the Windswept jar), `gen_i5` (Incision scrub), `gen_i10` (pre-corruption settlements), `gen_i13` (living hamlets), `gen_i14` (active stations, no lore), then `python3 build.py data` from the root.
 
 ## Open items
 **Verify in game**
 - I-2/I-3: `/locate structure reality_incursions:derelict_conservatory` (plains/forest/savanna/taiga/swamp/meadow),
   `reality_incursions:chestnut_weathered_house` (chestnut forests), `reality_incursions:grove_weathered_house` (grove,
   frozen/jagged peaks); chest + suspicious-snow loot; Windswept's and Cultivar's own copies never spawn.
+- I-14: quest book loads (13 chapters, no missing-dependency warnings); `/place structure dying_world:research_gate_nether`,
+  `research_nether`, `research_end`, `sculk_research_site`, `proving_grounds`: staff villagers keep their jobs, golem in the
+  hall, no hostile spawns; `/place structure dying_world:sunken_research_lab` underwater: dry halls, no leaks at piece joins,
+  tank water stays put, specimens don't move or laser, roof hatch lets you in without flooding; no lore journals in chests.
 - I-13: `/place structure reality_incursions:hamlet_plains` (and taiga/savanna/desert/snowy): one short street of
   lived houses with villagers, ends closed; `/locate` one from a dark forest, glistering meadow, sparse jungle.
 - I-10: `/place structure dying_world:village_plains` (no ruined houses), `dying_world:scavenger_stronghold_taiga`
@@ -103,6 +107,10 @@ repo's data dir), `gen_i3` (needs the Windswept jar), `gen_i5` (Incision scrub),
   named scavenger_*; the keep's lore journal (lore_scavenger) and the dying_world:chests/scavenger_* tables' names still
   tell the scavenger story; swamps have no village now (only rare hamlets).
 - Thaumaturge flavouring for the Nether later (bastions and fortresses stay off; wild piglins only).
+- Retired quest generators (I-14; do not run, they would bring the Hollow chapters back): tools/quests/
+  gen_occult_quests.py (Incursion chapter), add_hollow_quests.py, add_escapement_quests.py, add_unique_rewards.py.
+- Still Hollow-era and untouched: the_hollow structure (boss arena) + its map tag, the nether foundries, gh_residue
+  tags / Hollow items (foundry residue, escapement), dying_world:map/* structure tags (now unused).
 - Kept on purpose (I-9): lava lakes -> Caverns & Chasms magma lakes, Nether lava springs off, canyon carver retune.
 - coherence/theme audits: score reality_incursions structures too.
 - Carried over from the Hollow: scrambled journals (designed, not built); Excalibur textures for the Hollow items;
@@ -262,3 +270,22 @@ no living swamp hamlet for now.
   forest; savanna + sparse jungle, Atmospheric and RU sparse rainforest (9-92's steep biomes stay out).
 - Settlements set: living hamlets weight 8, abandoned 2 (per biome 80/20; swamps only have the abandoned one); listed in
   #minecraft:village. Per settlement slot in a plains-family biome: village 55%, living hamlet 36%, abandoned 9%.
+
+## Pass I-14 (2026-11-30) - Hollow questline + lore out; research stations active
+Kragnoth: remove the Gearwright's Hollow questline, keep only mod-helper quests; lore packages out; research stations
+stay but staffed (active research); sunken lab = specimens in large tanks, dry halls, access hatch up top, specimens NoAI.
+- Quests (`tools/quests/strip_hollow_i14.py`, one-shot on pack/overrides/config/ftbquests): **DELETED** chapters The
+  Incursion (6e5c1a7d0b9f4a21) and Master of the Hollow (047b3beda87cb20d); removed Wilds & Ruins' Gone Quiet, Landmarks,
+  Ruined Chapel, The Plague House, Collapsed Minehead, Proving Grounds, Pathfinder and Into the Depths' The Foundry,
+  Fortified Hold; dependants re-linked through them; 95 lang lines out. Lore lines in 22 kept quests rewritten neutrally
+  (Awakening welcome, Wilds intro, waystones, Arcana intro, tar/spirits, NeoVitae gate/sculk/crystal); 'The Hollow
+  Wakes' title -> 'The Journey Begins'.
+- NEW `tools/gen_i14.py` (regen order: after gen_i13): derelict research gates/stations/foundry deleted; monster spawn
+  overrides cleared on gates, stations, sunken lab, sculk site, proving grounds; shulkers + elder guardian out (allays
+  stay, blaze/breeze spawners stay as caged specimens); 88 staff villagers (fixed professions, Xp 1) + 12 iron golems
+  (gatehouse librarian/cleric/cartographer, Nether/End station librarian/armorer/toolsmith, sunken fisherman/librarian/
+  cartographer, sculk librarian/mason, proving armorer/weaponsmith/fletcher); sunken lab drained, hub 7x7 glass tank
+  (elder guardian + 2 guardians), lab 2 tanks (1 guardian each), all NoAI + Silent; hub ladder to a roof trapdoor.
+  15 lore_* global loot modifiers + dying_world:lore/* + dying_world:map/the_hollow out.
+- **DELETED (131 files)**: kubejs/data 129 (5 derelict structures, 81 derelict templates, 19 derelict pools, 15 lore
+  modifiers, 15 lore tables, 1 map table) + 2 quest chapter files in config/ftbquests/quests/chapters.

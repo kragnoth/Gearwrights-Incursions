@@ -37,48 +37,6 @@
 			icon: {
 				id: "minecraft:blaze_rod"
 			}
-			id: "35B1CCDBAD614213"
-			rewards: [{
-				id: "1D6A045F8F53BCED"
-				type: "xp"
-				xp: 100
-			}]
-			tasks: [{
-				id: "132011FF9E64261F"
-				structure: "#dying_world:nether_foundries"
-				type: "structure"
-			}]
-			x: 2.0d
-			y: -1.75d
-		}
-		{
-			dependencies: ["070E24F3E92D4B6F"]
-			icon: {
-				id: "minecraft:blaze_rod"
-			}
-			id: "1425B0501B3F27A2"
-			rewards: [{
-				count: 8
-				id: "1D6B20B01C7C893A"
-				item: {
-					count: 1
-					id: "minecraft:gold_ingot"
-				}
-				type: "item"
-			}]
-			tasks: [{
-				id: "16CD0F969A73CEBD"
-				structure: "#dying_world:scavenger_strongholds"
-				type: "structure"
-			}]
-			x: 2.0d
-			y: 0.0d
-		}
-		{
-			dependencies: ["35B1CCDBAD614213"]
-			icon: {
-				id: "minecraft:blaze_rod"
-			}
 			id: "60D4C0E4C7720E32"
 			rewards: [
 				{
@@ -147,7 +105,7 @@
 			y: 0.0d
 		}
 		{
-			dependencies: ["35B1CCDBAD614213"]
+			dependencies: ["070E24F3E92D4B6F"]
 			icon: {
 				id: "minecraft:wither_skeleton_skull"
 			}

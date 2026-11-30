@@ -4,10 +4,10 @@
 	chapter_group.1C6C41D6798C3267.title: "&5Arcana"
 	chapter_group.18DA640722B0BF0D.title: "&bEndgame"
 	chapter.3FE9005C244DE407.title: "Awakening"
-	chapter.3FE9005C244DE407.chapter_subtitle: ["The first days in the Hollow"]
+	chapter.3FE9005C244DE407.chapter_subtitle: ["Your first days"]
 	quest.09B0A9A33A74B374.title: "Awaken"
 	quest.09B0A9A33A74B374.quest_subtitle: "Every legend starts with a first breath"
-	quest.09B0A9A33A74B374.quest_desc: ["&6Welcome, wanderer.", "The world is old, hungry, and full of gears, ghosts and things that should stay buried.", "The villages you find have mostly gone quiet. Burnt shells, empty hamlets, the odd waystone left standing. Someone lived well here once.", "Click the checkmark when you're ready to begin."]
+	quest.09B0A9A33A74B374.quest_desc: ["&6Welcome, wanderer.", "The world is wide, busy and full of gears, villages and things worth finding.", "Click the checkmark when you're ready to begin."]
 	quest.6CBDDBA7400112B7.title: "Wake the Wheel"
 	quest.6CBDDBA7400112B7.quest_subtitle: "Spend your first point"
 	quest.6CBDDBA7400112B7.quest_desc: ["Open the &6Skill Tree&r (default key &eK&r) and spend your starting point.", "Seven disciplines, one wheel: &7Bulwark&r, &cWarpath&r, &aDeadeye&r, &bPathfinder&r, &6Foreman&r, &5Occult&r and &6Industry&r.", "Every level earns more points, and many quest milestones hand out more. Choose your path."]
@@ -29,7 +29,7 @@
 	quest.167DAAEEACAB3C58.quest_desc: ["Paxels are pickaxe, axe and shovel in one. One less slot to juggle on long trips."]
 	quest.1123EACC1267BDDA.title: "Waystone"
 	quest.1123EACC1267BDDA.quest_subtitle: "Never walk home again"
-	quest.1123EACC1267BDDA.quest_desc: ["Craft a waystone and save yourself a lot of walking.", "The abandoned villages often still have one standing, mossy and half buried. Activate it and it joins your network."]
+	quest.1123EACC1267BDDA.quest_desc: ["Craft a waystone and save yourself a lot of walking.", "Villages often have one standing. Activate it and it joins your network."]
 	quest.08184FBFE9956145.title: "The Hum of Gears"
 	quest.08184FBFE9956145.quest_subtitle: "Where industry begins"
 	quest.08184FBFE9956145.quest_desc: ["Mix andesite with iron nuggets (or zinc) for &6Andesite Alloy&r: the humble backbone of all machinery.", "The &6Gears and Steam&r chapter begins here."]
@@ -137,26 +137,14 @@
 	chapter.10E207A2A56A7AB6.chapter_subtitle: ["The world as it was left"]
 	quest.7541C864FF992537.title: "The Lay of the Land"
 	quest.7541C864FF992537.quest_subtitle: "Read the world"
-	quest.7541C864FF992537.quest_desc: ["&2The Hollow is wide.&r Redwood forests, maple groves, rosewood rainforests, salt flats and frozen holly woods. Most of it hasn't seen a living villager in years.", "This chapter sends you out to look at it."]
+	quest.7541C864FF992537.quest_desc: ["&2The world is wide.&r Redwood forests, maple groves, rosewood rainforests, salt flats and frozen holly woods.", "This chapter sends you out to look at it."]
 	quest.1DB9AC93B6A15FCE.title: "Nature's Compass"
 	quest.1DB9AC93B6A15FCE.quest_desc: ["Name a biome and the compass points the way. Indispensable with this many biomes."]
 	quest.0B385E6864BCD839.title: "Explorer's Compass"
 	quest.0B385E6864BCD839.quest_desc: ["The same, for structures. Fortresses, monuments, ruins, chapels."]
-	quest.1774B9311712BB20.title: "Gone Quiet"
-	quest.1774B9311712BB20.quest_subtitle: "Find an abandoned settlement"
-	quest.1774B9311712BB20.quest_desc: ["Find an abandoned village, hamlet or ruin.", "Some were simply left. Others went dark one window at a time. Watch the shadows at night: the dead still walk the streets."]
 	quest.1D3F59246D486289.title: "Old Paths"
-	quest.1D3F59246D486289.quest_subtitle: "A ruined waystone"
-	quest.1D3F59246D486289.quest_desc: ["Every abandoned village keeps one ruined waystone, mossy (or sandy in the south) and missing its glow. It still works. Activate one. Tick this when you have."]
-	quest.6A9C713BA1D81A63.title: "Landmarks"
-	quest.6A9C713BA1D81A63.quest_subtitle: "Ruins with a story"
-	quest.6A9C713BA1D81A63.quest_desc: ["Ruined chapels, charnel crypts, collapsed mineheads, empty cabins, cold smithies, sealed plague houses. A few still have someone living in them, and they keep odd stock."]
-	quest.58CB18617B1DD9BC.title: "Ruined Chapel"
-	quest.58CB18617B1DD9BC.quest_desc: ["Find a ruined chapel. Mind the crypt."]
-	quest.1FEE284A9EE61BA6.title: "The Plague House"
-	quest.1FEE284A9EE61BA6.quest_desc: ["The doors are nailed shut and the windows boarded. Someone is still inside, and still lucid enough to trade, if you can cure what they have."]
-	quest.60619758FD3C6B9D.title: "Collapsed Minehead"
-	quest.60619758FD3C6B9D.quest_desc: ["Somebody dug here for a reason. The shaft is still open."]
+	quest.1D3F59246D486289.quest_subtitle: "A village waystone"
+	quest.1D3F59246D486289.quest_desc: ["Many villages keep a waystone. Activate one. Tick this when you have."]
 	quest.07268CF115C7FA2E.title: "Giants of the Coast"
 	quest.07268CF115C7FA2E.quest_subtitle: "Regions Unexplored"
 	quest.07268CF115C7FA2E.quest_desc: ["Redwoods, baobabs, joshua trees, magnolias and glowing bioshrooms underground. Regions Unexplored covers the world in new biomes."]
@@ -174,11 +162,6 @@
 	quest.186327154F8BCBBD.quest_desc: ["Caverns \\& Chasms puts silver in the deep, spinel in the dark, and things in the deep dark you'd rather not meet. Silver hurts the undead."]
 	quest.1A832FD6078FBC3B.title: "Spinel"
 	quest.1A832FD6078FBC3B.quest_desc: ["A gem from the lowest caves. Its tools glow and its lamps never dim."]
-	quest.5963DB0E92299570.title: "Proving Grounds"
-	quest.5963DB0E92299570.quest_desc: ["Find the proving grounds, where the research staff tested their gear underground, and survive what they left running. The vaults still open for a trial key."]
-	quest.63BEA6A674BACF06.title: "Pathfinder"
-	quest.63BEA6A674BACF06.quest_subtitle: "Seen it all, almost"
-	quest.63BEA6A674BACF06.quest_desc: ["You've walked the ruins and the proving grounds. The &bPathfinder&r branch of the skill tree rewards exactly this."]
 	chapter.5AB79DC7FAD446F7.title: "Marks of the Maker"
 	chapter.5AB79DC7FAD446F7.chapter_subtitle: ["Hallmarked: quality, inlays and found gear"]
 	quest.6CFFD5378624442A.title: "Every Forged Thing"
@@ -197,7 +180,7 @@
 	quest.6F66978E8F499CC8.quest_desc: ["At a &esmithing table&r: Smith's Stamp + gear + a common material. Quartz adds Sharpness, Lapis adds Fortune and Looting, Copper adds Unbreaking. Common gear has the most slots.", "Tick this once you've inlaid a piece."]
 	quest.67F3C299352EBFF5.title: "Unappraised"
 	quest.67F3C299352EBFF5.quest_subtitle: "Found, not made"
-	quest.67F3C299352EBFF5.quest_desc: ["Masterwork and better gear found in ruins and on monsters arrives &eUnappraised&r, its affixes asleep. A loot beam marks it. Strike it at the Assay Anvil (free) to wake it.", "The ruins of the &2Wilds&r and the champions that walk them are the place to look."]
+	quest.67F3C299352EBFF5.quest_desc: ["Masterwork and better gear found in chests and on monsters arrives &eUnappraised&r, its affixes asleep. A loot beam marks it. Strike it at the Assay Anvil (free) to wake it.", "Structures in the &2Wilds&r and the champions that walk them are the place to look."]
 	quest.7535F0144D924FD5.title: "Baubles"
 	quest.7535F0144D924FD5.quest_desc: ["Emerald and gold. Rings and amulets carry bauble qualities of their own."]
 	quest.15F28AA23EE0F6AC.title: "The Mountebank"
@@ -217,10 +200,6 @@
 	quest.070E24F3E92D4B6F.title: "Through the Gate"
 	quest.070E24F3E92D4B6F.quest_subtitle: "Enter the Nether"
 	quest.070E24F3E92D4B6F.quest_desc: ["Obsidian, flint and nerve. Step through."]
-	quest.35B1CCDBAD614213.title: "The Foundry"
-	quest.35B1CCDBAD614213.quest_desc: ["Find the Nether foundry: kilns and bridges built over the lava. Blazes and wither skeletons both live here."]
-	quest.1425B0501B3F27A2.title: "Fortified Hold"
-	quest.1425B0501B3F27A2.quest_desc: ["Find a fortified settlement: a walled village with a keep, guarded by golems. The smiths keep their rarest work, templates included, in the keep's treasure room."]
 	quest.60D4C0E4C7720E32.title: "Blaze Hunter"
 	quest.60D4C0E4C7720E32.quest_desc: ["Slay 8 blazes. Their rods power brewing stands, and Create needs a living blaze for its burner."]
 	quest.5207C9DA4C228358.title: "Ancient Debris"
@@ -434,7 +413,7 @@
 	chapter.003226919CF36109.chapter_subtitle: ["Neo Vitae"]
 	quest.0BCCE13FE16F5EFD.title: "Beyond the Veil"
 	quest.0BCCE13FE16F5EFD.quest_subtitle: "Blood and old contracts"
-	quest.0BCCE13FE16F5EFD.quest_desc: ["&5Some power isn't forged. It's bargained for.&r", "Three threads wait in this group: &4blood&r and ritual here, &8tar&r and spirits in &8Tar and Spirits&r, and the Guild's own records in &5The Incursion&r: what the Gearwrights opened, and what came through."]
+	quest.0BCCE13FE16F5EFD.quest_desc: ["&5Some power isn't forged. It's bargained for.&r", "Two threads wait in this group: &4blood&r and ritual here, &8tar&r and spirits in &8Tar and Spirits&r."]
 	quest.676BFBF2B0FA5E96.title: "Ara Vitae"
 	quest.676BFBF2B0FA5E96.quest_subtitle: "Neo Vitae"
 	quest.676BFBF2B0FA5E96.quest_desc: ["&4Blood is currency.&r The Ara Vitae is a furnace, gold and deepslate. Stand near it with something to transmute and it draws &4Essentia Vitae (EV)&r from you.", "Don't let it take too much."]
@@ -545,103 +524,35 @@
 	quest.7FA2D4388268577E.quest_desc: ["Tuned to the End. You'll need what lives on its outer islands."]
 	quest.1473FE71148C64CD.title: "Stellar Alloy"
 	quest.1473FE71148C64CD.quest_subtitle: "The top of the ladder"
-	quest.1473FE71148C64CD.quest_desc: ["Melodic alloy, clay and a &eNether Star&r in the alloy smelter. The deepest crafting chain in the Hollow."]
+	quest.1473FE71148C64CD.quest_desc: ["Melodic alloy, clay and a &eNether Star&r in the alloy smelter. The deepest crafting chain in the pack."]
 	quest.23019BC6BBA03951.title: "Stellar Infinity Generator"
 	quest.23019BC6BBA03951.quest_desc: ["Power that does not run out."]
-	chapter.047B3BEDA87CB20D.title: "Master of the Hollow"
-	chapter.047B3BEDA87CB20D.chapter_subtitle: ["Every road ends here"]
-	quest.19B194ACE385364D.title: "The Long Road"
-	quest.19B194ACE385364D.quest_desc: ["Each line of the Hollow has a top. This chapter collects them.", "It's not the end of play, just the end of the map."]
-	quest.153A17B48234DF69.title: "Gears"
-	quest.153A17B48234DF69.quest_desc: ["Sixteen precision mechanisms. Create at scale."]
-	quest.1FFEA22C220CA8CD.title: "Current"
-	quest.1FFEA22C220CA8CD.quest_desc: ["Sixteen vacuum tubes from IE's workbench."]
-	quest.298327E3CA3B811D.title: "Blood"
-	quest.298327E3CA3B811D.quest_desc: ["A Deus inscription tool."]
-	quest.1B48676417F25F95.title: "Mark"
-	quest.1B48676417F25F95.quest_desc: ["A Gearwright's Seal."]
-	quest.24FF8D3D7D8BAFF7.title: "Void"
-	quest.24FF8D3D7D8BAFF7.quest_desc: ["Eight stellar alloy ingots."]
-	quest.173CBECFD212577A.title: "Master of the Hollow"
-	quest.173CBECFD212577A.quest_subtitle: "Every road walked"
-	quest.173CBECFD212577A.quest_desc: ["Gears, current, blood, the maker's mark and void. You came out of an old, hungry world and built all of it.", "&6Thank you for playing Gearwright's Hollow."]
 	reward_table.1E1E5E7EE1000001.title: "Engineer's Crate"
 	reward_table.1E1E5E7EE1000002.title: "Ender Cache"
-	chapter.6E5C1A7D0B9F4A21.title: "The Incursion"
-	chapter.6E5C1A7D0B9F4A21.chapter_subtitle: ["The Gearwrights records"]
-	quest.1B305531C9754245.title: "Smoke on the Horizon"
-	quest.1B305531C9754245.quest_subtitle: "What the Gearwrights opened"
-	quest.1B305531C9754245.quest_desc: ["Columns of smoke rise beyond the hills and are gone by the time you get there. A bell tolls at midnight with no one to ring it. The groves grow pale.", "None of it is natural. Somebody kept records of what they did here, and the records are still lying in the ruins."]
-	quest.0367FB39849A0B1B.title: "The Penitent"
-	quest.0367FB39849A0B1B.quest_subtitle: "A light left on"
-	quest.0367FB39849A0B1B.quest_desc: ["An old man keeps a lamp burning in a cottage far from any road. He was chaplain to the Gearwrights, and he blessed the first gate when they cut it.", "His account is in the chest, and so is a map to the nearest gatehouse. He trades, if you are polite."]
-	quest.4304179F7BF9D77A.title: "The Gatehouse"
-	quest.4304179F7BF9D77A.quest_subtitle: "Registers, Below and Beyond"
-	quest.4304179F7BF9D77A.quest_desc: ["The Guild built gatehouses in the wilds: a hall, a sanctum, and a frame that opens onto the Nether or the End.", "Read the register in the archive. Every one of them ends the same way: the gate does not close as fast as it opens."]
-	quest.67FF97C261DB7159.title: "Quarantine"
-	quest.67FF97C261DB7159.quest_subtitle: "Nailed shut"
-	quest.67FF97C261DB7159.quest_desc: ["The Guild's archivist copied every register that came off the gatehouses. The black got into the ink, then into him.", "He is still lucid most days. A weakness potion and a golden apple would cure him, and he kept what he could of the archive."]
-	quest.1F60B04AB8499F43.title: "The Apprentice"
-	quest.1F60B04AB8499F43.quest_subtitle: "Mends anything but frames"
-	quest.1F60B04AB8499F43.quest_desc: ["A tinker poured rebar for three gatehouses and saw one whole frame drawn up by the masters at the Hollow.", "He will fix your tools. He will not build a gate, for any price."]
-	quest.1846668C3317855B.title: "Requisitions"
-	quest.1846668C3317855B.quest_subtitle: "The proving grounds"
-	quest.1846668C3317855B.quest_desc: ["Every suit, hood and wind-engine bound for the far stations was tested under a Guild hut first. Follow the mast.", "The sergeant there is still holding his post. His ledger has the supply routes to the far laboratories."]
-	quest.21F2227B14BC1310.title: "The Tidewell"
-	quest.21F2227B14BC1310.quest_subtitle: "Cooling halls under the sea"
-	quest.21F2227B14BC1310.quest_desc: ["The sea cooled the draught lines from the gatehouses. Then the water in the halls went dark, and the keeper flooded them herself.", "Mind the great one. It woke for a reason."]
-	quest.0E0F7020DA98D7FA.title: "The Listening Post"
-	quest.0E0F7020DA98D7FA.quest_subtitle: "Wear wax. Do not drop tools."
-	quest.0E0F7020DA98D7FA.quest_desc: ["Deep in the dark the Guild dug down to an older gate, and set the growth to listen to their own.", "The growth hums at the frames' pitch even with every gate shut. Read the transcript in the survey desk, and do not ring the bell.", "Brandt's waxed hood is yours now. Strike it at an assay anvil to read it."]
-	quest.4D0B9594321F0785.title: "Station Below"
-	quest.4D0B9594321F0785.quest_subtitle: "Harrow's day book"
-	quest.4D0B9594321F0785.quest_desc: ["The draught Below is not heat, though it comes with heat. It is closer to will.", "Master Harrow went through to find out why the gates would not close. Her day book is in the station's archive, with a route to the foundry."]
-	quest.111B2C7B9D27BC0F.title: "The Foundry"
-	quest.111B2C7B9D27BC0F.quest_subtitle: "It is not our smoke"
-	quest.111B2C7B9D27BC0F.quest_desc: ["Every measure of draught was fired here before it went up. The caged blazes went dim feeding it.", "Foreman Gale banked the kilns rather than double the draught. Find his orders; one line explains the smoke you keep seeing.", "Gale's banking shovel is yours now. Strike it at an assay anvil to read it."]
-	quest.7229A829F49344D4.title: "Far Station"
-	quest.7229A829F49344D4.quest_subtitle: "We are being drawn on"
-	quest.7229A829F49344D4.quest_desc: ["Doctor Marsh watched the void under the islands and wrote to the Guild four times.", "Each measure of draught sent home carried passengers. The clerks called them lodgers. They are still riding the cold back into the world.", "Marsh's field boots are yours now. Strike them at an assay anvil to read them."]
-	quest.422704930DFDEDE0.title: "Draught Condensate"
-	quest.422704930DFDEDE0.quest_subtitle: "Chromatic Compound"
-	quest.422704930DFDEDE0.quest_desc: ["The Guild bottled what came through. Superheat three powdered obsidian, a polished rose quartz and glowstone with a measure of tar in a mixer.", "It is the closest thing to the draught you can hold in your hand."]
-	quest.7C7AF263DF9FAD3D.title: "Steeped in the Beyond"
-	quest.7C7AF263DF9FAD3D.quest_subtitle: "Shadow Steel"
-	quest.7C7AF263DF9FAD3D.quest_desc: ["Mix the compound with an echo shard and two popped chorus fruit. The listening post and the far station each gave you half of it.", "It never quite warms in the hand."]
-	quest.0E6E2FD709279ED7.title: "Fired from Below"
-	quest.0E6E2FD709279ED7.quest_subtitle: "Refined Radiance"
-	quest.0E6E2FD709279ED7.quest_desc: ["Superheat the compound with two glowstone and a weakened soul, a spark of what the foundry burned out of its blazes.", "Brighter than it has any right to be."]
-	quest.525BBB1B92B4A239.title: "The Guild's Own Mark"
-	quest.525BBB1B92B4A239.quest_subtitle: "Gearwright's Seal"
-	quest.525BBB1B92B4A239.quest_desc: ["A smith's stamp, shadow steel and refined radiance make the Guild's seal without a nether star or a dragon egg.", "The Gearwrights marked their best work with it. Now you can mark yours.", "The seal fits one lock the Guild never sold. The register with it marks the way to the Hollow."]
-	quest.54A48D92052194BA.title: "What They Opened"
-	task.07E86BA017B85A28.title: "Put down what waits in the Hollow"
-	quest.54A48D92052194BA.quest_subtitle: "Every register ends the same way"
-	quest.54A48D92052194BA.quest_desc: ["Gatehouses, a station Below, a station Beyond, a foundry to feed them, a post to listen and a well to cool them. Each one built to fix the last.", "Every record points back to the Hollow, where the first gate was cut. Whatever is still open there, the Gearwrights never closed it.", "The hermit's lamp is yours now. Strike it at an assay anvil to read it.", "Take a seal down to the dais in the Hollow and set it on the altar. What comes up is wearing your face, and your gear."]
 	quest.4DD6EF4C9ACAD67F.title: "A Weakened Soul"
 	quest.4DD6EF4C9ACAD67F.quest_subtitle: "Scraped out of soul sand"
-	quest.4DD6EF4C9ACAD67F.quest_desc: ["Strike flint and steel against soul sand and a dim spark of soul comes loose. A bucket and a soul make a bucket of tar.", "The Guild called it the black. It leaked through their gates long before anyone thought to bottle it."]
+	quest.4DD6EF4C9ACAD67F.quest_desc: ["Strike flint and steel against soul sand and a dim spark of soul comes loose. A bucket and a soul make a bucket of tar."]
 	quest.04678A5E0FD64487.title: "Scorched Earth"
 	quest.04678A5E0FD64487.quest_subtitle: "Dimmed on purpose"
-	quest.04678A5E0FD64487.quest_desc: ["Scorch a blaze spawner with flint and steel and it only gives up weakened blazes.", "The foundry did this to its caged stock for years. Foreman Gale's orders say it plainly."]
+	quest.04678A5E0FD64487.quest_desc: ["Scorch a blaze spawner with flint and steel and it only gives up weakened blazes."]
 	quest.63443DC43CBDEA67.title: "Feeding Time"
-	quest.63443DC43CBDEA67.quest_subtitle: "Lodgers are hungry"
-	quest.63443DC43CBDEA67.quest_desc: ["The spirits in your tar are the same lodgers that rode the draught home. Feed them a candle or a soul and they work for you.", "Keep them fed. The registers do not say what they do when they are not."]
+	quest.63443DC43CBDEA67.quest_subtitle: "Spirits are hungry"
+	quest.63443DC43CBDEA67.quest_desc: ["The spirits in your tar work for you if you feed them a candle or a soul.", "Keep them fed."]
 	quest.468B1993B7E5B2D2.title: "Work Order"
 	quest.468B1993B7E5B2D2.quest_subtitle: "Something to make"
-	quest.468B1993B7E5B2D2.quest_desc: ["Order an item from the radio and let a bound spirit make it.", "The Guild ran whole workshops this way, near the end."]
+	quest.468B1993B7E5B2D2.quest_desc: ["Order an item from the radio and let a bound spirit make it."]
 	quest.2604B72385407A09.title: "Someone's Watching"
 	quest.2604B72385407A09.quest_subtitle: "A shade over your orders"
 	quest.2604B72385407A09.quest_desc: ["A shade holds the parts of a long order so nothing else takes them. Feed it votive skulls to raise its rank.", "It watches the work. Try not to wonder what else it watches."]
 	quest.6CE83700F1014A22.title: "Bone Library"
 	quest.6CE83700F1014A22.quest_subtitle: "Every contract in one place"
-	quest.6CE83700F1014A22.quest_desc: ["An ossuary keeps every reliquary's contracts on one radio, to hand out and take back.", "The archivist kept the Guild's contracts like this, until the ink went dark."]
+	quest.6CE83700F1014A22.quest_desc: ["An ossuary keeps every reliquary's contracts on one radio, to hand out and take back."]
 	quest.05AFF3BA28CE976A.title: "Can You Hear Me Now?"
 	quest.05AFF3BA28CE976A.quest_subtitle: "A broadcast mast"
-	quest.05AFF3BA28CE976A.quest_desc: ["Stack an antenna three pieces tall. The tar carries further than it should.", "The drowned radio sets along the coast were the Guild's. Some of them are still listening."]
+	quest.05AFF3BA28CE976A.quest_desc: ["Stack an antenna three pieces tall. The tar carries further than it should."]
 	quest.33C617431F051EB9.title: "Here and Not"
 	quest.33C617431F051EB9.quest_subtitle: "Transient Antenna"
-	quest.33C617431F051EB9.quest_desc: ["An antenna that is only partly in the world. The lodgers find it comfortable."]
+	quest.33C617431F051EB9.quest_desc: ["An antenna that is only partly in the world. The spirits find it comfortable."]
 	quest.0EC548C0E8795C69.title: "Sixteen Candles"
 	quest.0EC548C0E8795C69.quest_subtitle: "A well-kept reliquary"
 	quest.0EC548C0E8795C69.quest_desc: ["Light sixteen candles around one reliquary. The wayside shrines did this for spirits nobody remembered binding."]
@@ -650,13 +561,13 @@
 	quest.485C09286B93C404.quest_desc: ["Fill a bucket with essence of the void.", "Doctor Marsh wrote that the void beneath the islands is not empty. This is what she meant."]
 	quest.6DC75C3C4F11BF6F.title: "Someone Was Here"
 	quest.6DC75C3C4F11BF6F.quest_subtitle: "A researcher's cabin"
-	quest.6DC75C3C4F11BF6F.quest_desc: ["A cabin in the woods, left in a hurry. Whoever lived here was studying the tar before the Guild was."]
+	quest.6DC75C3C4F11BF6F.quest_desc: ["A cabin in the woods. Whoever lived here was studying the tar."]
 	quest.068325E50C620419.title: "A Coin for the Box"
 	quest.068325E50C620419.quest_subtitle: "A wayside shrine"
 	quest.068325E50C620419.quest_desc: ["A reliquary still minds a dead furnace by the road. Leave it something."]
 	quest.43C410D1E680B619.title: "Dead Air"
 	quest.43C410D1E680B619.quest_subtitle: "A drowned radio"
-	quest.43C410D1E680B619.quest_desc: ["A radio set the tar swallowed. It was tuned to a Guild frequency."]
+	quest.43C410D1E680B619.quest_desc: ["A radio set the tar swallowed. Something is still on the frequency."]
 	quest.23C03FFD02803CD3.title: "The Sexton's Count"
 	quest.23C03FFD02803CD3.quest_subtitle: "A charnel crypt"
 	quest.23C03FFD02803CD3.quest_desc: ["Climb down into a charnel crypt. The sexton counted every bone. The count is off by one."]
@@ -680,7 +591,7 @@
 	quest.12566167BEFCCF0A.quest_desc: ["Inscribe the stones, set a crystal to the master stone, and pay the cost. The Ritual Diviner shows each layout."]
 	quest.4060040CD98A95BE.title: "A Crack in the Veil"
 	quest.4060040CD98A95BE.quest_subtitle: "Breaching the Edge of Demon Realm"
-	quest.4060040CD98A95BE.quest_desc: ["A Tier II rite that opens a way into the Demon Realm, once.", "Understand what you are doing. You are cutting a gate, the way the Gearwrights did. Every one of their registers ends with the gate not closing as fast as it opened. Yours, at least, is paid for in your own blood."]
+	quest.4060040CD98A95BE.quest_desc: ["A Tier II rite that opens a way into the Demon Realm, once.", "Understand what you are doing: you are cutting a gate. Yours, at least, is paid for in your own blood."]
 	quest.60DBF1D87DA15350.title: "Forged in the Pit"
 	quest.60DBF1D87DA15350.quest_subtitle: "Raw demonite"
 	quest.60DBF1D87DA15350.quest_desc: ["Dig a sliver of demonite out of the Endless Realm. It smelts into hellforged metal."]
@@ -695,17 +606,11 @@
 	quest.600D5D480975FE2D.quest_desc: ["Hellforged blocks cap a Tier IV altar, 48 runes further out at radius eight. A hellforged block in the basin becomes the Dominus orb."]
 	quest.273598A81C9EC9AA.title: "Crystal Cluster"
 	quest.273598A81C9EC9AA.quest_subtitle: "Sculk and a star"
-	quest.273598A81C9EC9AA.quest_desc: ["Forged from sculk, a Tabula Aetherea, a weak blood shard and a nether star. Four crown a Tier V altar.", "The sculk is easiest got from the Guild's dig in the deep dark. They were listening to it; you are going to build on it."]
+	quest.273598A81C9EC9AA.quest_desc: ["Forged from sculk, a Tabula Aetherea, a weak blood shard and a nether star. Four crown a Tier V altar.", "The sculk is easiest got in the deep dark."]
 	quest.0C4D9A5C8A9B4AB0.title: "Divinus Orb"
 	quest.0C4D9A5C8A9B4AB0.quest_subtitle: "Tier Five"
-	quest.0C4D9A5C8A9B4AB0.quest_desc: ["A crystal cluster in a Tier V altar: 172 runes in five rings.", "The Guild drew its power through a gate and never paid for it. You have paid for every drop of yours."]
+	quest.0C4D9A5C8A9B4AB0.quest_desc: ["A crystal cluster in a Tier V altar: 172 runes in five rings.", "You have paid for every drop of it."]
 	quest.36C14B7B7950F73C.title: "Aspectum Omnia"
 	quest.36C14B7B7950F73C.quest_subtitle: "Four aspects of spiritus"
 	quest.36C14B7B7950F73C.quest_desc: ["Transmute a raw cluster into each of the four aspects: invictus, nihilum, ruina and vindicta."]
-	quest.2818380DD10682E5.title: "What the Foundry Leaves"
-	quest.2818380DD10682E5.quest_subtitle: "Foundry Residue"
-	quest.2818380DD10682E5.quest_desc: ["Grit that should not be there: in the deepslate, in the ash of things that should have stayed dead. Only those who see the Foundry find it.", "Keep it. The Guild's ledgers count it by the ounce, and the further down their trail you go, the more of it you will find."]
-	quest.7EC8AFFE4D90AD2F.title: "The Escapement"
-	quest.7EC8AFFE4D90AD2F.quest_subtitle: "The world runs on without asking"
-	quest.7EC8AFFE4D90AD2F.quest_desc: ["Build a movement from residue, shadow steel and refined radiance; bleed it on an altar; wind it with the void; set it on the Hollow's altar.", "The first one lets you go. After that the Foundry is behind a lens, and every Escapement it gives you costs Distilled Residue gathered through it.", "An Escapement sits at the heart of every creative machine the Guild ever built."]
 }

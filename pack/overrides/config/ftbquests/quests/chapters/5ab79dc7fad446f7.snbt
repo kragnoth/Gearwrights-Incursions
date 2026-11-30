@@ -134,7 +134,7 @@
 		{
 			dependencies: [
 				"3995CD72FD8FED13"
-				"6A9C713BA1D81A63"
+				"7541C864FF992537"
 			]
 			icon: {
 				id: "hallmarked:assay_anvil"
@@ -233,7 +233,7 @@
 		{
 			dependencies: [
 				"67F3C299352EBFF5"
-				"1425B0501B3F27A2"
+				"070E24F3E92D4B6F"
 			]
 			icon: {
 				id: "hallmarked:ashen_altar"

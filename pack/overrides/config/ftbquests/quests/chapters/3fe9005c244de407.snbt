@@ -27,7 +27,7 @@
 					type: "item"
 				}
 				{
-					command: "/title {p} title {\"text\": \"The Hollow Wakes\", \"color\": \"gold\", \"italic\": false}"
+					command: "/title {p} title {\"text\": \"The Journey Begins\", \"color\": \"gold\", \"italic\": false}"
 					id: "0348EB8D740E4C35"
 					permission_level: 2
 					silent: true
