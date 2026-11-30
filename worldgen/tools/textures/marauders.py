@@ -14,7 +14,12 @@ How a dead combo becomes a living one:
    Era villagers) (Human Era's plain zombies, Excalibur zombies, a few letter-named Human Era
    files) that are still zombie-coloured (green/grey-green skin) take a living skin tone of the same lightness, from the
    skin ramp learned in step 1 for that combo (or a default ramp).
-3. Glowing-eye emissive textures (*_e, *_emit) are dropped. Models (.jem), random-texture .properties and file names are
+3. Skins whose recipe has no Human Era villager source at all (pure Human Era / Excalibur zombies: ribs, rot, bare
+   skull) are dropped and the rest renumbered (the curated/baby range shrinks to match; marauders_manifest.csv in the
+   pack maps old -> new). Skins whose HEAD came from a zombie-only source get a living face from one of their villager
+   sources' twin, and the dead head moves onto the outer head layer (texture 96,0) as a hood/helmet; a bone-white one
+   keeps its front too, as a skull mask.
+4. Glowing-eye emissive textures (*_e, *_emit) are dropped. Models (.jem), random-texture .properties and file names are
    copied unchanged, so variant numbers match the combo pack. Clothes, tatters, kelp and dust stay.
 """
 import colorsys, csv, io, re, sys, zipfile
@@ -131,12 +136,86 @@ def living(im, pairs, stats, mask):
     return im
 
 
+def classify(recipe):
+    """keep | mask | remove, from the recipe's sources (Human Era zombie villagers have living twins; Human Era plain
+    zombies and Excalibur zombies don't)."""
+    toks = [t.strip() for t in recipe.split("|")]
+    head = next((t.split(":", 1)[1] for t in toks if t.startswith("head:")),
+                next((t.split(":", 1)[1] for t in toks if t.startswith("body:")), ""))
+    living_src = [t.split(":", 1)[1] for t in toks if re.match(r"(body|head|right\+left|body\+right\+left):he_zv/", t)]
+    if not living_src: return "remove", None
+    if not head.startswith("he_zv/"): return "mask", living_src
+    return "keep", None
+
+
+def masked(dead, live, sources, he):
+    """Dead head -> hood/helmet (or skull mask) on the outer head layer (96,0); living face from a source's twin below."""
+    size = live.size
+    twin = None
+    for src in sources:
+        f = src.split("/", 1)[1]
+        twin = load(he, R + "villager/" + f.replace("zombie_villager", "villager"), size)
+        if twin: break
+    if twin is None: return None
+    out = live.copy()
+    out.paste(twin.crop((0, 0, 32, 16)), (0, 0))
+    d, o = dead.load(), out.load()
+    front = [d[x, y] for x in range(8, 16) for y in range(8, 16) if d[x, y][3]]
+    skull = front and sum(hls(c[:3])[2] for c in front) / len(front) < .15 and sum(hls(c[:3])[1] for c in front) / len(front) > .55
+    for x in range(32):
+        for y in range(16):
+            if o[96 + x, y][3]: continue                     # the combo already has something on that layer
+            in_front_face = 8 <= x < 16 and y >= 8 + 2
+            if in_front_face and not skull: continue           # hood: the living face shows below the brow
+            o[96 + x, y] = d[x, y]
+    return out
+
+
+def renumber(kept, base):
+    """kept = sorted old variant numbers (2..N) still in the pack; variant 1 is the base texture."""
+    return {old: i + 2 for i, old in enumerate(kept)}
+
+
 def main():
     combo, he, out = zipfile.ZipFile(sys.argv[1]), zipfile.ZipFile(sys.argv[2]), Path(sys.argv[3])
     out.mkdir(parents=True, exist_ok=True)
     recipes = {f"{r['texture']}{'' if r['variant'] == '1' else r['variant']}": r["recipe"]
                for r in csv.DictReader(io.StringIO(combo.read("skins_manifest.csv").decode()))}
-    stats = Counter(); before, after = [], []; masks = {}
+    stats = Counter(); masks = {}; done = {}; cls = {}
+    RND = "assets/minecraft/optifine/random/entity/zombie/"
+    BASE = "assets/minecraft/textures/entity/zombie/"
+    for n in combo.namelist():
+        if not (n.endswith(".png") and "/entity/zombie/" in n) or re.search(r"_e\.png$|_emit\.png$", n): continue
+        key = n.rsplit("/", 1)[1][:-4]
+        recipe = recipes.get(key)
+        dead = Image.open(io.BytesIO(combo.read(n))).convert("RGBA")
+        if recipe is None:                                     # not a combo skin (outer layers etc): copy as is
+            done[n] = dead; continue
+        if dead.size not in masks: masks[dead.size] = skin_mask(he, dead.size)
+        live = living(dead.copy(), pairs_for(recipe, he, dead.size), stats, masks[dead.size])
+        c, srcs = classify(recipe)
+        if c == "mask":
+            m = masked(dead, live, srcs, he)
+            if m is None: c = "remove"
+            else: live = m
+        cls[key] = c; stats[c] += 1
+        if c != "remove": done[n] = live
+    # renumber each mob's variants so the kept ones stay consecutive; the base (variant 1) is refilled if removed
+    plan = {}
+    for mob in ("zombie", "husk", "drowned"):
+        nums = sorted(int(k[len(mob):]) for k in recipes if re.fullmatch(mob + r"\d+", k))
+        kept = [v for v in nums if cls.get(f"{mob}{v}") != "remove"]
+        base_ok = cls.get(mob) != "remove"
+        if not base_ok:                                        # promote the first kept variant to the base texture
+            first = kept.pop(0); done[BASE + mob + ".png"] = done[RND + f"{mob}{first}.png"]
+        mp = {old: i + 2 for i, old in enumerate(kept)}
+        curated_old = 40
+        plan[mob] = (mp, len(kept) + 1, sum(1 for v in kept if v <= curated_old) + 1)
+    stats.update({f"{m}_variants": plan[m][1] for m in plan})
+    before = [Image.open(io.BytesIO(combo.read(RND + k + ".png"))).convert("RGBA") for k in
+              ("zombie7", "zombie12", "zombie60", "zombie108", "zombie14", "zombie150", "husk3", "drowned5")]
+    after = [done.get(RND + k + ".png", Image.new("RGBA", (128, 128))) for k in
+             ("zombie7", "zombie12", "zombie60", "zombie108", "zombie14", "zombie150", "husk3", "drowned5")]
     zp = out / "Marauders.zip"
     with zipfile.ZipFile(zp, "w", zipfile.ZIP_DEFLATED) as z:
         z.writestr("pack.mcmeta", '{\n  "pack": {\n    "pack_format": 34,\n    "description": "\\u00a76Marauders \\u00a77- living '
@@ -145,21 +224,32 @@ def main():
             if n.endswith("/") or n in ("pack.mcmeta", "skins_manifest.csv"): continue
             if re.search(r"_e\.png$|_emit\.png$", n):
                 stats["emissive_dropped"] += 1; continue
-            if n.endswith(".png") and "/entity/zombie/" in n:
-                im = Image.open(io.BytesIO(combo.read(n))).convert("RGBA")
-                key = n.rsplit("/", 1)[1][:-4]
-                pairs = pairs_for(recipes.get(key, ""), he, im.size)
-                keep = len(before) < 10 and key in ("zombie2", "zombie7", "zombie12", "zombie60", "zombie150", "zombie33",
-                                                     "husk3", "husk12", "drowned5", "drowned20")
-                if keep: before.append(im.copy())
-                if im.size not in masks: masks[im.size] = skin_mask(he, im.size)
-                im = living(im, pairs, stats, masks[im.size])
-                if keep: after.append(im.copy())
-                b = io.BytesIO(); im.save(b, "PNG"); z.writestr(n, b.getvalue()); stats["textures"] += 1
+            m = re.match(re.escape(RND) + r"(zombie|husk|drowned)(\d+)\.png$", n)
+            if m:
+                mob, v = m.group(1), int(m.group(2))
+                if v not in plan[mob][0]: continue
+                im = done[n]; n = f"{RND}{mob}{plan[mob][0][v]}.png"
+            elif n.endswith(".png") and n in done or n.startswith(BASE) and n in done:
+                im = done[n]
             elif n.endswith(".properties"):
-                z.writestr(n, combo.read(n).decode("utf-8", "replace").replace("Hollow Dead", "Marauders"))
+                mob = n.rsplit("/", 1)[1][:-11]
+                t = combo.read(n).decode("utf-8", "replace").replace("Hollow Dead", "Marauders")
+                if mob in plan:
+                    _, total, curated = plan[mob]
+                    t = t.replace("skins.1=1-40", f"skins.1=1-{curated}").replace("skins.2=1-200", f"skins.2=1-{total}")
+                z.writestr(n, t); continue
             else:
-                z.writestr(n, combo.read(n))
+                z.writestr(n, combo.read(n)); continue
+            b = io.BytesIO(); im.save(b, "PNG"); z.writestr(n, b.getvalue()); stats["textures"] += 1
+        if BASE + "zombie.png" in done and BASE + "zombie.png" not in combo.namelist(): pass
+        lines = ["texture,old_variant,new_variant,class"]
+        for k, c in sorted(cls.items()):
+            mm = re.fullmatch(r"(zombie|husk|drowned)(\d*)", k)
+            if not mm: continue
+            mob, v = mm.group(1), int(mm.group(2) or 1)
+            nv = 1 if v == 1 else plan[mob][0].get(v, "-")
+            lines.append(f"{mob},{v},{nv},{c}")
+        z.writestr("marauders_manifest.csv", "\n".join(lines) + "\n")
         z.writestr("skins_manifest.csv", combo.read("skins_manifest.csv"))
     sheet = Image.new("RGBA", (len(before) * 130, 262), (40, 40, 40, 255))
     for i, (a, b) in enumerate(zip(before, after)):

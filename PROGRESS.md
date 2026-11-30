@@ -365,3 +365,14 @@ Kragnoth: rebuild the Hollow Dead combo zombies as a starting point for Marauder
   numbers unchanged (282 textures: 200 zombie, 40 husk, 40 drowned, + bases).
 - Not in the pack yet (deliverable Marauders.zip only). Known: painted wounds/ribs, tatters and a few all-grey/white
   Excalibur-based skins still read as rough; husks keep their sun-dried tan.
+
+## Pass I-21 (2026-11-30) - Marauders: skull heads become hoods/masks, fully dead skins dropped
+Kragnoth: skull-looking ones -> mask/helmet/hair layer; fully dead ones removed.
+- marauders.py classifies each combo by its recipe. No Human Era villager source at all (pure Human Era / Excalibur
+  zombies: ribs, rot, bare skull) -> dropped. Head from a zombie-only source -> living face from one of its villager
+  sources' twin on the base head, the dead head moved to the outer head layer (texture 96,0; sizeAdd 0.5 box in the
+  .jem) as a hood/helmet; bone-white dead faces keep their front as a skull mask. Masks with no twin available -> dropped.
+- Result: 175 kept, 43 masked, 62 dropped -> zombie 159 variants (34 baby/curated), husk 26, drowned 33; variants
+  renumbered consecutively, .properties ranges updated, marauders_manifest.csv in the pack maps old -> new.
+- Known: a few bodies/arms from Excalibur zombies keep a faint grey-teal cast (low saturation, outside the usual skin
+  spots).
