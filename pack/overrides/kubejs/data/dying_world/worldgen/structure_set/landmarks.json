@@ -137,10 +137,6 @@
       "weight": 2
     },
     {
-      "structure": "dying_world:scavenger_outpost_abandoned",
-      "weight": 3
-    },
-    {
       "structure": "dying_world:scavenger_outpost_raiders",
       "weight": 1
     },

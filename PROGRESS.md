@@ -242,3 +242,8 @@ Kragnoth: the scavenger outposts ARE the pillager-outpost replacement (active pi
 were not meant to come back (wild Nether piglins are fine; Thaumaturge flavouring later).
 - `tools/gen_i10.py` step 5 now removes them. **DELETED (2 files)**: `reality_incursions/worldgen/structure_set/bastions.json`
   and `pillager_outposts.json`. minecraft:nether_complexes / pillager_outposts stay empty as before I-10.
+
+## Pass I-12 (2026-11-30) - abandoned scavenger outpost removed
+Kragnoth: remove the abandoned outpost (the scavenger outposts are active raider camps).
+- `tools/gen_i10.py` step 6. **DELETED (1 file)**: `dying_world/worldgen/structure/scavenger_outpost_abandoned.json`
+  (weight 3 out of the landmarks set; its camps pool is shared with the live outposts, so no templates go).

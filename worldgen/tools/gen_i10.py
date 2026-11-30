@@ -13,6 +13,7 @@ Run after the Hollow chain and gen_i2/gen_i3/gen_i5, before `build.py data`. Saf
    The keep's bastion loot tables are unchanged.
 5. (I-11) Bastions and vanilla pillager outposts stay off (I-10 briefly added them): the scavenger outposts are the
    pillager outposts (active pillager spawns, raider skins); wild piglins in the Nether are enough.
+6. (I-12) dying_world:scavenger_outpost_abandoned deleted and dropped from the landmarks set (its camps pool is shared).
 """
 import json, random, sys, zlib
 from pathlib import Path
@@ -133,6 +134,13 @@ def main():
     for v in ("bastions", "pillager_outposts"):
         p = D / f"reality_incursions/worldgen/structure_set/{v}.json"
         if p.exists(): p.unlink()
+    # 6. (I-12) the abandoned scavenger outpost goes (the outposts are active raider camps)
+    p = OUT / "worldgen/structure/scavenger_outpost_abandoned.json"
+    if p.exists(): p.unlink()
+    lp = OUT / "worldgen/structure_set/landmarks.json"
+    j = json.loads(lp.read_text())
+    j["structures"] = [e for e in j["structures"] if e["structure"] != "dying_world:scavenger_outpost_abandoned"]
+    w(lp, j)
     print(f"I-10: deleted {len(deleted)} abandoned-village files, {gone} old stronghold house templates; "
           f"stronghold houses: {'; '.join(made)}; no lived copy: {skipped or 'none'}")
 
