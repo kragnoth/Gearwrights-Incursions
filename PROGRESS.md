@@ -405,3 +405,11 @@ Kragnoth: a diving-suit layer with a bell helmet on the drowned, several variati
   twill/olive/rubber/navy/oxblood; glass clear/cracked/dark/abyssal (glowing teal eyes, _e.png); barnacles/kelp/salt.
 - drowned total 73. Manifest class column describes each diver.
 - Open: divers could get their own loot (salvage) once the Marauder loot table exists.
+
+## Pass I-25 (2026-11-30) - client 0.1.2 Dev: Marauders on, Neko's Deer Creeper forced
+- Marauders.zip (I-24 output) in pack/overrides/resourcepacks; options.txt resourcePacks: "file/HollowDead.zip" swapped
+  for "file/Marauders.zip" (HollowDead's per-variant CEMs/emissives would bleed into Marauders; the file stays, disabled).
+- Neko's Deer Creeper forced on: its creeper.jem copied into kubejs/assets/minecraft/optifine/cem (KubeJS assets are
+  always loaded; the deer textures + creeper.properties were already there). The CF pack stays in manifest + options.
+- Rebuilt: build.py data/check/lint/validate OK; dist/Gearwrights_Incursions_0.1.2_Dev.zip (+ server). Verified in the
+  zip: Coke and Steel chapter present, no immersiveengineering/immersivepetroleum refs in quests or skills.
