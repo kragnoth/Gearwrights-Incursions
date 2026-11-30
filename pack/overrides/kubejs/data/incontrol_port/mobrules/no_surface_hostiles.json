@@ -6,7 +6,7 @@
     "dimensions": "minecraft:overworld",
     "mobs": ["!minecraft:pillager", "!minecraft:enderman"],
     "none_of": [
-      { "structures": ["dying_world:research_gate_nether", "dying_world:research_gate_nether_derelict", "dying_world:research_gate_end", "dying_world:research_gate_end_derelict"] }
+      { "structures": ["dying_world:research_gate_nether", "dying_world:research_gate_end"] }
     ]
   },
   "spawn": { "block": true, "types": ["natural", "reinforcement"] }

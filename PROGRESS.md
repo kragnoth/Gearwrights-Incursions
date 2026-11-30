@@ -289,3 +289,18 @@ stay but staffed (active research); sunken lab = specimens in large tanks, dry h
   15 lore_* global loot modifiers + dying_world:lore/* + dying_world:map/the_hollow out.
 - **DELETED (131 files)**: kubejs/data 129 (5 derelict structures, 81 derelict templates, 19 derelict pools, 15 lore
   modifiers, 15 lore tables, 1 map table) + 2 quest chapter files in config/ftbquests/quests/chapters.
+
+## Pass I-15 (2026-11-30) - pre-staging sweep + working client build
+Kragnoth: before staging a working client copy, look for anything completely broken.
+- Checked: build.py check, validate.py, lint_kubejs, coherence_audit (0 issues), every own-namespace id in kubejs/data,
+  templates (jigsaw pools, loot tables), scripts and configs against the pack + mod jars; worldgen pool/processor/
+  structure/feature/biome-tag references; quest dependencies, lang orphans, quest item namespaces.
+- Fixed: In Control port rule no_surface_hostiles (kubejs_base) still listed the deleted derelict gates; Tar and Spirits'
+  4 structure quests used Tarbound advancements for Tarbound's own structures, whose sets are empty (the dying_world
+  copies spawn) -> now structure tasks on dying_world:researcher_cabin / wayside_shrine / drowned_radio / charnel_crypt;
+  Seed and Sprocket's Derelict Conservatory quest pointed at cultivar:derelict_conservatory (set emptied in I-2) ->
+  reality_incursions:derelict_conservatory; Sparks and Sails' 'On the Road' needed offroad:tire, a mod never in the pack
+  -> quest removed (Electrified re-linked to its parent).
+- Not broken, noted: coherence_audit doesn't know the reality_incursions hamlets yet (lists their extra biomes as
+  unsettled); unifier/structure_tiers name absent mods (harmless, guarded or loot-id only).
+- Client build `Gearwrights_Incursions_0.1.0_Dev.zip` (dist/, not committed). Thaumaturge to be added locally.

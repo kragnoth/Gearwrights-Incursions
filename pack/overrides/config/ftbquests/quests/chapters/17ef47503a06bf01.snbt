@@ -424,7 +424,7 @@
 			shape: "diamond"
 			tasks: [{
 				id: "1C7B2D16A7A4F895"
-				structure: "cultivar:derelict_conservatory"
+				structure: "reality_incursions:derelict_conservatory"
 				type: "structure"
 			}]
 			x: 2.0d

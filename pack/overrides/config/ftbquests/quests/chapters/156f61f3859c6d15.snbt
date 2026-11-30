@@ -305,27 +305,6 @@
 			y: 1.75d
 		}
 		{
-			dependencies: ["144D3DB8A8212C23"]
-			icon: {
-				id: "offroad:tire"
-			}
-			id: "7E22D5FFB030228D"
-			optional: true
-			rewards: [{
-				id: "10076055D1DB0B53"
-				type: "xp"
-				xp: 80
-			}]
-			tasks: [{
-				count: 4L
-				id: "6C0ABC397818CF93"
-				item: { count: 1, id: "offroad:tire" }
-				type: "item"
-			}]
-			x: 2.0d
-			y: 3.5d
-		}
-		{
 			dependencies: [
 				"5104D335CD2940FB"
 				"1AAC296738057B01"
