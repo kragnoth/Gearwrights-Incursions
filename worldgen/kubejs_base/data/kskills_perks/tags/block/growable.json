@@ -1,0 +1,18 @@
+{
+  "replace": false,
+  "values": [
+    { "id": "cultivar:timber_trellis", "required": false },
+    { "id": "cultivar:iron_trellis", "required": false },
+    { "id": "cultivar:field_crop", "required": false },
+    { "id": "mynethersdelight:bullet_pepper", "required": false },
+    { "id": "mynethersdelight:powdery_cane", "required": false },
+    { "id": "mynethersdelight:crimson_fungus_colony", "required": false },
+    { "id": "mynethersdelight:warped_fungus_colony", "required": false },
+    { "id": "minecraft:melon_stem", "required": false },
+    { "id": "minecraft:pumpkin_stem", "required": false },
+    { "id": "minecraft:sweet_berry_bush", "required": false },
+    { "id": "minecraft:cave_vines", "required": false },
+    { "id": "minecraft:cave_vines_plant", "required": false },
+    { "id": "minecraft:mangrove_propagule", "required": false }
+  ]
+}

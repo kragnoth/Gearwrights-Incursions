@@ -1,0 +1,362 @@
+{
+ "sets": [
+  {
+   "set": "deep_sites",
+   "structures": 2,
+   "pieces": {
+    "OWN": 52,
+    "OWN?": 24
+   },
+   "third_pools": 0,
+   "verdict": "CLEAN",
+   "mod_blocks": [
+    "create",
+    "rustandrebar",
+    "tarbound"
+   ],
+   "mobs": [
+    "minecraft"
+   ],
+   "biome_ns": {
+    "atmospheric": 32,
+    "autumnity": 4,
+    "environmental": 16,
+    "incision": 2,
+    "minecraft": 78,
+    "regions_unexplored": 116,
+    "windswept": 16
+   },
+   "pool_cls": {
+    "OWN": 22
+   }
+  },
+  {
+   "set": "landmarks",
+   "structures": 38,
+   "pieces": {
+    "OWN?": 226,
+    "MOD": 4,
+    "OWN": 32
+   },
+   "third_pools": 0,
+   "verdict": "MIXED",
+   "mod_blocks": [
+    "rustandrebar"
+   ],
+   "mobs": [
+    "minecraft"
+   ],
+   "biome_ns": {
+    "minecraft": 463,
+    "atmospheric": 164,
+    "autumnity": 33,
+    "environmental": 125,
+    "regions_unexplored": 739,
+    "windswept": 115,
+    "incision": 8
+   },
+   "pool_cls": {
+    "OWN": 39
+   }
+  },
+  {
+   "set": "nether_foundries",
+   "structures": 2,
+   "pieces": {
+    "OWN?": 18
+   },
+   "third_pools": 0,
+   "verdict": "CLEAN",
+   "mod_blocks": [
+    "rustandrebar"
+   ],
+   "mobs": [
+    "minecraft"
+   ],
+   "biome_ns": {
+    "minecraft": 10,
+    "regions_unexplored": 10
+   },
+   "pool_cls": {
+    "OWN": 6
+   }
+  },
+  {
+   "set": "research_end_stations",
+   "structures": 2,
+   "pieces": {
+    "OWN?": 32
+   },
+   "third_pools": 0,
+   "verdict": "CLEAN",
+   "mod_blocks": [
+    "rustandrebar"
+   ],
+   "mobs": [],
+   "biome_ns": {
+    "minecraft": 2
+   },
+   "pool_cls": {
+    "OWN": 8
+   }
+  },
+  {
+   "set": "research_gates",
+   "structures": 4,
+   "pieces": {
+    "OWN?": 64
+   },
+   "third_pools": 0,
+   "verdict": "CLEAN",
+   "mod_blocks": [
+    "rustandrebar"
+   ],
+   "mobs": [
+    "minecraft"
+   ],
+   "biome_ns": {
+    "atmospheric": 64,
+    "autumnity": 8,
+    "environmental": 32,
+    "minecraft": 152,
+    "regions_unexplored": 232,
+    "windswept": 32,
+    "incision": 4
+   },
+   "pool_cls": {
+    "OWN": 16
+   }
+  },
+  {
+   "set": "research_nether_stations",
+   "structures": 2,
+   "pieces": {
+    "OWN?": 34
+   },
+   "third_pools": 0,
+   "verdict": "CLEAN",
+   "mod_blocks": [
+    "rustandrebar"
+   ],
+   "mobs": [
+    "minecraft"
+   ],
+   "biome_ns": {
+    "minecraft": 10,
+    "regions_unexplored": 10
+   },
+   "pool_cls": {
+    "OWN": 8
+   }
+  },
+  {
+   "set": "road_signs",
+   "structures": 1,
+   "pieces": {
+    "MOD": 2
+   },
+   "third_pools": 2,
+   "verdict": "100% THIRD-PARTY",
+   "mod_blocks": [],
+   "mobs": [],
+   "biome_ns": {
+    "atmospheric": 16,
+    "autumnity": 2,
+    "environmental": 8,
+    "incision": 1,
+    "minecraft": 41,
+    "regions_unexplored": 60,
+    "windswept": 8
+   },
+   "pool_cls": {
+    "MOD:supplementaries-1.21.1-4.1.1-neoforge": 2
+   }
+  },
+  {
+   "set": "sculk_research_site",
+   "structures": 1,
+   "pieces": {
+    "OWN?": 22
+   },
+   "third_pools": 0,
+   "verdict": "CLEAN",
+   "mod_blocks": [
+    "rustandrebar"
+   ],
+   "mobs": [],
+   "biome_ns": {
+    "minecraft": 1
+   },
+   "pool_cls": {
+    "OWN": 6
+   }
+  },
+  {
+   "set": "settlements",
+   "structures": 23,
+   "pieces": {
+    "OWN?": 975,
+    "VANILLA": 594
+   },
+   "third_pools": 0,
+   "verdict": "CLEAN",
+   "mod_blocks": [
+    "rustandrebar"
+   ],
+   "mobs": [
+    "minecraft"
+   ],
+   "biome_ns": {
+    "atmospheric": 56,
+    "autumnity": 10,
+    "environmental": 38,
+    "minecraft": 158,
+    "regions_unexplored": 249,
+    "windswept": 36,
+    "incision": 1
+   },
+   "pool_cls": {
+    "OWN": 81,
+    "VANILLA": 20
+   }
+  },
+  {
+   "set": "shipwrecks",
+   "structures": 2,
+   "pieces": {},
+   "third_pools": 0,
+   "verdict": "CLEAN",
+   "mod_blocks": [],
+   "mobs": [],
+   "biome_ns": {
+    "minecraft": 11,
+    "regions_unexplored": 5
+   },
+   "pool_cls": {}
+  },
+  {
+   "set": "strongholds",
+   "structures": 1,
+   "pieces": {},
+   "third_pools": 0,
+   "verdict": "CLEAN",
+   "mod_blocks": [],
+   "mobs": [],
+   "biome_ns": {
+    "minecraft": 56,
+    "atmospheric": 15,
+    "autumnity": 2,
+    "environmental": 16,
+    "regions_unexplored": 73,
+    "windswept": 8
+   },
+   "pool_cls": {}
+  },
+  {
+   "set": "sunken_research_lab",
+   "structures": 1,
+   "pieces": {
+    "OWN?": 14
+   },
+   "third_pools": 0,
+   "verdict": "CLEAN",
+   "mod_blocks": [
+    "rustandrebar"
+   ],
+   "mobs": [
+    "minecraft"
+   ],
+   "biome_ns": {
+    "minecraft": 4,
+    "regions_unexplored": 1
+   },
+   "pool_cls": {
+    "OWN": 5
+   }
+  },
+  {
+   "set": "the_hollow",
+   "structures": 1,
+   "pieces": {
+    "OWN?": 4
+   },
+   "third_pools": 0,
+   "verdict": "CLEAN",
+   "mod_blocks": [
+    "rustandrebar"
+   ],
+   "mobs": [],
+   "biome_ns": {
+    "atmospheric": 16,
+    "autumnity": 2,
+    "environmental": 8,
+    "minecraft": 38,
+    "regions_unexplored": 58,
+    "windswept": 8,
+    "incision": 1
+   },
+   "pool_cls": {
+    "OWN": 4
+   }
+  }
+ ],
+ "mod_blocks": {
+  "rustandrebar": {
+   "deep_sites": 36189,
+   "landmarks": 8301,
+   "nether_foundries": 292,
+   "research_end_stations": 116,
+   "research_gates": 256,
+   "research_nether_stations": 128,
+   "sculk_research_site": 611,
+   "settlements": 7028,
+   "sunken_research_lab": 1232,
+   "the_hollow": 1787
+  },
+  "create": {
+   "deep_sites": 74
+  },
+  "tarbound": {
+   "deep_sites": 414
+  }
+ },
+ "loot_ns": {
+  "minecraft": 1171,
+  "rustandrebar": 63
+ },
+ "biome_tag_ns": {
+  "atmospheric": 88,
+  "autumnity": 14,
+  "environmental": 55,
+  "minecraft": 230,
+  "regions_unexplored": 373,
+  "windswept": 52,
+  "incision": 3
+ },
+ "third_party_pieces": {
+  "MOD:tarbound-0.67.0-alpha": {
+   "landmarks": [
+    "<structure type tarbound:dry_land>"
+   ]
+  },
+  "MOD:supplementaries-1.21.1-4.1.1-neoforge": {
+   "road_signs": [
+    "<structure type supplementaries:road_sign>",
+    "supplementaries:road_sign"
+   ]
+  }
+ },
+ "content_keys": {
+  "minecraft": 110,
+  "abandoned_cabins": 0,
+  "atmospheric": 512,
+  "autumnity": 144,
+  "caverns_and_chasms": 937,
+  "cultivar": 135,
+  "environmental": 335,
+  "supplementaries": 358,
+  "tarbound": 48,
+  "watchtower_building": 0,
+  "windswept": 478
+ }
+}
