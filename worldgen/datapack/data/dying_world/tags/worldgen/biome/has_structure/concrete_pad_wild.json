@@ -34,10 +34,6 @@
       "required": false
     },
     {
-      "id": "incision:eroded_yard",
-      "required": false
-    },
-    {
       "id": "minecraft:bamboo_jungle",
       "required": false
     },

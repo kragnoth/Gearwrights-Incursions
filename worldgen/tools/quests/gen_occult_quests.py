@@ -3,7 +3,7 @@
 gen_occult_quests.py - pass 9-42: the Arcana questlines fleshed out on the world's lore.
 Edits modpack/overrides/config/ftbquests/quests in place (run once; refuses to run twice):
   - NEW chapter 'The Incursion' (Arcana group): the Gearwrights' trail through the research sites (structure tasks), the three
-    characters, the Eroded Yard (Incision's flesh biome = the wound Below), the incursion alloys (chromatic compound -> shadow steel / refined radiance -> Gearwrights' Seal), a capstone.
+    characters, the incursion alloys (chromatic compound -> shadow steel / refined radiance -> Gearwrights' Seal), a capstone.
   - Tar and Spirits: + weakened souls, scorched spawners, feeding the lodgers, orders, shade, ossuary, broadcast mast,
     transient antenna, sixteen candles, bottled void, and the four Tarbound landmarks (Tarbound's own advancements).
   - Blood and Ritual: + Scriptura Vitae, throwing dagger, blood lantern, two sigils, first ritual, Breaching the Edge
@@ -107,20 +107,8 @@ k = "inc/far"; i_far = quest(INC, k, 8, 2.625, "minecraft:elytra", [struct(k, "#
     "Far Station", "We are being drawn on",
     ["Doctor Marsh watched the void under the islands and wrote to the Guild four times.",
      "Each measure of draught sent home carried passengers. The clerks called them lodgers. They are still riding the cold back into the world."])
-# the Eroded Yard (Incision mod): the wound Below
+# (I-5: the Eroded Yard quests - The Wound Below, Those Who Stayed, Burial Knife - left with Incision)
 def kill(k, e, n): return {"entity": e, "id": nid(k + "/task/" + e), "type": "kill", "value": Num(n, "L")}
-k = "inc/wound"; i_wound = quest(INC, k, 6, 2.625, "incision:carrion", [{"biome": "incision:eroded_yard", "id": nid(k + "/task"), "type": "biome"}],
-    [xp(k, 120)], [i_below],
-    "The Wound Below", "The Eroded Yard",
-    ["In places the Nether has grown flesh: carrion, clotted stone, eyes in the walls. As if the draught tore a wound Below and it healed wrong.",
-     "Harrow's day book stops short of saying where her crew went."])
-k = "inc/stayed"; quest(INC, k, 5, 3.5, "minecraft:skeleton_skull", [kill(k, "incision:skeletoncultist", 3)], [xp(k, 120), table(k, TAR_TABLE)], [i_wound],
-    "Those Who Stayed", "Skeleton cultists",
-    ["Skeletons keep vigil in the yard with candles in their hands. They tend the wound like something sacred.",
-     "Some of the Guild's crews never came back up. Put three of the vigil to rest."])
-k = "inc/knife"; quest(INC, k, 7, 3.5, "incision:burial_knife", [item(k, "incision:burial_knife")], [xp(k, 100)], [i_wound],
-    "Burial Knife", "Seer fangs on a stick",
-    ["The seers that drift through the yard leave vile fangs behind. Two on a stick make a knife for cutting away what the yard grows."])
 # the incursion alloys (see server_scripts/progression/50_incursion_alloys.js)
 k = "inc/condensate"; i_chrom = quest(INC, k, 10, 0, "create:chromatic_compound", [item(k, "create:chromatic_compound")],
     [xp(k, 200)], [i_found, BLACK_TAR],

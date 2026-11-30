@@ -52,8 +52,8 @@ def main():
     RULE.parent.mkdir(parents=True, exist_ok=True)
     RULE.write_text(json.dumps({
         "_comment": "pass 9-46: while a player is locked in the Occult Foundry (Hollowed, not yet escaped), those who stayed follow them",
-        "conditions": {"mobs": "incision:skeletoncultist", "dimensions": "minecraft:overworld", "light": {"max": 7}},
-        "spawner": {"mob": "incision:skeletoncultist", "interval": 400, "attempts": 3, "chance": 0.6,
+        "conditions": {"mobs": "minecraft:wither_skeleton", "dimensions": "minecraft:overworld", "light": {"max": 7}},
+        "spawner": {"mob": "minecraft:wither_skeleton", "interval": 400, "attempts": 3, "chance": 0.6,
                     "distance": {"min": 20, "max": 48}, "group": [1, 2], "max_nearby": {"count": 6, "radius": 48},
                     "players": {"has_tags": ["wv_occult_foundry", "gh_hollow_defeated"], "lacks_tags": ["gh_escaped"]}},
         "name": "Foundry Revenant"}, indent=2) + "\n")

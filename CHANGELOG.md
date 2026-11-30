@@ -4,7 +4,7 @@
 - Derelict Conservatories (Cog & Cultivar greenhouses) now generate, as Reality Incursions structures. Windswept's weathered houses are back as Reality Incursions structures.
 - Neko's Deer Creeper gets an Excalibur-style recolour (kubejs/assets).
 - Crop Growth perk now also speeds Cog & Cultivar trellis crops, My Nether's Delight crops and fungus colonies (kskills_perks growable tag, in kubejs/data).
-- Incision: Eroded Yard replaced by Crimson Forest (needs kskills_perks 1.3.0); its gore growths now appear as flesh pockets in Crimson Forest and Soul Sand Valley with Purger/See/Seer. No more roof-piercing pillars, Thumps or Mooch.
+- Incision removed. Its quests (The Wound Below, Those Who Stayed, Burial Knife) are gone; the Hollow's summons and the foundry haunting use wither skeletons for now.
 - Cog & Cultivar 0.2.17. Hallmarked: appraisal on. Tarbound anti-magnet radius 4. Champion/elite mobs drop Hallmarked parcels.
 - Nether research stations now stand on cavern floors instead of inside or on top of the netherrack.
 - Nether foundry no longer leaves invisible structure-void blocks in the world.

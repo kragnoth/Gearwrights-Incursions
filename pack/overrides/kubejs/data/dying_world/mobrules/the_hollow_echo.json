@@ -85,7 +85,7 @@
       "health_below": 0.5,
       "mobs": [
         {
-          "mob": "incision:skeletoncultist",
+          "mob": "minecraft:wither_skeleton",
           "count": 3
         }
       ],

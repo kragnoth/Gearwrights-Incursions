@@ -602,15 +602,6 @@
 	quest.7229A829F49344D4.title: "Far Station"
 	quest.7229A829F49344D4.quest_subtitle: "We are being drawn on"
 	quest.7229A829F49344D4.quest_desc: ["Doctor Marsh watched the void under the islands and wrote to the Guild four times.", "Each measure of draught sent home carried passengers. The clerks called them lodgers. They are still riding the cold back into the world.", "Marsh's field boots are yours now. Strike them at an assay anvil to read them."]
-	quest.1A3E1F30A5BA9297.title: "The Wound Below"
-	quest.1A3E1F30A5BA9297.quest_subtitle: "The Eroded Yard"
-	quest.1A3E1F30A5BA9297.quest_desc: ["In places the Nether has grown flesh: carrion, clotted stone, eyes in the walls. As if the draught tore a wound Below and it healed wrong.", "Harrow's day book stops short of saying where her crew went."]
-	quest.71AE846C5B761176.title: "Those Who Stayed"
-	quest.71AE846C5B761176.quest_subtitle: "Skeleton cultists"
-	quest.71AE846C5B761176.quest_desc: ["Skeletons keep vigil in the yard with candles in their hands. They tend the wound like something sacred.", "Some of the Guild's crews never came back up. Put three of the vigil to rest."]
-	quest.145E2E5CADBEDC99.title: "Burial Knife"
-	quest.145E2E5CADBEDC99.quest_subtitle: "Seer fangs on a stick"
-	quest.145E2E5CADBEDC99.quest_desc: ["The seers that drift through the yard leave vile fangs behind. Two on a stick make a knife for cutting away what the yard grows."]
 	quest.422704930DFDEDE0.title: "Draught Condensate"
 	quest.422704930DFDEDE0.quest_subtitle: "Chromatic Compound"
 	quest.422704930DFDEDE0.quest_desc: ["The Guild bottled what came through. Superheat three powdered obsidian, a polished rose quartz and glowstone with a measure of tar in a mixer.", "It is the closest thing to the draught you can hold in your hand."]

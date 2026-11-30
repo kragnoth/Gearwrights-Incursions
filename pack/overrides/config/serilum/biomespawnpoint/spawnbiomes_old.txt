@@ -77,7 +77,6 @@
 !minecraft:end_highlands,
 !minecraft:end_midlands,
 !minecraft:eroded_badlands,
-!incision:eroded_yard,
 !regions_unexplored:eucalyptus_forest,
 !regions_unexplored:fen,
 !atmospheric:flourishing_dunes,

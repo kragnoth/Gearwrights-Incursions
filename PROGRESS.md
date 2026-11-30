@@ -33,8 +33,8 @@ including mod structures pulled in so they can be tuned. Mod structures not pull
   version 1.0.7 Alpha until the first Incursions push). Data pack format 48.
 - `dying_world` datapack: survivor/abandoned villages (5 families + rare styles), landmarks, scavenger strongholds,
   research gates/stations (Overworld, Nether on cavern floors, End), Nether foundry, proving grounds, sunken lab, sculk dig
-  camp, lore trail, mineshaft kit; softened vanilla terrain; villages off steep biomes; Incision Eroded Yard replaced
-  (kskills_perks 1.3.x) with flesh pockets. Endgame: the Hollow (altar, doppelganger, Escapement chain).
+  camp, lore trail, mineshaft kit; softened vanilla terrain; villages off steep biomes. Endgame: the Hollow (altar,
+  doppelganger, Escapement chain). Incision removed (I-5).
 - Own mods: Wasteland Vision 0.24.5, kskills_perks 1.3.1, Mob Rules, Hallmarked 1.20.3, Tarbound, Rust & Rebar,
   Cog & Cultivar 0.2.17, Workbench Wisdom 2.0.4.
 - Resource side: Excalibur stack; Neko's Deer Creeper recolour in `kubejs/assets` (Neko's pack itself is coming with the
@@ -60,25 +60,28 @@ PROGRESS_hollow.md for superseded scripts and the independent ones):
 1, 3b, 3b2, 3c4, 3c5, 4_1, 4_2a, 4_2b, 9_9, 4_2c, 4_2e, 4_2s, 4_3a, 5_1, 6_1,
 8_2, 8_3, 8_4, 8_5, 8_6, 7_1, 7_2, 8_8, 8_11, 9_1, 9_2, 9_3, 9_4, 9_5, 9_6, 9_7, 9_8, 9_10,
 9_11, 9_12, 9_34, 9_35, 9_36, 9_44, 9_13, 9_15, 9_18, 9_23, 9_21, 9_24, 9_29, 9_25, 9_27, 9_26, 9_28,
-9_14, 9_20, 9_19, 9_22, 9_16, 9_33, 9_76, 9_78, 9_82, 9_83, 9_91, 9_92, 9_93, 9_95, 9_96, 8_9
+9_14, 9_20, 9_19, 9_22, 9_16, 9_33, 9_76, 9_78, 9_82, 9_83, 9_91, 9_92, 9_93, 9_95, 8_9
 ```
-(`N` = `tools/gen_passN.py`), then the Incursions generators: `gen_i2` (needs the cog-and-cultivar repo's data dir),
-`gen_i3` (needs the Windswept jar), then `python3 build.py data` from the repo root.
+(`N` = `tools/gen_passN.py`; 9_96 retired in I-5), then the Incursions generators: `gen_i2` (needs the cog-and-cultivar
+repo's data dir), `gen_i3` (needs the Windswept jar), `gen_i5` (Incision scrub), then `python3 build.py data` from the root.
 
 ## Open items
 **Verify in game**
 - I-2/I-3: `/locate structure reality_incursions:derelict_conservatory` (plains/forest/savanna/taiga/swamp/meadow),
   `reality_incursions:chestnut_weathered_house` (chestnut forests), `reality_incursions:grove_weathered_house` (grove,
   frozen/jagged peaks); chest + suspicious-snow loot; Windswept's and Cultivar's own copies never spawn.
-- Inherited from the Hollow and still untested: Incision flesh pockets / no Eroded Yard (needs kskills_perks 1.3.x),
-  Nether stations on cavern floors (Lithostitched codecs: world loads), softened terrain, house plinths, Cultivar scaffold,
+- I-5: world loads without Incision; Hollow boss summons + foundry haunting + Foundry Revenant residue use wither
+  skeletons; the Incursion quest chapter opens cleanly (3 Eroded Yard quests gone).
+- Inherited from the Hollow and still untested: Nether stations on cavern floors (Lithostitched codecs: world loads), softened terrain, house plinths, Cultivar scaffold,
   Hollow endgame details, Windows server scripts. Full list in PROGRESS_hollow.md "Open items".
 
 **To do**
 - **Coming soon:** Blightworks (Kragnoth's, awaiting CurseForge approval: take it from the export manifest and
   `build.py add-mod` once a live update lists it; its Jade entry is already in), Creative Engineering (waiting on its
   authors' OK; its Mob Rules overrides and Foundry-vision keep rule are already in; re-add the jar when it goes in),
-  Thaumaturge (soon TM; see the magic-tree notes: proficiency rebalance, vis_discount nodes, Hallmarked Thaumaturge set).
+  Thaumaturge (the prequel's low-level magic + corruption that drained the world toward the Hollow; magic-tree notes:
+  proficiency rebalance, vis_discount nodes, Hallmarked Thaumaturge set). When it lands, its cultists replace the interim
+  wither-skeleton stand-in (gen_i5 MOB, gen_pass9_44/46/48, kskills_perks-common.toml `revenant`).
 - Neko's Deer Creeper resource pack in the next push (the recolour in kubejs/assets sits on top of it).
 - Gearwright's Incursions branding: CurseForge page, logo (`worldgen/tools/logo/logo.py` still draws the Hollow title),
   in-game texts that name Gearwright's Hollow (final quest "Thank you for playing Gearwright's Hollow.").
@@ -131,3 +134,22 @@ reference for the previous pack; fix the text references everywhere in the repo.
 - Text: CLAUDE.md, README, CHANGELOG (Hollow releases under their own heading), server scripts and server-mods header,
   KubeJS script headers name Gearwright's Incursions. In-game texts that name the Hollow (final quest line) and the logo
   generator are left for the branding to-do.
+
+## Pass I-5 (2026-11-30) - Incision removed from the pack
+Kragnoth: Incision is out (Thaumaturge will bring the magic/corruption side); remove it cleanly from everything.
+- Mod list: project 1501949 out of pack/manifest.json + modlist.html; its line out of server/server-mods.txt.
+- **DELETED**: `kubejs/assets/incision/` (lang); kubejs_base `incision/worldgen/biome/eroded_yard.json` and
+  `gearwrights/worldgen/placed_feature/trees/incision/eroded_yard_tree.json`; `worldgen/tools/gen_pass9_96.py` (retired)
+  and its output (16 flesh-pocket placed features, 8 biome modifiers, 7 Incision overrides); `tarbound/tags/item/candle_wax.json`
+  (only held incision:tallow). 34 files leave kubejs/data in all.
+- NEW `tools/gen_i5.py`: scrubs Incision from the generated datapack (overrides, flesh pockets, `incision:*` tag entries -
+  concrete_pad_wild, industrial_mineshaft, road_sign biome tags; mob ids -> minecraft:wither_skeleton). Hollow generators
+  patched to match (9-43 no tallow tag; 9-44/46/48 wither skeletons; quests/gen_occult_quests.py without the Eroded Yard).
+- Interim stand-in: minecraft:wither_skeleton for the Hollow boss summons (the_hollow, the_hollow_echo), the overworld
+  foundry haunting (mobrules) and kskills_perks `revenant` (Foundry Revenant residue).
+- Quests: 'The Wound Below', 'Those Who Stayed', 'Burial Knife' removed from The Incursion chapter (+ 9 lang lines);
+  nothing else depended on them.
+- Configs: unifier.js wall tag (6 Incision walls), biome_replacer comment, JEI mod sort orders, FTB Chunks minimap icons,
+  Biome Spawn Point list. kskills_perks-common.toml gets `[worldgen] nether_biome_swaps = []` (the 1.3.x swap only
+  matched Incision's biome; it never needed Incision installed).
+- Left as is: reference indices and generated audit reports (rebuilt from a fresh instance export later).

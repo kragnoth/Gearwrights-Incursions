@@ -450,9 +450,7 @@ ServerEvents.tags('block', event => {
     event.add('minecraft:walls', [
         'alexscaves:frosted_gingerbread_brick_wall', 'alexscaves:frosted_gingerbread_wall',
         'alexscaves:gingerbread_brick_wall', 'alexscaves:gingerbread_wall', 'alexscaves:guanostone_wall',
-        'alexscaves:wafer_cookie_wall', 'incision:carrion_wall', 'incision:clottage_brick_wall',
-        'incision:clottage_wall', 'incision:incision_carrion_wall', 'incision:stitched_carrion_wall',
-        'incision:thin_vericose_stalk'
+        'alexscaves:wafer_cookie_wall'
     ])
 })
 

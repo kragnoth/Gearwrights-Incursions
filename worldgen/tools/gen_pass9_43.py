@@ -1,12 +1,11 @@
 #!/usr/bin/env python3
 """
-gen_pass9_43.py - pass 9-43: Hallmarked UNIQUES for the Incursion trail + Incision tallow as Tarbound candle wax.
+gen_pass9_43.py - pass 9-43: Hallmarked UNIQUES for the Incursion trail. (I-5: the Incision tallow candle-wax tag is gone with Incision.)
 Run any time after the datapack exists (no reference zips needed). Safe to re-run.
   data/dying_world/uniques/*.json  - four hand-written Hallmarked uniques tied to the journals. chance {} = they never roll from
       loot or mobs; the Incursion quests hand them out with `/hallmarked generate for {p} 1 unique=<id>` (they arrive Unappraised,
       like any found unique: strike them at the Assay Anvil). Names use the 'hallmarked.unique.<id>' key so the short id resolves.
       Lang lines live in modpack/overrides/kubejs/assets/dying_world/lang/en_us.json (written by this script too).
-  data/tarbound/tags/item/candle_wax.json - adds incision:tallow (optional entry) so the flesh biome's tallow makes candles
       for feeding the lodgers.
 """
 import json, sys
@@ -48,8 +47,7 @@ def main():
                                                    section: {"modifiers": mods}})
         lang[key] = name; lang[key + ".lore"] = lore
     w(LANG, dict(sorted(lang.items())))
-    w(OUT / "tarbound/tags/item/candle_wax.json", {"replace": False, "values": [{"id": "incision:tallow", "required": False}]})
-    print(f"9-43: {len(UNIQUES)} uniques, candle_wax += incision:tallow")
+    print(f"9-43: {len(UNIQUES)} uniques")
 
 if __name__ == "__main__":
     main()

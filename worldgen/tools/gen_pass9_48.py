@@ -25,7 +25,7 @@ RULE = {
         {"type": "leap", "cooldown": 80, "range": [4, 14], "windup": 6},
         {"type": "pull", "cooldown": 160, "health_below": 0.7, "windup": 12},
         {"type": "shield", "cooldown": 300, "health_below": 0.5, "duration": 80},
-        {"type": "summon", "cooldown": 400, "health_below": 0.5, "mobs": [{"mob": "incision:skeletoncultist", "count": 3}],
+        {"type": "summon", "cooldown": 400, "health_below": 0.5, "mobs": [{"mob": "minecraft:wither_skeleton", "count": 3}],
          "message": "Those who stayed remember you."}],
     "boss_bar": {"color": "purple", "style": "notched_20", "range": 48, "darken_sky": True},
     "name": {"text": "Echo of the Hollow", "color": "dark_purple"}}

@@ -193,7 +193,7 @@
 	#Residue chance per undead killed, tiers 1-5
 	residue_undead_chance = [0.02, 0.04, 0.06, 0.08, 0.08]
 	#Foundry Revenant mob (overworld): 1-2 residue at tier 5
-	revenant = "incision:skeletoncultist"
+	revenant = "minecraft:wither_skeleton"
 	#Released players only
 	# Default: 0.02
 	# Range: 0.0 ~ 1.0
@@ -211,3 +211,7 @@
 	locked_uniques = ["revenants_shroud", "kiln_hook", "hollow_bell"]
 	#Hallmarked set whose pieces (and the locked uniques) go cold on released players
 	hollowed_set = "hallmarked.set.hollowed"
+
+[worldgen]
+	#Nether biomes to replace after other mods inject theirs, as "from=to". Empty list = off.
+	nether_biome_swaps = []

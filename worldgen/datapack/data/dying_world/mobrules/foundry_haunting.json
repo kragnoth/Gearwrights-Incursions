@@ -1,14 +1,14 @@
 {
   "_comment": "pass 9-46: while a player is locked in the Occult Foundry (Hollowed, not yet escaped), those who stayed follow them",
   "conditions": {
-    "mobs": "incision:skeletoncultist",
+    "mobs": "minecraft:wither_skeleton",
     "dimensions": "minecraft:overworld",
     "light": {
       "max": 7
     }
   },
   "spawner": {
-    "mob": "incision:skeletoncultist",
+    "mob": "minecraft:wither_skeleton",
     "interval": 400,
     "attempts": 3,
     "chance": 0.6,

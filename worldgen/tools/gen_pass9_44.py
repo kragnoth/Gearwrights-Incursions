@@ -121,7 +121,7 @@ def main():
             {"type": "leap", "cooldown": 100, "range": [4, 12], "windup": 8},
             {"type": "pull", "cooldown": 200, "health_below": 0.6, "windup": 15},
             {"type": "shield", "cooldown": 400, "health_below": 0.4, "duration": 60},
-            {"type": "summon", "cooldown": 600, "health_below": 0.3, "mobs": [{"mob": "incision:skeletoncultist", "count": 2}],
+            {"type": "summon", "cooldown": 600, "health_below": 0.3, "mobs": [{"mob": "minecraft:wither_skeleton", "count": 2}],
              "message": "Those who stayed answer it."}],
         "boss_bar": {"color": "purple", "style": "notched_10", "range": 48, "darken_sky": True}})
     print("9-44: the_hollow (marker, 2 shafts, arena), ring set, map table, Mob Rules boss rule")
