@@ -24,6 +24,9 @@ How a dead combo becomes a living one:
    after the normal range (adults only; babies keep the curated range): 'thaumic' (Thaumaturge taint: violet veins on
    the skin, taint stains, glowing violet eyes) and 'vitae' (NeoVitae: blood on hands and clothes, a ritual chest cut,
    glowing red eyes). Glowing bits go in <skin>_e.png emissive files (ETF).
+   Drowned also get 24 deep sea marauders appended: standard dress divers (bell helmet with a front window the face
+   shows through, side ports, corselet, chest weight, baggy suit, rubber gloves, lead boots) in varied metals, suit
+   cloths, glass (clear, cracked, dark, abyssal = glowing eyes) and sea-wear (barnacles, kelp, salt).
 5. Rough-and-tumble pass (grime): clothes a shade duller/darker, mud and dust in blotches rising from boots, hems,
    cuffs and hands, light soot on faces; placed with the .jem box UVs so it climbs from the feet. Seeded per skin.
 6. The dead pack's glowing-eye emissive textures (*_e, *_emit) are dropped. Models (.jem), random-texture .properties and file names are
@@ -294,6 +297,176 @@ def corrupt(im, uv, kind, seed):
     return im, (em if em.getbbox() else None)
 
 
+# ---------------------------------------------------------------- deep sea marauders (standard dress divers)
+def _faces(u, v, w, h, d):
+    return {"top": (u + d, v, w, d), "bottom": (u + d + w, v, w, d), "right": (u, v + d, d, h),
+            "front": (u + d, v + d, w, h), "left": (u + d + w, v + d, d, h), "back": (u + 2 * d + w, v + d, w, h)}
+
+
+def _paint(px, box, fn):
+    """fn(face, x, y, fw, fh) -> RGBA or None, over every face pixel of a box (u, v, w, h, d)."""
+    for f, (x0, y0, fw, fh) in _faces(*box).items():
+        for y in range(fh):
+            for x in range(fw):
+                c = fn(f, x, y, fw, fh)
+                if c is not None: px[x0 + x, y0 + y] = c
+
+
+def _clear(px, box): _paint(px, box, lambda *a: (0, 0, 0, 0))
+
+
+def _mix(a, b, k): return tuple(round(a[i] * (1 - k) + b[i] * k) for i in range(3))
+
+
+def _sh(c, f): return tuple(max(0, min(255, round(v * f))) for v in c[:3])
+
+
+METALS = {"copper": (168, 96, 58), "brass": (178, 142, 72), "verdigris": (160, 92, 56), "rusted iron": (118, 74, 52),
+          "blackened steel": (74, 76, 80), "tinned": (168, 170, 168)}
+SUITS = {"canvas": (150, 128, 98), "grey twill": (126, 122, 114), "olive": (102, 102, 72), "rubber": (88, 70, 54),
+         "navy": (68, 76, 96), "oxblood": (108, 60, 50)}
+GLASS = ("clear", "clear", "cracked", "dark", "abyssal")
+
+
+def diver(im, seed):
+    """Standard dress (bell helmet) diving suit over a drowned marauder: copper/brass bell helmet with a round front
+    window the face shows through, side ports and top grille; corselet and chest weight; baggy canvas suit on the outer
+    layers; rubber cuffs and gloves; lead boots. Varied metal, suit cloth, glass and sea-wear. Returns (skin, emissive, desc)."""
+    import random
+    r = random.Random(seed); px = im.load()
+    metal_k, suit_k, glass = r.choice(list(METALS)), r.choice(list(SUITS)), r.choice(GLASS)
+    M, S = METALS[metal_k], SUITS[suit_k]
+    if r.random() < .3: S = _sh(S, r.uniform(.8, 1.12))
+    wear = [w for w in ("barnacles", "kelp", "salt") if r.random() < .45]
+    nz = noise(im.size, seed, 2); nz2 = noise(im.size, seed * 3 + 7, 3)
+    em = Image.new("RGBA", im.size, (0, 0, 0, 0)); ep = em.load()
+    # wipe every outer layer (and the hat plane) so nothing pokes through the suit
+    for b in [(96, 0, 8, 8, 8), (32, 0, 8, 8, 8), (16, 32, 8, 12, 4), (56, 32, 8, 12, 4), (80, 32, 8, 12, 4),
+              (56, 16, 8, 12, 4), (100, 80, 3, 12, 4), (24, 80, 3, 12, 4), (96, 96, 4, 12, 4), (40, 32, 4, 12, 4),
+              (114, 80, 3, 12, 4), (38, 80, 3, 12, 4), (112, 96, 4, 12, 4), (48, 48, 4, 12, 4), (0, 32, 4, 12, 4),
+              (80, 16, 4, 12, 4), (0, 48, 4, 12, 4), (96, 16, 4, 12, 4)]: _clear(px, b)
+    for x in range(112, 128):
+        for y in range(36, 48): px[x, y] = (0, 0, 0, 0)
+    for x in range(31, 65):
+        for y in range(111, 128): px[x, y] = (0, 0, 0, 0)
+
+    def metal(fx, fy, x, y, k=1.0):
+        c = _sh(M, k * (1 + (nz[fx, fy] / 255 - .5) * .18))
+        if metal_k == "verdigris" and nz2[fx, fy] > 150: c = _mix(c, (86, 150, 120), .75)
+        if metal_k == "rusted iron" and nz2[fx, fy] > 160: c = _mix(c, (150, 78, 36), .6)
+        return c + (255,)
+
+    # ---- bell helmet on the outer head layer (32,0)
+    win = {(x, y) for x in range(2, 6) for y in range(2, 6)} - {(2, 2), (5, 2), (2, 5), (5, 5)}
+    rim = {(x + dx, y + dy) for x, y in win for dx in (-1, 0, 1) for dy in (-1, 0, 1)} - win
+    side = {(x, y) for x in range(3, 6) for y in range(2, 5)}
+    sidr = {(x + dx, y + dy) for x, y in side for dx in (-1, 0, 1) for dy in (-1, 0, 1)} - side
+    faces = _faces(32, 0, 8, 8, 8)
+
+    def helmet(f, x, y, fw, fh):
+        fx, fy = faces[f][0] + x, faces[f][1] + y
+        edge = min(x, fw - 1 - x, y, fh - 1 - y)
+        dome = {0: .72, 1: .9}.get(edge, 1.05)
+        if f == "top":
+            if 3 <= x <= 4 and 3 <= y <= 4: return (34, 30, 28, 255) if (x + y) % 2 else metal(fx, fy, x, y, 1.25)  # grille
+            return metal(fx, fy, x, y, dome * 1.08)
+        if f == "bottom":
+            return metal(fx, fy, x, y, .55) if edge == 0 else (26, 22, 20, 255)
+        if f == "front":
+            if (x, y) in win:
+                if glass in ("dark", "abyssal"): return (28, 40, 44, 255) if (x, y) != (2, 3) else (120, 150, 150, 255)
+                if glass == "cracked" and (x, y) in ((3, 2), (4, 3), (4, 4)): return (215, 225, 225, 255)
+                return (0, 0, 0, 0) if (x, y) != (2, 3) or r.random() < .5 else (200, 220, 225, 255)
+            if (x, y) in rim: return metal(fx, fy, x, y, 1.3 if y < 3 else 1.15)
+            if y == 7 and x in (1, 6): return (60, 52, 44, 255)                     # bolts
+            if y == 6 and x == 6: return metal(fx, fy, x, y, 1.45)                  # valve knob
+            return metal(fx, fy, x, y, dome * (.92 if y > 5 else 1))
+        if f in ("left", "right"):
+            if (x, y) in side: return (32, 44, 48, 255) if (x, y) != (3, 2) else (130, 160, 160, 255)
+            if (x, y) in sidr: return metal(fx, fy, x, y, 1.25)
+            return metal(fx, fy, x, y, dome * .92)
+        if f == "back":
+            if 3 <= x <= 4 and 3 <= y <= 4: return (40, 34, 30, 255)              # air hose fitting
+            if (2 <= x <= 5 and 2 <= y <= 5): return metal(fx, fy, x, y, 1.2)
+            return metal(fx, fy, x, y, dome * .85)
+    _paint(px, (32, 0, 8, 8, 8), helmet)
+    if glass == "abyssal":
+        for q in ((42, 11), (45, 11)): px[q] = (90, 255, 220, 255); ep[q] = (90, 255, 220, 255)
+
+    # ---- suit cloth helper (fold rows, seams, stains)
+    def cloth(fx, fy, x, y, fw, fh, k=1.0):
+        c = _sh(S, k * (1 + (nz[fx, fy] / 255 - .5) * .22))
+        if y % 4 == 3: c = _sh(c, .86)                                            # folds
+        if x in (0, fw - 1): c = _sh(c, .9)                                       # seams
+        if "salt" in wear and nz2[fx, fy] > 200: c = _mix(c, (206, 200, 186), .25)
+        if nz2[fx, fy] < 70: c = _sh(c, .8)                                       # sea water darkening
+        return c + (255,)
+
+    # ---- body: corselet + chest weight on (16,32), suit on (80,32)
+    bf = _faces(80, 32, 8, 12, 4)
+    _paint(px, (80, 32, 8, 12, 4), lambda f, x, y, fw, fh: cloth(bf[f][0] + x, bf[f][1] + y, x, y, fw, fh))
+    cf = _faces(16, 32, 8, 12, 4); plate = r.random() < .8
+
+    def corselet(f, x, y, fw, fh):
+        fx, fy = cf[f][0] + x, cf[f][1] + y
+        if f == "top": return metal(fx, fy, x, y, 1.1)
+        if f == "bottom": return None
+        if y <= 2: return metal(fx, fy, x, y, 1.0 if y < 2 else .85)
+        if y == 3: return (52, 40, 32, 255)                                       # rubber gasket band
+        if plate and f in ("front", "back") and 4 <= y <= 8 and 1 <= x <= 6:
+            g = (92, 94, 100) if f == "front" else (84, 86, 92)
+            return _sh(g, .75 if x in (1, 6) or y == 8 else 1) + (255,)
+        if plate and f == "front" and 9 <= y <= 11 and 3 <= x <= 4: return (78, 56, 38, 255)   # crotch strap
+        return None
+    _paint(px, (16, 32, 8, 12, 4), corselet)
+    if plate: px[cf["front"][0] + 3, cf["front"][1] + 1] = px[cf["front"][0] + 4, cf["front"][1] + 1] = _sh(M, 1.5) + (255,)
+    if "kelp" in wear:
+        for i in range(r.randint(2, 4)):
+            x = r.randrange(8); f = r.choice(("front", "back"))
+            for y in range(1, r.randint(4, 8)): px[cf[f][0] + x, cf[f][1] + y] = r.choice([(46, 96, 46), (60, 112, 52), (38, 78, 40)]) + (255,)
+
+    # ---- arms: suit, rubber cuffs, gloves on the outer sleeve of whichever arm width this skin uses
+    wide = not any(px[x, y][3] for x in range(24, 38) for y in range(68, 80))
+    for box in ([(40, 32, 4, 12, 4), (48, 48, 4, 12, 4)] if wide else [(24, 80, 3, 12, 4), (38, 80, 3, 12, 4)]):
+        af = _faces(*box)
+
+        def arm(f, x, y, fw, fh, af=af):
+            fx, fy = af[f][0] + x, af[f][1] + y
+            if f == "bottom": return (34, 30, 28, 255)
+            if f == "top": return cloth(fx, fy, x, 0, fw, fh)
+            if y >= 9: return _sh((44, 38, 34), 1 + (nz[fx, fy] / 255 - .5) * .2) + (255,)   # gloves
+            if y >= 7: return (70, 56, 44, 255) if y == 7 else (58, 46, 38, 255)           # cuffs
+            return cloth(fx, fy, x, y, fw, fh)
+        _paint(px, box, arm)
+
+    # ---- legs: suit, lead-soled boots with brass toe caps and straps
+    toe = _mix(M, (178, 142, 72), .5)
+    for box in [(0, 32, 4, 12, 4), (0, 48, 4, 12, 4)]:
+        lf = _faces(*box)
+
+        def leg(f, x, y, fw, fh, lf=lf):
+            fx, fy = lf[f][0] + x, lf[f][1] + y
+            if f == "bottom": return (52, 54, 58, 255)
+            if f == "top": return cloth(fx, fy, x, 0, fw, fh)
+            if y >= 8:
+                if y == 11: return (56, 58, 62, 255)                                    # lead sole
+                if f == "front" and y == 10: return _sh(toe, 1.1) + (255,)
+                if y == 9: return (120, 96, 60, 255) if x % 3 == 1 else (66, 50, 36, 255)  # strap + buckle
+                return _sh((72, 54, 38), 1 + (nz[fx, fy] / 255 - .5) * .2) + (255,)
+            if f == "front" and 4 <= y <= 5 and 1 <= x <= 2: return cloth(fx, fy, x, y, fw, fh, .8)  # knee patch
+            return cloth(fx, fy, x, y, fw, fh)
+        _paint(px, box, leg)
+
+    if "barnacles" in wear:
+        spots = [(x, y) for x in range(32, 64) for y in range(0, 16) if px[x, y][3] == 255] + \
+                [(x, y) for b in [(0, 32), (0, 48)] for x in range(b[0], b[0] + 16) for y in range(b[1] + 4 + 8, b[1] + 4 + 11)]
+        for _ in range(r.randint(4, 9)):
+            x, y = r.choice(spots)
+            if px[x, y][3]: px[x, y] = r.choice([(206, 204, 192), (178, 174, 160), (150, 146, 134)]) + (255,)
+    desc = f"{metal_k} helmet, {suit_k} suit, {glass} glass" + (", " + "/".join(wear) if wear else "")
+    return im, (em if em.getbbox() else None), desc
+
+
 def classify(recipe):
     """keep | mask | remove, from the recipe's sources (Human Era zombie villagers have living twins; Human Era plain
     zombies and Excalibur zombies don't)."""
@@ -388,6 +561,11 @@ def main():
                 im, em = corrupt(done[RND + f"{mob}{v}.png"].copy(), uvs[mob], kind, zlib.crc32(f"{mob}{v}{kind}".encode()))
                 if rr.random() < .4: im, _ = torn(im, uvs[mob], zlib.crc32(f"{mob}{v}{kind}torn".encode()))
                 extras[mob].append((im, em, v, kind)); stats[kind] += 1
+        if mob == "drowned":                                   # deep sea marauders: standard dress divers
+            for i in range(24):
+                v = rr.choice(olds)
+                im, em, desc = diver(done[RND + f"drowned{v}.png"].copy(), zlib.crc32(f"diver{i}".encode()))
+                extras[mob].append((im, em, v, "diver: " + desc)); stats["diver"] += 1
         plan[mob] = (mp, total + len(extras[mob]), curated)
     stats.update({f"{m}_variants": plan[m][1] for m in plan})
     before = [Image.open(io.BytesIO(combo.read(RND + k + ".png"))).convert("RGBA") for k in
@@ -427,7 +605,7 @@ def main():
                 b = io.BytesIO(); im.save(b, "PNG"); z.writestr(f"{RND}{mob}{n}.png", b.getvalue()); stats["textures"] += 1
                 if em is not None:
                     b = io.BytesIO(); em.save(b, "PNG"); z.writestr(f"{RND}{mob}{n}_e.png", b.getvalue()); stats["emissive"] += 1
-                lines.append(f"{mob},{v},{n},{kind}")
+                lines.append(f"{mob},{v},{n},\"{kind}\"")
         for k, c in sorted(cls.items()):
             mm = re.fullmatch(r"(zombie|husk|drowned)(\d*)", k)
             if not mm: continue

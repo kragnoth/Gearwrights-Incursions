@@ -394,3 +394,14 @@ variants is fine); torn sleeves and missing trouser legs here and there.
   blood on hands/forearms/clothes, a ritual cut across the chest, glowing red eyes. Glow in <skin>_e.png (ETF emissive),
   written when eyes are readable (72 of 106). ~40% of duplicates are also torn.
 - Totals: zombie 237 variants, husk 38, drowned 49. marauders_manifest.csv lists each duplicate with its source + kind.
+
+## Pass I-24 (2026-11-30) - Deep sea marauders (diver drowned)
+Kragnoth: a diving-suit layer with a bell helmet on the drowned, several variations - deep sea marauders.
+- marauders.py diver(): 24 drowned duplicates (drowned50-73, adults only) repainted as standard dress divers on the
+  outer layers: bell helmet on head overlay (32,0) with a round front window the face shows through, side ports, top
+  grille, back hose fitting; corselet + rubber gasket, lead chest/back weights and strap; baggy suit on the .24/.25
+  sleeve/leg layers; rubber cuffs and gloves; lead-soled boots with toe caps and straps. Other outer layers and the hat
+  plane are cleared. Variations: helmet copper/brass/verdigris/rusted iron/blackened steel/tinned; suit canvas/grey
+  twill/olive/rubber/navy/oxblood; glass clear/cracked/dark/abyssal (glowing teal eyes, _e.png); barnacles/kelp/salt.
+- drowned total 73. Manifest class column describes each diver.
+- Open: divers could get their own loot (salvage) once the Marauder loot table exists.
