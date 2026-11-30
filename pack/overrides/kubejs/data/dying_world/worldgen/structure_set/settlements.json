@@ -21,52 +21,28 @@
       "weight": 12
     },
     {
-      "structure": "dying_world:abandoned_village_plains",
-      "weight": 8
-    },
-    {
-      "structure": "dying_world:abandoned_village_taiga",
-      "weight": 8
-    },
-    {
-      "structure": "dying_world:abandoned_village_savanna",
-      "weight": 8
-    },
-    {
-      "structure": "dying_world:abandoned_village_desert",
-      "weight": 8
-    },
-    {
-      "structure": "dying_world:abandoned_village_snowy",
-      "weight": 8
-    },
-    {
-      "structure": "dying_world:abandoned_village_swamp",
-      "weight": 8
-    },
-    {
       "structure": "dying_world:abandoned_hamlet_plains",
-      "weight": 12
+      "weight": 2
     },
     {
       "structure": "dying_world:abandoned_hamlet_taiga",
-      "weight": 12
+      "weight": 2
     },
     {
       "structure": "dying_world:abandoned_hamlet_savanna",
-      "weight": 12
+      "weight": 2
     },
     {
       "structure": "dying_world:abandoned_hamlet_desert",
-      "weight": 12
+      "weight": 2
     },
     {
       "structure": "dying_world:abandoned_hamlet_snowy",
-      "weight": 12
+      "weight": 2
     },
     {
       "structure": "dying_world:abandoned_hamlet_swamp",
-      "weight": 12
+      "weight": 2
     },
     {
       "structure": "dying_world:scavenger_stronghold",

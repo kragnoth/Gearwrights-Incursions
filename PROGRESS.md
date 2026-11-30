@@ -63,13 +63,16 @@ PROGRESS_hollow.md for superseded scripts and the independent ones):
 9_14, 9_20, 9_19, 9_22, 9_16, 9_33, 9_76, 9_78, 9_82, 9_83, 9_91, 9_92, 9_93, 9_95, 8_9
 ```
 (`N` = `tools/gen_passN.py`; 9_96 retired in I-5), then the Incursions generators: `gen_i2` (needs the cog-and-cultivar
-repo's data dir), `gen_i3` (needs the Windswept jar), `gen_i5` (Incision scrub), then `python3 build.py data` from the root.
+repo's data dir), `gen_i3` (needs the Windswept jar), `gen_i5` (Incision scrub), `gen_i10` (pre-corruption settlements), then `python3 build.py data` from the root.
 
 ## Open items
 **Verify in game**
 - I-2/I-3: `/locate structure reality_incursions:derelict_conservatory` (plains/forest/savanna/taiga/swamp/meadow),
   `reality_incursions:chestnut_weathered_house` (chestnut forests), `reality_incursions:grove_weathered_house` (grove,
   frozen/jagged peaks); chest + suspicious-snow loot; Windswept's and Cultivar's own copies never spawn.
+- I-10: `/place structure dying_world:village_plains` (no ruined houses), `dying_world:scavenger_stronghold_taiga`
+  (lived fortified houses with villagers, keep with 2 golems + 2 villagers, treasure chest), `/locate structure
+  minecraft:bastion_remnant` (Nether) and `minecraft:pillager_outpost`; Fortified Hold quest still completes.
 - I-9: granite/diorite/andesite blobs generate again; swamp/cherry/forest/meadow/birch ground cover, sand/clay/gravel
   disks, firefly bushes, dry grass, bushes, azalea/cherry/plum trees at vanilla / Vanilla Backport / Environmental rates.
 - I-8: every biome is exactly its mod's (no biome overrides left; RU grass/flowers/shrubs gone from vanilla biomes).
@@ -94,6 +97,10 @@ repo's data dir), `gen_i3` (needs the Windswept jar), `gen_i5` (Incision scrub),
   in-game texts that name Gearwright's Hollow (final quest "Thank you for playing Gearwright's Hollow.").
 - Magic side of the skill tree: magic_proficiency stacking is multiplicative with Lodestone's on-hit magic damage
   (overpowered); 13 cooldown_reduction nodes do nothing (no mod reads Apothic's ability cooldowns).
+- I-10 follow-ups: the stronghold keep still looks ruined/patched (corrugated metal) and its ids/loot tables are still
+  named scavenger_*; the keep's lore journal (lore_scavenger) and the dying_world:chests/scavenger_* tables' names still
+  tell the scavenger story; swamps have no village now (only rare hamlets); with fortresses off, every Nether complex
+  slot is a bastion (vanilla density would be 3/5 of that).
 - Kept on purpose (I-9): lava lakes -> Caverns & Chasms magma lakes, Nether lava springs off, canyon carver retune.
 - coherence/theme audits: score reality_incursions structures too.
 - Carried over from the Hollow: scrambled journals (designed, not built); Excalibur textures for the Hollow items;
@@ -213,3 +220,19 @@ Kragnoth: reset the cosmetic feature edits, keep the lava changes; granite/diori
   `environmental/worldgen/placed_feature/plum_tree_blossom_valleys` + `_woods`. No generator (plain deletion).
 - Kept: configured_feature lake_lava (C&C magma lake), spring_lava_nether / spring_nether_closed / spring_nether_open
   (no_op), configured_carver canyon.
+
+## Pass I-10 (2026-11-30) - pre-corruption settlements
+Kragnoth: keep the odd abandoned cabin/hamlet as flavour (some small villages just fail); remove the abandoned villages;
+villages get no abandoned houses (fully furnished, lived in); scavenger strongholds become human-held fortified
+settlements that still hold bastion loot (smithing templates); scavenger outposts stay (raider skins) with pillager
+outposts back; hamlets ~15% of settlements; ruins/plague house/chapel/crypt stay.
+- NEW `tools/gen_i10.py` (regen order: after gen_i5): village houses pools lived-only (40% ruined share gone);
+  abandoned_village_* structures + biome tags deleted and stripped from the settlements set and
+  #dying_world:abandoned_settlements (the hamlets keep using the abandoned street/town-centre pools); hamlet weight
+  12 -> 2; strongholds rebuilt from each family's LIVED houses (plain/fort 40/60, villager jigsaws kept, no piglins),
+  keep piglin_brute -> iron golem, first 2 keep piglins -> villagers, decor guard post -> 1 golem, camp/cache/scrap
+  piglin -> villager; keep chests unchanged (bastion loot). New sets reality_incursions:bastions (bastion_remnant,
+  vanilla placement) and reality_incursions:pillager_outposts (vanilla placement, 10 chunks from settlements).
+- Quest 'Scavenger Hold' -> 'Fortified Hold' (lang only; task still #dying_world:scavenger_strongholds).
+- **DELETED (462 files)**: 6 abandoned_village structures + 6 biome tags; 450 stronghold house templates
+  `structure/scavenger_stronghold/**/houses/*_ruined_{plain,fort}.nbt` (replaced by `*_lived_{plain,fort}.nbt`).

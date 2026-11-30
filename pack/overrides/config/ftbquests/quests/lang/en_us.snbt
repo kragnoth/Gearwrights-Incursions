@@ -219,8 +219,8 @@
 	quest.070E24F3E92D4B6F.quest_desc: ["Obsidian, flint and nerve. Step through."]
 	quest.35B1CCDBAD614213.title: "The Foundry"
 	quest.35B1CCDBAD614213.quest_desc: ["Find the Nether foundry: kilns and bridges built over the lava. Blazes and wither skeletons both live here."]
-	quest.1425B0501B3F27A2.title: "Scavenger Hold"
-	quest.1425B0501B3F27A2.quest_desc: ["Find a scavenger stronghold: a dead village the piglins fortified. Their best loot sits in the keep. Wear gold, or regret it."]
+	quest.1425B0501B3F27A2.title: "Fortified Hold"
+	quest.1425B0501B3F27A2.quest_desc: ["Find a fortified settlement: a walled village with a keep, guarded by golems. The smiths keep their rarest work, templates included, in the keep's treasure room."]
 	quest.60D4C0E4C7720E32.title: "Blaze Hunter"
 	quest.60D4C0E4C7720E32.quest_desc: ["Slay 8 blazes. Their rods power brewing stands, and Create needs a living blaze for its burner."]
 	quest.5207C9DA4C228358.title: "Ancient Debris"

@@ -1,0 +1,20 @@
+{
+  "structures": [
+    {
+      "structure": "minecraft:pillager_outpost",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "spacing": 32,
+    "separation": 8,
+    "salt": 165745296,
+    "frequency": 0.2,
+    "frequency_reduction_method": "legacy_type_1",
+    "exclusion_zone": {
+      "other_set": "dying_world:settlements",
+      "chunk_count": 10
+    }
+  }
+}
