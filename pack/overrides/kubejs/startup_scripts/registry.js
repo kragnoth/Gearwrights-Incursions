@@ -8,7 +8,4 @@ StartupEvents.registry('item', event => {
 
     event.create('arkaneworx:concrete_pile')
     .displayName('Pile of Concrete Dust');
-
-    event.create('arkaneworx:hempcrete_pile')
-    .displayName('Pile of Hempcrete Dust');
 });

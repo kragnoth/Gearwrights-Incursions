@@ -97,7 +97,6 @@ repo's data dir), `gen_i3` (needs the Windswept jar), `gen_i5` (Incision scrub),
 - Thaumaturge is in (I-18): its cultists replace the interim wither-skeleton stand-in (gen_i5 MOB,
   gen_pass9_44/46/48, kskills_perks-common.toml `revenant`); magic-tree notes: proficiency rebalance, vis_discount nodes,
   Hallmarked Thaumaturge set; a Thaumaturge quest chapter.
-- Neko's Deer Creeper resource pack in the next push (the recolour in kubejs/assets sits on top of it).
 - Gearwright's Incursions branding: CurseForge page, logo (`worldgen/tools/logo/logo.py` still draws the Hollow title),
   in-game texts that name Gearwright's Hollow (final quest "Thank you for playing Gearwright's Hollow.").
 - Magic side of the skill tree: magic_proficiency stacking is multiplicative with Lodestone's on-hit magic damage
@@ -328,8 +327,8 @@ ends. Source: datapack workbench rerun without IE/IP (worldgen/reference/datapac
 - Datapack: gearwrights ore_budget remove_duplicate_silver no longer names immersiveengineering:silver (a missing
   feature id fails the biome modifier).
 - **DELETED (4 files)**: kubejs/server_scripts/immersive_cloche/cloche_recipes.js (IE garden cloche recipes; soils.js
-  in that folder stays, it's farmland recipes), kubejs/server_scripts/concrete/concrete_recipes.js (IE concrete from
-  Arkaneworx piles; Arkaneworx isn't in the pack either), worldgen kubejs_base immersiveengineering/cultivar/{plant,
+  in that folder stays, it's farmland recipes), kubejs/server_scripts/concrete/concrete_recipes.js (wrongly: arkaneworx is
+  the pack's own KubeJS namespace, see I-19, which restores it), worldgen kubejs_base immersiveengineering/cultivar/{plant,
   mutation}/hemp.json (Cultivar hemp, IE-conditional).
 - Left as harmless: IE entries in jade/jei/gnetum configs and options.txt key binds.
 
@@ -341,3 +340,17 @@ Kragnoth's current Incursions export.
   wastelandvision-client startActive = false, i.e. no vision at start). options.txt (Thaumaturge key binds).
 - Not taken (repo is newer): quests, KubeJS scripts and kubejs/data (the export predates I-17, it still had the IE bits);
   kskills_perks-common.toml keeps `[worldgen] nether_biome_swaps = []`; runtime junk (*.bak, WV generated files).
+
+## Pass I-19 (2026-11-30) - final export of this phase merged, sweep against the new workbench
+Kragnoth: fully up-to-date export + workbench; compare, double-check, push, new client zip.
+- Export vs repo: only new mod is Neko's Deer Creeper resource pack (1546894) -> manifest/modlist, and enabled in
+  options.txt resourcePacks + incompatibleResourcePacks exactly as in Gearwright's Hollow 1.0.0 Beta. Almost Unified's
+  generated duplicates/placeholders/startup/tags.json taken. Everything else that differs is I-17/I-18 work the
+  instance doesn't have yet (quests, scripts, IE cleanup, kskills_perks worldgen line, Almost Unified materials) -> repo kept.
+- Workbench check (244 jars): Creative Engineering 0.30.2-alpha, Thaumaturge 1.1.1, Blightworks 1.0.0.1, Cultivar
+  0.2.21, kskills_perks 1.3.1 present; no IE/IP. Every quest item / advancement / structure / entity id resolves; the
+  skill tree (kskills, kskills_perks, puffish_skills) references only installed namespaces.
+- Fix to I-17: `arkaneworx` is the pack's own KubeJS namespace (startup_scripts/registry.js), not a missing mod.
+  concrete_recipes.js restored without IE: gravel + clay ball -> concrete pile -> splash -> light gray concrete (the old
+  `#c:clay` tag has no members in this pack); the hempcrete pile (needed IE hemp fibre) is unregistered.
+- Client build Gearwrights_Incursions_0.1.1_Dev.zip.
