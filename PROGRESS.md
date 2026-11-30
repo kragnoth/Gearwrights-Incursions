@@ -383,3 +383,14 @@ Kragnoth: make them look like they've lived in their clothes in the wild, out of
   rise from the boots - legs heaviest, hems, cuffs and hands next, light face smudges - placed through the .jem box UVs
   (uv_map) so 'down' is down on the model. Dust shows LIGHT on dark cloth, mud DARK on light cloth and skin (the first
   try used dark mud only and was invisible on the brown clothes). Skin takes half strength. Tune base/rise/strength.
+
+## Pass I-23 (2026-11-30) - Marauders: torn clothes, thaumic and NeoVitae madness variants
+Kragnoth: some should show touches of madness from thaumic corruption or NeoVitae - random duplicates (lots of
+variants is fine); torn sleeves and missing trouser legs here and there.
+- marauders.py torn(): ~1/3 of skins lose one sleeve or one trouser leg below a ragged, frayed hem (outer cloth layers
+  cut away, base shows the skin's own tone, a bit grubby; feet keep boots).
+- corrupt(): a quarter of each mob's skins duplicated twice and appended after the normal range (adults only; the
+  curated/baby range is unchanged): 'thaumic' = violet taint veins on skin, taint stains, glowing violet eyes; 'vitae' =
+  blood on hands/forearms/clothes, a ritual cut across the chest, glowing red eyes. Glow in <skin>_e.png (ETF emissive),
+  written when eyes are readable (72 of 106). ~40% of duplicates are also torn.
+- Totals: zombie 237 variants, husk 38, drowned 49. marauders_manifest.csv lists each duplicate with its source + kind.

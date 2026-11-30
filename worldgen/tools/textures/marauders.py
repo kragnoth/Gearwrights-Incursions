@@ -19,9 +19,14 @@ How a dead combo becomes a living one:
    pack maps old -> new). Skins whose HEAD came from a zombie-only source get a living face from one of their villager
    sources' twin, and the dead head moves onto the outer head layer (texture 96,0) as a hood/helmet; a bone-white one
    keeps its front too, as a skull mask.
-4. Rough-and-tumble pass (grime): clothes a shade duller/darker, mud and dust in blotches rising from boots, hems,
+4. Wear and madness: about a third of the skins lose a sleeve or a trouser leg below a ragged hem (skin shows, outer
+   cloth layers cut away, feet keep their boots). A quarter of each mob's skins are duplicated twice more and appended
+   after the normal range (adults only; babies keep the curated range): 'thaumic' (Thaumaturge taint: violet veins on
+   the skin, taint stains, glowing violet eyes) and 'vitae' (NeoVitae: blood on hands and clothes, a ritual chest cut,
+   glowing red eyes). Glowing bits go in <skin>_e.png emissive files (ETF).
+5. Rough-and-tumble pass (grime): clothes a shade duller/darker, mud and dust in blotches rising from boots, hems,
    cuffs and hands, light soot on faces; placed with the .jem box UVs so it climbs from the feet. Seeded per skin.
-5. Glowing-eye emissive textures (*_e, *_emit) are dropped. Models (.jem), random-texture .properties and file names are
+6. The dead pack's glowing-eye emissive textures (*_e, *_emit) are dropped. Models (.jem), random-texture .properties and file names are
    copied unchanged, so variant numbers match the combo pack. Clothes, tatters, kelp and dust stay.
 """
 import colorsys, csv, io, re, sys, zipfile, zlib
@@ -145,10 +150,11 @@ def uv_map(jem_bytes):
     def walk(node, part):
         for b in node.get("boxes", []):
             u, v = b["textureOffset"]; w, h, d = (int(round(x)) for x in b["coordinates"][3:6])
+            outer = b.get("sizeAdd", 0) > 0
             for x in range(u + d, u + d + w):                      # top, bottom
-                for y in range(v, v + d): m.setdefault((x, y), (part, 0.0)); m.setdefault((x + w, y), (part, 1.0))
+                for y in range(v, v + d): m.setdefault((x, y), (part, 0.0, outer)); m.setdefault((x + w, y), (part, 1.0, outer))
             for x in range(u, u + 2 * (d + w)):                    # four sides
-                for y in range(v + d, v + d + h): m.setdefault((x, y), (part, (y - v - d) / max(1, h - 1)))
+                for y in range(v + d, v + d + h): m.setdefault((x, y), (part, (y - v - d) / max(1, h - 1), outer))
         for sub in node.get("submodels", []): walk(sub, part)
     for node in j["models"]: walk(node, node.get("part", ""))
     return m
@@ -178,7 +184,7 @@ def grime(im, uv, seed):
         for x in range(W):
             c = px[x, y]
             if c[3] == 0: continue
-            part, t = uv.get((x, y), ("body", .5))
+            part, t, _ = uv.get((x, y), ("body", .5, False))
             h_, l_, s_ = hls(c[:3])
             if l_ < .06: continue                                         # eyes, outlines
             skin = human_skin(c[:3])
@@ -193,6 +199,99 @@ def grime(im, uv, seed):
             d = pal[(x * 7 + y * 13 + seed) % len(pal)]
             px[x, y] = tuple(round(c[i] * (1 - strength) + d[i] * strength) for i in range(3)) + (c[3],)
     return im
+
+
+def skin_of(im):
+    """A typical skin colour for this skin: the median human-toned pixel of the face front."""
+    px = im.load()
+    sk = sorted((c[:3] for c in (px[x, y] for x in range(8, 16) for y in range(8, 16)) if c[3] and human_skin(c[:3])),
+                key=lambda c: hls(c)[1])
+    return sk[len(sk) // 2] if sk else (176, 128, 96)
+
+
+def torn(im, uv, seed):
+    """Rip one sleeve or one trouser leg off below a ragged line: outer cloth layers go, the base layer shows skin
+    (a bit grubby), and the row at the tear is frayed."""
+    import random
+    r = random.Random(seed)
+    part = r.choice(["right_arm", "left_arm", "right_leg", "left_leg"])
+    cut = r.uniform(.3, .6)
+    skin = skin_of(im); px = im.load()
+    jag = {x: r.choice((-.09, -.05, 0, 0, .05, .09)) for x in range(im.size[0])}
+    for (x, y), (p, t, outer) in uv.items():
+        if p != part or x >= im.size[0] or y >= im.size[1]: continue
+        c = px[x, y]
+        if c[3] == 0: continue
+        edge = cut + jag[x]
+        if t < edge - .06: continue
+        if t < edge + .02:                                          # frayed hem
+            px[x, y] = tuple(min(255, round(v * 1.18 + 12)) for v in c[:3]) + (c[3],); continue
+        if outer: px[x, y] = (0, 0, 0, 0)
+        elif part.endswith("leg") and t > .9: continue              # boots/feet stay
+        else:
+            k = r.random() * .25
+            px[x, y] = tuple(round(skin[i] * (1 - k) + (70, 54, 40)[i] * k) for i in range(3)) + (255,)
+    return im, part
+
+
+TAINT = {"veins": [(122, 58, 168), (92, 40, 132), (150, 86, 196)], "blot": [(58, 30, 78), (74, 38, 98)],
+         "eye": (196, 120, 255), "sclera": (226, 206, 240)}
+VITAE = {"veins": [(140, 26, 30), (110, 18, 24)], "blot": [(96, 14, 18), (122, 22, 26), (72, 10, 14)],
+         "eye": (255, 60, 50), "sclera": (236, 214, 210)}
+
+
+def eyes(im):
+    """(sclera, pupil) pixel positions on the face front, if the skin has readable eyes."""
+    px = im.load(); scl, pup = [], []
+    for y in range(10, 15):
+        for x in range(8, 16):
+            c = px[x, y]
+            if not c[3]: continue
+            h_, l_, s_ = hls(c[:3])
+            if l_ > .72 and s_ < .3 and not human_skin(c[:3]): scl.append((x, y))
+    for x, y in scl:
+        for dx in (-1, 1):
+            q = (x + dx, y); c = px[q] if 8 <= q[0] < 16 else (0, 0, 0, 0)
+            if c[3] and q not in scl and not human_skin(c[:3]) and hls(c[:3])[1] < .6: pup.append(q)
+    return scl, sorted(set(pup))
+
+
+def corrupt(im, uv, kind, seed):
+    """Touches of madness. thaumic: violet taint veins on the skin, taint blotches on the clothes, glowing violet eyes.
+    vitae (NeoVitae): blood on hands and clothes, a ritual cut across the chest, glowing red eyes. Returns (skin, emissive)."""
+    import random
+    r = random.Random(seed); pal = TAINT if kind == "thaumic" else VITAE
+    px = im.load(); W, H = im.size
+    em = Image.new("RGBA", im.size, (0, 0, 0, 0)); ep = em.load()
+    skin_px = [(x, y) for (x, y), (p, t, outer) in uv.items() if x < W and y < H and px[x, y][3] and human_skin(px[x, y][:3])]
+    # veins: short random walks over the skin
+    for _ in range(r.randint(4, 9) if skin_px else 0):
+        x, y = r.choice(skin_px)
+        for _ in range(r.randint(3, 7)):
+            if (x, y) in uv and px[x, y][3] and human_skin(px[x, y][:3]):
+                px[x, y] = r.choice(pal["veins"]) + (255,)
+                if kind == "thaumic" and r.random() < .3: ep[x, y] = pal["veins"][2] + (255,)
+            x += r.choice((-1, 0, 1)); y += r.choice((-1, 0, 1))
+    # blotches: taint stains / blood, more on hands and lower arms for vitae
+    cloth = [(x, y) for (x, y), (p, t, outer) in uv.items() if x < W and y < H and px[x, y][3]
+             and (kind == "thaumic" or (p.endswith("arm") and t > .5) or p == "body")]
+    for _ in range(r.randint(3, 7) if cloth else 0):
+        cx, cy = r.choice(cloth); rad = r.uniform(.8, 2.2)
+        for x in range(cx - 3, cx + 4):
+            for y in range(cy - 3, cy + 4):
+                if (x - cx) ** 2 + (y - cy) ** 2 <= rad * rad + r.random() and 0 <= x < W and 0 <= y < H and px[x, y][3] \
+                        and hls(px[x, y][:3])[1] > .06:
+                    c = px[x, y]; d = r.choice(pal["blot"]); k = r.uniform(.55, .85)
+                    px[x, y] = tuple(round(c[i] * (1 - k) + d[i] * k) for i in range(3)) + (c[3],)
+    if kind == "vitae":                                           # a ritual cut across the chest (body front 20..28, 20..32)
+        y0 = r.randint(22, 25)
+        for i, x in enumerate(range(21, 27)):
+            y = y0 + (i if r.random() < .5 else -i) // 2
+            if px[x, y][3]: px[x, y] = VITAE["veins"][0] + (255,)
+    scl, pup = eyes(im)
+    for q in scl: px[q] = pal["sclera"] + (255,)
+    for q in pup: px[q] = pal["eye"] + (255,); ep[q] = pal["eye"] + (255,)
+    return im, (em if em.getbbox() else None)
 
 
 def classify(recipe):
@@ -273,6 +372,23 @@ def main():
         mp = {old: i + 2 for i, old in enumerate(kept)}
         curated_old = 40
         plan[mob] = (mp, len(kept) + 1, sum(1 for v in kept if v <= curated_old) + 1)
+    # torn sleeves / trouser legs on about a third of the skins; corrupted duplicates appended after each mob's range
+    import random
+    extras = {m: [] for m in plan}
+    for mob, (mp, total, curated) in plan.items():
+        rr = random.Random(zlib.crc32(mob.encode()))
+        olds = sorted(mp)
+        for v in olds:
+            if rr.random() < .33:
+                n = RND + f"{mob}{v}.png"; done[n], _ = torn(done[n].copy(), uvs[mob], zlib.crc32(f"{mob}{v}torn".encode()))
+                stats["torn"] += 1
+        k = max(4, len(olds) // 4)
+        for kind in ("thaumic", "vitae"):
+            for v in rr.sample(olds, min(k, len(olds))):
+                im, em = corrupt(done[RND + f"{mob}{v}.png"].copy(), uvs[mob], kind, zlib.crc32(f"{mob}{v}{kind}".encode()))
+                if rr.random() < .4: im, _ = torn(im, uvs[mob], zlib.crc32(f"{mob}{v}{kind}torn".encode()))
+                extras[mob].append((im, em, v, kind)); stats[kind] += 1
+        plan[mob] = (mp, total + len(extras[mob]), curated)
     stats.update({f"{m}_variants": plan[m][1] for m in plan})
     before = [Image.open(io.BytesIO(combo.read(RND + k + ".png"))).convert("RGBA") for k in
               ("zombie7", "zombie12", "zombie60", "zombie108", "zombie14", "zombie150", "husk3", "drowned5")]
@@ -303,8 +419,15 @@ def main():
             else:
                 z.writestr(n, combo.read(n)); continue
             b = io.BytesIO(); im.save(b, "PNG"); z.writestr(n, b.getvalue()); stats["textures"] += 1
-        if BASE + "zombie.png" in done and BASE + "zombie.png" not in combo.namelist(): pass
         lines = ["texture,old_variant,new_variant,class"]
+        for mob, lst in extras.items():
+            first = plan[mob][1] - len(lst) + 1
+            for i, (im, em, v, kind) in enumerate(lst):
+                n = first + i
+                b = io.BytesIO(); im.save(b, "PNG"); z.writestr(f"{RND}{mob}{n}.png", b.getvalue()); stats["textures"] += 1
+                if em is not None:
+                    b = io.BytesIO(); em.save(b, "PNG"); z.writestr(f"{RND}{mob}{n}_e.png", b.getvalue()); stats["emissive"] += 1
+                lines.append(f"{mob},{v},{n},{kind}")
         for k, c in sorted(cls.items()):
             mm = re.fullmatch(r"(zombie|husk|drowned)(\d*)", k)
             if not mm: continue
