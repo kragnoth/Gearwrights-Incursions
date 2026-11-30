@@ -354,3 +354,14 @@ Kragnoth: fully up-to-date export + workbench; compare, double-check, push, new 
   concrete_recipes.js restored without IE: gravel + clay ball -> concrete pile -> splash -> light gray concrete (the old
   `#c:clay` tag has no members in this pack); the hempcrete pile (needed IE hemp fibre) is unregistered.
 - Client build Gearwrights_Incursions_0.1.1_Dev.zip.
+
+## Pass I-20 (2026-11-30) - Marauder skins (living versions of the Hollow Dead combos)
+Kragnoth: rebuild the Hollow Dead combo zombies as a starting point for Marauders: same variants, less dead.
+- NEW `worldgen/tools/textures/marauders.py <HollowDead_ZombieCombos.zip> <HumanEraVillagersIllagers3.91.6.zip> <out>`
+  (both inputs in worldgen/reference/, gitignored: personal-use packs). For every combo pixel that matches its Human Era
+  zombie-villager source, the living villager twin's pixel is used (exact); leftover dead skin (Human Era plain zombies,
+  Excalibur zombies, sources without a twin; green/teal skin anywhere, pallid/grey/lilac on usual skin spots) gets a
+  living tone fitted per combo, keeping its shading. Glowing-eye emissives dropped; models, .properties and variant
+  numbers unchanged (282 textures: 200 zombie, 40 husk, 40 drowned, + bases).
+- Not in the pack yet (deliverable Marauders.zip only). Known: painted wounds/ribs, tatters and a few all-grey/white
+  Excalibur-based skins still read as rough; husks keep their sun-dried tan.
