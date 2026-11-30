@@ -35,7 +35,7 @@
 				}
 				{
 					id: "7C25B5686BB93943"
-					item: { count: 1, id: "immersiveengineering:ingot_steel" }
+					item: { count: 1, id: "creativeengineering:steel_ingot" }
 					type: "item"
 				}
 			]

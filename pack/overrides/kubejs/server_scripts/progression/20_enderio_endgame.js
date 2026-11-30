@@ -1,7 +1,7 @@
 // EnderIO as the end-game tier (switches in gh_progression_config.js)
 //  Before: Alloy Smelter / SAG Mill / Stirling Generator at depth 3 - same time as Create's water wheel -
 //          because the Void Chassis was 4 iron + 4 grains of infinity.
-//  After:  the chassis needs IE steel sheet and a Create brass casing, so EnderIO opens once both
+//  After:  the chassis needs steel sheet (Creative Engineering) and a Create brass casing, so EnderIO opens once both
 //          main tech lines have reached their second tier. The SAG Mill also needs a Crushing Wheel, so its
 //          ore tripling comes after Create's doubling instead of before it.
 ServerEvents.recipes(event => {

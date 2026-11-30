@@ -1,6 +1,6 @@
 ServerEvents.tags('block', event => {
   event.add('create:wrench_pickup', [
-    '@arsnouveau', '@entangled', '@immersiveengineering', '@i_architecture', '@powah',
+    '@arsnouveau', '@entangled', '@i_architecture', '@powah',
     "minecraft:redstone_block", "minecraft:redstone_wire", "minecraft:redstone_torch", "minecraft:repeater", "minecraft:comparator",
     "minecraft:piston", "minecraft:sticky_piston", "minecraft:observer", "minecraft:dropper", "minecraft:dispenser",
     "minecraft:hopper", "minecraft:daylight_detector", "minecraft:target", "minecraft:lever", "minecraft:stone_button",

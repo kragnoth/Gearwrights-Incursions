@@ -70,6 +70,8 @@ repo's data dir), `gen_i3` (needs the Windswept jar), `gen_i5` (Incision scrub),
 - I-2/I-3: `/locate structure reality_incursions:derelict_conservatory` (plains/forest/savanna/taiga/swamp/meadow),
   `reality_incursions:chestnut_weathered_house` (chestnut forests), `reality_incursions:grove_weathered_house` (grove,
   frozen/jagged peaks); chest + suspicious-snow loot; Windswept's and Cultivar's own copies never spawn.
+- I-17: Coke and Steel chapter (Creative Engineering) completes start to end; Sparks and Sails' Second Tier takes CE steel;
+  no IE/IP errors in the KubeJS log; EnderIO void chassis craftable with CE steel sheet.
 - I-14: quest book loads (13 chapters, no missing-dependency warnings); `/place structure dying_world:research_gate_nether`,
   `research_nether`, `research_end`, `sculk_research_site`, `proving_grounds`: staff villagers keep their jobs, golem in the
   hall, no hostile spawns; `/place structure dying_world:sunken_research_lab` underwater: dry halls, no leaks at piece joins,
@@ -98,6 +100,9 @@ repo's data dir), `gen_i3` (needs the Windswept jar), `gen_i5` (Incision scrub),
   Thaumaturge (the prequel's low-level magic + corruption that drained the world toward the Hollow; magic-tree notes:
   proficiency rebalance, vis_discount nodes, Hallmarked Thaumaturge set). When it lands, its cultists replace the interim
   wither-skeleton stand-in (gen_i5 MOB, gen_pass9_44/46/48, kskills_perks-common.toml `revenant`).
+- Instance sync (I-17): Kragnoth's Incursions instance (workbench 2026-11-30) has NO Creative Engineering jar and runs
+  Cog & Cultivar 0.2.17 / kskills_perks 1.2.0; the pack now lists CE 0.30.2-alpha (and still Cultivar 0.2.17 / kskills
+  1.2.0). Add CE to the instance; bring Blightworks + the newer Cultivar/kskills over when wanted.
 - Wasteland Vision: Incursions starts with NO vision enabled (the Hollow forces the Occult Foundry vision on for
   everyone: turn that off - WV config, options.txt resourcePacks entries, any Mob Rules / KubeJS hooks on it). A new
   vision comes later (Kragnoth, 2026-11-30).
@@ -311,3 +316,28 @@ Kragnoth: before staging a working client copy, look for anything completely bro
 ## Pass I-16 (2026-11-30) - 'On the Road' quest restored
 Kragnoth: Offroad ships inside the Create Aeronautics jar (create-aeronautics-bundled), so offroad:tire exists. The I-15
 removal is reverted (chapter 156f61f3859c6d15 + its 3 lang lines back as before I-15). 0.1.0 Dev client rebuilt.
+
+## Pass I-17 (2026-11-30) - Immersive Engineering + Petroleum out, Creative Engineering in
+Kragnoth: IE removed (Creative Engineering replaces it in place); fix the quests/skills that needed IE and clean up loose
+ends. Source: datapack workbench rerun without IE/IP (worldgen/reference/datapack_workbench.zip) + the CE 0.30.2-alpha jar.
+- Mods: IE (231951) and Immersive Petroleum (268250) out of manifest, modlist, server-mods.txt; Kragnoth's Creative
+  Engineering 0.30.2-alpha (1838635 / 9880160) in.
+- Quests: NEW `tools/quests/ce_chapter_i17.py` (one-shot, re-runnable) rewrites 'Coke and Current' as 'Coke and Steel'
+  (20 quests, CE's own progression: carbon-packed iron, blister steel, coke oven, treated wood, blast furnace, steel,
+  dies, steel parts/mechanism, gunsmith, fermenting vat, distilling, crude oil, asphalt, pumpjack, fuels, diesel engine,
+  Chief Engineer). Quest ids kept (Steel 197FA0167B33DAD3 is a dependency of Sparks and Sails / Ender Engineering);
+  Petroleum, Railgun, Tesla Coil, Medium Voltage dropped. Sparks and Sails' Second Tier task -> CE steel ingot. Reward
+  tables: Engineer's Crate -> CE steel/coke/treated wood; one IE lead ingot reward -> CE cast iron. All 292 quest item /
+  advancement ids checked against the workbench item registry + CE jar.
+- Skills: kskills tree, kskills_perks and puffish_skills configs had no IE references; nothing to change.
+- Scripts: escapement's IE creative capacitor recipe, the IE brass alloy-smelter removal, the IE crusher in Create
+  removals and IE in the wrench list removed; IE/IP chest loot in structure_tiers.js and dying_world_loot_bridge.js mapped
+  to CE / Create / vanilla items (lead/nickel/aluminium had no other source); unifier.js IE tag entries stripped;
+  almostunified mod priority immersiveengineering -> creativeengineering; EnderIO chassis comment.
+- Datapack: gearwrights ore_budget remove_duplicate_silver no longer names immersiveengineering:silver (a missing
+  feature id fails the biome modifier).
+- **DELETED (4 files)**: kubejs/server_scripts/immersive_cloche/cloche_recipes.js (IE garden cloche recipes; soils.js
+  in that folder stays, it's farmland recipes), kubejs/server_scripts/concrete/concrete_recipes.js (IE concrete from
+  Arkaneworx piles; Arkaneworx isn't in the pack either), worldgen kubejs_base immersiveengineering/cultivar/{plant,
+  mutation}/hemp.json (Cultivar hemp, IE-conditional).
+- Left as harmless: IE entries in jade/jei/gnetum configs and options.txt key binds.

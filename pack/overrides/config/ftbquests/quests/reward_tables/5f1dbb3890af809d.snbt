@@ -39,7 +39,7 @@
 			id: "3ECB7688F5AA58EB"
 			item: {
 				count: 1
-				id: "immersiveengineering:ingot_lead"
+				id: "creativeengineering:cast_iron_ingot"
 			}
 			weight: 2.0f
 		}

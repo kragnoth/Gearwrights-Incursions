@@ -285,63 +285,51 @@
 	quest.643F841BEB11A18B.title: "Master Engineer"
 	quest.643F841BEB11A18B.quest_subtitle: "Create's second tier, complete"
 	quest.643F841BEB11A18B.quest_desc: ["Brass, precision and steam. Everything Create needs from here is scale."]
-	chapter.123C69407B30874B.title: "Coke and Current"
-	chapter.123C69407B30874B.chapter_subtitle: ["Immersive Engineering \\& Petroleum"]
-	quest.512192F48B4F34D9.title: "Engineer's Hammer"
-	quest.512192F48B4F34D9.quest_subtitle: "Immersive Engineering"
-	quest.512192F48B4F34D9.quest_desc: ["IE builds machines as &emultiblocks&r: lay out the blocks, then hit the right one with this hammer.", "Read the &6Engineer's Manual&r for every layout. The hammer also crushes ore and plates ingots in the grid."]
-	quest.1B713EA6423EAA9E.title: "Coke Oven"
-	quest.1B713EA6423EAA9E.quest_desc: ["27 coke bricks in a 3x3x3 cube, hammer the middle. Coal becomes &6coal coke&r, and the oven fills with &6creosote&r."]
-	quest.12C59ECADC68FE65.title: "Coal Coke"
-	quest.12C59ECADC68FE65.quest_desc: ["Hotter, cleaner fuel. The blast furnace needs it to make steel."]
+	chapter.123C69407B30874B.title: "Coke and Steel"
+	chapter.123C69407B30874B.chapter_subtitle: ["Creative Engineering"]
+	quest.512192F48B4F34D9.title: "Packed and Ready"
+	quest.512192F48B4F34D9.quest_subtitle: "Creative Engineering"
+	quest.512192F48B4F34D9.quest_desc: ["Creative Engineering is heavy industry the Create way: no wires, just rotation, heat and fluids.", "Compact iron ingots with coal (or coke) in a &ebasin under a Mechanical Press&r to pack them in carbon."]
+	quest.1B713EA6423EAA9E.title: "Cementation"
+	quest.1B713EA6423EAA9E.quest_desc: ["Blow carbon-packed iron through a &eBulk Blasting&r fan stream (fan through lava) and it bakes into blister steel.", "A vanilla blast furnace does it too, one at a time. Blister steel plates build the ovens and furnaces next."]
+	quest.141E76CC209AFCBF.title: "Shear-Forged"
+	quest.141E76CC209AFCBF.quest_desc: ["Blister steel makes tools and armour a cut above iron. Forge any piece."]
+	quest.12C59ECADC68FE65.title: "Coke Oven"
+	quest.12C59ECADC68FE65.quest_desc: ["Coke oven bricks placed together form an oven up to 3x3x3. Put heat under every column: fire or magma at half speed, a lit Blaze Burner at full speed.", "Feed coal in; coke and &ecreosote&r come out of any side. Every brick adds four slots."]
 	quest.5189E5BA548B4584.title: "Treated Wood"
-	quest.5189E5BA548B4584.quest_desc: ["Planks soaked in creosote. Weatherproof, and half of IE's structures are made of it."]
-	quest.141E76CC209AFCBF.title: "Alloy Kiln"
-	quest.141E76CC209AFCBF.quest_desc: ["A 2x2x2 of kiln bricks makes &eelectrum&r (gold + silver) and &econstantan&r (copper + nickel). Wiring needs both."]
+	quest.5189E5BA548B4584.quest_desc: ["Fill planks with creosote from the coke oven (a Spout, or a creosote bucket in the grid). Weather-proof timber for industrial builds."]
 	quest.134A31A62327D252.title: "Blast Furnace"
-	quest.134A31A62327D252.quest_desc: ["Blast bricks, 3x3x3. Iron plus coal coke makes steel and slag, slowly."]
+	quest.134A31A62327D252.quest_desc: ["Blast furnace bricks form a furnace 1-3 wide and up to 6 tall, every column on a lit Blaze Burner.", "Charge iron and coke through funnels on top: it makes &ecast iron&r, and sometimes slag."]
 	quest.197FA0167B33DAD3.title: "Steel"
 	quest.197FA0167B33DAD3.quest_subtitle: "The second metal"
-	quest.197FA0167B33DAD3.quest_desc: ["Steel is IE's backbone, and EnderIO's machine chassis needs it later. A &ehammer&r turns ingots into plates."]
-	quest.1EC077742EA87C36.title: "Low Voltage"
-	quest.1EC077742EA87C36.quest_desc: ["Copper wire coils and LV connectors. IE power runs along hanging wires between connectors."]
-	quest.1A9AC2EFB97DEFF6.title: "Iron Components"
-	quest.1A9AC2EFB97DEFF6.quest_subtitle: "Gears in a box"
-	quest.1A9AC2EFB97DEFF6.quest_desc: ["Iron plates (hammer an ingot in the grid) around a copper ingot. Dynamos, fans and pumps all need them."]
-	quest.10A3E568309AE8C3.title: "Kinetic Dynamo"
-	quest.10A3E568309AE8C3.quest_subtitle: "Create meets IE"
-	quest.10A3E568309AE8C3.quest_desc: ["Turns rotation into Flux. Put a Create shaft into the back of a dynamo, and your water wheels become a power plant."]
-	quest.743A71B1064BEBFE.title: "Accumulator"
-	quest.743A71B1064BEBFE.quest_desc: ["Store power. The LV accumulator takes lead plates, copper and redstone acid from the IE mixer, and buffers a dynamo's output."]
-	quest.6A9A2246C6E8E625.title: "Wind and Water"
-	quest.6A9A2246C6E8E625.quest_desc: ["IE's own mills turn its dynamos directly. Treated wood and a lot of space."]
-	quest.1F376662908AD2CB.title: "Engineer's Workbench"
-	quest.1F376662908AD2CB.quest_desc: ["Place a blueprint in it to make components: casings, bullets, electron tubes and circuit backplanes."]
-	quest.5AC23E278BB98153.title: "Steel Components"
-	quest.5AC23E278BB98153.quest_desc: ["Steel mechanical components. The heavier multiblocks eat these."]
-	quest.6540E65438CC404E.title: "Light Engineering"
-	quest.6540E65438CC404E.quest_desc: ["The blocks inside the crusher, metal press, sawmill, squeezer, fermenter and more."]
-	quest.7CC21D67AA058B66.title: "Heavy Engineering"
-	quest.7CC21D67AA058B66.quest_desc: ["The guts of the arc furnace, excavator and refinery. Steel and electrum."]
-	quest.1083FE0E6167893A.title: "Vacuum Tubes"
-	quest.1083FE0E6167893A.quest_subtitle: "Electronics"
-	quest.1083FE0E6167893A.quest_desc: ["Electron tubes from the workbench's components blueprint. Needed by everything with a brain."]
-	quest.5EDE560AA6FB9B18.title: "Medium Voltage"
-	quest.5EDE560AA6FB9B18.quest_desc: ["Electrum wire carries more. Transformers step between voltages."]
-	quest.1DB17218C17AF38C.title: "Mining Drill"
-	quest.1DB17218C17AF38C.quest_desc: ["A diesel-fuelled drill that mines a 3x3. Fuel it with biodiesel or IP diesel."]
-	quest.1FFCC6EA199D201F.title: "Petroleum"
-	quest.1FFCC6EA199D201F.quest_subtitle: "Immersive Petroleum"
-	quest.1FFCC6EA199D201F.quest_desc: ["Oil lies in reservoirs under the surface. Find one with a core sample drill, then build a pumpjack, distillation tower and refinery. The projector shows you each multiblock in place."]
+	quest.197FA0167B33DAD3.quest_desc: ["Blow air into the blast furnace with an &eEncased Fan&r and it makes steel instead of cast iron. Each fan adds speed.", "A press turns steel into sheets; EnderIO's machine chassis needs them later."]
+	quest.1F376662908AD2CB.title: "Die Cast"
+	quest.1F376662908AD2CB.quest_desc: ["Fit a die to a Mechanical Press (right-click it) and it shapes rods or gears instead of plates. Dies never wear out."]
+	quest.5AC23E278BB98153.title: "Steel Parts"
+	quest.5AC23E278BB98153.quest_desc: ["Sheets from a plain press, rods and gears from a die press. Most of what comes next is built from these."]
+	quest.6540E65438CC404E.title: "Steel Mechanism"
+	quest.6540E65438CC404E.quest_desc: ["Gears, sheet and nuggets in the grid: the heavy cousin of the precision mechanism."]
+	quest.1DB17218C17AF38C.title: "Gunsmith"
+	quest.1DB17218C17AF38C.quest_desc: ["An iron barrel, flint and a plank make a flintlock; powder and ball loads it. The arsenal goes a long way from here: rifles, shotguns, the field gun."]
+	quest.1EC077742EA87C36.title: "Something Brewing"
+	quest.1EC077742EA87C36.quest_desc: ["A lidded vat made from a basin, copper and a fluid valve. Vats join up to 3x3x4. Heat below ferments fruit, grain and honey: a campfire works, a Blaze Burner is faster."]
+	quest.1A9AC2EFB97DEFF6.title: "One for the Road"
+	quest.1A9AC2EFB97DEFF6.quest_desc: ["Bottle something you brewed and drink it."]
+	quest.10A3E568309AE8C3.title: "Distilling"
+	quest.10A3E568309AE8C3.quest_desc: ["Stack distilling tanks 2 to 8 high on heat. The bottom boils; each level above collects one fraction, heavier ones lower. Tap a level to draw it off.", "Spirits from brews now, fuels from crude oil later."]
+	quest.743A71B1064BEBFE.title: "Black Gold"
+	quest.743A71B1064BEBFE.quest_desc: ["Crude oil pools sit in the deserts. Bucket some.", "For a steady supply, a &eSeismic Probe&r finds oil veins underground."]
+	quest.7CC21D67AA058B66.title: "Paving the Way"
+	quest.7CC21D67AA058B66.quest_desc: ["Mix heavy oil from the still with sand and gravel (or blast furnace slag) into asphalt. Fast roads."]
+	quest.6A9A2246C6E8E625.title: "Nodding Donkey"
+	quest.6A9A2246C6E8E625.quest_desc: ["The Pumpjack crank gearbox turns a shaft into a pumping stroke. Ahead of it: a column of girders or industrial iron, a Walking Beam Bearing on top, and a &eWellhead&r on an oil vein.", "Right-click the gearbox with an empty hand to see where the parts go."]
 	quest.2C724421DD6DBB58.title: "Refined Fuels"
-	quest.2C724421DD6DBB58.quest_desc: ["Distil crude oil into lubricant, diesel, kerosene and gasoline. Engines, generators and drills drink them."]
-	quest.13316C5626F88BC7.title: "Railgun"
-	quest.13316C5626F88BC7.quest_desc: ["Magnetic acceleration, steel rods, a very loud noise."]
-	quest.63122C347D76CD65.title: "Tesla Coil"
-	quest.63122C347D76CD65.quest_desc: ["Zaps anything hostile that gets close. Expensive, dramatic, effective."]
+	quest.2C724421DD6DBB58.quest_desc: ["Crude oil in the distilling column splits into fuels. Diesel runs engines; gasoline and kerosene have their own uses."]
+	quest.1083FE0E6167893A.title: "Compression Ignition"
+	quest.1083FE0E6167893A.quest_desc: ["Crankcases in a line form one engine; up to two cylinders lean out above each. Pipe diesel in at the side and turn the front with a Hand Crank to start it.", "A flywheel and drive chain step its 64 RPM up fourfold."]
 	quest.1D08C7212F053161.title: "Chief Engineer"
-	quest.1D08C7212F053161.quest_subtitle: "IE's mid-game, complete"
-	quest.1D08C7212F053161.quest_desc: ["Steel, heavy engineering and electronics. The big multiblocks are yours to build."]
+	quest.1D08C7212F053161.quest_subtitle: "Creative Engineering's mid-game, complete"
+	quest.1D08C7212F053161.quest_desc: ["Steel, oil and diesel. The big machines are yours to build."]
 	chapter.156F61F3859C6D15.title: "Sparks and Sails"
 	chapter.156F61F3859C6D15.chapter_subtitle: ["Electricity, flight and the long road"]
 	quest.144D3DB8A8212C23.title: "Second Tier"

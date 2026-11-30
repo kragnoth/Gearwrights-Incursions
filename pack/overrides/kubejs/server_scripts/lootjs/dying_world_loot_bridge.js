@@ -114,10 +114,10 @@ LootJS.modifiers(event => {
     .name("gearwrights_tier_a_remnants_dw")
     .pool(p => {
         p.rolls([0, 1]);
-        p.addEntry(LootEntry.of("immersiveengineering:nugget_lead", [2, 5]).withWeight(5));
-        p.addEntry(LootEntry.of("immersiveengineering:nugget_copper", [2, 5]).withWeight(4));
-        p.addEntry(LootEntry.of("immersiveengineering:raw_lead", [1, 2]).withWeight(3));
-        p.addEntry(LootEntry.of("immersiveengineering:nugget_nickel", [1, 3]).withWeight(2));
+        p.addEntry(LootEntry.of("creativeengineering:cast_iron_nugget", [2, 5]).withWeight(5));
+        p.addEntry(LootEntry.of("create:copper_nugget", [2, 5]).withWeight(4));
+        p.addEntry(LootEntry.of("creativeengineering:carbon_packed_iron", [1, 2]).withWeight(3));
+        p.addEntry(LootEntry.of("creativeengineering:steel_nugget", [1, 3]).withWeight(2));
         p.addEntry(LootEntry.of("caverns_and_chasms:raw_tin", [1, 2]).withWeight(2));
         p.addEntry(LootEntry.of("caverns_and_chasms:silver_nugget", [1, 3]).withWeight(1));
     });
@@ -127,9 +127,9 @@ LootJS.modifiers(event => {
     .name("gearwrights_tier_a_villages_dw")
     .pool(p => {
         p.rolls([0, 1]);
-        p.addEntry(LootEntry.of("immersiveengineering:nugget_lead", [1, 4]).withWeight(4));
-        p.addEntry(LootEntry.of("immersiveengineering:nugget_copper", [1, 4]).withWeight(4));
-        p.addEntry(LootEntry.of("immersiveengineering:nugget_nickel", [1, 2]).withWeight(2));
+        p.addEntry(LootEntry.of("creativeengineering:cast_iron_nugget", [1, 4]).withWeight(4));
+        p.addEntry(LootEntry.of("create:copper_nugget", [1, 4]).withWeight(4));
+        p.addEntry(LootEntry.of("creativeengineering:steel_nugget", [1, 2]).withWeight(2));
         p.addEntry(LootEntry.of("caverns_and_chasms:silver_nugget", [1, 2]).withWeight(1));
     });
 
@@ -138,9 +138,9 @@ LootJS.modifiers(event => {
     .name("gearwrights_tier_a_outposts_dw")
     .pool(p => {
         p.rolls([0, 2]);
-        p.addEntry(LootEntry.of("immersiveengineering:raw_lead", [1, 3]).withWeight(3));
-        p.addEntry(LootEntry.of("immersiveengineering:raw_nickel", [1, 2]).withWeight(2));
-        p.addEntry(LootEntry.of("immersiveengineering:nugget_lead", [2, 5]).withWeight(4));
+        p.addEntry(LootEntry.of("creativeengineering:carbon_packed_iron", [1, 3]).withWeight(3));
+        p.addEntry(LootEntry.of("create:raw_zinc", [1, 2]).withWeight(2));
+        p.addEntry(LootEntry.of("creativeengineering:cast_iron_nugget", [2, 5]).withWeight(4));
     });
 
     // from structure_tiers.js: gearwrights:chests/landmark/chapel, gearwrights:chests/landmark/crypt, gearwrights:chests/landmark/cellar, gearwrights:chests/landmark/study, gearwrights:chests/landmark/tower_top
@@ -150,10 +150,10 @@ LootJS.modifiers(event => {
         p.rolls([1, 2]);
         p.addEntry(LootEntry.of("caverns_and_chasms:silver_ingot", [1, 2]).withWeight(4));   // silver hurts the undead
         p.addEntry(LootEntry.of("caverns_and_chasms:silver_nugget", [3, 6]).withWeight(4));
-        p.addEntry(LootEntry.of("immersiveengineering:plate_lead", [1, 2]).withWeight(3));
-        p.addEntry(LootEntry.of("immersiveengineering:plate_nickel", [1, 2]).withWeight(2));
-        p.addEntry(LootEntry.of("immersiveengineering:component_iron", [1, 2]).withWeight(2));
-        p.addEntry(LootEntry.of("immersiveengineering:hammer").withWeight(1));
+        p.addEntry(LootEntry.of("creativeengineering:blister_steel_sheet", [1, 2]).withWeight(3));
+        p.addEntry(LootEntry.of("creativeengineering:steel_sheet", [1, 2]).withWeight(2));
+        p.addEntry(LootEntry.of("creativeengineering:steel_rod", [1, 2]).withWeight(2));
+        p.addEntry(LootEntry.of("creativeengineering:oil_can").withWeight(1));
     });
 
     // from structure_tiers.js: gearwrights:chests/landmark/mine
@@ -161,12 +161,12 @@ LootJS.modifiers(event => {
     .name("gearwrights_tier_b_minehead_dw")
     .pool(p => {
         p.rolls([1, 2]);
-        p.addEntry(LootEntry.of("immersiveengineering:raw_lead", [2, 4]).withWeight(4));
-        p.addEntry(LootEntry.of("immersiveengineering:raw_nickel", [1, 3]).withWeight(3));
+        p.addEntry(LootEntry.of("creativeengineering:carbon_packed_iron", [2, 4]).withWeight(4));
+        p.addEntry(LootEntry.of("create:raw_zinc", [1, 3]).withWeight(3));
         p.addEntry(LootEntry.of("caverns_and_chasms:raw_silver", [1, 3]).withWeight(3));
         p.addEntry(LootEntry.of("caverns_and_chasms:raw_tin", [1, 3]).withWeight(3));
-        p.addEntry(LootEntry.of("immersiveengineering:raw_aluminum", [1, 2]).withWeight(2));
-        p.addEntry(LootEntry.of("immersiveengineering:coresample").withWeight(2));
+        p.addEntry(LootEntry.of("minecraft:raw_copper", [1, 2]).withWeight(2));
+        p.addEntry(LootEntry.of("creativeengineering:sulfur").withWeight(2));
     });
 
 });

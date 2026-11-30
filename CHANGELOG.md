@@ -1,6 +1,7 @@
 # Changelog - Gearwright's Incursions
 
 ## Unreleased
+- Immersive Engineering and Immersive Petroleum replaced by Kragnoth's Creative Engineering. The 'Coke and Current' quest chapter is now 'Coke and Steel' (Creative Engineering's progression); IE loot in structures swapped for Creative Engineering items.
 - The Gearwright's Hollow storyline is out: The Incursion and Master of the Hollow chapters, the Hollow structure quests and the lore journals. The quest book now covers the mods. Research stations are staffed and active (no derelict ones); the sunken lab is dry, with specimens in tanks and a roof hatch.
 - Before the corruption: villages are fully lived in (no ruined houses), abandoned villages are gone and abandoned hamlets are rare. New living hamlets (a short street of lived-in houses) in the village biomes plus dark forests, glistering meadows and sparse jungles/rainforests. Scavenger outposts are always manned (the abandoned variant is gone). Scavenger strongholds are now fortified human settlements (villagers and iron golems) that still keep bastion treasure. 462 files removed from kubejs/data.
 - Granite, diorite and andesite patches generate again; flowers, grass, mushrooms, firefly bushes and sand/clay/gravel patches back to their normal amounts (26 more files removed from kubejs/data).

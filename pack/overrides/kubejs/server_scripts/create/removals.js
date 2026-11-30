@@ -17,7 +17,6 @@ ServerEvents.recipes(event => {
         'create:splashing',
         'enderio:sag_milling',
         'create_enchantment_industry:grinding',
-        'immersiveengineering:crusher',
         'thermal:pulverizer'
     ];
 

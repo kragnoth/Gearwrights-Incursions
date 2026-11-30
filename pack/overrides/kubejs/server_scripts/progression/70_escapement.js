@@ -49,7 +49,6 @@ ServerEvents.recipes(event => {
                                                                   P: it('create:precision_mechanism') })
   mc('enderio_evolution:eternal_creative_power', ['CBC', 'BEB', 'CBC'], { C: it('enderio_evolution:capacitor_stellar'),
                                                                            B: it('enderio_evolution:stellar_capacitor_bank') })
-  mc('immersiveengineering:capacitor_creative', ['HSH', 'SES', 'HSH'], { H: it('immersiveengineering:capacitor_hv'), S: tg('c:plates/steel') })
   // tier 2
   mc('create:creative_crate', ['VSV', 'SES', 'VSV'], { V: it('create:item_vault'), S: it('create:sturdy_sheet') })
   // (Create Enchantment Industry's creative bookshelf is a block with no item, so it can't be crafted)

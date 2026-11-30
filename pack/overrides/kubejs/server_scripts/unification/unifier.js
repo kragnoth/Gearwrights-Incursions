@@ -3,7 +3,7 @@
 ServerEvents.tags('item', event => {
     // --- Mod Integration & Crafting Basics ---
     event.add('ars_nouveau:golem/shard', ['extendedae:entro_crystal', 'minecraft:amethyst_shard'])
-    event.add('ae2:metal_ingots', ['create:brass_ingot', 'immersiveengineering:ingot_nickel', 'minecraft:iron_ingot', 'minecraft:copper_ingot', 'minecraft:gold_ingot'])
+    event.add('ae2:metal_ingots', ['create:brass_ingot', 'minecraft:iron_ingot', 'minecraft:copper_ingot', 'minecraft:gold_ingot'])
     event.add('minecraft:trim_materials', [
         'minecraft:amethyst_shard',
         'minecraft:diamond',
@@ -15,7 +15,7 @@ ServerEvents.tags('item', event => {
     event.add('enderio:cloud_cold', ['minecraft:blue_ice', 'minecraft:packed_ice', 'minecraft:snow_block', 'minecraft:snowball'])
     event.add('arseng:p2p_attunements/spell_p2p_tunnel', ['ars_nouveau:spell_prism', 'ars_nouveau:void_prism'])
     event.add('c:tools/ranged_weapon', ['minecraft:bow', 'minecraft:crossbow', 'minecraft:trident'])
-    event.add('minecraft:lectern_books', ['ars_nouveau:caster_tome', 'ars_nouveau:worn_notebook', 'immersiveengineering:manual', 'minecraft:writable_book', 'minecraft:written_book', 'neovitae:guide_book'])
+    event.add('minecraft:lectern_books', ['ars_nouveau:caster_tome', 'ars_nouveau:worn_notebook', 'minecraft:writable_book', 'minecraft:written_book', 'neovitae:guide_book'])
     event.add('ae2:p2p_attunements/fluid_p2p_tunnel', ['minecraft:water_bucket', 'minecraft:bucket', 'minecraft:lava_bucket', 'minecraft:milk_bucket'])
     event.add('farmersdelight:serving_containers', ['minecraft:bowl', 'minecraft:bucket'])
     event.add('enderio:explosives', 'minecraft:gunpowder')
@@ -56,7 +56,7 @@ ServerEvents.tags('item', event => {
         'neovitae:spiritus_gauge'
     ])
     event.add('accessories:back', 'sophisticatedbackpacks:netherite_backpack')
-    event.add('curios:back', ['immersiveengineering:powerpack', 'sophisticatedbackpacks:netherite_backpack'])
+    event.add('curios:back', ['sophisticatedbackpacks:netherite_backpack'])
     event.add('ars_nouveau:spellbook', ['ars_nouveau:archmage_spell_book', 'ars_nouveau:creative_spell_book'])
 
     // --- Food, Agriculture & Diet ---
@@ -98,7 +98,6 @@ ServerEvents.tags('item', event => {
     event.add('minecraft:logs', ['minecraft:pale_oak_log', 'minecraft:pale_oak_wood', 'minecraft:stripped_pale_oak_log', 'minecraft:stripped_pale_oak_wood'])
     event.add('c:stripped_woods', ['ars_nouveau:stripped_green_archwood_wood', 'ars_nouveau:stripped_purple_archwood_wood', 'ars_nouveau:stripped_red_archwood_wood'])
     event.add('c:stripped_logs', ['ars_nouveau:stripped_green_archwood_log', 'ars_nouveau:stripped_purple_archwood_log', 'ars_nouveau:stripped_red_archwood_log'])
-    event.add('minecraft:planks', 'immersiveengineering:fiberboard')
 
     // --- Ores, Materials & Tech ---
     event.add('create_new_age:stops_radiation', ['create_new_age:reactor_fuel_acceptor', 'create_new_age:reactor_heat_vent', 'create_new_age:reactor_rod'])
@@ -110,15 +109,12 @@ ServerEvents.tags('item', event => {
     event.add('enderio:capacitors', ['enderio_evolution:capacitor_energetic_silver'])
     event.add('c:budding_blocks', ['ae2:flawless_budding_quartz', 'extendedae:entro_budding_fully', 'minecraft:budding_amethyst'])
     event.add('fluxnetworks:storage', 'fluxnetworks:gargantuan_flux_storage')
-    event.add('immersiveengineering:recycling/ignored_components', ['minecraft:brick', 'minecraft:nether_brick', 'supplementaries:ash_brick'])
     event.add('minecraft:beacon_payment_items', ['ars_nouveau:source_gem', 'create:brass_ingot', 'create:zinc_ingot', 'minecraft:emerald', 'create:andesite_alloy', 'minecraft:netherite_ingot'])
     event.add('supplementaries:straw', 'farmersdelight:straw')
     event.add('c:ore_rates/singular', 'minecraft:ancient_debris')
     event.add('c:ores_in_ground/stone', 'createpropulsion:platinum_ore')
     event.add('minecraft:decorated_pot_ingredients', ['minecraft:flow_pottery_sherd', 'minecraft:guster_pottery_sherd', 'minecraft:scrape_pottery_sherd'])
     event.add('minecraft:decorated_pot_sherds', ['minecraft:flow_pottery_sherd', 'minecraft:guster_pottery_sherd', 'minecraft:scrape_pottery_sherd'])
-    event.add('c:rods/all_metal', 'immersiveengineering:stick_netherite')
-    event.add('c:rods', 'immersiveengineering:stick_treated')
     event.add('minecraft:spears', 'minecraft:netherite_spear')
     event.add('c:tools/melee_weapons', 'minecraft:netherite_spear')
     event.add('c:tools/shears', 'not_enough_shears:netherite_shears')
@@ -203,7 +199,6 @@ ServerEvents.tags('item', event => {
     event.add('c:sands', ['atmospheric:arid_sand', 'atmospheric:red_arid_sand'])
     event.add('caverns_and_chasms:cupric_fire_base_blocks', 'minecraft:raw_copper')
     event.add('caverns_and_chasms:magic_damage_items', 'abnormals_delight:silver_knife')
-    event.add('minecraft:coals', 'immersiveengineering:coal_coke')
     event.add('minecraft:beacon_payment_items', [
         'caverns_and_chasms:necromium_ingot', 'caverns_and_chasms:silver_ingot', 'caverns_and_chasms:tin_ingot',
         'caverns_and_chasms:turquoise', 'caverns_and_chasms:zirconia'
@@ -289,7 +284,7 @@ ServerEvents.tags('item', event => {
     event.add('alexsmobs:maned_wolf_breedables', 'minecraft:rabbit')
     event.add('alexsmobs:repairs/shield_of_the_deep', [
         'alexscaves:pewen_planks', 'alexscaves:thornwood_planks', 'alexsmobs:serrated_shark_tooth',
-        'ars_nouveau:archwood_planks', 'createdieselgenerators:chip_wood_block', 'immersiveengineering:fiberboard',
+        'ars_nouveau:archwood_planks', 'createdieselgenerators:chip_wood_block',
         'minecraft:pale_oak_planks', 'mynethersdelight:powdery_planks'
     ])
     event.add('alexsmobs:roadrunner_breedables', 'alexsmobs:mosquito_larva')
@@ -343,14 +338,12 @@ ServerEvents.tags('block', event => {
         'rusticdelight:cotton', 'rusticdelight:dark_bell_peppers', 'rusticdelight:pale_bell_peppers'
     ])
     event.add('c:ore_rates/singular', 'minecraft:ancient_debris')
-    event.add('minecraft:planks', 'immersiveengineering:fiberboard')
     event.add('minecraft:wool_carpets', 'ars_additions:magebloom_carpet')
     event.add('minecraft:coral_plants', ['minecraft:brain_coral', 'minecraft:tube_coral'])
     event.add('minecraft:corals', ['minecraft:brain_coral', 'minecraft:brain_coral_fan', 'minecraft:bubble_coral_fan', 'minecraft:fire_coral_fan', 'minecraft:horn_coral_fan', 'minecraft:tube_coral', 'minecraft:tube_coral_fan'])
     event.add('minecraft:terracotta', 'minecraft:terracotta')
-    event.add('minecraft:walls', ['create_connected:wrapped_copycat_wall', 'enderio:painted_wall', 'immersiveengineering:wall_concrete', 'immersiveengineering:wall_concrete_brick', 'immersiveengineering:wall_concrete_leaded', 'immersiveengineering:wall_concrete_tile', 'immersiveengineering:wall_hempcrete', 'immersiveengineering:wall_hempcrete_brick'])
-    event.add('supplementaries:column_shape_8x8', ['create_connected:wrapped_copycat_wall', 'enderio:painted_wall', 'immersiveengineering:wall_concrete', 'immersiveengineering:wall_concrete_brick', 'immersiveengineering:wall_concrete_leaded', 'immersiveengineering:wall_concrete_tile', 'immersiveengineering:wall_hempcrete', 'immersiveengineering:wall_hempcrete_brick'])
-    event.add('immersiveengineering:concrete_for_concrete_feet', 'immersiveengineering:concrete_sprayed')
+    event.add('minecraft:walls', ['create_connected:wrapped_copycat_wall', 'enderio:painted_wall'])
+    event.add('supplementaries:column_shape_8x8', ['create_connected:wrapped_copycat_wall', 'enderio:painted_wall'])
     event.add('neovitae:altar/runes', 'neovitae:rune_blank')
     event.add('carryon:block_blacklist', ['ars_additions:warp_nexus', 'sophisticatedbackpacks:netherite_backpack'])
 
@@ -432,7 +425,7 @@ ServerEvents.tags('block', event => {
     event.add('c:barrels', ['alexscaves:metal_barrel', 'alexscaves:rusty_barrel'])
     event.add('alexscaves:submarine_assembly_blocks', 'minecraft:copper_block')
     // --- Mob Spawns, Breakables & Interactions ---
-    event.add('alexscaves:grows_mussels', ['alexscaves:geothermal_vent', 'createdieselgenerators:chip_wood_block', 'immersiveengineering:fiberboard'])
+    event.add('alexscaves:grows_mussels', ['alexscaves:geothermal_vent', 'createdieselgenerators:chip_wood_block'])
     event.add('alexscaves:relicheirus_knockable_logs', 'minecraft:mangrove_roots')
     event.add('alexsmobs:cachalot_whale_breakables', 'minecraft:frosted_ice')
     event.add('alexsmobs:gelada_monkey_grass', ['minecraft:glow_lichen', 'minecraft:short_grass'])
