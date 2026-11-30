@@ -11,9 +11,8 @@ Run after the Hollow chain and gen_i2/gen_i3/gen_i5, before `build.py data`. Saf
    villager jigsaws kept and no piglins; keep and decor piglins -> people: piglin_brute -> iron golem, the first two
    piglins of a keep -> villagers, a decor guard post -> one iron golem, a camp/cache/scrap piglin -> a villager.
    The keep's bastion loot tables are unchanged.
-5. Vanilla bastion remnants back in the Nether and vanilla pillager outposts back (vanilla placement), as
-   reality_incursions:bastions / reality_incursions:pillager_outposts (the minecraft sets stay empty; fortress stays
-   off; outposts keep 10 chunks from dying_world:settlements).
+5. (I-11) Bastions and vanilla pillager outposts stay off (I-10 briefly added them): the scavenger outposts are the
+   pillager outposts (active pillager spawns, raider skins); wild piglins in the Nether are enough.
 """
 import json, random, sys, zlib
 from pathlib import Path
@@ -130,20 +129,10 @@ def main():
     w(sp, j)
     # 4. human strongholds
     gone, made, skipped = strongholds()
-    # 5. bastions + pillager outposts
-    # vanilla sets stay empty (validate.py rule); the real sets live in reality_incursions
-    for v in ("nether_complexes", "pillager_outposts"):
-        w(D / f"minecraft/worldgen/structure_set/{v}.json", {"structures": [], "placement": {
-            "type": "minecraft:random_spread", "spacing": 34, "separation": 8, "salt": 0}})
-    RI = D / "reality_incursions/worldgen/structure_set"
-    w(RI / "bastions.json", {
-        "structures": [{"structure": "minecraft:bastion_remnant", "weight": 1}],
-        "placement": {"type": "minecraft:random_spread", "spacing": 27, "separation": 4, "salt": 30084232}})
-    w(RI / "pillager_outposts.json", {
-        "structures": [{"structure": "minecraft:pillager_outpost", "weight": 1}],
-        "placement": {"type": "minecraft:random_spread", "spacing": 32, "separation": 8, "salt": 165745296,
-                      "frequency": 0.2, "frequency_reduction_method": "legacy_type_1",
-                      "exclusion_zone": {"other_set": "dying_world:settlements", "chunk_count": 10}}})
+    # 5. (I-11) no bastions, no vanilla pillager outposts: the scavenger outposts are the pillager outposts
+    for v in ("bastions", "pillager_outposts"):
+        p = D / f"reality_incursions/worldgen/structure_set/{v}.json"
+        if p.exists(): p.unlink()
     print(f"I-10: deleted {len(deleted)} abandoned-village files, {gone} old stronghold house templates; "
           f"stronghold houses: {'; '.join(made)}; no lived copy: {skipped or 'none'}")
 

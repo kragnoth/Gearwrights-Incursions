@@ -1,7 +1,7 @@
 # Changelog - Gearwright's Incursions
 
 ## Unreleased
-- Before the corruption: villages are fully lived in (no ruined houses), abandoned villages are gone and abandoned hamlets are rare. Scavenger strongholds are now fortified human settlements (villagers and iron golems) that still keep bastion treasure. Bastions are back in the Nether and pillager outposts are back. 462 files removed from kubejs/data.
+- Before the corruption: villages are fully lived in (no ruined houses), abandoned villages are gone and abandoned hamlets are rare. Scavenger strongholds are now fortified human settlements (villagers and iron golems) that still keep bastion treasure. 462 files removed from kubejs/data.
 - Granite, diorite and andesite patches generate again; flowers, grass, mushrooms, firefly bushes and sand/clay/gravel patches back to their normal amounts (26 more files removed from kubejs/data).
 - Vanilla biomes are Geophilic's again (trees, rocks, logs, moss); deserts and badlands get their cactus, dead bushes and grass back; diamonds, armadillos, turtles and bogged are back; beach and meadow climate back to normal. Every biome is now exactly as its own mod makes it. Delete kubejs/data before installing (312 files removed).
 - Biomes get their normal colours back (no more washed-out grass, foliage, water, sky and fog, no ash in the air) and trees are as common as their mods intend; river, ice spikes, meadow and mushroom field trees are back. New chunks only.

@@ -71,8 +71,8 @@ repo's data dir), `gen_i3` (needs the Windswept jar), `gen_i5` (Incision scrub),
   `reality_incursions:chestnut_weathered_house` (chestnut forests), `reality_incursions:grove_weathered_house` (grove,
   frozen/jagged peaks); chest + suspicious-snow loot; Windswept's and Cultivar's own copies never spawn.
 - I-10: `/place structure dying_world:village_plains` (no ruined houses), `dying_world:scavenger_stronghold_taiga`
-  (lived fortified houses with villagers, keep with 2 golems + 2 villagers, treasure chest), `/locate structure
-  minecraft:bastion_remnant` (Nether) and `minecraft:pillager_outpost`; Fortified Hold quest still completes.
+  (lived fortified houses with villagers, keep with 2 golems + 2 villagers, treasure chest); Fortified Hold quest still
+  completes.
 - I-9: granite/diorite/andesite blobs generate again; swamp/cherry/forest/meadow/birch ground cover, sand/clay/gravel
   disks, firefly bushes, dry grass, bushes, azalea/cherry/plum trees at vanilla / Vanilla Backport / Environmental rates.
 - I-8: every biome is exactly its mod's (no biome overrides left; RU grass/flowers/shrubs gone from vanilla biomes).
@@ -99,8 +99,8 @@ repo's data dir), `gen_i3` (needs the Windswept jar), `gen_i5` (Incision scrub),
   (overpowered); 13 cooldown_reduction nodes do nothing (no mod reads Apothic's ability cooldowns).
 - I-10 follow-ups: the stronghold keep still looks ruined/patched (corrugated metal) and its ids/loot tables are still
   named scavenger_*; the keep's lore journal (lore_scavenger) and the dying_world:chests/scavenger_* tables' names still
-  tell the scavenger story; swamps have no village now (only rare hamlets); with fortresses off, every Nether complex
-  slot is a bastion (vanilla density would be 3/5 of that).
+  tell the scavenger story; swamps have no village now (only rare hamlets).
+- Thaumaturge flavouring for the Nether later (bastions and fortresses stay off; wild piglins only).
 - Kept on purpose (I-9): lava lakes -> Caverns & Chasms magma lakes, Nether lava springs off, canyon carver retune.
 - coherence/theme audits: score reality_incursions structures too.
 - Carried over from the Hollow: scrambled journals (designed, not built); Excalibur textures for the Hollow items;
@@ -236,3 +236,9 @@ outposts back; hamlets ~15% of settlements; ruins/plague house/chapel/crypt stay
 - Quest 'Scavenger Hold' -> 'Fortified Hold' (lang only; task still #dying_world:scavenger_strongholds).
 - **DELETED (462 files)**: 6 abandoned_village structures + 6 biome tags; 450 stronghold house templates
   `structure/scavenger_stronghold/**/houses/*_ruined_{plain,fort}.nbt` (replaced by `*_lived_{plain,fort}.nbt`).
+
+## Pass I-11 (2026-11-30) - no bastions, no vanilla pillager outposts
+Kragnoth: the scavenger outposts ARE the pillager-outpost replacement (active pillager spawns, raider skins); bastions
+were not meant to come back (wild Nether piglins are fine; Thaumaturge flavouring later).
+- `tools/gen_i10.py` step 5 now removes them. **DELETED (2 files)**: `reality_incursions/worldgen/structure_set/bastions.json`
+  and `pillager_outposts.json`. minecraft:nether_complexes / pillager_outposts stay empty as before I-10.
