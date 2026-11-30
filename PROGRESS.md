@@ -98,6 +98,9 @@ repo's data dir), `gen_i3` (needs the Windswept jar), `gen_i5` (Incision scrub),
   Thaumaturge (the prequel's low-level magic + corruption that drained the world toward the Hollow; magic-tree notes:
   proficiency rebalance, vis_discount nodes, Hallmarked Thaumaturge set). When it lands, its cultists replace the interim
   wither-skeleton stand-in (gen_i5 MOB, gen_pass9_44/46/48, kskills_perks-common.toml `revenant`).
+- Wasteland Vision: Incursions starts with NO vision enabled (the Hollow forces the Occult Foundry vision on for
+  everyone: turn that off - WV config, options.txt resourcePacks entries, any Mob Rules / KubeJS hooks on it). A new
+  vision comes later (Kragnoth, 2026-11-30).
 - Neko's Deer Creeper resource pack in the next push (the recolour in kubejs/assets sits on top of it).
 - Gearwright's Incursions branding: CurseForge page, logo (`worldgen/tools/logo/logo.py` still draws the Hollow title),
   in-game texts that name Gearwright's Hollow (final quest "Thank you for playing Gearwright's Hollow.").
