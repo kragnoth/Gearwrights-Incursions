@@ -17,7 +17,8 @@ entry there for every change (pack or worldgen) and keep its open items current.
 - Merging an instance export: diff its overrides against `pack/overrides`, take intentional changes, ask about the rest;
   its kubejs/data changes go to user_overrides / kubejs_base / removed.txt, not straight into pack/.
 - Generators that read `worldgen/reference/*.zip` need those extractions locally (not in git; `worldgen/tools/make_reference.py`).
-- Keep `dying_world` and `gearwrights` namespaces separate. Run Python over untrusted extracted files with `-I`.
+- Namespaces: new structure work goes in `reality_incursions` (Incursions era); `dying_world` = Gearwright's Hollow era,
+  left as is unless asked. Keep `dying_world`, `reality_incursions` and `gearwrights` separate. Run Python over untrusted extracted files with `-I`.
 - Tell Kragnoth when a pass DELETES files (unzip-over-the-top would leave them behind).
 - Commit each pass separately with a message naming the pass.
 - KubeJS (Rhino 2101): use `let`, never `const`, inside loops and try blocks (`python3 -I worldgen/tools/lint_kubejs.py`);

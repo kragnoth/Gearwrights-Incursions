@@ -61,7 +61,7 @@ Generators need `reference/*.zip` (`tools/make_reference.py`). Superseded, don't
 1, 3b, 3b2, 3c4, 3c5, 4_1, 4_2a, 4_2b, 9_9, 4_2c, 4_2e, 4_2s, 4_3a, 5_1, 6_1,
 8_2, 8_3, 8_4, 8_5, 8_6, 7_1, 7_2, 8_8, 8_11, 9_1, 9_2, 9_3, 9_4, 9_5, 9_6, 9_7, 9_8, 9_10,
 9_11, 9_12, 9_34, 9_35, 9_36, 9_44, 9_13, 9_15, 9_18, 9_23, 9_21, 9_24, 9_29, 9_25, 9_27, 9_26, 9_28,
-9_14, 9_20, 9_19, 9_22, 9_16, 9_33, 9_76, 9_78, 9_82, 9_83, 9_91, 9_92, 9_93, 9_95, 9_96, 8_9, build, coherence_audit, theme_audit
+9_14, 9_20, 9_19, 9_22, 9_16, 9_33, 9_76, 9_78, 9_82, 9_83, 9_91, 9_92, 9_93, 9_95, 9_96, 9_98, 8_9, build, coherence_audit, theme_audit
 ```
 - Independent of the structure chain (any order after the above): 9_43, 9_45 to 9_53 (uniques, skill tree, vision config,
   mobrules, sets, Hollow Sight).
@@ -70,6 +70,8 @@ Generators need `reference/*.zip` (`tools/make_reference.py`). Superseded, don't
 
 ## Open items
 **Verify in game** (none of these could be checked on a headless server):
+- 9-98: `/locate structure reality_incursions:derelict_conservatory` (plains/forest/savanna/taiga/swamp/meadow), chest
+  loot; Windswept chestnut/grove weathered houses generate again (chestnut forests, groves).
 - Incision (9-96 + kskills_perks 1.3.0): no Eroded Yards in new Nether chunks; flesh pockets in Crimson Forest / Soul
   Sand Valley (density OK?); Purger/See/Seer spawn; no Thump, no Mooch, no weatherrack pillars.
 - Nether stations (9-95): world loads (Lithostitched structure codecs); stations stand on cavern floors, none above
@@ -414,3 +416,17 @@ Kragnoth: branch Gearwright's Hollow into Gearwright's Incursions, the working c
   kubejs_base so the rebuild keeps it. Rebuilt data = gearwrights-hollow's exactly; both zips match its 1.0.7 Alpha
   file for file except the pack name (manifest "Gearwrights Incursions", server README title).
 - Zips are now Gearwrights_Incursions_<version>.zip. Version still 1.0.7 Alpha.
+
+## Pass 9-98 (2026-11-30) - reality_incursions namespace; conservatories in, Windswept weathered houses back
+Kragnoth: Gearwright's Incursions is a sequel/prequel with a slightly different feel; new structure work goes into a new
+namespace, `reality_incursions` (`dying_world` stays as is). Pull in Cultivar's derelict conservatories (as is for now),
+re-add Windswept's weathered houses; every other disabled set stays disabled.
+- NEW `tools/gen_pass9_98.py <cultivar data dir>` (default /tmp/r_cog-and-cultivar clone): copies the conservatory
+  (greenhouse + lean_to templates, derelict_decay processors, pool, biome tag, chest loot) into reality_incursions with
+  its own ids, own salt, same spacing 40/14 and beard_thin; chests point at reality_incursions:chests/derelict_conservatory.
+  cultivar:derelict_conservatories stays an empty override (no double spawns). Biome tag as Cultivar ships it (includes
+  meadow, which 9-92 dropped from villages).
+- Windswept chestnut_weathered_house / grove_weathered_house: **DELETED** their empty overrides (datapack/ + listed in
+  user_overrides/removed.txt; removed from docs/disabled_structure_sets.txt), so Windswept's own sets spawn as shipped.
+- validate.py + root build.py check structure sets, pools and biome tags in both namespaces (and read delegating
+  structures). CLAUDE.md: namespace rule. coherence_audit still only scores dying_world.

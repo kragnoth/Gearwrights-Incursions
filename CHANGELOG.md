@@ -1,6 +1,7 @@
 # Changelog
 
 ## Unreleased
+- Derelict Conservatories (Cog & Cultivar greenhouses) now generate, as Reality Incursions structures. Windswept's weathered houses are back.
 - Neko's Deer Creeper gets an Excalibur-style recolour (kubejs/assets).
 - Crop Growth perk now also speeds Cog & Cultivar trellis crops, My Nether's Delight crops and fungus colonies (kskills_perks growable tag, in kubejs/data).
 - Incision: Eroded Yard replaced by Crimson Forest (needs kskills_perks 1.3.0); its gore growths now appear as flesh pockets in Crimson Forest and Soul Sand Valley with Purger/See/Seer. No more roof-piercing pillars, Thumps or Mooch.

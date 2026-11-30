@@ -26,6 +26,8 @@ CLIENT_ONLY = {1422344: "Create JEI Compat", 1242344: "Easy Auto Cycler", 394468
                854213: "Colorful Hearts"}
 # Files the game rewrites at runtime; never packed even if they exist locally
 SKIP = re.compile(r"(^|/)\.bak\.|\.bak\.\d+$|^config/jei/world/|^config/wastelandvision/(\.generated/|mappings-)")
+# Our structure namespaces (dying_world = Gearwright's Hollow era, reality_incursions = new work)
+OWN_NS = ("dying_world", "reality_incursions")
 # Folders of the client pack that the server zip also needs
 SERVER_PARTS = ("config/", "defaultconfigs/", "kubejs/")
 
@@ -55,21 +57,23 @@ def check_json(errs):
 
 
 def check_structures(errs):
-    """Every structure a dying_world structure set names must exist, with its biome tag."""
+    """Every structure our structure sets name must exist, with its biome tag."""
     data = OVERRIDES / "kubejs/data"
-    for f in sorted((data / "dying_world/worldgen/structure_set").glob("*.json")):
+    for f in sorted(x for o in OWN_NS for x in (data / f"{o}/worldgen/structure_set").glob("*.json")):
         j = json.loads(f.read_text(encoding="utf-8"))
         for e in j.get("structures", []):
             ns, _, sid = e["structure"].partition(":")
-            if ns != "dying_world":
+            if ns not in OWN_NS:
                 continue
             sf = data / ns / "worldgen/structure" / f"{sid}.json"
             if not sf.exists():
                 errs.append(f"{f.name}: missing structure {e['structure']}")
                 continue
-            b = json.loads(sf.read_text(encoding="utf-8")).get("biomes", "")
-            if isinstance(b, str) and b.startswith("#dying_world:"):
-                if not (data / "dying_world/tags/worldgen/biome" / f"{b.split(':', 1)[1]}.json").exists():
+            sj = json.loads(sf.read_text(encoding="utf-8")); sj = sj.get("delegate", sj)
+            b = sj.get("biomes", "")
+            if isinstance(b, str) and b.startswith("#") and b[1:].split(":")[0] in OWN_NS:
+                bns, _, bp = b[1:].partition(":")
+                if not (data / bns / "tags/worldgen/biome" / f"{bp}.json").exists():
                     errs.append(f"{sf.name}: missing biome tag {b}")
         pl = j.get("placement", {})
         if pl.get("spacing", 1) <= pl.get("separation", 0):

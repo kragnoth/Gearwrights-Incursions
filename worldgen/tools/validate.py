@@ -25,8 +25,8 @@ for f in sorted(dp.rglob("*.json")):
     if "/worldgen/structure_set/" in rel and rel.startswith("data/"):
         n_sets += 1
         if j.get("structures") != []:
-            errs.append(f"{rel}: structure set not empty (use dying_world: namespace for real sets)") \
-                if rel.split("/")[1] != "dying_world" else None
+            errs.append(f"{rel}: structure set not empty (use dying_world:/reality_incursions: namespaces for real sets)") \
+                if rel.split("/")[1] not in ("dying_world", "reality_incursions") else None
     if "/neoforge/biome_modifier/" in rel:
         if "type" not in j: errs.append(f"{rel}: no type")
         if names is not None and j.get("type") == "neoforge:remove_features":
@@ -35,19 +35,27 @@ for f in sorted(dp.rglob("*.json")):
                 if f"data/{ns}/worldgen/placed_feature/{p}.json" not in names:
                     errs.append(f"{rel}: placed feature not found in packwork: {fid}")
 
-# cross-check dying_world sets: structure file + biome tag must exist in this pack
-for f in sorted((dp / "data/dying_world/worldgen/structure_set").glob("*.json")):
+# cross-check our sets (dying_world, reality_incursions): structure file + pools + biome tag must exist in this pack
+OWN_NS = ("dying_world", "reality_incursions")
+for f in sorted(x for o in OWN_NS for x in (dp / f"data/{o}/worldgen/structure_set").glob("*.json")):
     j = json.loads(f.read_text())
     for e in j.get("structures", []):
         ns, _, sid = e["structure"].partition(":")
         sf = dp / f"data/{ns}/worldgen/structure/{sid}.json"
-        if ns == "dying_world":
+        if ns in OWN_NS:
             if not sf.exists(): errs.append(f"{f.name}: missing structure {e['structure']}")
             else:
-                b = json.loads(sf.read_text()).get("biomes", "")
-                if isinstance(b, str) and b.startswith("#dying_world:"):
-                    t = dp / f"data/dying_world/tags/worldgen/biome/{b.split(':',1)[1]}.json"
+                sj = json.loads(sf.read_text())
+                sj = sj.get("delegate", sj)                                   # lithostitched:delegating (9-95)
+                b = sj.get("biomes", "")
+                if isinstance(b, str) and b.startswith("#") and b[1:].split(":")[0] in OWN_NS:
+                    bns, _, bp = b[1:].partition(":")
+                    t = dp / f"data/{bns}/tags/worldgen/biome/{bp}.json"
                     if not t.exists(): errs.append(f"{sf.name}: missing biome tag {b}")
+                sp = sj.get("start_pool", "")
+                if sp.split(":")[0] in OWN_NS:
+                    pns, _, pp = sp.partition(":")
+                    if not (dp / f"data/{pns}/worldgen/template_pool/{pp}.json").exists(): errs.append(f"{sf.name}: missing start pool {sp}")
     pl = j.get("placement", {})
     if pl.get("spacing", 1) <= pl.get("separation", 0): errs.append(f"{f.name}: spacing must be > separation")
 
