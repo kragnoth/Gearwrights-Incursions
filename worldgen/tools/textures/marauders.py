@@ -154,7 +154,8 @@ def uv_map(jem_bytes):
     return m
 
 
-DIRT = [(74, 56, 40), (58, 46, 36), (92, 74, 54), (48, 40, 34)]     # mud, soot, dust, grime
+MUD = [(66, 50, 36), (54, 43, 33), (78, 60, 42)]          # on lighter cloth and skin: dark mud and soot
+DUST = [(128, 108, 80), (112, 94, 70), (140, 122, 92)]     # on dark cloth: dried mud and road dust shows light
 
 
 def noise(size, seed, scale):
@@ -167,30 +168,29 @@ def noise(size, seed, scale):
 
 
 def grime(im, uv, seed):
-    """A week living rough: clothes a shade duller and darker, mud and dust rising from the boots, grubby cuffs and
-    hands, soot smudges on the face. Deterministic per skin (seed)."""
-    import random
-    r = random.Random(seed)
+    """A week living rough: clothes duller and darker, mud and dust in patches rising from the boots, grubby hems, cuffs
+    and hands, smudges on the face. Dust shows light on dark cloth, mud dark on light cloth. Seeded per skin."""
     px = im.load(); W, H = im.size
-    n1, n2 = noise(im.size, seed, 4), noise(im.size, seed * 7 + 1, 2)
-    base = {"right_leg": .5, "left_leg": .5, "body": .3, "right_arm": .32, "left_arm": .32, "head": .12}
-    rise = {"right_leg": .55, "left_leg": .55, "body": .35, "right_arm": .45, "left_arm": .45, "head": .1}
+    n1, n2 = noise(im.size, seed, 3), noise(im.size, seed * 7 + 1, 2)
+    base = {"right_leg": .55, "left_leg": .55, "body": .3, "right_arm": .32, "left_arm": .32, "head": .1}
+    rise = {"right_leg": .4, "left_leg": .4, "body": .3, "right_arm": .4, "left_arm": .4, "head": .12}
     for y in range(H):
         for x in range(W):
             c = px[x, y]
             if c[3] == 0: continue
             part, t = uv.get((x, y), ("body", .5))
             h_, l_, s_ = hls(c[:3])
-            if l_ < .08: continue                                         # eyes, outlines
-            # worn cloth: a touch duller and darker everywhere but skin
-            if not human_skin(c[:3]):
-                rr, gg, bb = colorsys.hls_to_rgb(h_, l_ * .93, s_ * .85)
+            if l_ < .06: continue                                         # eyes, outlines
+            skin = human_skin(c[:3])
+            if not skin:                                                  # worn cloth: duller, darker
+                rr, gg, bb = colorsys.hls_to_rgb(h_, l_ * .88, s_ * .7)
                 c = (round(rr * 255), round(gg * 255), round(bb * 255), c[3])
-            amt = base.get(part, .2) + rise.get(part, .3) * t                # dirtier towards boots, hems and hands
-            blot = n1[x, y] / 255 * .7 + n2[x, y] / 255 * .3
+            amt = base.get(part, .3) + rise.get(part, .3) * t
+            blot = n1[x, y] / 255 * .65 + n2[x, y] / 255 * .35
             if blot < 1 - amt: px[x, y] = c; continue
-            strength = min(.55, .12 + (blot - (1 - amt)) * 1.8) * (.55 if human_skin(c[:3]) else 1)
-            d = DIRT[(x * 7 + y * 13 + seed) % len(DIRT)]
+            strength = min(.75, .3 + (blot - (1 - amt)) * 2.2) * (.5 if skin else 1)
+            pal = DUST if (hls(c[:3])[1] < .3 and not skin) else MUD
+            d = pal[(x * 7 + y * 13 + seed) % len(pal)]
             px[x, y] = tuple(round(c[i] * (1 - strength) + d[i] * strength) for i in range(3)) + (c[3],)
     return im
 
