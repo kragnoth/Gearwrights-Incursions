@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""gen_pass9_98.py - pass 9-98: the reality_incursions namespace, first structure. Run after 9_96; safe to re-run.
+"""gen_i2.py - Incursions pass I-2: the reality_incursions namespace, first structure. Run after the Hollow chain (see PROGRESS.md regen order); safe to re-run.
 
 `reality_incursions` is the namespace for new structure work in Gearwright's Incursions (the sequel/prequel pack);
 `dying_world` stays as it is. First member: Cog & Cultivar's Derelict Conservatory, pulled in as-is (templates, decay
@@ -52,7 +52,7 @@ def main():
                 v[2][1]["LootTable"] = (8, f"{NS}:chests/derelict_conservatory"); n += 1
         d = OUT / "structure/derelict_conservatory" / f.name; d.parent.mkdir(parents=True, exist_ok=True)
         d.write_bytes(s.bytes())
-    print(f"9-98: reality_incursions:derelict_conservatory registered ({n} chests re-pointed)")
+    print(f"I-2: reality_incursions:derelict_conservatory registered ({n} chests re-pointed)")
 
 
 if __name__ == "__main__":

@@ -1,4 +1,4 @@
-# sha1 url  (Gearwright's Hollow server mods; filename = last part of the url)
+# sha1 url  (Gearwright's Incursions server mods; filename = last part of the url)
 c8f0fc074e780c439865094cd3f0b3c3a8243ded https://edge.forgecdn.net/files/8892/219/abnormals_delight-1.21.1-6.0.3.jar
 6a29c599ad5e0396e6109ab897d8c28385849e7d https://edge.forgecdn.net/files/8976/417/accessible-step-neoforge-1.21.1-2.4.0%2B1.21.1.jar
 b5c46d36aebc046f8f57ffef430dfe3aeb805320 https://edge.forgecdn.net/files/9415/978/almanac-neoforge-1.21.1-1.26.11.1.jar

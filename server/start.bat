@@ -1,5 +1,5 @@
 @echo off
-rem Gearwright's Hollow server: downloads the mods, installs NeoForge on first run, starts the server.
+rem Gearwright's Incursions server: downloads the mods, installs NeoForge on first run, starts the server.
 cd /d "%~dp0"
 powershell -NoProfile -ExecutionPolicy Bypass -File "%~dp0install.ps1"
 if errorlevel 1 (

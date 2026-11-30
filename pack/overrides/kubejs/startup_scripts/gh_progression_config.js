@@ -2,7 +2,7 @@
 // startup script: KubeJS only lets startup scripts write to `global`. Edit, then restart the game
 // (or run /kubejs reload startup_scripts, then /reload) for changes to apply.
 // ============================================================================================================
-//  Gearwright's Hollow - progression re-tiering                                           (server_scripts/progression)
+//  Gearwright's Incursions - progression re-tiering                                           (server_scripts/progression)
 //  Target ladder:  Create kinetics  ->  IE steel + Create brass  ->  Create precision + electricity
 //                  ->  Neo Vitae / Tarbound (magic-tech side branches)  ->  EnderIO (end game)
 //  Every change below is a switch: set it to false and restart to get the old behaviour back.

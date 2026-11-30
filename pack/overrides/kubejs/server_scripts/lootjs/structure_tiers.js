@@ -1,5 +1,5 @@
 // ================================================================
-// Gearwright's Hollow - structure loot tiers (Industry on-ramp)
+// Gearwright's Incursions - structure loot tiers (Industry on-ramp)
 // kubejs/server_scripts/lootjs/structure_tiers.js
 //
 // Your create_drops.js seeds Create parts into vanilla chests, and the

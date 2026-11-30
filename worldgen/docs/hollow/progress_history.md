@@ -1,7 +1,7 @@
 # Pass history, passes 1 to 9-74 (archived 2026-11-17, pass 9-75)
 
 The old PROGRESS.md, verbatim. The working rules, pass table statuses and TODO/NEXT lines in here are from the time they
-were written and are NOT current: see PROGRESS.md for the current state, open items and regen order.
+were written and are NOT current: see PROGRESS_hollow.md (Hollow's last state) and /PROGRESS.md (Incursions).
 
 ## Working rules (from the user)
 - Be efficient; use just enough info. Passes must be small (fit well inside one context window).

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""gen_pass9_99.py - pass 9-99: Windswept's weathered houses pulled into reality_incursions. Run after 9_98; re-runnable.
+"""gen_i3.py - Incursions pass I-3: Windswept's weathered houses pulled into reality_incursions. Run after gen_i2; re-runnable.
 
 windswept:chestnut_weathered_house and windswept:grove_weathered_house stay disabled (empty overrides); their template,
 pool, biome tag, chest + archaeology loot are copied into reality_incursions with our own ids and salts (spacing,
@@ -8,7 +8,7 @@ runs our own processor list `reality_incursions:<name>` (empty for now): that is
 Windswept's Blueprint repaletters (holly/chestnut ladder + bookshelf, only with Woodworks or Quark) target Windswept's
 ids and don't follow; ladders/bookshelves stay vanilla unless a rule here swaps them.
 
-usage: gen_pass9_99.py [windswept jar]   (default /tmp/srvtest/mods/windswept-1.21.1-4.0.4.jar)
+usage: gen_i3.py [windswept jar]   (default /tmp/srvtest/mods/windswept-1.21.1-4.0.4.jar)
 """
 import json, re, sys, zipfile
 from pathlib import Path
@@ -59,7 +59,7 @@ def main():
             if v[2] and "LootTable" in v[2][1] and v[2][1]["LootTable"][1] in loot:
                 v[2][1]["LootTable"] = (8, loot[v[2][1]["LootTable"][1]]); n += 1
         d = OUT / f"structure/{name}.nbt"; d.parent.mkdir(parents=True, exist_ok=True); d.write_bytes(s.bytes())
-        print(f"9-99: {NS}:{name} ({n} loot containers re-pointed)")
+        print(f"I-3: {NS}:{name} ({n} loot containers re-pointed)")
 
 
 if __name__ == "__main__":

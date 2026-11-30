@@ -1,4 +1,4 @@
-# Gearwright's Hollow server (Windows): downloads the mods (checked by SHA-1) and installs NeoForge on first run.
+# Gearwright's Incursions server (Windows): downloads the mods (checked by SHA-1) and installs NeoForge on first run.
 $ErrorActionPreference = 'Stop'
 $ProgressPreference = 'SilentlyContinue'
 Set-Location $PSScriptRoot

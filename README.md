@@ -12,8 +12,8 @@ builds its datapack. Building the pack itself needs nothing but Python.
 | `pack/overrides/` | Everything that goes into the instance folder: `config/`, `defaultconfigs/`, `kubejs/` (scripts, assets and the built datapack in `kubejs/data/`), `resourcepacks/`, `options.txt` |
 | `server/` | Dedicated-server files: start scripts, `server-mods.txt` (SHA-1 + CurseForge URL per mod), README |
 | `build.py` | Checks the pack, builds both zips, rebuilds the datapack, adds server mods |
-| `worldgen/` | Datapack sources and tools (was kragnoth/dying_world): `datapack/` (generator output), `kubejs_base/` (hand-made pack data), `user_overrides/` (hand edits laid over generator output, plus `removed.txt`), `datapack_imported/`, `tools/` (generators `gen_pass*.py`, audits, `build.py`), `PROGRESS.md` (pass log, open items, regen order) |
-| `docs/` | CurseForge page and logo |
+| `PROGRESS.md` | Aim, current state, open items, regen order and the pass log (I-1, I-2, ...) |
+| `worldgen/` | Datapack sources and tools (was kragnoth/dying_world): `datapack/` (generator output), `kubejs_base/` (hand-made pack data), `user_overrides/` (hand edits laid over generator output, plus `removed.txt`), `datapack_imported/`, `tools/` (generators: `gen_pass*.py` from Gearwright's Hollow, `gen_i*.py` for Incursions; audits; `build.py`), `docs/hollow/` (the previous pack's log, CurseForge page and logo) |
 
 ## Build
 
@@ -44,7 +44,7 @@ No Python? Open the repo's **Actions** tab, pick **build**, then **Run workflow*
 **Datapack (`kubejs/data`).** Don't edit `pack/overrides/kubejs/data` directly: it is rebuilt from `worldgen/`.
 - Hand edits to generated files go in `worldgen/user_overrides/data/` (same paths); deletions of generated files go in `worldgen/user_overrides/removed.txt`.
 - Hand-made pack data (skill tree, Mob Rules, recipes...) lives in `worldgen/kubejs_base/data/`.
-- Structure changes are made by a `worldgen/tools/gen_pass*.py` script, re-run in the order in `worldgen/PROGRESS.md`.
+- Structure changes are made by generator scripts in `worldgen/tools/` (new work in the `reality_incursions` namespace), re-run in the order in `PROGRESS.md`.
 - Then `python3 build.py data` rebuilds and replaces `pack/overrides/kubejs/data`, listing anything it removed.
 
 **Adding, removing or updating mods.**

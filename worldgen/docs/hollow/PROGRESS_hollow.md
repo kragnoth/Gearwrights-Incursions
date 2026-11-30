@@ -1,12 +1,12 @@
-# PROGRESS - Dying World / Gearwright's Hollow  (read this first)
+# PROGRESS - Dying World / Gearwright's Hollow  (FROZEN: the previous pack's log)
 
 
-> **2026-11-30: moved to kragnoth/gearwrights-incursions.** Paths below are relative to `worldgen/` unless they start
-> with `pack/` or `server/`. `modpack/` (dying_world) is now `pack/` (manifest, modlist, overrides) + `server/`;
-> `tools/export.py` / `tools/export_server.py` are replaced by the root `build.py` (`python3 build.py <version>`,
-> `check`, `data`, `add-mod`). Zips are now `Gearwrights_Incursions_<version>.zip`.
+> **Frozen 2026-11-30.** This is Gearwright's Hollow's log (passes 1 to 9-96), kept for reference. The current pack,
+> Gearwright's Incursions, keeps its own log in `/PROGRESS.md` (passes I-1, I-2, ...). Paths here are as they were in
+> kragnoth/dying_world: inside this repo they live under `worldgen/` (`modpack/` = `pack/` + `server/`; `tools/export*.py`
+> = the root `build.py`). Its pass-by-pass history 1 to 9-74 is `progress_history.md` next to this file.
 Current state, open items, regen order and the pass log. The full history of passes 1 to 9-74 (every decision, with its
-reasoning) is in `docs/progress_history.md`. Look things up there when you need them, but don't read the whole file.
+reasoning) is in `progress_history.md` (next to this file). Look things up there when you need them, but don't read the whole file.
 
 ## Working rules
 - Kragnoth: efficient, direct answers; fish shell; don't launch the game headless unless asked; "can you X?" = brief
@@ -61,7 +61,7 @@ Generators need `reference/*.zip` (`tools/make_reference.py`). Superseded, don't
 1, 3b, 3b2, 3c4, 3c5, 4_1, 4_2a, 4_2b, 9_9, 4_2c, 4_2e, 4_2s, 4_3a, 5_1, 6_1,
 8_2, 8_3, 8_4, 8_5, 8_6, 7_1, 7_2, 8_8, 8_11, 9_1, 9_2, 9_3, 9_4, 9_5, 9_6, 9_7, 9_8, 9_10,
 9_11, 9_12, 9_34, 9_35, 9_36, 9_44, 9_13, 9_15, 9_18, 9_23, 9_21, 9_24, 9_29, 9_25, 9_27, 9_26, 9_28,
-9_14, 9_20, 9_19, 9_22, 9_16, 9_33, 9_76, 9_78, 9_82, 9_83, 9_91, 9_92, 9_93, 9_95, 9_96, 9_98, 9_99, 8_9, build, coherence_audit, theme_audit
+9_14, 9_20, 9_19, 9_22, 9_16, 9_33, 9_76, 9_78, 9_82, 9_83, 9_91, 9_92, 9_93, 9_95, 9_96, 8_9, build, coherence_audit, theme_audit
 ```
 - Independent of the structure chain (any order after the above): 9_43, 9_45 to 9_53 (uniques, skill tree, vision config,
   mobrules, sets, Hollow Sight).
@@ -70,9 +70,6 @@ Generators need `reference/*.zip` (`tools/make_reference.py`). Superseded, don't
 
 ## Open items
 **Verify in game** (none of these could be checked on a headless server):
-- 9-98/9-99: `/locate structure reality_incursions:derelict_conservatory` (plains/forest/savanna/taiga/swamp/meadow),
-  `reality_incursions:chestnut_weathered_house` (chestnut forests), `reality_incursions:grove_weathered_house` (grove,
-  frozen/jagged peaks); chest + suspicious-snow loot.
 - Incision (9-96 + kskills_perks 1.3.0): no Eroded Yards in new Nether chunks; flesh pockets in Crimson Forest / Soul
   Sand Valley (density OK?); Purger/See/Seer spawn; no Thump, no Mooch, no weatherrack pillars.
 - Nether stations (9-95): world loads (Lithostitched structure codecs); stations stand on cavern floors, none above
@@ -119,7 +116,7 @@ Generators need `reference/*.zip` (`tools/make_reference.py`). Superseded, don't
 - Amendments logs "Couldn't load tag minecraft:mineable/pickaxe" on every dedicated-server boot, before Moonlight builds its pack.
 - Rust & Rebar file 3.6.2.3 declares 3.6.2.2-beta in its mods.toml.
 
-## Pass index (details in docs/progress_history.md)
+## Pass index (details in progress_history.md)
 | Passes | What |
 | --- | --- |
 | 1-2 | Natural structure sets and features disabled; namespace set up |
@@ -405,39 +402,3 @@ suits NeoVitae, drop the Thump (no drops) and the Mooch.
   Sand Valley; all share one noise_based_count so they cluster into pockets (peak ~40% of Incision's own density).
   Spawns: Purger/See/Seer (crimson), See/Seer (soul sand). neoforge:none overrides of Incision's pillars, spikes, fill,
   ceiling erosion, Mooch and Thump modifiers. Tune NOISE/PEAK at the top of the script. Untested in game.
-
-## Pass 9-97 (2026-11-30) - new home: kragnoth/gearwrights-incursions
-Kragnoth: branch Gearwright's Hollow into Gearwright's Incursions, the working copy from now on, with the most tools.
-- Repo = gearwrights-hollow (pack/, server/, build.py, docs/, CHANGELOG, LICENSE, CI) + dying_world as `worldgen/`
-  (datapack/, kubejs_base/, user_overrides/, datapack_imported/, reference indices, tools/, docs/, this file).
-  dying_world's `modpack/` dropped (= pack/ + server/); tools/export*.py dropped (root build.py builds the zips);
-  generator paths into the pack (9-43/44/46/47/49 lang + config writers, lint_kubejs default) now point at ../pack.
-- Root `build.py data`: runs worldgen/tools/build.py and replaces pack/overrides/kubejs/data with the result.
-  `kskills_perks/tags/block/growable.json` (committed straight into gearwrights-hollow's built data, 01f3bd5) moved to
-  kubejs_base so the rebuild keeps it. Rebuilt data = gearwrights-hollow's exactly; both zips match its 1.0.7 Alpha
-  file for file except the pack name (manifest "Gearwrights Incursions", server README title).
-- Zips are now Gearwrights_Incursions_<version>.zip. Version still 1.0.7 Alpha.
-
-## Pass 9-98 (2026-11-30) - reality_incursions namespace; conservatories in, Windswept weathered houses back
-Kragnoth: Gearwright's Incursions is a sequel/prequel with a slightly different feel; new structure work goes into a new
-namespace, `reality_incursions` (`dying_world` stays as is). Pull in Cultivar's derelict conservatories (as is for now),
-re-add Windswept's weathered houses; every other disabled set stays disabled.
-- NEW `tools/gen_pass9_98.py <cultivar data dir>` (default /tmp/r_cog-and-cultivar clone): copies the conservatory
-  (greenhouse + lean_to templates, derelict_decay processors, pool, biome tag, chest loot) into reality_incursions with
-  its own ids, own salt, same spacing 40/14 and beard_thin; chests point at reality_incursions:chests/derelict_conservatory.
-  cultivar:derelict_conservatories stays an empty override (no double spawns). Biome tag as Cultivar ships it (includes
-  meadow, which 9-92 dropped from villages).
-- Windswept chestnut_weathered_house / grove_weathered_house: **DELETED** their empty overrides (datapack/ + listed in
-  user_overrides/removed.txt; removed from docs/disabled_structure_sets.txt), so Windswept's own sets spawn as shipped.
-- validate.py + root build.py check structure sets, pools and biome tags in both namespaces (and read delegating
-  structures). CLAUDE.md: namespace rule. coherence_audit still only scores dying_world.
-
-## Pass 9-99 (2026-11-30) - Windswept weathered houses into reality_incursions (9-98's re-enable undone)
-Kragnoth: the Windswept houses were meant to come into our namespace, under our own rules, not be re-enabled as shipped.
-- Restored the two empty windswept overrides (chestnut/grove_weathered_house; back in docs/disabled_structure_sets.txt,
-  out of user_overrides/removed.txt).
-- NEW `tools/gen_pass9_99.py [windswept jar]`: copies template, pool, biome tag, chest + archaeology loot (random_sequence
-  renamed) into reality_incursions:chestnut_weathered_house / grove_weathered_house, own salts, Windswept's spacing
-  (28/8, 24/6), beard_thin and empty spawn overrides; 3 + 15 loot containers re-pointed. Each pool element runs our own
-  processor list reality_incursions:<name> (empty `{"processors": []}`; the script never overwrites it once edited) =
-  the place for our rules. Windswept's Blueprint ladder/bookshelf repaletters don't follow (they key on Windswept's ids).

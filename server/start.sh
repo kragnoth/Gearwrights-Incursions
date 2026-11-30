@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Gearwright's Hollow server: downloads the mods (checked by SHA-1), installs NeoForge on first run, starts the server.
+# Gearwright's Incursions server: downloads the mods (checked by SHA-1), installs NeoForge on first run, starts the server.
 cd "$(dirname "$0")"
 NF=21.1.262
 mkdir -p mods

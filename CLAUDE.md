@@ -1,9 +1,10 @@
 # Gearwright's Incursions - notes for Claude
 
-The working repo for the pack from 2026-11-30 on (kragnoth/gearwrights-hollow and kragnoth/dying_world are frozen;
-they're history). Read `worldgen/PROGRESS.md` first: current state, open items, regen order. Append a `## Pass X-Y`
-entry there for every change (pack or worldgen) and keep its open items current. Older passes and decisions:
-`worldgen/docs/progress_history.md` (search it, don't read it whole).
+Gearwright's Incursions is the sequel/prequel to Gearwright's Hollow; this is its working repo (kragnoth/gearwrights-hollow
+and kragnoth/dying_world are frozen history). Read `PROGRESS.md` (repo root) first: aim, current state, open items, regen
+order. Passes are numbered I-1, I-2, ...: append a `## Pass I-<n>` entry there for every change (pack or worldgen), keep its
+open items current, and name a pass's generator `worldgen/tools/gen_i<n>.py`. The previous pack's log (passes 1 to 9-96,
+decisions and reasoning) is `worldgen/docs/hollow/` (search it, don't read it whole).
 
 - Owner: Kragnoth. Prefers efficient, direct answers; shell commands for him in fish syntax; don't launch the game
   headless unless asked. When he gives a specific instruction (where a file goes, how something loads), do exactly that;

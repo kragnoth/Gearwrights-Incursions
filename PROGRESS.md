@@ -1,0 +1,133 @@
+# PROGRESS - Gearwright's Incursions  (read this first)
+
+Current state, open items, regen order and the pass log for **Gearwright's Incursions**. The previous pack's log
+(Gearwright's Hollow, passes 1 to 9-96, with every decision and its reasoning) is kept for reference in
+`worldgen/docs/hollow/` (`PROGRESS_hollow.md` = its last state; `progress_history.md` = passes 1 to 9-74). Search it when
+you need the why behind an inherited structure or tool; don't read it whole.
+
+## Working rules
+- Kragnoth: efficient, direct answers; fish shell; don't launch the game headless unless asked; "can you X?" = brief
+  feasibility answer. Use the handle Kragnoth in repos, commits and published files.
+- When he gives a specific instruction (where a file goes, how something loads), do exactly that. If it looks wrong, ask
+  whether he's tried it and offer the alternative alongside; don't substitute it.
+- One pass = one commit named after the pass. Passes are numbered **I-1, I-2, ...**; add a `## Pass I-<n>` entry at the
+  end of this file and keep the open items current. A pass that needs a generator gets `worldgen/tools/gen_i<n>.py`.
+  Say so when a pass DELETES files (unzipping over the top would leave them behind).
+- New structure work goes in the `reality_incursions` namespace. `dying_world` (Hollow era) is inherited and left as is
+  unless asked. Keep `reality_incursions`, `dying_world` and `gearwrights` separate.
+- Hand edits to generated data live in `worldgen/user_overrides/data/`; hand-made pack data in `worldgen/kubejs_base/data/`;
+  never edit `pack/overrides/kubejs/data` directly (it is rebuilt by `python3 build.py data`).
+- Run Python over extracted third-party files with `-I`.
+- KubeJS (Rhino 2101): `let` not `const` inside loops/try blocks (`python3 -I worldgen/tools/lint_kubejs.py`); avoid
+  overloaded Java methods; `event.cancel()` last; `runCommandSilent` returns nothing.
+
+## Aim
+A sequel/prequel to Gearwright's Hollow with a slightly different feel: same world of over-used technology, tar, spirits
+and decay, now with incursions from another reality. The Hollow's structures, endgame and tools carry over as the starting
+point; new and reworked structures are built under `reality_incursions` with our own rules (processor lists, loot, tags),
+including mod structures pulled in so they can be tuned. Mod structures not pulled in stay disabled. Work ships as pushes
+(versioned client + server zips from `build.py`).
+
+## Starting point (inherited from Gearwright's Hollow 1.0.7 Alpha + Hollow passes 9-93 to 9-96)
+- Minecraft 1.21.1, NeoForge 21.1.262, 254 CurseForge projects (`pack/manifest.json`, name "Gearwrights Incursions",
+  version 1.0.7 Alpha until the first Incursions push). Data pack format 48.
+- `dying_world` datapack: survivor/abandoned villages (5 families + rare styles), landmarks, scavenger strongholds,
+  research gates/stations (Overworld, Nether on cavern floors, End), Nether foundry, proving grounds, sunken lab, sculk dig
+  camp, lore trail, mineshaft kit; softened vanilla terrain; villages off steep biomes; Incision Eroded Yard replaced
+  (kskills_perks 1.3.x) with flesh pockets. Endgame: the Hollow (altar, doppelganger, Escapement chain).
+- Own mods: Wasteland Vision 0.24.5, kskills_perks 1.3.1, Mob Rules, Hallmarked 1.20.3, Tarbound, Rust & Rebar,
+  Cog & Cultivar 0.2.17, Workbench Wisdom 2.0.4.
+- Resource side: Excalibur stack; Neko's Deer Creeper recolour in `kubejs/assets` (Neko's pack itself is coming with the
+  next push).
+
+## Commands (fish)
+```fish
+python3 build.py data                         # rebuild worldgen -> pack/overrides/kubejs/data (lists removed files)
+python3 build.py check                        # datapack JSON, our structures, KubeJS const rule, server-mods vs manifest
+python3 build.py "<version>"                  # client + server zips in dist/ (Gearwrights_Incursions_<version>.zip)
+python3 build.py add-mod <forgecdn jar url>   # add/update a server mod (SHA-1) in server/server-mods.txt
+python3 -I worldgen/tools/lint_kubejs.py      # Rhino const check over pack/overrides/kubejs
+python3 worldgen/tools/coherence_audit.py; python3 worldgen/tools/theme_audit.py   # dying_world only for now
+```
+- Never re-zip a CurseForge-app export: it drops `config/wastelandvision/.installed_examples` and sweeps in JourneyMap
+  data, logs and caches.
+- CDN url for a CurseForge file: `edge.forgecdn.net/files/<id/1000>/<id%1000>/<file>`; check with `curl -sIL`.
+
+## Regen order (full rebuild of `worldgen/datapack/`, run from `worldgen/`)
+Generators need `worldgen/reference/*.zip` (`tools/make_reference.py`; not in git). Hollow chain, unchanged (see
+PROGRESS_hollow.md for superseded scripts and the independent ones):
+```
+1, 3b, 3b2, 3c4, 3c5, 4_1, 4_2a, 4_2b, 9_9, 4_2c, 4_2e, 4_2s, 4_3a, 5_1, 6_1,
+8_2, 8_3, 8_4, 8_5, 8_6, 7_1, 7_2, 8_8, 8_11, 9_1, 9_2, 9_3, 9_4, 9_5, 9_6, 9_7, 9_8, 9_10,
+9_11, 9_12, 9_34, 9_35, 9_36, 9_44, 9_13, 9_15, 9_18, 9_23, 9_21, 9_24, 9_29, 9_25, 9_27, 9_26, 9_28,
+9_14, 9_20, 9_19, 9_22, 9_16, 9_33, 9_76, 9_78, 9_82, 9_83, 9_91, 9_92, 9_93, 9_95, 9_96, 8_9
+```
+(`N` = `tools/gen_passN.py`), then the Incursions generators: `gen_i2` (needs the cog-and-cultivar repo's data dir),
+`gen_i3` (needs the Windswept jar), then `python3 build.py data` from the repo root.
+
+## Open items
+**Verify in game**
+- I-2/I-3: `/locate structure reality_incursions:derelict_conservatory` (plains/forest/savanna/taiga/swamp/meadow),
+  `reality_incursions:chestnut_weathered_house` (chestnut forests), `reality_incursions:grove_weathered_house` (grove,
+  frozen/jagged peaks); chest + suspicious-snow loot; Windswept's and Cultivar's own copies never spawn.
+- Inherited from the Hollow and still untested: Incision flesh pockets / no Eroded Yard (needs kskills_perks 1.3.x),
+  Nether stations on cavern floors (Lithostitched codecs: world loads), softened terrain, house plinths, Cultivar scaffold,
+  Hollow endgame details, Windows server scripts. Full list in PROGRESS_hollow.md "Open items".
+
+**To do**
+- **Coming soon:** Blightworks (Kragnoth's, awaiting CurseForge approval: take it from the export manifest and
+  `build.py add-mod` once a live update lists it; its Jade entry is already in), Creative Engineering (waiting on its
+  authors' OK; its Mob Rules overrides and Foundry-vision keep rule are already in; re-add the jar when it goes in),
+  Thaumaturge (soon TM; see the magic-tree notes: proficiency rebalance, vis_discount nodes, Hallmarked Thaumaturge set).
+- Neko's Deer Creeper resource pack in the next push (the recolour in kubejs/assets sits on top of it).
+- Gearwright's Incursions branding: CurseForge page, logo (`worldgen/tools/logo/logo.py` still draws the Hollow title),
+  in-game texts that name Gearwright's Hollow (final quest "Thank you for playing Gearwright's Hollow.").
+- Magic side of the skill tree: magic_proficiency stacking is multiplicative with Lodestone's on-hit magic damage
+  (overpowered); 13 cooldown_reduction nodes do nothing (no mod reads Apothic's ability cooldowns).
+- coherence/theme audits: score reality_incursions structures too.
+- Carried over from the Hollow: scrambled journals (designed, not built); Excalibur textures for the Hollow items;
+  kskills_perks HollowCommands stale javadoc; WV `installExamples=false` option; strip orphan namespaces of removed jars;
+  dead templates (5 old wells, 62 `*_base` houses) can go.
+
+**Known, harmless**
+- Amendments logs "Couldn't load tag minecraft:mineable/pickaxe" on every dedicated-server boot.
+- Rust & Rebar file 3.6.2.3 declares 3.6.2.2-beta in its mods.toml.
+
+## Pass I-1 (2026-11-30) - new home: kragnoth/Gearwrights-Incursions  (logged as Hollow 9-97 at the time)
+- Repo = gearwrights-hollow (pack/, server/, build.py, docs/, CHANGELOG, LICENSE, CI) + dying_world as `worldgen/`
+  (datapack/, kubejs_base/, user_overrides/, datapack_imported/, reference indices, tools/, docs/). dying_world's
+  `modpack/` dropped (= pack/ + server/); tools/export*.py dropped (root build.py builds the zips); generator paths into the
+  pack (9-43/44/46/47/49 lang + config writers, lint_kubejs default) point at ../pack.
+- Root `build.py data`: runs worldgen/tools/build.py and replaces pack/overrides/kubejs/data with the result.
+  `kskills_perks/tags/block/growable.json` (committed straight into gearwrights-hollow's built data) moved to kubejs_base.
+  Rebuilt data = gearwrights-hollow's exactly; both zips matched its 1.0.7 Alpha file for file except the pack name.
+
+## Pass I-2 (2026-11-30) - reality_incursions namespace; derelict conservatories  (logged as 9-98)
+- `tools/gen_i2.py <cultivar data dir>` (default /tmp/r_cog-and-cultivar clone): copies Cog & Cultivar's conservatory
+  (greenhouse + lean_to templates, derelict_decay processors, pool, biome tag, chest loot) into reality_incursions with
+  its own ids and salt, same spacing 40/14 and beard_thin; chests point at reality_incursions:chests/derelict_conservatory.
+  cultivar:derelict_conservatories stays an empty override. Biome tag as Cultivar ships it (includes meadow).
+- validate.py + root build.py check structure sets, pools and biome tags in both namespaces (and read delegating
+  structures).
+
+## Pass I-3 (2026-11-30) - Windswept weathered houses into reality_incursions  (logged as 9-99)
+- I-2 first re-enabled Windswept's own chestnut/grove weathered-house sets; Kragnoth wanted them in our namespace
+  instead, so their empty overrides are restored (and listed in worldgen/docs/disabled_structure_sets.txt again).
+- `tools/gen_i3.py [windswept jar]`: copies template, pool, biome tag, chest + archaeology loot (random_sequence renamed)
+  into reality_incursions:chestnut_weathered_house / grove_weathered_house, own salts, Windswept's spacing (28/8, 24/6),
+  beard_thin and empty spawn overrides; 3 + 15 loot containers re-pointed. Each pool element runs our own processor list
+  reality_incursions:<name> (empty `{"processors": []}`; the script never overwrites it once edited). Windswept's Blueprint
+  ladder/bookshelf repaletters don't follow (they key on Windswept's ids).
+
+## Pass I-4 (2026-11-30) - the log restarts for Gearwright's Incursions
+Kragnoth: restart the log from the start with the current pack's aim and the push passes; keep the previous logs as
+reference for the previous pack; fix the text references everywhere in the repo.
+- This file is new (root `PROGRESS.md`): aim, starting point, commands, regen order, open items, passes I-1 to I-4
+  (I-1 to I-3 were logged as Hollow 9-97 to 9-99 when they ran; the commits keep those names).
+- Moved (git mv, nothing lost): `worldgen/PROGRESS.md` -> `worldgen/docs/hollow/PROGRESS_hollow.md` (frozen header; the
+  9-97..9-99 entries moved here), `worldgen/docs/progress_history.md` -> `worldgen/docs/hollow/progress_history.md`,
+  `docs/CURSEFORGE_PAGE.html` + `docs/logo.png` -> `worldgen/docs/hollow/*_hollow.*` (the Hollow's page and logo).
+  Generators renamed `gen_pass9_98.py` -> `gen_i2.py`, `gen_pass9_99.py` -> `gen_i3.py`.
+- Text: CLAUDE.md, README, CHANGELOG (Hollow releases under their own heading), server scripts and server-mods header,
+  KubeJS script headers name Gearwright's Incursions. In-game texts that name the Hollow (final quest line) and the logo
+  generator are left for the branding to-do.
