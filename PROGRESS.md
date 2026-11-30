@@ -94,18 +94,9 @@ repo's data dir), `gen_i3` (needs the Windswept jar), `gen_i5` (Incision scrub),
   Hollow endgame details, Windows server scripts. Full list in PROGRESS_hollow.md "Open items".
 
 **To do**
-- **Coming soon:** Blightworks (Kragnoth's, awaiting CurseForge approval: take it from the export manifest and
-  `build.py add-mod` once a live update lists it; its Jade entry is already in), Creative Engineering (waiting on its
-  authors' OK; its Mob Rules overrides and Foundry-vision keep rule are already in; re-add the jar when it goes in),
-  Thaumaturge (the prequel's low-level magic + corruption that drained the world toward the Hollow; magic-tree notes:
-  proficiency rebalance, vis_discount nodes, Hallmarked Thaumaturge set). When it lands, its cultists replace the interim
-  wither-skeleton stand-in (gen_i5 MOB, gen_pass9_44/46/48, kskills_perks-common.toml `revenant`).
-- Instance sync (I-17): Kragnoth's Incursions instance (workbench 2026-11-30) has NO Creative Engineering jar and runs
-  Cog & Cultivar 0.2.17 / kskills_perks 1.2.0; the pack now lists CE 0.30.2-alpha (and still Cultivar 0.2.17 / kskills
-  1.2.0). Add CE to the instance; bring Blightworks + the newer Cultivar/kskills over when wanted.
-- Wasteland Vision: Incursions starts with NO vision enabled (the Hollow forces the Occult Foundry vision on for
-  everyone: turn that off - WV config, options.txt resourcePacks entries, any Mob Rules / KubeJS hooks on it). A new
-  vision comes later (Kragnoth, 2026-11-30).
+- Thaumaturge is in (I-18): its cultists replace the interim wither-skeleton stand-in (gen_i5 MOB,
+  gen_pass9_44/46/48, kskills_perks-common.toml `revenant`); magic-tree notes: proficiency rebalance, vis_discount nodes,
+  Hallmarked Thaumaturge set; a Thaumaturge quest chapter.
 - Neko's Deer Creeper resource pack in the next push (the recolour in kubejs/assets sits on top of it).
 - Gearwright's Incursions branding: CurseForge page, logo (`worldgen/tools/logo/logo.py` still draws the Hollow title),
   in-game texts that name Gearwright's Hollow (final quest "Thank you for playing Gearwright's Hollow.").
@@ -341,3 +332,12 @@ ends. Source: datapack workbench rerun without IE/IP (worldgen/reference/datapac
   Arkaneworx piles; Arkaneworx isn't in the pack either), worldgen kubejs_base immersiveengineering/cultivar/{plant,
   mutation}/hemp.json (Cultivar hemp, IE-conditional).
 - Left as harmless: IE entries in jade/jei/gnetum configs and options.txt key binds.
+
+## Pass I-18 (2026-11-30) - instance export merged (Thaumaturge, Blightworks, Creative Engineering)
+Kragnoth's current Incursions export.
+- Mods (manifest + modlist from the export): Thaumaturge 1.1.1 and Blightworks 1.0.0.1 added; Cog & Cultivar 0.2.21,
+  kskills_perks 1.3.1; Creative Engineering 0.30.2-alpha in, IE/IP out (as I-17). server-mods.txt: the 4 new jars.
+- Configs: 237 files from the instance (new mod configs, attributefix, Jade/JEI/iris/FTB Chunks client prefs;
+  wastelandvision-client startActive = false, i.e. no vision at start). options.txt (Thaumaturge key binds).
+- Not taken (repo is newer): quests, KubeJS scripts and kubejs/data (the export predates I-17, it still had the IE bits);
+  kskills_perks-common.toml keeps `[worldgen] nether_biome_swaps = []`; runtime junk (*.bak, WV generated files).

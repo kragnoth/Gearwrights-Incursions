@@ -21,6 +21,7 @@ bacbc8c86671663e9998b141c5732250c1f4d4fb https://edge.forgecdn.net/files/8430/18
 f94952c7c720e95a4316f4490c05f19be0b68f6c https://edge.forgecdn.net/files/8269/912/biomereplacer-3.1-hippo-neo.jar
 95d0d3df6501cdc7e8ebb72d2322939b41accf8e https://edge.forgecdn.net/files/9490/618/biomespawnpoint-1.21.1-4.1.jar
 50119ba6849f2b165ab692ab312dbe4867444ac0 https://edge.forgecdn.net/files/8886/545/bits_n_bobs-2.3.5.jar
+984a29906c89a69e042e11dca382b62a2aeb3c70 https://edge.forgecdn.net/files/9915/330/blightworks-1.0.0.1.jar
 b947d5faef872a3f4c856a814c994d70f2065666 https://edge.forgecdn.net/files/8819/375/blueprint-1.21.1-8.2.0.jar
 efc4cda6da4dd879f24d057ed0a6413764c9ba40 https://edge.forgecdn.net/files/7606/240/bookshelf-neoforge-1.21.1-21.1.81.jar
 18c4fdadf7d1b4632ae0e0914e4075847306b52f https://edge.forgecdn.net/files/6269/728/BridgingMod-2.6.2%2B1.21.1.neoforge-release.jar
@@ -63,7 +64,7 @@ ede963781ca5bf49c5117031087b8085043c7ab3 https://edge.forgecdn.net/files/8631/98
 928e9428ee92d07426c296b04a7fffb1e737e290 https://edge.forgecdn.net/files/8496/246/createpropulsion-1.1.5.jar
 5257686b00b3c1ed79737411577914eac182dde4 https://edge.forgecdn.net/files/8086/425/createultimine-1.21.1-neoforge-1.3.2.jar
 f11bf6a2a20407bc3647e1fb92c997ce73e01acf https://edge.forgecdn.net/files/9880/160/creativeengineering-0.30.2-alpha.jar
-20e1e114f744deca4fa72b67955e813bcd1433ff https://edge.forgecdn.net/files/9873/659/cultivar-0.2.17.jar
+7d1a2ee0db6ca2c69faa7423b914ef31ec926d7b https://edge.forgecdn.net/files/9925/265/cultivar-0.2.21.jar
 6c2d786a161f49470dad92b2edaefdac38a1e79b https://edge.forgecdn.net/files/8889/050/cupboard-1.21.1-4.2.jar
 418fcd42e3a7844c9bdc71c9b6401fdb3894e0c4 https://edge.forgecdn.net/files/6529/130/curios-neoforge-9.5.1%2B1.21.1.jar
 550f272c140566f0961c1bb3fdfb1a6272be30dd https://edge.forgecdn.net/files/5731/913/CutThrough-v21.1.0-1.21.1-NeoForge.jar
@@ -123,7 +124,7 @@ a9b53fa3a0ef4b70a1238336216d6faf2b502048 https://edge.forgecdn.net/files/9822/13
 f75b1bc60dcdc6045b01e1f37746320a8c8ade67 https://edge.forgecdn.net/files/9037/421/justenoughbreeding-neoforge-1.21.1-3.3.1.jar
 97771eb287d5ac7fe667d1df9493d5e54c8ca1fa https://edge.forgecdn.net/files/5453/385/konkrete_neoforge_1.9.9_MC_1.21.jar
 b1d5563f4e3db9ec4a4a2b371560aa171d6de237 https://edge.forgecdn.net/files/9641/139/kotlinforforge-5.13.0-all.jar
-998d455b7d8dff86276afb79ca4a4fde268d8e83 https://edge.forgecdn.net/files/9658/206/kskills_perks-1.2.0.jar
+975b35787f69e8cf9d57d2f51b7b7b8d688fa531 https://edge.forgecdn.net/files/9930/696/kskills_perks-1.3.1.jar
 c795402c73988ed0c03ce61767f9606aa1d606d8 https://edge.forgecdn.net/files/9396/059/kubejs-neoforge-2101.7.2-build.381.jar
 59f0390eb44ccb90a7d188143125b4d64a96b7e5 https://edge.forgecdn.net/files/9415/983/letmedespawn-neoforge-1.21.1-1.26.11.1.jar
 e729d2a22f3c30a035fc1742b17eb5726d53b706 https://edge.forgecdn.net/files/6635/493/librarianlib-5.0.0-neoforge.jar
@@ -210,6 +211,7 @@ f5ecb7f95b7a915f047e10ab016edba1c1ee703c https://edge.forgecdn.net/files/9151/60
 3db306bd16084a6773dc921ff9baed8bbf600f34 https://edge.forgecdn.net/files/9632/829/supplementaries-1.21.1-4.1.2-neoforge.jar
 0fde75172ac84a43dc4d6f571570f1a20abb897f https://edge.forgecdn.net/files/9357/443/tarbound-0.67.0-alpha.jar
 ff0f74d50ca149d1e52f35f49575248ddaaae159 https://edge.forgecdn.net/files/9631/224/TaxFreeLevels-1.4.27-neoforge-1.21.1.jar
+4709549ec4f0dc3b185095a8f4f7d30bd8108675 https://edge.forgecdn.net/files/9815/157/thaumaturge-1.21.1-NeoForge-1.1.1.jar
 34db760aa9a1a8cec512e32b93e51525dbcb3597 https://edge.forgecdn.net/files/7126/358/tipsmod-neoforge-1.21.1-21.1.3.jar
 b7f6cb784d19ad35236b7aeba72b61d1fdab789e https://edge.forgecdn.net/files/9627/555/titanium-1.21-4.0.56.jar
 592af3bc4768c804c4929af16961ca2a1a916942 https://edge.forgecdn.net/files/8769/956/toms_storage-1.21-2.4.2.jar
