@@ -70,6 +70,8 @@ repo's data dir), `gen_i3` (needs the Windswept jar), `gen_i5` (Incision scrub),
 - I-2/I-3: `/locate structure reality_incursions:derelict_conservatory` (plains/forest/savanna/taiga/swamp/meadow),
   `reality_incursions:chestnut_weathered_house` (chestnut forests), `reality_incursions:grove_weathered_house` (grove,
   frozen/jagged peaks); chest + suspicious-snow loot; Windswept's and Cultivar's own copies never spawn.
+- I-7: vanilla biomes look like Geophilic again (its trees, rocks, logs, moss, tree ornaments); desert/badlands
+  ground cover, diamonds, armadillos/turtles/bogged back.
 - I-6: new chunks show normal biome colours (no grey-green grass, brown fog, ash motes); forests/plains/rivers
   back to their full tree counts; meadow trees, river/ice-spikes trees and mushroom-field huge mushrooms are back.
 - I-5: world loads without Incision; Hollow boss summons + foundry haunting + Foundry Revenant residue use wither
@@ -89,11 +91,11 @@ repo's data dir), `gen_i3` (needs the Windswept jar), `gen_i5` (Incision scrub),
   in-game texts that name Gearwright's Hollow (final quest "Thank you for playing Gearwright's Hollow.").
 - Magic side of the skill tree: magic_proficiency stacking is multiplicative with Lodestone's on-hit magic damage
   (overpowered); 13 cooldown_reduction nodes do nothing (no mod reads Apothic's ability cooldowns).
-- Biome follow-ups from I-6 (Kragnoth to decide): vanilla biomes still use the Hollow's RU-style tree sets (Geophilic's
-  trees, tree ornaments, rocks, logs, moss, mushroom/pumpkin/cane patches replaced; many RU sets are "rare"/"sparse");
-  desert lost flowers/dead bush/cactus, badlands lost grass/dead bush/cactus; `ore_diamond_medium` removed from 48
-  vanilla biomes; spawners (no armadillo/turtle/bogged, grove + meadow farm animals), beach + meadow temperature/downfall
-  (these now tint grass since the colour overrides are gone). `gearwrights:util/nothing` is now unused.
+- **Awaiting Kragnoth's approval (I-7):** Hollow additions still in vanilla biome overrides - RU ground patches
+  (bladed_grass x21 biomes, short_grass x7, snowy_flowers x5, frozen_grass x3, azure_daisy x3, tassel_sparse x2,
+  orange_coneflower, fern, tall_grass, cattail, willow_flowers), RU shrub groups (mountains x3, bayou, blackwood_taiga,
+  fen, old_growth_forest), tundra rocks (frozen_river), icicle_up (ice_spikes), moss_patch_with_water (mangrove_swamp),
+  fossils on beach. Keep or strip (strip = `gen_i7` with keep_added() returning False, then those overrides delete).
 - coherence/theme audits: score reality_incursions structures too.
 - Carried over from the Hollow: scrambled journals (designed, not built); Excalibur textures for the Hollow items;
   kskills_perks HollowCommands stale javadoc; WV `installExamples=false` option; strip orphan namespaces of removed jars;
@@ -175,3 +177,22 @@ made trees less common.
   `geophilic:meadow/trees` (meadow), `mushroom_island_vegetation` (mushroom_fields).
 - Left alone (not colour/tree reductions; listed in Open items): RU-style tree sets in vanilla biomes, desert/badlands
   ground cover, diamond ore, spawners, beach/meadow climate. No files deleted.
+
+## Pass I-7 (2026-11-30) - biome overrides reset to base
+Kragnoth: Geophilic tree sets back; desert + badlands, diamonds, mob spawns and beach/meadow climate back to base;
+questionable additions listed for approval.
+- NEW `tools/gen_i7.py` (one-shot on kubejs_base, idempotent, imports gen_i6; same args): each biome override is rebuilt
+  from its base (vanilla + Vanilla Backport + Geophilic + Geophilic Backport, or the mod jar), keeping only the Hollow's
+  added non-tree, non-desert/badlands decorations (list in Open items).
+- Reverted: the RU-style tree sets and fallen logs in vanilla biomes (Geophilic trees, rocks, logs, moss, ornaments,
+  mushroom/pumpkin/cane/flower/grass patches back); RU outback trees/shrubs/cacti in badlands; desert/badlands
+  flowers, dead bush, cactus, grass; `ore_diamond_medium` (48 biomes); spawners (armadillo, turtle, bogged, wolf;
+  grove/meadow farm animals, skeleton/wolf/rabbit/fox/sheep weights); badlands creature_spawn_probability; beach +
+  meadow temperature/downfall.
+- RU lithostitched vanilla_changes (beach palms, jungle bamboo, swamp willows) point at RU's own features again.
+- **DELETED (284 files)** - unzip-over-the-top leaves them behind, delete `kubejs/data` before unzipping:
+  - 117 biome overrides now identical to base: all 93 modded (RU 60, Atmospheric 16, Environmental 8, Windswept 7,
+    Autumnity 2) and 24 vanilla (badlands x3, desert, jungles x3, savannas, pale_garden, mushroom_fields, ...);
+  - 14 mod biome modifiers identical to the mod's own (Atmospheric 3, Autumnity 3, Environmental 2, Windswept 6);
+  - all 152 `gearwrights:trees/*` placed features and `gearwrights:util/nothing` (unreferenced).
+- 28 vanilla biome overrides remain (base + the additions awaiting approval).

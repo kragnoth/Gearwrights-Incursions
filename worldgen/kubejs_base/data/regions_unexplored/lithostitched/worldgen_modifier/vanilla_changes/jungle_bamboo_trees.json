@@ -4,7 +4,7 @@
     "minecraft:bamboo_jungle",
     "minecraft:jungle"
   ],
-  "features": "gearwrights:trees/regions_unexplored/vanilla_changes/jungle_bamboo_trees",
+  "features": "regions_unexplored:vanilla_changes/jungle_bamboo_trees",
   "predicate": {
     "type": "regions_unexplored:config",
     "key": "vanilla_changes/jungle_bamboo_trees"

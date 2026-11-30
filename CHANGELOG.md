@@ -1,6 +1,7 @@
 # Changelog - Gearwright's Incursions
 
 ## Unreleased
+- Vanilla biomes are Geophilic's again (trees, rocks, logs, moss); deserts and badlands get their cactus, dead bushes and grass back; diamonds, armadillos, turtles and bogged are back; beach and meadow climate back to normal. Delete kubejs/data before installing (284 files removed).
 - Biomes get their normal colours back (no more washed-out grass, foliage, water, sky and fog, no ash in the air) and trees are as common as their mods intend; river, ice spikes, meadow and mushroom field trees are back. New chunks only.
 - Derelict Conservatories (Cog & Cultivar greenhouses) now generate, as Reality Incursions structures. Windswept's weathered houses are back as Reality Incursions structures.
 - Neko's Deer Creeper gets an Excalibur-style recolour (kubejs/assets).
