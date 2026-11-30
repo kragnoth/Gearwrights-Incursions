@@ -10,7 +10,8 @@ override replaces: vanilla + Vanilla Backport + Geophilic (root + 1.21 overlay) 
   - overrides left identical to base are deleted, as are biome modifiers identical to the mod's own once their
     gearwrights:trees/* wrappers are unwrapped, and every gearwrights:trees/* wrapper nothing references any more.
 
-usage: python3 -I worldgen/tools/gen_i7.py <instance mods dir> <vanilla server resources jar>
+usage: python3 -I worldgen/tools/gen_i7.py <instance mods dir> <vanilla server resources jar> [--strip-all]
+(--strip-all = pass I-8: nothing kept, every override equal to base is deleted)
 """
 import json, os, re, sys, glob, zipfile
 
@@ -29,7 +30,12 @@ def unwrap(text):
     return WRAP.sub(lambda m: m.group(1) + ":", text)
 
 
+STRIP_ALL = "--strip-all" in sys.argv  # I-8: Kragnoth dropped the remaining additions too
+
+
 def keep_added(feat, biome):
+    if STRIP_ALL:
+        return False
     if feat.startswith("minecraft:") and not feat.startswith("minecraft:fossil"):
         return False  # vanilla stand-ins for Geophilic's own patches
     if feat.startswith("gearwrights:trees/") or "/tree/" in "/" + feat.split(":", 1)[1] + "/":

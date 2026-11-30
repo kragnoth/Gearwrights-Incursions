@@ -70,6 +70,7 @@ repo's data dir), `gen_i3` (needs the Windswept jar), `gen_i5` (Incision scrub),
 - I-2/I-3: `/locate structure reality_incursions:derelict_conservatory` (plains/forest/savanna/taiga/swamp/meadow),
   `reality_incursions:chestnut_weathered_house` (chestnut forests), `reality_incursions:grove_weathered_house` (grove,
   frozen/jagged peaks); chest + suspicious-snow loot; Windswept's and Cultivar's own copies never spawn.
+- I-8: every biome is exactly its mod's (no biome overrides left; RU grass/flowers/shrubs gone from vanilla biomes).
 - I-7: vanilla biomes look like Geophilic again (its trees, rocks, logs, moss, tree ornaments); desert/badlands
   ground cover, diamonds, armadillos/turtles/bogged back.
 - I-6: new chunks show normal biome colours (no grey-green grass, brown fog, ash motes); forests/plains/rivers
@@ -91,11 +92,11 @@ repo's data dir), `gen_i3` (needs the Windswept jar), `gen_i5` (Incision scrub),
   in-game texts that name Gearwright's Hollow (final quest "Thank you for playing Gearwright's Hollow.").
 - Magic side of the skill tree: magic_proficiency stacking is multiplicative with Lodestone's on-hit magic damage
   (overpowered); 13 cooldown_reduction nodes do nothing (no mod reads Apothic's ability cooldowns).
-- **Awaiting Kragnoth's approval (I-7):** Hollow additions still in vanilla biome overrides - RU ground patches
-  (bladed_grass x21 biomes, short_grass x7, snowy_flowers x5, frozen_grass x3, azure_daisy x3, tassel_sparse x2,
-  orange_coneflower, fern, tall_grass, cattail, willow_flowers), RU shrub groups (mountains x3, bayou, blackwood_taiga,
-  fen, old_growth_forest), tundra rocks (frozen_river), icicle_up (ice_spikes), moss_patch_with_water (mangrove_swamp),
-  fossils on beach. Keep or strip (strip = `gen_i7` with keep_added() returning False, then those overrides delete).
+- **Feature-level edits still in kubejs_base (found in I-8, Kragnoth to decide):** vanilla placed/configured
+  features changed by the Hollow - more swamp mushrooms (count 8), more swamp flowers, flat 4 cherry flowers, forest
+  grass 5 (from 2), forest_rock 0-2 (from 2), azalea_tree, plum blossom valleys trees 2-3 (from 1-3) + birch-sapling
+  check, trees_cherry also on snow blocks; clay/gravel/sand disks rarer; granite/diorite/andesite blobs off; lava lakes
+  -> Caverns & Chasms magma lakes; Nether lava springs off; canyon carver retuned.
 - coherence/theme audits: score reality_incursions structures too.
 - Carried over from the Hollow: scrambled journals (designed, not built); Excalibur textures for the Hollow items;
   kskills_perks HollowCommands stale javadoc; WV `installExamples=false` option; strip orphan namespaces of removed jars;
@@ -196,3 +197,11 @@ questionable additions listed for approval.
   - 14 mod biome modifiers identical to the mod's own (Atmospheric 3, Autumnity 3, Environmental 2, Windswept 6);
   - all 152 `gearwrights:trees/*` placed features and `gearwrights:util/nothing` (unreferenced).
 - 28 vanilla biome overrides remain (base + the additions awaiting approval).
+
+## Pass I-8 (2026-11-30) - biome additions stripped too
+Kragnoth: strip the remaining Hollow additions; start from the world as the biome mods imagine it, tweak from there.
+- `tools/gen_i7.py --strip-all` (keeps nothing): the 28 remaining vanilla biome overrides were base + RU ground
+  patches/shrubs/rocks/icicles/moss and beach fossils; all now equal base.
+- **DELETED (28 files)**: every remaining `minecraft/worldgen/biome/*.json` override in kubejs_base. kubejs_base now has
+  no biome overrides at all (only biome tags and NeoForge villager data maps).
+- Not touched: feature-level edits (listed in Open items).
