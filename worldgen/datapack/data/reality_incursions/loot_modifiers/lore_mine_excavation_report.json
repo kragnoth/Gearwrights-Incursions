@@ -1,0 +1,15 @@
+{
+  "type": "neoforge:add_table",
+  "conditions": [
+    {
+      "condition": "minecraft:any_of",
+      "terms": [
+        {
+          "condition": "neoforge:loot_table_id",
+          "loot_table_id": "reality_incursions:chests/minehead_dig"
+        }
+      ]
+    }
+  ],
+  "table": "reality_incursions:notes/mine_excavation_report"
+}

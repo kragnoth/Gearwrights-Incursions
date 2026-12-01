@@ -1,0 +1,38 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:written_book",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "minecraft:written_book_content": {
+                  "title": {
+                    "raw": "A Complaint to the Parish"
+                  },
+                  "author": "a parishioner",
+                  "resolved": true,
+                  "pages": [
+                    "{\"text\": \"I do not mind the surveyor's stakes in the east aisle. I do not mind the Penitent's basin in the west.\\n\\nI mind that they no longer sit on the same side, and that the children have started choosing.\"}",
+                    "{\"text\": \"Which side is the Guild's, Sexton? Asking for the children.\"}"
+                  ]
+                }
+              }
+            }
+          ]
+        }
+      ],
+      "conditions": [
+        {
+          "condition": "minecraft:random_chance",
+          "chance": 0.35
+        }
+      ]
+    }
+  ]
+}

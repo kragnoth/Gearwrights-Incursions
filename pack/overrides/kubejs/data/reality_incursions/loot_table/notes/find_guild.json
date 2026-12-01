@@ -1,0 +1,31 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:written_book",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "minecraft:written_book_content": {
+                  "title": {
+                    "raw": "Pencilled on a Gauge Card"
+                  },
+                  "author": "Gale",
+                  "resolved": true,
+                  "pages": [
+                    "{\"text\": \"These are our tolerances. Our cut, our pitch, our brass. Nobody in the Guild made this - it was in the rock before the Guild had a charter.\\n\\nBurn this card.\"}"
+                  ]
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

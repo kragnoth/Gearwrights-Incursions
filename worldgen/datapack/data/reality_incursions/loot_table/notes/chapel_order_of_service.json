@@ -1,0 +1,38 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:written_book",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "minecraft:written_book_content": {
+                  "title": {
+                    "raw": "Order of Service, Eve of the Gate"
+                  },
+                  "author": "Sexton Ivo",
+                  "resolved": true,
+                  "pages": [
+                    "{\"text\": \"West side: the Penitent's vigil, lamps lit, no bell.\\nEast side: Surveyor Marsh asks that the congregation not touch the brass instruments on the altar rail.\"}",
+                    "{\"text\": \"Hymn 40 is struck from the book until further notice. The station men say the organ answers it from the crypt.\"}"
+                  ]
+                }
+              }
+            }
+          ]
+        }
+      ],
+      "conditions": [
+        {
+          "condition": "minecraft:random_chance",
+          "chance": 0.35
+        }
+      ]
+    }
+  ]
+}

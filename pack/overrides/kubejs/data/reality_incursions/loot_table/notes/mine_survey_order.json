@@ -1,0 +1,38 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:written_book",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "minecraft:written_book_content": {
+                  "title": {
+                    "raw": "Survey Order No. 41"
+                  },
+                  "author": "the Gearwright's Guild",
+                  "resolved": true,
+                  "pages": [
+                    "{\"text\": \"Drive the probe toward the stake marked in red. Do not widen it.\\n\\nReport anything that is not rock, ore, water or gas. If you are not sure whether it is rock, it is not rock.\"}",
+                    "{\"text\": \"Finds are Guild property and are to be logged, sealed and not discussed. Bonus paid on sealing.\"}"
+                  ]
+                }
+              }
+            }
+          ]
+        }
+      ],
+      "conditions": [
+        {
+          "condition": "minecraft:random_chance",
+          "chance": 0.35
+        }
+      ]
+    }
+  ]
+}

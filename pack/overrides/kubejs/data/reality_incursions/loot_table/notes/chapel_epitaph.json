@@ -1,0 +1,37 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:written_book",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "minecraft:written_book_content": {
+                  "title": {
+                    "raw": "Epitaph (copied from the north tomb)"
+                  },
+                  "author": "Sexton Ivo",
+                  "resolved": true,
+                  "pages": [
+                    "{\"text\": \"HERE LIES ONE WHO OPENED NOTHING.\\n\\nThe stone was here before the chapel. We built the crypt around it. Nobody remembers whose it is, and the Guild has asked us not to find out.\"}"
+                  ]
+                }
+              }
+            }
+          ]
+        }
+      ],
+      "conditions": [
+        {
+          "condition": "minecraft:random_chance",
+          "chance": 0.5
+        }
+      ]
+    }
+  ]
+}

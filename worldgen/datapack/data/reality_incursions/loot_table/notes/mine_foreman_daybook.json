@@ -1,0 +1,38 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:written_book",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "minecraft:written_book_content": {
+                  "title": {
+                    "raw": "Foreman's Daybook"
+                  },
+                  "author": "Foreman Pike",
+                  "resolved": true,
+                  "pages": [
+                    "{\"text\": \"Seam's good. Iron in the east drift, copper where the stakes said. Guild pays on time, which is new.\"}",
+                    "{\"text\": \"Men won't take the night shift at the survey probes. Say the rock is warm at the face and there's a draught where there's no way for air to come from. Told them that's the Guild's business. It is. I just don't like it.\"}"
+                  ]
+                }
+              }
+            }
+          ]
+        }
+      ],
+      "conditions": [
+        {
+          "condition": "minecraft:random_chance",
+          "chance": 0.35
+        }
+      ]
+    }
+  ]
+}

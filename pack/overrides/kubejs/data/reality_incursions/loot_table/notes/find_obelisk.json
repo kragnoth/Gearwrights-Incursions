@@ -1,0 +1,31 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:written_book",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "minecraft:written_book_content": {
+                  "title": {
+                    "raw": "Sketch: The Black Shape"
+                  },
+                  "author": "Surveyor's clerk",
+                  "resolved": true,
+                  "pages": [
+                    "{\"text\": \"Obsidian, but warm to the hand. Weeps at the edges like the crying kind.\\n\\nIt points straight up. Every compass in the camp points at it, which compasses should not do.\"}"
+                  ]
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:written_book",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "minecraft:written_book_content": {
+                  "title": {
+                    "raw": "An Index of Thin Places"
+                  },
+                  "author": "E. Hesketh",
+                  "resolved": true,
+                  "pages": [
+                    "{\"text\": \"Gate One, the stake field (Marsh's).\\nThe chapel crypt, under the north tomb.\\nThe mine benches at forty feet.\\nEvery place a compass points wrong.\"}",
+                    "{\"text\": \"They are not new. The Board thinks it is making the Convergence. I think it is finding where the last one was.\"}"
+                  ]
+                }
+              }
+            }
+          ]
+        }
+      ],
+      "conditions": [
+        {
+          "condition": "minecraft:random_chance",
+          "chance": 0.6
+        }
+      ]
+    }
+  ]
+}

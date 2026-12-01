@@ -1,0 +1,38 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:written_book",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "minecraft:written_book_content": {
+                  "title": {
+                    "raw": "Burial Register, Station Crews"
+                  },
+                  "author": "Sexton Ivo",
+                  "resolved": true,
+                  "pages": [
+                    "{\"text\": \"Tobin, riveter, Gate One. Fell.\\nAlder, stoker, Gate Two. Heat-sick.\\nMerrow, diver, the lab. Drowned dry - no water in him at all.\\nUnnamed, Gate Three. The Guild sent the coffin already sealed.\"}",
+                    "{\"text\": \"I have stopped asking the Guild what happened. I have started asking the dead, and the Penitent says that is worse.\"}"
+                  ]
+                }
+              }
+            }
+          ]
+        }
+      ],
+      "conditions": [
+        {
+          "condition": "minecraft:random_chance",
+          "chance": 0.35
+        }
+      ]
+    }
+  ]
+}

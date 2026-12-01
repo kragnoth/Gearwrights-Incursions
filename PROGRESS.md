@@ -63,7 +63,7 @@ PROGRESS_hollow.md for superseded scripts and the independent ones):
 9_14, 9_20, 9_19, 9_22, 9_16, 9_33, 9_76, 9_78, 9_82, 9_83, 9_91, 9_92, 9_93, 9_95, 8_9
 ```
 (`N` = `tools/gen_passN.py`; 9_96 retired in I-5), then the Incursions generators: `gen_i2` (needs the cog-and-cultivar
-repo's data dir), `gen_i3` (needs the Windswept jar), `gen_i5` (Incision scrub), `gen_i10` (pre-corruption settlements), `gen_i13` (living hamlets), `gen_i14` (active stations, no lore), `gen_i36` (Hollow system out), `gen_i37` (pre-Incursion landmarks), `gen_i39` (researchers + notes), `gen_i41` (chapel), `gen_i42` (minehead), then `python3 build.py data` from the root.
+repo's data dir), `gen_i3` (needs the Windswept jar), `gen_i5` (Incision scrub), `gen_i10` (pre-corruption settlements), `gen_i13` (living hamlets), `gen_i14` (active stations, no lore), `gen_i36` (Hollow system out), `gen_i37` (pre-Incursion landmarks), `gen_i39` (researchers + notes), `gen_i41` (chapel), `gen_i42` (minehead), `gen_i43` (place notes), then `python3 build.py data` from the root.
 
 ## Open items
 **Verify in game**
@@ -690,3 +690,19 @@ with a few below, not in the way; "obelisk" = an obsidian shape (Thaumaturge's e
   drift joins, villagers stay put, obelisk parts render, tar doesn't spread); finds' lore/notes later.
 - Note for future builds (Kragnoth): moving Create parts in a structure = a hidden water wheel behind a deployer that
   places a bucket of water when the structure loads, starting the wheel. The guild find's cogwork stays static for now.
+
+## Pass I-43 (2026-12-01) - lore: timeline + place lore (drafts) and 16 found notes; client 0.1.19 Dev
+Kragnoth: before skill trees and quests, lock the lore (timeline/cast) and add notes for the new places (Claude drafts,
+he edits).
+- docs/lore_incursions.md: NEW *draft* sections Timeline (year -12 Marsh finds the soft ground ... year 0 player arrives),
+  The last day (each researcher's final act, for each side's last quest), Who is blamed (one line per keystone), Place lore
+  (chapel: Sexton Ivo, the split transepts; minehead: soft spots, finds older than the hills - the thinning has happened
+  before; plague house: E. Hesketh, ex-Guild archivist, index of thin places).
+- NEW `worldgen/tools/gen_i43.py` (regen order: after gen_i42): 16 written-book notes in reality_incursions/loot_table/notes/:
+  chapel 4 (crypt/tomb chests), minehead 3 (store/cache/dig), one per find (7, always, in a barrel beside the find),
+  scholar 2. Loot modifiers reality_incursions:lore_* (gen_i39's note_* cleanup leaves them alone).
+- gen_i42: each find piece gets a barrel (table minehead_find_<kind> = note + a cache roll).
+- plague_house.nbt: its chest now uses reality_incursions:chests/scholar_house (= village plains house loot + his notes),
+  so ordinary village houses don't get his notes.
+- Open: Kragnoth to edit the drafts (timeline, last day, blame lines, names Ivo/Pike/Hesketh); next lore items: rumour maps,
+  Guild notice boards, thinning oddities, nether foundry/End lore pass, named villagers.

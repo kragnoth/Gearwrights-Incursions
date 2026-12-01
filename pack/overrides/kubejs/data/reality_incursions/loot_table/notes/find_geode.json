@@ -1,0 +1,31 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:written_book",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "minecraft:written_book_content": {
+                  "title": {
+                    "raw": "Note Left on the Geode"
+                  },
+                  "author": "Foreman Pike",
+                  "resolved": true,
+                  "pages": [
+                    "{\"text\": \"It rings when the winding engine runs. The men hum back without meaning to. Told them to stop. They don't know they're doing it.\"}"
+                  ]
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

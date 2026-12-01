@@ -1,0 +1,38 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:written_book",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "minecraft:written_book_content": {
+                  "title": {
+                    "raw": "Excavation Report, Bench 3"
+                  },
+                  "author": "Surveyor's clerk",
+                  "resolved": true,
+                  "pages": [
+                    "{\"text\": \"Cleared to the shape at forty feet. It sits in the rock the way a seed sits in an apple - the hill grew around it, not over it.\"}",
+                    "{\"text\": \"No tool marks. No date we can give it. Marsh's notes call this a soft spot. I would call it a place somebody already dug, a very long time ago, and filled back in.\"}"
+                  ]
+                }
+              }
+            }
+          ]
+        }
+      ],
+      "conditions": [
+        {
+          "condition": "minecraft:random_chance",
+          "chance": 0.5
+        }
+      ]
+    }
+  ]
+}

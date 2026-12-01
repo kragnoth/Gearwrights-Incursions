@@ -1,0 +1,31 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:written_book",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "minecraft:written_book_content": {
+                  "title": {
+                    "raw": "At the Ring"
+                  },
+                  "author": "the Penitent",
+                  "resolved": true,
+                  "pages": [
+                    "{\"text\": \"Someone paid here before us. The stones still remember the weight of it.\\n\\nI will not ask the Guild whose debt this was. I already know whose it will be.\"}"
+                  ]
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

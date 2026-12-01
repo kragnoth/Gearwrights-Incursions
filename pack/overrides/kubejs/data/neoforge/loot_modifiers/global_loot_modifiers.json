@@ -12,6 +12,15 @@
     "reality_incursions:note_penitent_payment",
     "reality_incursions:note_brandt_ledger",
     "reality_incursions:note_brandt_torn_page",
-    "reality_incursions:note_guild_circular_7"
+    "reality_incursions:note_guild_circular_7",
+    "reality_incursions:lore_chapel_order_of_service",
+    "reality_incursions:lore_chapel_complaint",
+    "reality_incursions:lore_chapel_burial_register",
+    "reality_incursions:lore_chapel_epitaph",
+    "reality_incursions:lore_mine_foreman_daybook",
+    "reality_incursions:lore_mine_survey_order",
+    "reality_incursions:lore_mine_excavation_report",
+    "reality_incursions:lore_scholar_resignation",
+    "reality_incursions:lore_scholar_index"
   ]
 }

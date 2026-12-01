@@ -1,0 +1,31 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:written_book",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "minecraft:written_book_content": {
+                  "title": {
+                    "raw": "Scrawled on a Cask"
+                  },
+                  "author": "Brandt",
+                  "resolved": true,
+                  "pages": [
+                    "{\"text\": \"They've been bargaining down here longer than we've been digging. The tar is the table. I left a candle. It was taken. Fair trade.\"}"
+                  ]
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

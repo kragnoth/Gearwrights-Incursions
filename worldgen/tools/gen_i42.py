@@ -500,7 +500,11 @@ def main():
               "probe_straight": probe_straight(), "probe_fork": probe_fork(), "probe_end": probe_end(), "probe_breach": probe_breach(),
               "find_obelisk": find_obelisk(), "find_geode": find_geode(), "find_fossil": find_fossil(), "find_thaumic": find_thaumic(),
               "find_blood": find_blood(), "find_spirits": find_spirits(), "find_guild": find_guild()}
-    for n, t in pieces.items(): finalize(t); (NBT / f"{n}.nbt").write_bytes(t.bytes())
+    for n, t in pieces.items():
+        if n.startswith("find_"):                         # I-43: a barrel beside each find; its table (gen_i43) holds the find's note
+            x, z = next(c for c in ((6, 6), (0, 6), (6, 0), (0, 0), (6, 3), (0, 3), (3, 6)) if not t.name(c[0], 0, c[1]) or t.name(c[0], 0, c[1]) == M("air"))
+            barrel(t, x, 0, z, f"reality_incursions:chests/minehead_{n}")
+        finalize(t); (NBT / f"{n}.nbt").write_bytes(t.bytes())
     pools = {"head": ([("head", 1)], None), "shaft": ([("shaft", 1)], None),
              "bottom": ([("seam_hub", 6), ("probe_hub", 2), ("excavation", 2)], None),
              "drift": ([("drift_straight_1", 3), ("drift_straight_2", 2), ("drift_bend", 2), ("drift_tee", 1), ("stope_1", 1), ("stope_2", 1)], "drift_ends"),

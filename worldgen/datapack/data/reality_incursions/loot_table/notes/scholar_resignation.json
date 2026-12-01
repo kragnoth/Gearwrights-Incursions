@@ -1,0 +1,38 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:written_book",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "minecraft:written_book_content": {
+                  "title": {
+                    "raw": "Resignation, Third Draft"
+                  },
+                  "author": "E. Hesketh",
+                  "resolved": true,
+                  "pages": [
+                    "{\"text\": \"To the Convergence Board.\\n\\nI have kept the Guild's archive for twenty-two years. I have filed every report you asked me to file and not discuss. I can no longer tell which of them I am filing and which I am hiding.\"}",
+                    "{\"text\": \"Please accept my resignation. Please do not send anyone to collect the archive. It is safer with me.\"}"
+                  ]
+                }
+              }
+            }
+          ]
+        }
+      ],
+      "conditions": [
+        {
+          "condition": "minecraft:random_chance",
+          "chance": 0.6
+        }
+      ]
+    }
+  ]
+}

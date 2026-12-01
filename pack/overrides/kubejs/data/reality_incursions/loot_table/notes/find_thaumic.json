@@ -1,0 +1,31 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:written_book",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "minecraft:written_book_content": {
+                  "title": {
+                    "raw": "Stake 9"
+                  },
+                  "author": "Marsh",
+                  "resolved": true,
+                  "pages": [
+                    "{\"text\": \"So this is where the vis goes when the counts drop. Not out. Down. Into this.\\n\\nThe stone is carved, and older than the hill. Somebody surveyed this place before me. They used better instruments.\"}"
+                  ]
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
