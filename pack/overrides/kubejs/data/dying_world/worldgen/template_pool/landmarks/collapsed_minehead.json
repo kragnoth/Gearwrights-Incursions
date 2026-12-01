@@ -1,14 +1,5 @@
 {
+  "_todo": "I-37 stub: the worn collapsed_minehead is gone; an active pre-Incursion build replaces it.",
   "fallback": "minecraft:empty",
-  "elements": [
-    {
-      "weight": 1,
-      "element": {
-        "element_type": "minecraft:single_pool_element",
-        "location": "dying_world:landmarks/collapsed_minehead_minehead",
-        "processors": "minecraft:empty",
-        "projection": "rigid"
-      }
-    }
-  ]
+  "elements": []
 }

@@ -63,7 +63,7 @@ PROGRESS_hollow.md for superseded scripts and the independent ones):
 9_14, 9_20, 9_19, 9_22, 9_16, 9_33, 9_76, 9_78, 9_82, 9_83, 9_91, 9_92, 9_93, 9_95, 8_9
 ```
 (`N` = `tools/gen_passN.py`; 9_96 retired in I-5), then the Incursions generators: `gen_i2` (needs the cog-and-cultivar
-repo's data dir), `gen_i3` (needs the Windswept jar), `gen_i5` (Incision scrub), `gen_i10` (pre-corruption settlements), `gen_i13` (living hamlets), `gen_i14` (active stations, no lore), `gen_i36` (Hollow system out), then `python3 build.py data` from the root.
+repo's data dir), `gen_i3` (needs the Windswept jar), `gen_i5` (Incision scrub), `gen_i10` (pre-corruption settlements), `gen_i13` (living hamlets), `gen_i14` (active stations, no lore), `gen_i36` (Hollow system out), `gen_i37` (pre-Incursion landmarks), then `python3 build.py data` from the root.
 
 ## Open items
 **Verify in game**
@@ -584,3 +584,22 @@ HollowDead.zip (zombie skins), the "Escapement" cooldown node in the skill tree 
   source for now (their quest rewards went in I-14). Idea: bring them back as rewards tied to the original characters
   they're named after (Brandt, Gale, Marsh, the Penitent) as they were before the Incursion event caused the Hollow.
 - Open: creative items have no survival route since the Escapement chain went (I-36) - intended?
+
+## Pass I-37 (2026-12-01) - pre-Incursion landmarks: plague house lived, cabins + smithies active, chapel/minehead stubbed; 0.1.14 Dev
+Kragnoth: plague house gets an uninfected villager in the infected one's role, lore pre-Incursion; nether foundry and
+shipwrecks fine as is (foundry lore pass later); ruined chapel and collapsed minehead removed and stubbed for active
+replacements (minehead's worn set too worn to use); abandoned smithies and cabins become active places now.
+- NEW `worldgen/tools/gen_i37.py` (regen order: after gen_i36):
+  - plague_house: rebuilt from the same dogtrot (gen_pass9_29) with the lived 'base' finish (glass, doors, beds, smoker,
+    lanterns; no boards, cobwebs or moss); 'Quarantined Scholar' zombie villager -> villager 'Reclusive Scholar', master
+    librarian, same fixed trades (Mending / Protection IV / Unbreaking III books, name tags, golden apples); no cure step.
+  - cabins (spruce/oak/dark oak) + smithies (1, 2, arid): mossy/cracked blocks cleaned, anvils whole, vines/roof moss/
+    cobwebs off, campfires lit; one resident each (spruce cabin leatherworker, oak/dark oak fletcher, smithy_1 armorer,
+    smithy_2 weaponsmith; arid = desert villagers); loot unchanged.
+  - plague_house, cabins, smithies: monster spawn_overrides cleared (no zombie/skeleton/zombie-villager packs).
+  - STUBS: ruined_chapel, collapsed_minehead out of dying_world:landmarks (restore weights 5 / 9); structure json + biome
+    tag kept with `_todo`, template pool EMPTY. DELETED: structure/landmarks/ruined_chapel_chapel.nbt,
+    collapsed_minehead_minehead.nbt.
+- Ids still say abandoned_* / plague_house (internal only). The minehead was a core-sample source for the oil quest;
+  other Tier B landmarks still roll survey gear (seismic probe) - check the oil quest still has a source.
+- Open: build the active chapel and minehead; lore pass (nether foundry, plague house name).
