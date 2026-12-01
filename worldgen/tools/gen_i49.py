@@ -675,7 +675,7 @@ MILESTONES = {
                     ("sculk", "The Sculk Research Site", H + "sculk", *loc("dying_world:sculk_research_site"), "goal"),
                     ("sunken", "The Sunken Lab", H + "prismarine", *loc("dying_world:sunken_research_lab"), "challenge"),
                     ("foundry", "The Nether Foundry", H + "blast_furnace", *loc("dying_world:nether_foundry"), "goal"),
-                    ("hold", "A Fortified Hold", H + "stone_bricks", *loc("dying_world:fortified_hold"), "task"),
+                    ("hold", "A Fortified Hold", H + "stone_bricks", *loc("#reality_incursions:fortified_holds"), "task"),
                     ("conservatory", "The Conservatory", H + "glass", *loc("reality_incursions:conservatory"), "task"),
                     ("lighthouse", "The Lighthouse", H + "lantern", *loc("dying_world:lighthouse"), "task"),
                     ("crypt", "The Charnel Crypt", H + "skeleton_skull", *loc("dying_world:charnel_crypt"), "task"),

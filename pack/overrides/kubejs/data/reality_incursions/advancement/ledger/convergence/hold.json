@@ -25,7 +25,7 @@
             "entity": "this",
             "predicate": {
               "location": {
-                "structures": "dying_world:fortified_hold"
+                "structures": "#reality_incursions:fortified_holds"
               }
             }
           }

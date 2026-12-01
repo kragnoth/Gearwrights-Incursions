@@ -109,6 +109,8 @@ Years count back from the pack's start ("year 0"); the player arrives in year 0.
   Chandler Brandt (sunken lab) as named master traders; 9 found notes in station chests (2 each + Guild Circular No. 7).
   Their voices in the notes: Gale blunt and practical, Marsh uneasy and curious, the Penitent grave, Brandt cryptic.
 
+- I-51: quest chapters Thin Places (sites, the four researchers, the Convergence choice with each side's blame line
+  as a hindsight epilogue) and Salt and Vis (Thaumaturge, Marsh's notes as flavour).
 - I-49: the keystones moved into the Convergence tree of the Tinkerer's Ledger (points from exploring thin places).
 - I-40: 'The Convergence' node (30 points spent) leads to four exclusive faction keystones: Gale's Bracing, Marsh's
   Survey, the Penitent's Vigil, Brandt's Bargain. Tags faction_guild / _thaumic / _blood / _spirits mark the choice.

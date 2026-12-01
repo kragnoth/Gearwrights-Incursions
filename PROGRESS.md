@@ -63,11 +63,11 @@ PROGRESS_hollow.md for superseded scripts and the independent ones):
 9_14, 9_20, 9_19, 9_22, 9_16, 9_33, 9_76, 9_78, 9_82, 9_83, 9_91, 9_92, 9_93, 9_95, 8_9
 ```
 (`N` = `tools/gen_passN.py`; 9_96 retired in I-5), then the Incursions generators: `gen_i2` (needs the cog-and-cultivar
-repo's data dir), `gen_i3` (needs the Windswept jar), `gen_i5` (Incision scrub), `gen_i10` (pre-corruption settlements), `gen_i13` (living hamlets), `gen_i14` (active stations, no lore), `gen_i36` (Hollow system out), `gen_i37` (pre-Incursion landmarks), `gen_i39` (researchers + notes), `gen_i41` (chapel), `gen_i42` (minehead), `gen_i43` (place notes), `gen_i44` (living leftovers + id renames; generators after it must use the new ids), `gen_i45` (piglin hold), `gen_i49` (skill trees + ledger; gen_i40 retired - it edited the old skill_tree category), then `python3 build.py data` from the root.
+repo's data dir), `gen_i3` (needs the Windswept jar), `gen_i5` (Incision scrub), `gen_i10` (pre-corruption settlements), `gen_i13` (living hamlets), `gen_i14` (active stations, no lore), `gen_i36` (Hollow system out), `gen_i37` (pre-Incursion landmarks), `gen_i39` (researchers + notes), `gen_i41` (chapel), `gen_i42` (minehead), `gen_i43` (place notes), `gen_i44` (living leftovers + id renames; generators after it must use the new ids), `gen_i45` (piglin hold), `gen_i49` (skill trees + ledger; gen_i40 retired - it edited the old skill_tree category), `gen_i51` (Thin Places + Salt and Vis quest chapters, faction advancements, structure tags), then `python3 build.py data` from the root.
 
 ## Roadmap (pencilled in 2026-12-01, Kragnoth away from his PC; passes that need no in-game testing)
-1. Quests for new content: chapel, minehead, piglin hold, researchers (I-44 sites), the Convergence faction choice +
-   uniques, a Thaumaturge chapter; retire the "Gearwright's Hollow" final quest text.
+1. DONE (I-51): quests for new content - Thin Places (sites, researchers, the Convergence choice) and Salt and Vis
+   (Thaumaturge). The "Thank you for playing Gearwright's Hollow" quest was already gone with the Hollow chapters.
 2. Test checklist: every open "verify in game" item here as a Pass/Fail Sheet for Kragnoth's next session.
 3. Cleanup + branding: the I-48 leftover list, remaining Hollow texts, logo script title, CurseForge page draft,
    player-facing changelog, version scheme past 0.1.x Dev.
@@ -851,3 +851,26 @@ popup explaining the Ledger (they already get the starter kit).
 - Lag-spike open item closed (Kragnoth's PC).
 - Open: verify in game - the book pops open on a new player's first login (not again after), on the Awaken quest;
   {@pagebreak} pages render.
+
+## Pass I-51 (2026-12-01) - quests: Thin Places + Salt and Vis chapters; client 0.1.27 Dev
+Kragnoth: roadmap stage 1 - quests for the new content (Incursion endgame decided: an incursion event, later stage).
+- NEW `worldgen/tools/gen_i51.py` (regen order: after gen_i49; re-runnable, fixed crc ids). Writes the two chapter files
+  straight into pack/overrides/config/ftbquests/quests (like ce_chapter_i17.py) and their en_us lang lines.
+  - **Thin Places** (Foundations, order 6, chapters/954173e8dbaeb695.snbt, 18 quests; root after The Lay of the Land):
+    scholar's house -> minehead / survey camp (#scouting_sites) -> chapel; Gate One (#research_gates) -> the four
+    researchers' sites (Gale proving grounds, Marsh sculk site, the Penitent Nether station [+Through the Gate], Brandt
+    sunken lab; 1 Convergence point each); Nether foundry + piglin hold (after Through the Gate); End station (after
+    The End); 'The Convergence' (all four researchers) explains the exclusive keystones; then four optional choice
+    quests, each completed by taking that keystone, ending on the side's "who is blamed" line (lore drafts).
+  - **Salt and Vis** (Arcana, order 2, chapters/356929791b93cb3d.snbt, 20 quests; root after Iron Resolve): salis mundus,
+    thaumonomicon, arcane workbench, wand, goggles, crucible, gold caps, thaumium, jars, smelter, alembic, infusion,
+    thaumium caps, golemancy, void metal, primordial pearl; optional amber, quicksilver, greatwood, silverwood. Arcana
+    points: book 1, thaumium 1, infusion 1, pearl 2. Recipe facts from datapack_workbench (dust triggers, crucible).
+  - Datapack: hidden advancements reality_incursions:faction/{guild,thaumic,blood,spirits} (tick + player Tags contain
+    faction_<side>, the tag Puffish's keystone reward adds); structure tags reality_incursions:fortified_holds,
+    scouting_sites, research_gates.
+- gen_i49: the Convergence 'A Fortified Hold' milestone now uses #reality_incursions:fortified_holds (any variant).
+- Checked: every item/icon in the server registry, every structure/tag/advancement in the built datapack, every
+  dependency id exists, no duplicate quest/task ids, lang entries present.
+- Open: verify in game - both chapters show in their groups, structure tasks tick on entry, a keystone completes its
+  choice quest (and a respec leaves it complete - the advancement stays), {@pagebreak} pages.

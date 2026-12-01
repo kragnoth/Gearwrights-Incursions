@@ -601,4 +601,107 @@
 	quest.36C14B7B7950F73C.title: "Aspectum Omnia"
 	quest.36C14B7B7950F73C.quest_subtitle: "Four aspects of spiritus"
 	quest.36C14B7B7950F73C.quest_desc: ["Transmute a raw cluster into each of the four aspects: invictus, nihilum, ruina and vindicta."]
+	chapter.954173E8DBAEB695.title: "Thin Places"
+	chapter.954173E8DBAEB695.chapter_subtitle: ["Following the thinning"]
+	quest.8D05ED433746B559.title: "The Thinning"
+	quest.8D05ED433746B559.quest_subtitle: "Leaning grass. Warm stone."
+	quest.8D05ED433746B559.quest_desc: ["Out here people talk about places where the world &egives&r a little: grass that leans with no wind, stone that stays warm at night, voices in the boiler rooms.", "The Gearwright's Guild calls what it is building toward &6the Convergence&r. Its research gates are opening doors to the Nether and the End, and every one that opens thins the world a little more.", "{@pagebreak}", "Find the places where it shows. Each one you enter is a &6Tinkerer's Ledger&r entry and points in the &eConvergence&r skill tree, which ends in a choice between the four researchers behind the gates."]
+	quest.718A2CDBFD8CCDB1.title: "Index of Thin Places"
+	quest.718A2CDBFD8CCDB1.quest_subtitle: "The scholar's house"
+	quest.718A2CDBFD8CCDB1.quest_desc: ["E. Hesketh was a Guild archivist until the gates. Resigned, moved out here, and started keeping an index of every place a compass points wrong.", "Find the Reclusive Scholar's house. The scholar trades, and the shelves are worth reading."]
+	quest.3181324E9C6ABCE9.title: "The Minehead"
+	quest.3181324E9C6ABCE9.quest_subtitle: "Survey shafts at the soft spots"
+	quest.3181324E9C6ABCE9.quest_desc: ["The Guild sank survey mines at every soft spot on Marsh's map. Most of them are honest ore mines, and the miners are glad of company.", "A few dug into things that were there before the hills: an obsidian shape with no tool marks, a geode that rings, bones nobody can name. Those excavations were logged and sealed. Mostly."]
+	quest.5A655628E0260E32.title: "Survey Camp"
+	quest.5A655628E0260E32.quest_subtitle: "A Guild scouting site"
+	quest.5A655628E0260E32.quest_desc: ["Tents, stakes and a surveyor's table. The Guild's scouts are mapping the thin ground faster than anyone can explain it."]
+	quest.85C47DA95059E4F7.title: "The Chapel"
+	quest.85C47DA95059E4F7.quest_subtitle: "Two transepts, one roof"
+	quest.85C47DA95059E4F7.quest_desc: ["The station crews' parish chapel. Sexton Ivo keeps it, and keeps out of the argument.", "The west transept is the Penitent's vigil. The east is Marsh's survey office. The crypt holds the station dead, and there are more of them every year."]
+	quest.23DA8C8C9999D496.title: "Gate One"
+	quest.23DA8C8C9999D496.quest_subtitle: "A research gate"
+	quest.23DA8C8C9999D496.quest_desc: ["A Guild research gate: forty tons of steel around a hole in the world, staffed and running.", "Foundation-Master Gale broke ground on the first of them nine years ago. The ground under every one of them hums."]
+	quest.A1C114D51B824CCF.title: "Foundation-Master Gale"
+	quest.A1C114D51B824CCF.quest_subtitle: "The proving grounds"
+	quest.A1C114D51B824CCF.quest_desc: ["Gale dug the gate foundations and trusts nothing that isn't bolted down.", "His answer to the thinning: finish the work properly. Brace the gates with machinery and order, and the Convergence can be controlled.", "Find him at the proving grounds. He trades, bluntly."]
+	quest.27E3C2A4DA3B7886.title: "Surveyor Marsh"
+	quest.27E3C2A4DA3B7886.quest_subtitle: "The sculk research site"
+	quest.27E3C2A4DA3B7886.quest_desc: ["Marsh's vis counts found the soft ground in the first place, twelve years ago.", "Marsh's answer: understand the thinning and channel it. Taint is only power that nobody understands yet.", "Find the surveyor at the sculk research site, uneasy and still curious."]
+	quest.548F754DF964FBEA.title: "The Penitent"
+	quest.548F754DF964FBEA.quest_subtitle: "The Nether station"
+	quest.548F754DF964FBEA.quest_desc: ["Chaplain and physician to the Nether station crew since Gate Two.", "The Penitent's answer: atonement. What the gates took must be paid back in life; bind the breach with sacrifice and ritual.", "Find the station on a Nether cavern floor. Bring something to give."]
+	quest.78070642AD9A9F1C.title: "Chandler Brandt"
+	quest.78070642AD9A9F1C.quest_subtitle: "The sunken lab"
+	quest.78070642AD9A9F1C.quest_desc: ["Brandt supplied the wax, tar and candles for the End gate, and stayed on at the sunken lab where the specimens float.", "Brandt's answer: the machine spirits already live between worlds. Bargain with them.", "Find the lab under the sea. Answer politely."]
+	quest.EB4CA23D674A4357.title: "The Nether Foundry"
+	quest.EB4CA23D674A4357.quest_subtitle: "A contained specimen"
+	quest.EB4CA23D674A4357.quest_desc: ["The Guild's research foundry in the Nether, staffed and working. The blaze spawner in the middle is not a mistake: it is a specimen, and they would like it back in one piece."]
+	quest.843B191F3E784105.title: "The Piglin Hold"
+	quest.843B191F3E784105.quest_subtitle: "Older than the Guild"
+	quest.843B191F3E784105.quest_desc: ["A native piglin hold built into a nether fortress far older than any gate. The Guild gives it a wide berth.", "Wither skeletons walk the outer decks, blazes nest in the towers, and the piglins in the bastion guard a vault of smithing templates. Blaze rods for your boilers start here."]
+	quest.952A9B7106448485.title: "The End Station"
+	quest.952A9B7106448485.quest_subtitle: "Gate Three"
+	quest.952A9B7106448485.quest_desc: ["The furthest the Guild has gone: a staffed station out on the End islands, cages and all.", "Whatever comes through Gate Three is studied here first."]
+	quest.266F79186880BC65.title: "The Convergence"
+	quest.266F79186880BC65.quest_subtitle: "Scheduled within the year"
+	quest.266F79186880BC65.quest_desc: ["You have met all four of them. They used to be one research team. They stopped agreeing a year ago.", "The Convergence is coming either way. What is still open is whose answer the world gets.", "{@pagebreak}", "In the &eConvergence&r skill tree, each branch ends in one researcher's keystone. You may take &conly one&r: it grants that side's reward and its researcher's own unique, and the others close for good.", "Take a keystone to complete one of the four quests that follow."]
+	quest.66B714E99B6FAECB.title: "Gale's Bracing"
+	quest.66B714E99B6FAECB.quest_subtitle: "Follow Gale"
+	quest.66B714E99B6FAECB.quest_desc: ["You side with the engineers. Brace the gates, hold the worlds apart, and let the Guild finish what it started.", "Take the &6Gale's Bracing&r keystone in the Convergence tree.", "{@pagebreak}", "&7&oWritten afterwards, by people who lived through it:", "&7&o\"The Guild built a door and called it a window.\""]
+	quest.4FF5F7D1C3F316BB.title: "Marsh's Survey"
+	quest.4FF5F7D1C3F316BB.quest_subtitle: "Follow Marsh"
+	quest.4FF5F7D1C3F316BB.quest_desc: ["You side with the survey. Understand the thinning first; then use it.", "Take the &6Marsh's Survey&r keystone in the Convergence tree.", "{@pagebreak}", "&7&oWritten afterwards, by people who lived through it:", "&7&o\"Marsh's survey found every crack, and the Board pried them open.\""]
+	quest.ACE6ACFD513E16DF.title: "The Penitent's Vigil"
+	quest.ACE6ACFD513E16DF.quest_subtitle: "Follow the Penitent"
+	quest.ACE6ACFD513E16DF.quest_desc: ["You side with the vigil. What the gates took will be paid back, in life, and gladly.", "Take the &6the Penitent's Vigil&r keystone in the Convergence tree.", "{@pagebreak}", "&7&oWritten afterwards, by people who lived through it:", "&7&o\"The Penitent paid, and the payment was accepted. That was the breach.\""]
+	quest.2DA2EE75A1A40F1F.title: "Brandt's Bargain"
+	quest.2DA2EE75A1A40F1F.quest_subtitle: "Follow Brandt"
+	quest.2DA2EE75A1A40F1F.quest_desc: ["You side with the bargain. The spirits were always between; someone has to answer them.", "Take the &6Brandt's Bargain&r keystone in the Convergence tree.", "{@pagebreak}", "&7&oWritten afterwards, by people who lived through it:", "&7&o\"Brandt let them in to haggle, and they never left the table.\""]
+	chapter.356929791B93CB3D.title: "Salt and Vis"
+	chapter.356929791B93CB3D.chapter_subtitle: ["Thaumaturge"]
+	quest.8515CEE578CD74C7.title: "Salis Mundus"
+	quest.8515CEE578CD74C7.quest_subtitle: "The salt of the world"
+	quest.8515CEE578CD74C7.quest_desc: ["Marsh's field notes start with a pinch of grey salt that will not lie still in the palm.", "Make some &eSalis Mundus&r (look its recipe up in JEI). Almost everything in thaumaturgy starts with it."]
+	quest.04CFE72FF9175D0D.title: "Amber"
+	quest.04CFE72FF9175D0D.quest_desc: ["Amber ore shows up in stone like old honey. Mine some."]
+	quest.4681A96B086E6C16.title: "Quicksilver"
+	quest.4681A96B086E6C16.quest_desc: ["Cinnabar ore gives up quicksilver. Thaumaturgy goes through a lot of it."]
+	quest.588C6218E2CF3A02.title: "The Thaumonomicon"
+	quest.588C6218E2CF3A02.quest_subtitle: "Read the margins too"
+	quest.588C6218E2CF3A02.quest_desc: ["Right-click a bookshelf with Salis Mundus and it binds itself into the &eThaumonomicon&r. The salts only take once you're ready for them.", "From here on the book is your guide: research unlocks each step of this chapter."]
+	quest.2499BCED6C866128.title: "Greatwood"
+	quest.2499BCED6C866128.quest_desc: ["Greatwood trees grow tall and dark in old forests. Their timber holds vis better than oak."]
+	quest.8D97F11566D1D8F7.title: "Silverwood"
+	quest.8D97F11566D1D8F7.quest_desc: ["Silverwood is rarer and paler. Some of the trees grow around a knot of raw vis."]
+	quest.DD74CF66956B12A3.title: "Arcane Workbench"
+	quest.DD74CF66956B12A3.quest_desc: ["Once the book has taught you the first steps, Salis Mundus on a crafting table turns it into an &eArcane Workbench&r. It crafts with vis drawn from the aura around it."]
+	quest.BC71C46F06329C75.title: "A Simple Wand"
+	quest.BC71C46F06329C75.quest_desc: ["Two iron caps (five iron nuggets each) and a stick. Not much of a wand, but it holds vis."]
+	quest.E664BB526A625A38.title: "Goggles of Revealing"
+	quest.E664BB526A625A38.quest_desc: ["See the aspects in things, and the aura in the air. Marsh never took them off."]
+	quest.AC4F30B401A4BE13.title: "The Crucible"
+	quest.AC4F30B401A4BE13.quest_desc: ["Research alchemy, then sprinkle Salis Mundus on a cauldron: it becomes a &eCrucible&r. Fill it with water, heat it from below, and it boils whatever you throw in down to essentia."]
+	quest.2B0F34F96310E93C.title: "Gold Caps"
+	quest.2B0F34F96310E93C.quest_desc: ["Better conductors. A wand with gold caps wastes less of what it draws."]
+	quest.7894B035D57F3E92.title: "Thaumium"
+	quest.7894B035D57F3E92.quest_subtitle: "Metal that remembers"
+	quest.7894B035D57F3E92.quest_desc: ["Drop an iron ingot into a crucible holding &ePraecantatio&r and &eTerra&r essentia and it comes out thaumium. Tools, armour and the better caps are all made of it."]
+	quest.7BA693B7C1E5CBAD.title: "Essentia Jars"
+	quest.7BA693B7C1E5CBAD.quest_desc: ["Essentia has to be kept somewhere. Warded jars hold one aspect each; label them."]
+	quest.F0CEB4BB7CC855D1.title: "Essentia Smelter"
+	quest.F0CEB4BB7CC855D1.quest_desc: ["A crucible, a furnace and brass plates at the arcane workbench. The smelter burns items down to essentia without the mess, and leaks a little flux doing it."]
+	quest.ADC13DA021C7DCCA.title: "Alembic"
+	quest.ADC13DA021C7DCCA.quest_desc: ["Alembics on top of a smelter catch the essentia and pass it on. Distil it down."]
+	quest.781D1A80D5F69427.title: "Infusion"
+	quest.781D1A80D5F69427.quest_subtitle: "Hold it all in balance"
+	quest.781D1A80D5F69427.quest_desc: ["Build the infusion altar the book describes, then sprinkle Salis Mundus on it to wake the &eInfusion Matrix&r. Items on the pedestals around it are infused into the one in the middle.", "Keep the altar symmetrical and the room tidy, or the instability will tidy it for you."]
+	quest.939B9533E204EA58.title: "Thaumium Caps"
+	quest.939B9533E204EA58.quest_desc: ["Thaumium caps are infused, not just cast. Marsh's own wand had them."]
+	quest.31C7F465E45A6D3B.title: "Golemancy"
+	quest.31C7F465E45A6D3B.quest_desc: ["Golems do the hauling and the harvesting. The bell tells them what to do and where."]
+	quest.411218C7FB5140DD.title: "Void Metal"
+	quest.411218C7FB5140DD.quest_desc: ["A metal made partly of nothing. It mends itself, and it is cold to the touch even in the Nether."]
+	quest.6131765E9CE9CC7C.title: "Primordial Pearl"
+	quest.6131765E9CE9CC7C.quest_subtitle: "Salt and Vis, complete"
+	quest.6131765E9CE9CC7C.quest_desc: ["Something left over from before the world set hard. Marsh wrote that the thinning tastes the same as these do, and then stopped writing for a month."]
 }

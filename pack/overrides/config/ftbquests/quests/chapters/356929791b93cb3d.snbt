@@ -1,0 +1,581 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "356929791b93cb3d"
+	group: "1C6C41D6798C3267"
+	icon: {
+		id: "thaumaturge:salis_mundus"
+	}
+	id: "356929791B93CB3D"
+	images: [ ]
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["2341219980923606"]
+			icon: {
+				id: "thaumaturge:salis_mundus"
+			}
+			id: "8515CEE578CD74C7"
+			rewards: [
+				{
+					id: "21AFC363BB9710CC"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "88FF2DD46AE10F8F"
+					item: {
+						count: 1
+						id: "thaumaturge:salis_mundus"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["8515CEE578CD74C7"]
+			icon: {
+				id: "thaumaturge:amber"
+			}
+			id: "04CFE72FF9175D0D"
+			optional: true
+			rewards: [
+				{
+					id: "45BDAB1DDF8578B2"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "6271A445F7924D44"
+					item: {
+						count: 1
+						id: "thaumaturge:amber"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: -1.75d
+		}
+		{
+			dependencies: ["8515CEE578CD74C7"]
+			icon: {
+				id: "thaumaturge:quicksilver"
+			}
+			id: "4681A96B086E6C16"
+			optional: true
+			rewards: [
+				{
+					id: "03BFE1B49987321B"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "E41D00C584B242F2"
+					item: {
+						count: 1
+						id: "thaumaturge:quicksilver"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 1.75d
+		}
+		{
+			dependencies: ["8515CEE578CD74C7"]
+			icon: {
+				id: "thaumaturge:thaumonomicon"
+			}
+			id: "588C6218E2CF3A02"
+			rewards: [
+				{
+					id: "7E88872E387B0184"
+					type: "xp"
+					xp: 100
+				}
+				{
+					command: "/puffish_skills points add {p} kskills:arcana 1"
+					id: "B1B16BAE0F8346D6"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					id: "A0F70324066FBD6C"
+					item: {
+						count: 1
+						id: "thaumaturge:thaumonomicon"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["588C6218E2CF3A02"]
+			icon: {
+				id: "thaumaturge:log_greatwood"
+			}
+			id: "2499BCED6C866128"
+			optional: true
+			rewards: [
+				{
+					id: "BAED7B4B20D5A8E4"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "D623DB2470BB656C"
+					item: {
+						count: 1
+						id: "thaumaturge:log_greatwood"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: -1.75d
+		}
+		{
+			dependencies: ["588C6218E2CF3A02"]
+			icon: {
+				id: "thaumaturge:log_silverwood"
+			}
+			id: "8D97F11566D1D8F7"
+			optional: true
+			rewards: [
+				{
+					id: "8345F76E197D24C1"
+					type: "xp"
+					xp: 60
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "B14CDE37932EA73D"
+					item: {
+						count: 1
+						id: "thaumaturge:log_silverwood"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 1.75d
+		}
+		{
+			dependencies: ["588C6218E2CF3A02"]
+			icon: {
+				id: "thaumaturge:arcane_workbench"
+			}
+			id: "DD74CF66956B12A3"
+			rewards: [
+				{
+					id: "2D2DEA11B71539BE"
+					type: "xp"
+					xp: 75
+				}
+			]
+			tasks: [
+				{
+					id: "8C92BA87F1E9E798"
+					item: {
+						count: 1
+						id: "thaumaturge:arcane_workbench"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: -0.875d
+		}
+		{
+			dependencies: ["588C6218E2CF3A02"]
+			icon: {
+				id: "thaumaturge:wand"
+			}
+			id: "BC71C46F06329C75"
+			rewards: [
+				{
+					id: "3698B349ACA060E6"
+					type: "xp"
+					xp: 75
+				}
+			]
+			tasks: [
+				{
+					id: "EBF5D8B671A15680"
+					item: {
+						count: 1
+						id: "thaumaturge:wand"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 0.875d
+		}
+		{
+			dependencies: ["DD74CF66956B12A3"]
+			icon: {
+				id: "thaumaturge:goggles_revealing"
+			}
+			id: "E664BB526A625A38"
+			rewards: [
+				{
+					id: "52C9E3FAC8F13055"
+					type: "xp"
+					xp: 75
+				}
+			]
+			tasks: [
+				{
+					id: "5EDD97BF896BC901"
+					item: {
+						count: 1
+						id: "thaumaturge:goggles_revealing"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: -2.625d
+		}
+		{
+			dependencies: ["BC71C46F06329C75"]
+			icon: {
+				id: "thaumaturge:crucible"
+			}
+			id: "AC4F30B401A4BE13"
+			rewards: [
+				{
+					id: "08EFB6B292D7651D"
+					type: "xp"
+					xp: 75
+				}
+			]
+			tasks: [
+				{
+					id: "7C5489404C490104"
+					item: {
+						count: 1
+						id: "thaumaturge:crucible"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 0.875d
+		}
+		{
+			dependencies: ["BC71C46F06329C75"]
+			icon: {
+				id: "thaumaturge:wand_cap_gold"
+			}
+			id: "2B0F34F96310E93C"
+			rewards: [
+				{
+					id: "06BA61519C82B2FE"
+					type: "xp"
+					xp: 75
+				}
+			]
+			tasks: [
+				{
+					count: 2L
+					id: "BDE4A4CC1B7C1A84"
+					item: {
+						count: 1
+						id: "thaumaturge:wand_cap_gold"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 2.625d
+		}
+		{
+			dependencies: ["AC4F30B401A4BE13"]
+			icon: {
+				id: "thaumaturge:ingot_thaumium"
+			}
+			id: "7894B035D57F3E92"
+			rewards: [
+				{
+					id: "1502BA6553F13CCF"
+					type: "xp"
+					xp: 150
+				}
+				{
+					command: "/puffish_skills points add {p} kskills:arcana 1"
+					id: "031991CCBD2BBCB4"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "1D3B9C2D3F59E527"
+					item: {
+						count: 1
+						id: "thaumaturge:ingot_thaumium"
+					}
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 0.875d
+		}
+		{
+			dependencies: ["DD74CF66956B12A3", "AC4F30B401A4BE13"]
+			icon: {
+				id: "thaumaturge:jar_normal"
+			}
+			id: "7BA693B7C1E5CBAD"
+			rewards: [
+				{
+					id: "98BC4169028492C6"
+					type: "xp"
+					xp: 75
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "65CC8D04BCF76265"
+					item: {
+						count: 1
+						id: "thaumaturge:jar_normal"
+					}
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: -0.875d
+		}
+		{
+			dependencies: ["7BA693B7C1E5CBAD"]
+			icon: {
+				id: "thaumaturge:smelter_basic"
+			}
+			id: "F0CEB4BB7CC855D1"
+			rewards: [
+				{
+					id: "E646FA9EA0B57C34"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					id: "E1D4F042474C4E0A"
+					item: {
+						count: 1
+						id: "thaumaturge:smelter_basic"
+					}
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: -0.875d
+		}
+		{
+			dependencies: ["F0CEB4BB7CC855D1"]
+			icon: {
+				id: "thaumaturge:alembic"
+			}
+			id: "ADC13DA021C7DCCA"
+			rewards: [
+				{
+					id: "8D97106BCB6496C1"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					count: 2L
+					id: "7548D6291BC87638"
+					item: {
+						count: 1
+						id: "thaumaturge:alembic"
+					}
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: -0.875d
+		}
+		{
+			dependencies: ["7894B035D57F3E92"]
+			icon: {
+				id: "thaumaturge:infusion_matrix"
+			}
+			id: "781D1A80D5F69427"
+			rewards: [
+				{
+					id: "C0CB6C638638EAC9"
+					type: "xp"
+					xp: 200
+				}
+				{
+					command: "/puffish_skills points add {p} kskills:arcana 1"
+					id: "229F9CDE9CADB1A6"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					id: "CFA2596B7596FA1A"
+					item: {
+						count: 1
+						id: "thaumaturge:infusion_matrix"
+					}
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: 0.875d
+		}
+		{
+			dependencies: ["781D1A80D5F69427"]
+			icon: {
+				id: "thaumaturge:wand_cap_thaumium"
+			}
+			id: "939B9533E204EA58"
+			rewards: [
+				{
+					id: "57454B8011B6CD2A"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					count: 2L
+					id: "AA36A7357D80F98B"
+					item: {
+						count: 1
+						id: "thaumaturge:wand_cap_thaumium"
+					}
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 0.875d
+		}
+		{
+			dependencies: ["781D1A80D5F69427"]
+			icon: {
+				id: "thaumaturge:golem_bell"
+			}
+			id: "31C7F465E45A6D3B"
+			rewards: [
+				{
+					id: "7CD2EA723A216CD8"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					id: "151ED740CC253821"
+					item: {
+						count: 1
+						id: "thaumaturge:golem_bell"
+					}
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 2.625d
+		}
+		{
+			dependencies: ["939B9533E204EA58", "ADC13DA021C7DCCA"]
+			icon: {
+				id: "thaumaturge:ingot_void"
+			}
+			id: "411218C7FB5140DD"
+			rewards: [
+				{
+					id: "04E41B0F42179DA5"
+					type: "xp"
+					xp: 250
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "0CBC9A91D58775F0"
+					item: {
+						count: 1
+						id: "thaumaturge:ingot_void"
+					}
+					type: "item"
+				}
+			]
+			x: 14.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["411218C7FB5140DD"]
+			icon: {
+				id: "thaumaturge:primordial_pearl"
+			}
+			id: "6131765E9CE9CC7C"
+			rewards: [
+				{
+					id: "BF3FEDD5F9CC6B7F"
+					type: "xp"
+					xp: 500
+				}
+				{
+					command: "/puffish_skills points add {p} kskills:arcana 2"
+					id: "C94B677A77794A02"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "gear"
+			size: 1.6d
+			tasks: [
+				{
+					id: "CE16534FB36D0E50"
+					item: {
+						count: 1
+						id: "thaumaturge:primordial_pearl"
+					}
+					type: "item"
+				}
+			]
+			x: 16.0d
+			y: 0.0d
+		}
+	]
+}

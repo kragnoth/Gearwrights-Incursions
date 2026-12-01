@@ -1,0 +1,467 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "954173e8dbaeb695"
+	group: "09EDFE5080C9B796"
+	icon: {
+		id: "minecraft:ender_eye"
+	}
+	id: "954173E8DBAEB695"
+	images: [ ]
+	order_index: 6
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["7541C864FF992537"]
+			icon: {
+				id: "minecraft:ender_eye"
+			}
+			id: "8D05ED433746B559"
+			rewards: [
+				{
+					id: "DCAAE070469233DF"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "99BD72CED1A2AF0B"
+					type: "checkmark"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["8D05ED433746B559"]
+			icon: {
+				id: "minecraft:lectern"
+			}
+			id: "718A2CDBFD8CCDB1"
+			rewards: [
+				{
+					id: "0DB937B04B4AB11A"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					id: "02F29B751F26845D"
+					structure: "dying_world:scholar_house"
+					type: "structure"
+				}
+			]
+			x: 2.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["718A2CDBFD8CCDB1"]
+			icon: {
+				id: "minecraft:iron_pickaxe"
+			}
+			id: "3181324E9C6ABCE9"
+			rewards: [
+				{
+					id: "1FA0CAF759534C5D"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					id: "183013E5C865AD6E"
+					structure: "reality_incursions:minehead"
+					type: "structure"
+				}
+			]
+			x: 4.0d
+			y: -2.875d
+		}
+		{
+			dependencies: ["718A2CDBFD8CCDB1"]
+			icon: {
+				id: "minecraft:spyglass"
+			}
+			id: "5A655628E0260E32"
+			rewards: [
+				{
+					id: "D72D28ED4D15FB42"
+					type: "xp"
+					xp: 75
+				}
+			]
+			tasks: [
+				{
+					id: "B2771477CE012158"
+					structure: "#reality_incursions:scouting_sites"
+					type: "structure"
+				}
+			]
+			x: 4.0d
+			y: -1.125d
+		}
+		{
+			dependencies: ["3181324E9C6ABCE9"]
+			icon: {
+				id: "minecraft:bell"
+			}
+			id: "85C47DA95059E4F7"
+			rewards: [
+				{
+					id: "8E7D90CCC88E1666"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					id: "1600CF610BD4D049"
+					structure: "reality_incursions:chapel"
+					type: "structure"
+				}
+			]
+			x: 6.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["8D05ED433746B559"]
+			icon: {
+				id: "minecraft:obsidian"
+			}
+			id: "23DA8C8C9999D496"
+			rewards: [
+				{
+					id: "434DB4C805BE3262"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					id: "A5A7456DD9D17042"
+					structure: "#reality_incursions:research_gates"
+					type: "structure"
+				}
+			]
+			x: 2.0d
+			y: 1.75d
+		}
+		{
+			dependencies: ["23DA8C8C9999D496"]
+			icon: {
+				id: "create:cogwheel"
+			}
+			id: "A1C114D51B824CCF"
+			rewards: [
+				{
+					id: "D56E58B2939DDE18"
+					type: "xp"
+					xp: 150
+				}
+				{
+					command: "/puffish_skills points add {p} kskills:convergence 1"
+					id: "EF10A00CC1FD16EC"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					id: "5C009D928C552319"
+					structure: "dying_world:proving_grounds"
+					type: "structure"
+				}
+			]
+			x: 5.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["23DA8C8C9999D496"]
+			icon: {
+				id: "thaumaturge:salis_mundus"
+			}
+			id: "27E3C2A4DA3B7886"
+			rewards: [
+				{
+					id: "70C016A336339009"
+					type: "xp"
+					xp: 150
+				}
+				{
+					command: "/puffish_skills points add {p} kskills:convergence 1"
+					id: "CED03C82E03D8A62"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					id: "D67EF23062F96BD5"
+					structure: "dying_world:sculk_research_site"
+					type: "structure"
+				}
+			]
+			x: 5.0d
+			y: 1.75d
+		}
+		{
+			dependencies: ["23DA8C8C9999D496", "070E24F3E92D4B6F"]
+			icon: {
+				id: "neovitae:blood_orb_weak"
+			}
+			id: "548F754DF964FBEA"
+			rewards: [
+				{
+					id: "C5C68E3A83350890"
+					type: "xp"
+					xp: 200
+				}
+				{
+					command: "/puffish_skills points add {p} kskills:convergence 1"
+					id: "32B40CCF1C59BA2F"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					id: "372E34AAE77B8A21"
+					structure: "dying_world:research_nether"
+					type: "structure"
+				}
+			]
+			x: 5.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["23DA8C8C9999D496"]
+			icon: {
+				id: "tarbound:tar_bucket"
+			}
+			id: "78070642AD9A9F1C"
+			rewards: [
+				{
+					id: "B8FC7131FE0FF79B"
+					type: "xp"
+					xp: 200
+				}
+				{
+					command: "/puffish_skills points add {p} kskills:convergence 1"
+					id: "7C98929252752472"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					id: "227E115296F988B7"
+					structure: "dying_world:sunken_research_lab"
+					type: "structure"
+				}
+			]
+			x: 5.0d
+			y: 5.25d
+		}
+		{
+			dependencies: ["8D05ED433746B559", "070E24F3E92D4B6F"]
+			icon: {
+				id: "minecraft:blast_furnace"
+			}
+			id: "EB4CA23D674A4357"
+			rewards: [
+				{
+					id: "2979650A6F8AE3A0"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					id: "2C4A718719E20D62"
+					structure: "dying_world:nether_foundry"
+					type: "structure"
+				}
+			]
+			x: 2.0d
+			y: 4.375d
+		}
+		{
+			dependencies: ["8D05ED433746B559", "070E24F3E92D4B6F"]
+			icon: {
+				id: "minecraft:gilded_blackstone"
+			}
+			id: "843B191F3E784105"
+			rewards: [
+				{
+					id: "C5CEB736833D319C"
+					type: "xp"
+					xp: 250
+				}
+			]
+			tasks: [
+				{
+					id: "BB74DAC73753083B"
+					structure: "reality_incursions:piglin_hold"
+					type: "structure"
+				}
+			]
+			x: 2.0d
+			y: 6.125d
+		}
+		{
+			dependencies: ["23DA8C8C9999D496", "244DF6AF8B1FC0A4"]
+			icon: {
+				id: "minecraft:purpur_block"
+			}
+			id: "952A9B7106448485"
+			rewards: [
+				{
+					id: "A90BD782EFF85128"
+					type: "xp"
+					xp: 250
+				}
+			]
+			tasks: [
+				{
+					id: "01A97A6462A63674"
+					structure: "dying_world:research_end"
+					type: "structure"
+				}
+			]
+			x: 8.0d
+			y: 5.25d
+		}
+		{
+			dependencies: ["A1C114D51B824CCF", "27E3C2A4DA3B7886", "548F754DF964FBEA", "78070642AD9A9F1C"]
+			icon: {
+				id: "minecraft:nether_star"
+			}
+			id: "266F79186880BC65"
+			rewards: [
+				{
+					id: "03AD3817455EBEBD"
+					type: "xp"
+					xp: 300
+				}
+			]
+			shape: "gear"
+			size: 1.6d
+			tasks: [
+				{
+					id: "DE0B03849614DE41"
+					type: "checkmark"
+				}
+			]
+			x: 8.0d
+			y: 2.625d
+		}
+		{
+			dependencies: ["266F79186880BC65"]
+			icon: {
+				id: "create:cogwheel"
+			}
+			id: "66B714E99B6FAECB"
+			optional: true
+			rewards: [
+				{
+					id: "9552CD51D3A14BFB"
+					type: "xp"
+					xp: 500
+				}
+			]
+			tasks: [
+				{
+					advancement: "reality_incursions:faction/guild"
+					criterion: ""
+					id: "3AC6045EC0E3DC11"
+					type: "advancement"
+				}
+			]
+			x: 10.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["266F79186880BC65"]
+			icon: {
+				id: "thaumaturge:salis_mundus"
+			}
+			id: "4FF5F7D1C3F316BB"
+			optional: true
+			rewards: [
+				{
+					id: "831F331BC5ECB5B1"
+					type: "xp"
+					xp: 500
+				}
+			]
+			tasks: [
+				{
+					advancement: "reality_incursions:faction/thaumic"
+					criterion: ""
+					id: "D695676B297C9462"
+					type: "advancement"
+				}
+			]
+			x: 10.5d
+			y: 1.75d
+		}
+		{
+			dependencies: ["266F79186880BC65"]
+			icon: {
+				id: "neovitae:blood_orb_weak"
+			}
+			id: "ACE6ACFD513E16DF"
+			optional: true
+			rewards: [
+				{
+					id: "269AB39C60693536"
+					type: "xp"
+					xp: 500
+				}
+			]
+			tasks: [
+				{
+					advancement: "reality_incursions:faction/blood"
+					criterion: ""
+					id: "77E2AE068DC77649"
+					type: "advancement"
+				}
+			]
+			x: 10.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["266F79186880BC65"]
+			icon: {
+				id: "tarbound:tar_bucket"
+			}
+			id: "2DA2EE75A1A40F1F"
+			optional: true
+			rewards: [
+				{
+					id: "7E7339613880BFCB"
+					type: "xp"
+					xp: 500
+				}
+			]
+			tasks: [
+				{
+					advancement: "reality_incursions:faction/spirits"
+					criterion: ""
+					id: "EBFA28E81413DBE1"
+					type: "advancement"
+				}
+			]
+			x: 10.5d
+			y: 5.25d
+		}
+	]
+}
