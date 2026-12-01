@@ -580,6 +580,7 @@ No references remain to the_hollow, residue/escapement items, gh_hollow/gh_resid
 doppelganger, Hollowed set or the Hollow uniques. Deliberate leftovers: kskills [hollow] section (off; mod-generated
 keys still name gearwrights:foundry_residue - inert), .installed_examples listing occult_foundry (keeps it deleted),
 HollowDead.zip (zombie skins), the "Escapement" cooldown node in the skill tree (a clock-part name, unrelated).
-- Open: the 4 Guild uniques (brandts_waxed_hood, gales_bank_shovel, marshs_field_boots, penitents_lamp) are orphaned -
-  their only source was the quest rewards removed in I-14 ("chance": {} = no random drop). Give them a source or remove.
+- Kept (Kragnoth): the 4 Guild uniques (brandts_waxed_hood, gales_bank_shovel, marshs_field_boots, penitents_lamp), no
+  source for now (their quest rewards went in I-14). Idea: bring them back as rewards tied to the original characters
+  they're named after (Brandt, Gale, Marsh, the Penitent) as they were before the Incursion event caused the Hollow.
 - Open: creative items have no survival route since the Escapement chain went (I-36) - intended?
