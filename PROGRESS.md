@@ -456,3 +456,9 @@ Kragnoth: all drowned should use the diving suit; the diving suit never spawned 
   no plain or madness drowned. marauders.diver also paints the helmet on the baby head (head3 .525 layer, glowing
   abyssal eyes included) and clears the baby inner head overlay. rebreather() kept but unused.
 - Totals: zombie 60, husk 26, drowned 24.
+
+## Pass I-30 (2026-11-30) - Just Enough Immersive Multiblocks removed, client 0.1.7 Dev
+Kragnoth: remove Just Enough Immersive Multiblocks (sguest, CF 634571) - it halts game load (IE is gone, I-17).
+- Out of manifest.json, modlist.html and server/server-mods.txt (jeimultiblocks-1.21.1-1.0.6.jar). No configs/scripts
+  referenced it. Existing instances: delete mods/jeimultiblocks-1.21.1-1.0.6.jar by hand if an update leaves it.
+- Open: lag spike on first zombie/husk spawn (8.9 s server stall in the 0.1.2 log) - waiting on a spark profile.

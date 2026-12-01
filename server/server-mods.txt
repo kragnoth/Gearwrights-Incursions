@@ -118,7 +118,6 @@ a9b53fa3a0ef4b70a1238336216d6faf2b502048 https://edge.forgecdn.net/files/9822/13
 479b327078f8f0091e2413675d1236c931f68cf4 https://edge.forgecdn.net/files/9056/575/JadeAddons-1.21.1-NeoForge-6.1.2.jar
 0e422dd29b3f82eaf2a450a0370ace82b8d00f82 https://edge.forgecdn.net/files/7766/752/jamlib-neoforge-1.3.6%2B1.21.1.jar
 363f10ce1d8918381a125cc1e8d800caf1bcb40e https://edge.forgecdn.net/files/9393/327/jei-1.21.1-neoforge-19.70.0.469.jar
-3c0a8b4823083151572656c702e5a2b45720ab4f https://edge.forgecdn.net/files/7131/196/jeimultiblocks-1.21.1-1.0.6.jar
 3a5c86e620a7d5aa53b6e42ca4a1577bbba1d332 https://edge.forgecdn.net/files/8923/668/journeymap-neoforge-1.21.1-6.0.9.jar
 9db9f80eeb27ab968b989f4b9b0f4ab88af6ec01 https://edge.forgecdn.net/files/7435/250/just-hammers-neoforge-21.1.4.jar
 f75b1bc60dcdc6045b01e1f37746320a8c8ade67 https://edge.forgecdn.net/files/9037/421/justenoughbreeding-neoforge-1.21.1-3.3.1.jar
