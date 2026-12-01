@@ -151,6 +151,9 @@ def sounds_json():
 
 
 SUBTITLES = {
+    "entity.minecraft.zombie": "Marauder", "entity.minecraft.husk": "Desert Marauder",
+    "entity.minecraft.drowned": "Sea Marauder", "item.minecraft.zombie_spawn_egg": "Marauder Spawn Egg",
+    "item.minecraft.husk_spawn_egg": "Desert Marauder Spawn Egg", "item.minecraft.drowned_spawn_egg": "Sea Marauder Spawn Egg",
     "subtitles.entity.zombie.ambient": "Marauder mutters", "subtitles.entity.zombie.hurt": "Marauder hurts",
     "subtitles.entity.zombie.death": "Marauder dies",
     "subtitles.entity.husk.ambient": "Desert marauder mutters", "subtitles.entity.husk.hurt": "Desert marauder hurts",

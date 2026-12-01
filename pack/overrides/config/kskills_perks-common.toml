@@ -215,3 +215,19 @@
 [worldgen]
 	#Nether biomes to replace after other mods inject theirs, as "from=to". Empty list = off.
 	nether_biome_swaps = []
+
+#Marauders: make zombie-type mobs behave like living raiders (for packs that reskin them as people).
+#Every switch defaults to false, so nothing changes unless a pack turns it on.
+[marauders]
+	#Entity types the switches below apply to (zombies and their subtypes only)
+	mobs = ["minecraft:zombie", "minecraft:husk", "minecraft:drowned"]
+	#They don't catch fire in daylight
+	no_sunburn = true
+	#Zombies don't become drowned underwater, husks don't become zombies
+	no_water_conversion = true
+	#Villagers killed by zombies die instead of becoming zombie villagers
+	no_villager_infection = true
+	#They don't go after villagers unprovoked (still fight players, golems, anything that hits them)
+	ignore_villagers = true
+	#Babies don't spawn riding chickens
+	no_chicken_jockeys = true

@@ -123,7 +123,6 @@ a9b53fa3a0ef4b70a1238336216d6faf2b502048 https://edge.forgecdn.net/files/9822/13
 f75b1bc60dcdc6045b01e1f37746320a8c8ade67 https://edge.forgecdn.net/files/9037/421/justenoughbreeding-neoforge-1.21.1-3.3.1.jar
 97771eb287d5ac7fe667d1df9493d5e54c8ca1fa https://edge.forgecdn.net/files/5453/385/konkrete_neoforge_1.9.9_MC_1.21.jar
 b1d5563f4e3db9ec4a4a2b371560aa171d6de237 https://edge.forgecdn.net/files/9641/139/kotlinforforge-5.13.0-all.jar
-975b35787f69e8cf9d57d2f51b7b7b8d688fa531 https://edge.forgecdn.net/files/9930/696/kskills_perks-1.3.1.jar
 c795402c73988ed0c03ce61767f9606aa1d606d8 https://edge.forgecdn.net/files/9396/059/kubejs-neoforge-2101.7.2-build.381.jar
 59f0390eb44ccb90a7d188143125b4d64a96b7e5 https://edge.forgecdn.net/files/9415/983/letmedespawn-neoforge-1.21.1-1.26.11.1.jar
 e729d2a22f3c30a035fc1742b17eb5726d53b706 https://edge.forgecdn.net/files/6635/493/librarianlib-5.0.0-neoforge.jar

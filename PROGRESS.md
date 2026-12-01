@@ -462,3 +462,20 @@ Kragnoth: remove Just Enough Immersive Multiblocks (sguest, CF 634571) - it halt
 - Out of manifest.json, modlist.html and server/server-mods.txt (jeimultiblocks-1.21.1-1.0.6.jar). No configs/scripts
   referenced it. Existing instances: delete mods/jeimultiblocks-1.21.1-1.0.6.jar by hand if an update leaves it.
 - Open: lag spike on first zombie/husk spawn (8.9 s server stall in the 0.1.2 log) - waiting on a spark profile.
+
+## Pass I-31 (2026-11-30) - Marauder behaviour (kskills_perks 1.4.0), loot, names, not undead; client 0.1.8 Dev
+Kragnoth: code for the remaining zombie/drowned -> marauder changes in kskills_perks without breaking packs that use it.
+- kskills_perks 1.4.0 (kragnoth/kskills-perks f088bb3): `[marauders]` switches, all default false - no_sunburn
+  (Zombie.isSunSensitive mixin), no_water_conversion (Zombie/Husk.convertsInWater mixins), no_villager_infection
+  (LivingConversionEvent.Pre -> zombie villager cancelled), ignore_villagers (villager target goal removed on join),
+  no_chicken_jockeys; `mobs` = zombie, husk, drowned. Incursions' kskills_perks-common.toml turns them all on.
+- Jar bundled in pack/overrides/mods for now (manifest entry 1799553 and server-mods 1.3.1 line removed). When 1.4.0 is
+  on CurseForge: delete the override jar, re-add the manifest entry + `build.py add-mod <url>`.
+- kubejs_base: minecraft:undead replaced (replace:true) = vanilla + every mod contribution in the reference, minus
+  #minecraft:zombies' zombie/husk/drowned (zombie horse/villager, zombified piglin, zoglin and modded zombies stay
+  undead; modded entries required:false). Smite, healing/harm inversion, Hollow undead residue no longer apply to them.
+- Loot tables entities/zombie, husk, drowned: raider food, travel gear and nuggets (no rotten flesh); player-kill rares
+  (iron/gold/copper ingot, emerald, compass, nautilus shell) with looting.
+- Marauders.zip lang: Marauder / Desert Marauder / Sea Marauder (+ spawn eggs).
+- Open: zombie villagers still spawn naturally (~5% of zombie spawns); no_surface_hostiles still blocks natural
+  zombie/husk spawns at Y>=57.
