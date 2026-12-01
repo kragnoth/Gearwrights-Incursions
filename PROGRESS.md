@@ -537,3 +537,22 @@ Kragnoth: bake the raised stats into kskills so a regenerated config keeps them.
   stats: revenant = wither_skeleton and nether_biome_swaps = [] (defaults point at Incision, not in this pack),
   corruption_visions.enabled = true, overclock_blacklist_mods + storagehub.
 - Jar in pack/overrides/mods (1.6.0 jar DELETED).
+
+## Pass I-35 (2026-12-01) - vision triggers tightened, Sanguine Rot = red sight, Occult Foundry gone; client 0.1.12 Dev
+Kragnoth: flux must never trigger Thaumic Taint on a chunk alone (only when the player has more than normal); take
+Sanguine Rot off LP until it's reworked and make it redden sight instead of swapping blocks; remove Occult Foundry
+from the configs/defaults (gone in this pack). Wasteland Vision mod itself unchanged.
+- kskills_perks 1.6.2 (kskills-perks 9f4bfbd): `flux_min_warp` (default 10) - chunk flux adds to the thaumic level only
+  while the player's own warp is >= that. Jar in pack/overrides/mods (1.6.1 jar DELETED).
+- kskills_perks-common.toml: flux_min_warp = 10; vitae_vision = "" (Sanguine Rot has no trigger for now);
+  [hollow] vision = "" (no Occult Foundry to lock Hollowed players into).
+- NEW worldgen/tools/gen_i35.py -> visions/sanguine_rot: no rules/recolours/decals/stand-ins; red-tinted atmosphere,
+  crimson spores, post shader sanguine:shaders/post/redden.json (luminance onto a blood-red ramp at ~40%, dark red
+  vignette, slow faint pulse, light grain). gen_i32.py now writes only thaumic_taint.
+- DELETED: config/wastelandvision/visions/occult_foundry/ (whole folder) and its options.txt resource-pack entry.
+  config/wastelandvision/.installed_examples still lists occult_foundry, so Wasteland Vision won't reinstall it (the
+  marker must keep shipping; it's in the client zip).
+- Open: Hollow leftovers still reference the Foundry vision and are now inert - 60_the_hollow.js (FOUNDRY lock, Foundry
+  Lens), mobrules dying_world:foundry_haunting (wv_occult_foundry tag), skill tree Hollowed node while_tags
+  wv_occult_foundry, kskills [hollow] vision_tag. Decide whether the Hollow system stays in the prequel at all.
+- Open: Sanguine Rot trigger + final look (rework).

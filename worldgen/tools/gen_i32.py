@@ -1,4 +1,4 @@
-"""Pass I-32: corruption visions for Wasteland Vision (kskills_perks [corruption_visions] locks players into them).
+"""Pass I-32 (sanguine_rot rewritten by gen_i35.py since I-35): corruption visions for Wasteland Vision (kskills_perks [corruption_visions] locks players into them).
 
   python3 -I worldgen/tools/gen_i32.py      -> pack/overrides/config/wastelandvision/visions/{thaumic_taint,sanguine_rot}/
 
@@ -155,7 +155,7 @@ SANGUINE = {
     "grime": "#2a0e0c",
 }
 
-for vid, v in (("thaumic_taint", THAUMIC), ("sanguine_rot", SANGUINE)):
+for vid, v in (("thaumic_taint", THAUMIC),):   # sanguine_rot: gen_i35.py (I-35)
     d = OUT / vid
     d.mkdir(parents=True, exist_ok=True)
     (d / "vision.json").write_text(json.dumps(vision(v), indent=2) + "\n")

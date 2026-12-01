@@ -170,7 +170,7 @@
 [hollow]
 	enabled = true
 	#Wasteland Vision vision a Hollowed player is held in
-	vision = "occult_foundry"
+	vision = ""
 	#Tag Wasteland Vision gives players who see that vision
 	vision_tag = "wv_occult_foundry"
 	#Chance a friendly/neutral spawn near the player is 'taken' (turns hostile), residue tiers 1-5
@@ -234,8 +234,12 @@
 	thaumic_off = 25.0
 	#Added to the thaumic level per 1.0 flux saturation (flux / aura base) of the player's chunk, capped at 2.0
 	flux_boost = 30.0
+	#Chunk flux only counts while the player's own warp is at least this (flux never triggers the vision by itself)
+	# Default: 10.0
+	# Range: 0.0 ~ 10000.0
+	flux_min_warp = 10.0
 	#Vision folder for NeoVitae ("" = off)
-	vitae_vision = "sanguine_rot"
+	vitae_vision = ""
 	#Soul network LP that switches the vision on
 	vitae_on = 50000.0
 	#LP below which it switches off again
