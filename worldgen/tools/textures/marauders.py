@@ -389,9 +389,13 @@ def diver(im, seed):
             if 3 <= x <= 4 and 3 <= y <= 4: return (40, 34, 30, 255)              # air hose fitting
             if (2 <= x <= 5 and 2 <= y <= 5): return metal(fx, fy, x, y, 1.2)
             return metal(fx, fy, x, y, dome * .85)
-    _paint(px, (32, 0, 8, 8, 8), helmet)
-    if glass == "abyssal":
-        for q in ((42, 11), (45, 11)): px[q] = (90, 255, 220, 255); ep[q] = (90, 255, 220, 255)
+    _clear(px, (64, 64, 8, 8, 8))                              # baby head inner overlay
+    for hx, hy in ((32, 0), (96, 48)):                         # adult head .525 layer, then the baby head's
+        faces = _faces(hx, hy, 8, 8, 8)
+        _paint(px, (hx, hy, 8, 8, 8), helmet)
+        if glass == "abyssal":
+            fx, fy = faces["front"][:2]
+            for q in ((fx + 2, fy + 3), (fx + 5, fy + 3)): px[q] = (90, 255, 220, 255); ep[q] = (90, 255, 220, 255)
 
     # ---- suit cloth helper (fold rows, seams, stains)
     def cloth(fx, fy, x, y, fw, fh, k=1.0):

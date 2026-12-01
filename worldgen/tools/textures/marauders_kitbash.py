@@ -9,12 +9,13 @@ weighted rules per marauder kind:
   zombie  - land raiders: plains/taiga/snow folk, some jungle/savanna/swamp; rough trades (leatherworker, weaponsmith,
             butcher, armorer, toolsmith, fletcher...), none of the bookish ones (librarian, cleric, cartographer).
   husk    - desert/savanna raiders: wraps and light clothes, leather and weapon trades.
-  drowned - coast and swamp raiders: mostly fishermen, swamp folk; plus bell-helmet divers (marauders.diver).
+  drowned - deep sea marauders: every one is a bell-helmet diver (marauders.diver) over a swamp/fisher villager, whose
+            face shows through the helmet window; the helmet is on the baby head too.
 No base villager repeats within a kind and no outfit combination repeats. Profession arm layers are refitted between
 the 4-wide and 3-wide arm boxes to match the base. Then the marauders.py passes: grime on everything, torn sleeves/legs
 on ~30%, a few thaumic / NeoVitae duplicates, divers. Babies (rule 1) use the first part of each range (the base
 villagers' own child heads). The models (cem) come from the combos zip; its dead skins are not used.
-Every drowned (not only the divers) wears a breathing rig: mouthpiece mask + back tank / chest air bladder / twin tanks.
+rebreather() (mouthpiece mask + tanks/bladder) is kept but unused since I-29 (all drowned are divers).
 sounds.json: zombie, husk and drowned ambient/hurt/death (and drowned's _water ones) play pillager/vindicator voices by
 sound-event reference (no new audio; steps, door-breaking, swim and trident sounds stay); en_us.json renames the subtitles.
 Writes Marauders.zip, marauders_manifest.csv (in the zip) and marauders_sheet.png (every variant, front view).
@@ -37,7 +38,7 @@ KINDS = {  # adult variants, babies (first n), corrupted duplicates per kind, ty
     "husk": dict(n=20, baby=8, corrupt=3, types={"desert": 4, "savanna": 2},
                  profs={None: 5, "leatherworker": 3, "butcher": 2, "weaponsmith": 2, "fletcher": 2, "shepherd": 1,
                         "nitwit": 1, "toolsmith": 1}),
-    "drowned": dict(n=20, baby=8, corrupt=3, divers=12, types={"swamp": 4, "plains": 1, "taiga": 1, "jungle": 1},
+    "drowned": dict(n=24, baby=8, corrupt=0, all_divers=True, types={"swamp": 4, "plains": 1, "taiga": 1, "jungle": 1},
                     profs={"fisherman": 6, None: 3, "leatherworker": 2, "butcher": 1, "nitwit": 1, "shepherd": 1}),
 }
 HEAD = [(0, 0, 64, 16), (96, 0, 128, 16), (64, 48, 128, 64), (64, 64, 96, 80), (31, 111, 65, 128)]
@@ -202,8 +203,9 @@ def main():
                      + (f" + {p}{pv if pv > 1 else ''}" if p else "")
             if len(skins) >= K["baby"] and r.random() < .3:
                 im, part = M.torn(im, uv, seed + 1); recipe += f" + torn {part}"
-            if mob == "drowned":
-                im, rig = rebreather(im, seed + 2); recipe += f" + {rig}"
+            if K.get("all_divers"):                                   # every drowned is a deep sea diver
+                im, em, desc = M.diver(im, seed + 3); recipe = f"diver: {desc} (over {recipe})"
+                skins.append((im, em, recipe)); continue
             skins.append((im, None, recipe))
         n_adult = len(skins)
         for kind in ("thaumic", "vitae"):

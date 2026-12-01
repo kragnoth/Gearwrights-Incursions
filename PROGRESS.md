@@ -445,3 +445,14 @@ Kragnoth: all drowned should spawn with some way to breathe underwater; do the s
   lower) replaced by pillager + vindicator voices via sound-event references (no new audio); husk pitched .92, drowned
   .85. Steps, door breaking, swim, trident and conversion sounds unchanged. lang/en_us.json renames the subtitles
   ("Marauder mutters", "Sea marauder gurgles through a mask"...). Entity names themselves are not renamed yet.
+
+## Pass I-29 (2026-11-30) - every drowned is a diver; why divers never showed; client 0.1.6 Dev
+Kragnoth: all drowned should use the diving suit; the diving suit never spawned in 0.1.2 (log from that instance).
+- Cause: the I-20..I-24 marauders.py copied the combos' husk/drowned.properties, which only had `skins.1=1-40` (no
+  baby rule, no adult range), so husk/drowned never picked anything past 40 - all divers and madness variants there
+  were unreachable. Log shows Marauders.zip loaded fine (ETF/EMF OK). The kitbash pack (I-27+) writes
+  `skins.1=1-<baby>` + `baby.1=true` and `skins.2=1-<all>` for every mob.
+- Drowned are now 24 divers only (over kitbashed swamp/fisher villagers, varied helmet metal, suit, glass, wear);
+  no plain or madness drowned. marauders.diver also paints the helmet on the baby head (head3 .525 layer, glowing
+  abyssal eyes included) and clears the baby inner head overlay. rebreather() kept but unused.
+- Totals: zombie 60, husk 26, drowned 24.
