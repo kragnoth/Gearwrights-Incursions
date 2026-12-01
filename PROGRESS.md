@@ -421,3 +421,17 @@ I-17 script changes were in 0.1.1/0.1.2, the stale 1.0.7 Alpha zip in dist preda
   structure_tiers header now lists the CE loot). Dead `removeKilnBrass` switch removed (CE has no alloy-kiln brass).
 - DELETED: kubejs/server_scripts/progression/40_brass.js (empty handler; harmless if left behind by an unzip-over).
 - dist cleaned to only 0.1.3 Dev zips.
+
+## Pass I-27 (2026-11-30) - Marauders kitbashed from living Human Era villagers, client 0.1.4 Dev
+Kragnoth: kitbash marauders from Human Era alone (as Hollow Dead made its zombies) - a curated set that suits each
+marauder type, avoids on-screen repeats but isn't overdone in volume.
+- NEW `worldgen/tools/textures/marauders_kitbash.py <combos zip (models only)> <HE zip> <out>`. HE's villager.jem and the
+  combo zombie/husk/drowned models share one 128x128 UV layout, so each marauder = base villager (+ another same-build
+  villager's head in ~30%) + biome type layer + profession layer, by weighted rules per kind (zombie: plains/taiga/snow
+  raiders, rough trades, no librarian/cleric/cartographer; husk: desert/savanna; drowned: swamp folk, mostly
+  fishermen). No base villager or outfit combo repeats within a kind; profession arm layers refitted 4<->3-wide to the
+  base's arms. Then marauders.py passes: grime all, torn ~30% of adults, thaumic/NeoVitae duplicates, divers.
+- Set: zombie 48 + 6 thaumic + 6 vitae = 60; husk 20 + 3 + 3 = 26; drowned 20 + 3 + 3 + 12 divers = 38. Babies = first
+  16/8/8 (the base villagers' own child heads). No dead skins or dead-pack emissives at all.
+- marauders.py (dead-combo conversion) kept as the library for grime/torn/corrupt/diver; its own output is retired.
+- pack/overrides/resourcepacks/Marauders.zip replaced; client 0.1.4 Dev built.
