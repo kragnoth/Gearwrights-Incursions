@@ -63,7 +63,7 @@ PROGRESS_hollow.md for superseded scripts and the independent ones):
 9_14, 9_20, 9_19, 9_22, 9_16, 9_33, 9_76, 9_78, 9_82, 9_83, 9_91, 9_92, 9_93, 9_95, 8_9
 ```
 (`N` = `tools/gen_passN.py`; 9_96 retired in I-5), then the Incursions generators: `gen_i2` (needs the cog-and-cultivar
-repo's data dir), `gen_i3` (needs the Windswept jar), `gen_i5` (Incision scrub), `gen_i10` (pre-corruption settlements), `gen_i13` (living hamlets), `gen_i14` (active stations, no lore), `gen_i36` (Hollow system out), `gen_i37` (pre-Incursion landmarks), `gen_i39` (researchers + notes), `gen_i41` (chapel), `gen_i42` (minehead), `gen_i43` (place notes), `gen_i44` (living leftovers + id renames; generators after it must use the new ids), `gen_i45` (piglin hold), `gen_i49` (skill trees + ledger; gen_i40 retired - it edited the old skill_tree category), `gen_i51` (Thin Places + Salt and Vis quest chapters, faction advancements, structure tags), `gen_i52` (Relearning the Old Ways: Thaumaturgy chapter), `gen_i53` (Relearning the Old Ways: Vitaemancy chapter), then `python3 build.py data` from the root.
+repo's data dir), `gen_i3` (needs the Windswept jar), `gen_i5` (Incision scrub), `gen_i10` (pre-corruption settlements), `gen_i13` (living hamlets), `gen_i14` (active stations, no lore), `gen_i36` (Hollow system out), `gen_i37` (pre-Incursion landmarks), `gen_i39` (researchers + notes), `gen_i41` (chapel), `gen_i42` (minehead), `gen_i43` (place notes), `gen_i44` (living leftovers + id renames; generators after it must use the new ids), `gen_i45` (piglin hold), `gen_i49` (skill trees + ledger; gen_i40 retired - it edited the old skill_tree category), `gen_i51` (Thin Places + Salt and Vis quest chapters, faction advancements, structure tags), `gen_i52` (Relearning the Old Ways: Thaumaturgy chapter), `gen_i53` (Relearning the Old Ways: Vitaemancy chapter), `gen_i56` (LAST: placed villagers get their Offers), then `python3 build.py data` from the root.
 
 ## Roadmap (pencilled in 2026-12-01, Kragnoth away from his PC; passes that need no in-game testing)
 1. DONE (I-51): quests for new content - Thin Places (sites, researchers, the Convergence choice) and Salt and Vis
@@ -949,3 +949,17 @@ Thin Places, Salt and Vis, both Relearning chapters and Coke and Steel).
 - Quest progress on the remapped quests resets in existing test worlds (dev only).
 - Noted, not fixed: NeoForge logs "kskills_perks-common.toml is not correct. Correcting" - every key/section and value
   in the pack file matches the 1.7.0 spec (types, ranges, lists checked); valid values survive the correction.
+
+## Pass I-56 (2026-12-01) - worldgen deadlock: placed villagers carry their trades; client 0.1.32 Dev
+Kragnoth's 0.1.30 game hard-locked (ModernFix watchdog: one tick 40 s, 80 s, 120 s ...). Thread dump: Worker-Main-4 was
+placing one of our structure templates; saving its villager into the ProtoChunk called getOffers -> updateTrades ->
+TreasureMapForEmeralds -> findNearestMapStructure -> ServerChunkCache.getChunk(...).join(), while the Server thread sat
+in managedBlock waiting on that worker. Every villager in our templates (188, in 132 templates: miners, keepers,
+researchers, villagers of the hamlets, holds, lighthouse, chapel ...) had no "Offers" tag, so worldgen rolled the trades;
+cartographers (26) carry explorer-map trades (and Supplementaries' adventurer maps), which search for structures.
+- NEW `worldgen/tools/gen_i56.py`, LAST in the regen order: every villager in every template under worldgen/datapack
+  gets an explicit Offers list - two plain level-1 trades for its profession, no maps (none/nitwit: empty). Higher
+  levels still roll their trades at run time, on the server thread, where a structure search is safe.
+- build.py check: a villager without Offers in one of our templates is an error.
+- Not ours: other mods' structures that place cartographers with no trades can hit the same vanilla bug.
+- Open: verify in game - exploring new chunks no longer locks; a placed cartographer trades paper and maps.

@@ -177,6 +177,23 @@ def check_text(errs):
                 errs.append(f"{f.relative_to(OVERRIDES)}: exponent in expression '{m.group(1)}'")
 
 
+def check_villagers(errs):
+    """A villager in one of our structure templates must carry its trades ("Offers"): otherwise worldgen rolls them while
+    saving the entity, and a map trade's structure search deadlocks chunk generation (I-56)."""
+    sys.path.insert(0, str(ROOT / "worldgen/tools"))
+    import nbtrw
+    for o in OWN_NS:
+        for f in sorted((OVERRIDES / "kubejs/data" / o).glob("structure/**/*.nbt")):
+            try:
+                ents = nbtrw.read(f.read_bytes())[1].get("entities")
+            except Exception as e:
+                errs.append(f"{f.name}: unreadable NBT ({e})"); continue
+            for x in (ents[1][1] if ents else []):
+                n = x.get("nbt", (10, {}))[1]
+                if n.get("id", (8, ""))[1] == "minecraft:villager" and "Offers" not in n:
+                    errs.append(f"{f.relative_to(OVERRIDES / 'kubejs/data')}: villager without Offers (worldgen deadlock risk)")
+
+
 def known_items():
     """Item ids the mods really have, from the instance reference (worldgen/reference/datapack_workbench.zip):
     item models, item.* lang keys and ids named in recipes/loot/advancements. None if the reference is missing."""
@@ -262,6 +279,7 @@ def check():
     check_kubejs(errs)
     ns = check_server_mods(errs)
     check_text(errs)
+    check_villagers(errs)
     items = check_items(errs)
     print(f"checked {nj} JSON files, KubeJS scripts, structure sets, {ns} server mods, quest/skill text"
           + ((", item ids" + (" (GI_MODS_DIR)" if os.environ.get("GI_MODS_DIR") else " (reference only: warnings)"))
