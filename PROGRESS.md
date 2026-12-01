@@ -505,6 +505,5 @@ corruption. Choices: thaumic = warp with local flux boosting; NeoVitae = soul ne
 ## Open (2026-11-30, from Kragnoth)
 - Angry zombies use the wrong textures (they pick up the Marauder zombie skins); they need their own texture overrides if
   we keep them.
-- Sanguine Rot vision didn't trigger in his test: check `/wastelandvision status`, the instance's [corruption_visions]
-  config + jar, logs for "Corruption vision", and the OP bypass (creativeBypass/bypassPermissionLevel). Option: make
-  per-player locks apply to ops (bypass only escapes forceVision).
+- RESOLVED: Sanguine Rot "not triggering" was the OP bypass; works with creativeBypass = false, bypassPermissionLevel = 5
+  in the world's serverconfig/wastelandvision-server.toml. Option still open: per-player locks apply to ops too.
