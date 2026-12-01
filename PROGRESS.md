@@ -572,3 +572,14 @@ Kragnoth: the Hollow system won't be in this pack (it's a prequel, built on new 
 - Kept: Nether foundry (replaces fortresses), dying_world:map/* tags, HollowDead.zip (zombie skins), Gearwright's Seal +
   incursion alloys (still in other recipes). Quests had no Hollow references left (I-14).
 - Generators that write the removed files (gen_pass9_44/46/48/53 etc.) stay in the Hollow chain; gen_i36 undoes them.
+
+## Hand sweep after I-36 (2026-12-01) - no Hollow remnants left in the pack
+Checked by hand: every kubejs script/asset/lang, the built datapack (Mob Rules, uniques, sets, loot, structures, tags,
+advancements, skill tree text/tags), quests + quest lang, configs/defaultconfigs, options.txt keybinds, server/, build.py.
+No references remain to the_hollow, residue/escapement items, gh_hollow/gh_residue/gh_escaped, wv_occult_foundry,
+doppelganger, Hollowed set or the Hollow uniques. Deliberate leftovers: kskills [hollow] section (off; mod-generated
+keys still name gearwrights:foundry_residue - inert), .installed_examples listing occult_foundry (keeps it deleted),
+HollowDead.zip (zombie skins), the "Escapement" cooldown node in the skill tree (a clock-part name, unrelated).
+- Open: the 4 Guild uniques (brandts_waxed_hood, gales_bank_shovel, marshs_field_boots, penitents_lamp) are orphaned -
+  their only source was the quest rewards removed in I-14 ("chance": {} = no random drop). Give them a source or remove.
+- Open: creative items have no survival route since the Escapement chain went (I-36) - intended?
