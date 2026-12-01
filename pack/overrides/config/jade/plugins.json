@@ -1,4 +1,7 @@
 {
+  "blightworks": {
+    "blight": true
+  },
   "minecraft": {
     "item_storage.show_name_amount": 5,
     "furnace": true,
@@ -110,9 +113,6 @@
   "fluidlogistics": {
     "snow_golem_freezer_icon": true
   },
-  "immersiveengineering": {
-    "multiblock_icon": true
-  },
   "jade": {
     "coordinates.rel": false,
     "registry_name.special": false,
@@ -153,6 +153,14 @@
     "villager": true,
     "converter": true,
     "breeder": true
+  },
+  "creativeengineering": {
+    "coke_oven": true,
+    "distilling_tank": true,
+    "fermenting_vat": true,
+    "diesel_engine": true,
+    "press_die": true,
+    "blast_furnace": true
   },
   "supplementaries": {
     "hat_stand": true

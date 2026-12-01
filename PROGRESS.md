@@ -503,7 +503,29 @@ corruption. Choices: thaumic = warp with local flux boosting; NeoVitae = soul ne
   corruption locks override it and hand back to it when they lift.
 
 ## Open (2026-11-30, from Kragnoth)
-- Angry zombies use the wrong textures (they pick up the Marauder zombie skins); they need their own texture overrides if
-  we keep them.
+- DONE (I-33, his Marauders_Thaumaturge.zip): angry zombies used the wrong textures.
 - RESOLVED: Sanguine Rot "not triggering" was the OP bypass; works with creativeBypass = false, bypassPermissionLevel = 5
   in the world's serverconfig/wastelandvision-server.toml. Option still open: per-player locks apply to ops too.
+
+## Pass I-33 (2026-12-01) - instance export merged; Marauders retired; kskills_perks 1.6.0; client 0.1.10 Dev
+Kragnoth's export (gearwrights_incursion_latest.zip): Marauders not used after all - zombies back on Hollow Dead; revert
+the kskills Marauder code, keep the corruption visions; keep his I-32-era kskills values; keep the pack's quest IDs.
+- kskills_perks 1.6.0 (kskills-perks 1306138): `[marauders]` module, Zombie/Husk mixins and accessors removed; corruption
+  visions unchanged. Jar in pack/overrides/mods (1.5.0 jar DELETED).
+- Resource packs: Marauders.zip DELETED; his Marauders_Thaumaturge.zip added (re-lays Thaumaturge's brainy zombie/
+  husk/drowned + czombie textures onto the 128x128 combo models - the "angry zombies" fix); options.txt from the export
+  (HollowDead.zip + Marauders_Thaumaturge.zip on, vision packs thaumic_taint/sanguine_rot on, JEI keys).
+- Marauder data DELETED from kubejs_base (and the built datapack): minecraft loot_table entities/zombie, husk, drowned;
+  tags/entity_type/undead.json - zombies are undead with vanilla loot again. config/kskills_perks-common.toml: only the
+  [marauders] section removed (crop_chance, revenant = wither_skeleton, nether_biome_swaps = [] kept).
+- Wasteland Vision: config + defaultconfigs server toml = forceVision false, forcedVision "", creativeBypass false,
+  bypassPermissionLevel 5 (corruption locks hold for ops too); client activeVision "". So no vision at start (the I-? todo).
+- Manifest: Wasteland Visions CF entry 1799504 out and server-mods 0.24.5 line out (both had been lost from I-32); the
+  0.24.6 jar is bundled.
+- Taken from the export: cultivar-server, workbenchwisdom-rules (CE armour upgrades), jade, jei client + new jei/server,
+  thaumaturge aspect_index, ftbchunks-client, new creativeengineering-server/-client, blightworks-server.
+  DELETED: config/kskills_perks-server.toml (stale; kskills has only a common config). Not taken: .bak files,
+  spark/activity.json, wastelandvision generated mappings/.generated/README, kubejs/README.txt, the Coke and Steel
+  chapter (only regenerated task IDs).
+- marauders.py / marauders_kitbash.py stay in worldgen/tools/textures as retired tools.
+- Angry-zombie texture item: done by Marauders_Thaumaturge.zip (his).
