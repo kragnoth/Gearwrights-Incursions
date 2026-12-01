@@ -1,0 +1,7 @@
+{
+  "replace": false,
+  "values": [
+    "#dying_world:has_structure/scouting_site_temperate",
+    "#dying_world:has_structure/scouting_site_wild"
+  ]
+}

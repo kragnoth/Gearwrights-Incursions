@@ -2,19 +2,19 @@
   "replace": false,
   "values": [
     {
-      "id": "#dying_world:has_structure/concrete_pad_temperate",
+      "id": "#dying_world:has_structure/scouting_site_temperate",
       "required": false
     },
     {
-      "id": "#dying_world:has_structure/concrete_pad_cold",
+      "id": "#dying_world:has_structure/scouting_site_cold",
       "required": false
     },
     {
-      "id": "#dying_world:has_structure/concrete_pad_arid",
+      "id": "#dying_world:has_structure/scouting_site_arid",
       "required": false
     },
     {
-      "id": "#dying_world:has_structure/concrete_pad_wild",
+      "id": "#dying_world:has_structure/scouting_site_wild",
       "required": false
     }
   ]

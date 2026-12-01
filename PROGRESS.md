@@ -63,7 +63,7 @@ PROGRESS_hollow.md for superseded scripts and the independent ones):
 9_14, 9_20, 9_19, 9_22, 9_16, 9_33, 9_76, 9_78, 9_82, 9_83, 9_91, 9_92, 9_93, 9_95, 8_9
 ```
 (`N` = `tools/gen_passN.py`; 9_96 retired in I-5), then the Incursions generators: `gen_i2` (needs the cog-and-cultivar
-repo's data dir), `gen_i3` (needs the Windswept jar), `gen_i5` (Incision scrub), `gen_i10` (pre-corruption settlements), `gen_i13` (living hamlets), `gen_i14` (active stations, no lore), `gen_i36` (Hollow system out), `gen_i37` (pre-Incursion landmarks), `gen_i39` (researchers + notes), `gen_i41` (chapel), `gen_i42` (minehead), `gen_i43` (place notes), then `python3 build.py data` from the root.
+repo's data dir), `gen_i3` (needs the Windswept jar), `gen_i5` (Incision scrub), `gen_i10` (pre-corruption settlements), `gen_i13` (living hamlets), `gen_i14` (active stations, no lore), `gen_i36` (Hollow system out), `gen_i37` (pre-Incursion landmarks), `gen_i39` (researchers + notes), `gen_i41` (chapel), `gen_i42` (minehead), `gen_i43` (place notes), `gen_i44` (living leftovers + id renames; must run LAST), then `python3 build.py data` from the root.
 
 ## Open items
 **Verify in game**
@@ -706,3 +706,31 @@ he edits).
   so ordinary village houses don't get his notes.
 - Open: Kragnoth to edit the drafts (timeline, last day, blame lines, names Ivo/Pike/Hesketh); next lore items: rumour maps,
   Guild notice boards, thinning oddities, nether foundry/End lore pass, named villagers.
+
+## Pass I-44 (2026-12-01) - Hollow leftovers made living, internal ids renamed; client 0.1.20 Dev
+Kragnoth: zombies stay (still a feature); mines = active communities, no tar/water sections, well lit, spawners kept but
+half walled off with signs of tampering; lighthouse keeper; foundry as a research site; concrete pads = small active
+scouting sites; conservatory active; fortified holds less worn; internal ids renamed; rusty stations as is.
+- NEW `worldgen/tools/gen_i44.py` (regen order: LAST generator, after gen_i43 - it renames files other generators write).
+  - industrial mineshaft: flooded_/tarred_ tunnels out of the pool; tar drums -> drums, broken windows -> steel factory
+    windows, rotting crates -> weathered, cobwebs out; every lamp lit, no flicker; miners: head (mason + toolsmith),
+    hubs, workshops, offices (cartographer/librarian). Spawner rooms: bars + boards across z=3 with a pried gap, KEEP OUT
+    sign (Survey Office), lever left ON, redstone through the gap into a redstone block at the spawner, glass casing half
+    removed, the room's floodlight off (the spawner side stays dark so it still spawns).
+  - lighthouse: fisherman keeper; moss/cracks mostly repaired.
+  - nether foundry: cracked bricks mostly repaired; hall armorer + toolsmith + weaponsmith + golem, barracks mason, terrace
+    cleric; spawn_overrides {} (like the Nether station). The kiln's blaze spawner stays.
+  - scouting sites (ex concrete pads): concrete mostly fresh, no cobwebs/moss; scout (cartographer), lit campfire,
+    cartography table, 2 lantern posts, 2 red-flagged survey stakes.
+  - conservatory: decay processor gone; farmer in the greenhouse.
+  - fortified holds: keeps + barricades repaired (85%), floodlights lit; the lived houses untouched.
+  - ids renamed (structures, sets, tags, pools, templates; loot tables keep their names for the LootJS bridge):
+    dying_world abandoned_cabin* -> frontier_cabin*, abandoned_smithy* -> frontier_smithy*, plague_house -> scholar_house,
+    scavenger_stronghold* -> fortified_hold*, concrete_pad_* -> scouting_site_*; reality_incursions derelict_conservatory
+    -> conservatory. Quest chapter 17ef47503a06bf01 structure task updated. Reference check: every pool/start/biome/set/
+    jigsaw target resolves.
+- DELETED: 601 files under pack/overrides/kubejs/data (old-name copies of the renamed files, the 4 flooded/tarred
+  mineshaft templates, reality_incursions processor_list/derelict_decay.json).
+- GAP: wither skeletons have no spawn now (vanilla fortresses are off; the foundry no longer spawns them) - Dragonslayer
+  needs 3 wither skeleton skulls. NEXT: a fortress replacement with wither skeletons + blaze spawners.
+- Open: verify in game (spawner rooms still spawn; villagers stay inside; renamed /locate ids).

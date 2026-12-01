@@ -75,7 +75,7 @@ Years count back from the pack's start ("year 0"); the player arrives in year 0.
   already buried there - an obsidian shape with no tool marks, a geode that rings, bones nobody can name, and at a few,
   one side's work from before anyone living (the thinning has happened before).
 - **The plague house:** home of E. Hesketh, the Reclusive Scholar, a Guild archivist who resigned over the gates and
-  keeps an index of thin places. (Still the "plague_house" id; rename later.)
+  keeps an index of thin places. (id dying_world:scholar_house since I-44.)
 
 ## Naming
 - Before the event: **the Convergence** (Guild term, hopeful); "the thinning" for the erosion people notice.
@@ -96,7 +96,8 @@ Years count back from the pack's start ("year 0"); the player arrives in year 0.
 - Research gates / stations / sunken lab / sculk site / proving grounds: the Guild's work, staffed and active.
 - Plague house: the Reclusive Scholar's house (E. Hesketh, ex-Guild archivist; see Place lore).
 - Hermit cottage, tinker workshop, smithies, trapper/hunter cabins: frontier locals.
-- Nether foundry: the Guild's industry in the Nether (lore pass later).
+- Nether foundry: the Guild's research foundry in the Nether, staffed (I-44); keeps a blaze spawner as a contained specimen.
+- Scouting sites (I-44): small Guild survey camps. Mineshafts (industrial): active Guild mining communities.
 - The chapel is built (I-41, reality_incursions:chapel; blood and thaumic transepts, crypt); lore under Place lore.
 - The minehead is built (I-42, reality_incursions:minehead): mostly plain ore mines; an excavation variant digs to a
   buried find, neutral (obsidian obelisk, geode, fossil) or one per side; lore under Place lore.
@@ -113,4 +114,3 @@ Years count back from the pack's start ("year 0"); the player arrives in year 0.
 - Each researcher's fuller backstory (homes decided: one per station, I-39).
 - Mod-specific keystone hooks for later (Create stress, warp, LP, contracts).
 - Found-note system (written books in loot via global loot modifiers, as the Hollow's lore_* modifiers were).
-- Rename the internal plague_house / abandoned_* ids once their new names are settled.

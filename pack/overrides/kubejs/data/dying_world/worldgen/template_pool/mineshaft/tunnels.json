@@ -150,42 +150,6 @@
           }
         ]
       }
-    },
-    {
-      "weight": 1,
-      "element": {
-        "element_type": "minecraft:single_pool_element",
-        "location": "dying_world:mineshaft/flooded_1",
-        "processors": "dying_world:mineshaft_no_float",
-        "projection": "rigid"
-      }
-    },
-    {
-      "weight": 1,
-      "element": {
-        "element_type": "minecraft:single_pool_element",
-        "location": "dying_world:mineshaft/tarred_1",
-        "processors": "dying_world:mineshaft_no_float",
-        "projection": "rigid"
-      }
-    },
-    {
-      "weight": 1,
-      "element": {
-        "element_type": "minecraft:single_pool_element",
-        "location": "dying_world:mineshaft/flooded_2",
-        "processors": "dying_world:mineshaft_no_float",
-        "projection": "rigid"
-      }
-    },
-    {
-      "weight": 1,
-      "element": {
-        "element_type": "minecraft:single_pool_element",
-        "location": "dying_world:mineshaft/tarred_2",
-        "processors": "dying_world:mineshaft_no_float",
-        "projection": "rigid"
-      }
     }
   ]
 }

@@ -25,23 +25,23 @@
       "weight": 3
     },
     {
-      "structure": "dying_world:abandoned_cabin",
+      "structure": "dying_world:frontier_cabin",
       "weight": 8
     },
     {
-      "structure": "dying_world:abandoned_cabin_oak",
+      "structure": "dying_world:frontier_cabin_oak",
       "weight": 5
     },
     {
-      "structure": "dying_world:abandoned_cabin_dark_oak",
+      "structure": "dying_world:frontier_cabin_dark_oak",
       "weight": 2
     },
     {
-      "structure": "dying_world:abandoned_smithy",
+      "structure": "dying_world:frontier_smithy",
       "weight": 2
     },
     {
-      "structure": "dying_world:abandoned_smithy_arid",
+      "structure": "dying_world:frontier_smithy_arid",
       "weight": 1
     },
     {
@@ -53,7 +53,7 @@
       "weight": 6
     },
     {
-      "structure": "dying_world:plague_house",
+      "structure": "dying_world:scholar_house",
       "weight": 8
     },
     {
@@ -61,19 +61,19 @@
       "weight": 5
     },
     {
-      "structure": "dying_world:concrete_pad_temperate",
+      "structure": "dying_world:scouting_site_temperate",
       "weight": 3
     },
     {
-      "structure": "dying_world:concrete_pad_cold",
+      "structure": "dying_world:scouting_site_cold",
       "weight": 3
     },
     {
-      "structure": "dying_world:concrete_pad_arid",
+      "structure": "dying_world:scouting_site_arid",
       "weight": 3
     },
     {
-      "structure": "dying_world:concrete_pad_wild",
+      "structure": "dying_world:scouting_site_wild",
       "weight": 3
     },
     {

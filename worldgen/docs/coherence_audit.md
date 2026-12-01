@@ -16,15 +16,11 @@
 | dying_world:shipwrecks | 40/12 | 1 | -: | 2 |
 | dying_world:strongholds | None/None | 1 | -: | 1 |
 | dying_world:sunken_research_lab | 32/5 | 1 | dying_world:shipwrecks:4 | 1 |
-| dying_world:the_hollow | None/None | 1 | -: | 1 |
 
 ## Structures (ours)
 
 | structure | set | biomes | adapt | size/radius | monster spawns | start pool ok |
 |---|---|---|---|---|---|---|
-| dying_world:abandoned_cabin | dying_world:landmarks | 4 | beard_thin | 1/40 | zombie,skeleton,zombie_villager | True |
-| dying_world:abandoned_cabin_dark_oak | dying_world:landmarks | 1 | beard_thin | 1/40 | zombie,skeleton,zombie_villager | True |
-| dying_world:abandoned_cabin_oak | dying_world:landmarks | 3 | beard_thin | 1/40 | zombie,skeleton,zombie_villager | True |
 | dying_world:abandoned_hamlet_desert | dying_world:settlements | 11 | beard_thin | 4/80 | husk,zombie_villager,skeleton,spider | True |
 | dying_world:abandoned_hamlet_plains | dying_world:settlements | 36 | beard_thin | 4/80 | zombie,zombie_villager,skeleton,spider | True |
 | dying_world:abandoned_hamlet_savanna | dying_world:settlements | 5 | beard_thin | 4/80 | zombie,zombie_villager,skeleton,spider | True |
@@ -37,22 +33,25 @@
 | dying_world:abandoned_ruin_snowy | dying_world:landmarks | 12 | beard_thin | 1/80 | stray,zombie,zombie_villager | True |
 | dying_world:abandoned_ruin_swamp | dying_world:landmarks | 8 | beard_thin | 1/32 | zombie,drowned,zombie_villager,spider | True |
 | dying_world:abandoned_ruin_taiga | dying_world:landmarks | 24 | beard_thin | 1/80 | zombie,zombie_villager,skeleton,spider | True |
-| dying_world:abandoned_smithy | dying_world:landmarks | 109 | beard_thin | 1/30 | zombie,skeleton,zombie_villager | True |
-| dying_world:abandoned_smithy_arid | dying_world:landmarks | 21 | beard_thin | 1/30 | zombie,skeleton,zombie_villager | True |
 | dying_world:charnel_crypt | dying_world:landmarks | 60 | none | -/- | - | type tarbound:dry_land |
-| dying_world:collapsed_minehead | dying_world:landmarks | 38 | beard_thin | 1/40 | zombie,spider,cave_spider | True |
-| dying_world:concrete_pad_arid | dying_world:landmarks | 21 | beard_thin | 1/30 | - | True |
-| dying_world:concrete_pad_cold | dying_world:landmarks | 28 | beard_thin | 1/30 | - | True |
-| dying_world:concrete_pad_temperate | dying_world:landmarks | 37 | beard_thin | 1/30 | - | True |
-| dying_world:concrete_pad_wild | dying_world:landmarks | 44 | beard_thin | 1/30 | - | True |
 | dying_world:dig_site_arid | dying_world:landmarks | 21 | beard_thin | 1/16 | - | True |
 | dying_world:dig_site_temp | dying_world:landmarks | 37 | beard_thin | 1/16 | - | True |
 | dying_world:drowned_radio | dying_world:landmarks | 8 | none | -/- | - | type tarbound:dry_land |
+| dying_world:fortified_hold | dying_world:settlements | 130 | beard_thin | 6/80 | - | True |
+| dying_world:fortified_hold_desert | dying_world:settlements | 11 | beard_thin | 6/80 | - | True |
+| dying_world:fortified_hold_plains | dying_world:settlements | 35 | beard_thin | 6/80 | - | True |
+| dying_world:fortified_hold_savanna | dying_world:settlements | 5 | beard_thin | 6/80 | - | True |
+| dying_world:fortified_hold_snowy | dying_world:settlements | 9 | beard_thin | 6/80 | - | True |
+| dying_world:fortified_hold_taiga | dying_world:settlements | 19 | beard_thin | 6/80 | - | True |
+| dying_world:frontier_cabin | dying_world:landmarks | 4 | beard_thin | 1/40 | - | True |
+| dying_world:frontier_cabin_dark_oak | dying_world:landmarks | 1 | beard_thin | 1/40 | - | True |
+| dying_world:frontier_cabin_oak | dying_world:landmarks | 3 | beard_thin | 1/40 | - | True |
+| dying_world:frontier_smithy | dying_world:landmarks | 109 | beard_thin | 1/30 | - | True |
+| dying_world:frontier_smithy_arid | dying_world:landmarks | 21 | beard_thin | 1/30 | - | True |
 | dying_world:hermit_cottage | dying_world:landmarks | 65 | beard_thin | 1/32 | - | True |
 | dying_world:industrial_mineshaft | dying_world:deep_sites | 132 | beard_thin | 16/116 | zombie,skeleton,zombie_villager,drowned | True |
 | dying_world:lighthouse | dying_world:landmarks | 5 | beard_thin | 1/40 | zombie,skeleton,zombie_villager | True |
-| dying_world:nether_foundry | dying_world:nether_foundries | 10 | none | 6/80 | blaze,zombified_piglin,wither_skeleton,skeleton,magma_cube | True |
-| dying_world:plague_house | dying_world:landmarks | 81 | beard_thin | 1/32 | skeleton,zombie | True |
+| dying_world:nether_foundry | dying_world:nether_foundries | 10 | none | 6/80 | - | True |
 | dying_world:proving_grounds | dying_world:deep_sites | 130 | beard_thin | 12/80 | - | True |
 | dying_world:research_end | dying_world:research_end_stations | 1 | beard_box | 4/56 | - | True |
 | dying_world:research_gate_end | dying_world:research_gates | 130 | beard_box | 4/56 | - | True |
@@ -60,23 +59,20 @@
 | dying_world:research_nether | dying_world:research_nether_stations | 10 | beard_box | 4/56 | - | type lithostitched:jigsaw |
 | dying_world:researcher_cabin | dying_world:landmarks | 31 | beard_thin | -/- | - | type tarbound:dry_land |
 | dying_world:road_sign | dying_world:road_signs | 135 | beard_thin | -/- | - | type supplementaries:road_sign |
-| dying_world:ruined_chapel | dying_world:landmarks | 42 | beard_thin | 1/40 | skeleton,zombie | True |
 | dying_world:scavenger_outpost_arid | dying_world:landmarks | 21 | beard_thin | 1/30 | husk,skeleton | True |
 | dying_world:scavenger_outpost_cold | dying_world:landmarks | 28 | beard_thin | 1/30 | stray,zombie,skeleton | True |
 | dying_world:scavenger_outpost_raiders | dying_world:landmarks | 130 | beard_thin | 1/30 | pillager | True |
 | dying_world:scavenger_outpost_temperate | dying_world:landmarks | 37 | beard_thin | 1/30 | zombie,skeleton,zombie_villager | True |
 | dying_world:scavenger_outpost_wild | dying_world:landmarks | 44 | beard_thin | 1/30 | zombie,skeleton,zombie_villager | True |
-| dying_world:scavenger_stronghold | dying_world:settlements | 130 | beard_thin | 6/80 | - | True |
-| dying_world:scavenger_stronghold_desert | dying_world:settlements | 11 | beard_thin | 6/80 | - | True |
-| dying_world:scavenger_stronghold_plains | dying_world:settlements | 35 | beard_thin | 6/80 | - | True |
-| dying_world:scavenger_stronghold_savanna | dying_world:settlements | 5 | beard_thin | 6/80 | - | True |
-| dying_world:scavenger_stronghold_snowy | dying_world:settlements | 9 | beard_thin | 6/80 | - | True |
-| dying_world:scavenger_stronghold_taiga | dying_world:settlements | 19 | beard_thin | 6/80 | - | True |
+| dying_world:scholar_house | dying_world:landmarks | 81 | beard_thin | 1/32 | - | True |
+| dying_world:scouting_site_arid | dying_world:landmarks | 21 | beard_thin | 1/30 | - | True |
+| dying_world:scouting_site_cold | dying_world:landmarks | 28 | beard_thin | 1/30 | - | True |
+| dying_world:scouting_site_temperate | dying_world:landmarks | 37 | beard_thin | 1/30 | - | True |
+| dying_world:scouting_site_wild | dying_world:landmarks | 44 | beard_thin | 1/30 | - | True |
 | dying_world:sculk_research_site | dying_world:sculk_research_site | 1 | beard_box | 7/64 | - | True |
 | dying_world:shipwreck | dying_world:shipwrecks | 11 | - | -/- | - | type minecraft:shipwreck |
 | dying_world:shipwreck_beached | dying_world:shipwrecks | 4 | - | -/- | - | type minecraft:shipwreck |
 | dying_world:sunken_research_lab | dying_world:sunken_research_lab | 5 | beard_box | 8/64 | guardian | True |
-| dying_world:the_hollow | dying_world:the_hollow | 130 | beard_thin | 4/80 | - | True |
 | dying_world:tinker_workshop | dying_world:landmarks | 130 | beard_thin | 1/32 | - | True |
 | dying_world:village_desert | dying_world:settlements | 11 | beard_thin | 6/80 | - | True |
 | dying_world:village_plains | dying_world:settlements | 35 | beard_thin | 6/80 | - | True |
@@ -98,7 +94,7 @@ Biomes in MORE than one survivor-village family (overlap): -
 
 ## Other namespaces referenced from our JSON (biome ids, blocks, types)
 
-regions_unexplored 311, atmospheric 76, environmental 45, windswept 45, autumnity 12, hallmarked 6, reality_incursions 5, lithostitched 3, lodestone 3, mobrules 2, supplementaries 2, realmrpg_skeletons 2, caverns_and_chasms 1
+regions_unexplored 311, atmospheric 76, environmental 45, windswept 45, autumnity 12, reality_incursions 9, lithostitched 3, hallmarked 2, realmrpg_skeletons 2, supplementaries 2
 
 ## Issues (0)
 

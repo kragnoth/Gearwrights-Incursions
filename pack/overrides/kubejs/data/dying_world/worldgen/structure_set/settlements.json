@@ -45,27 +45,27 @@
       "weight": 2
     },
     {
-      "structure": "dying_world:scavenger_stronghold",
+      "structure": "dying_world:fortified_hold",
       "weight": 10
     },
     {
-      "structure": "dying_world:scavenger_stronghold_plains",
+      "structure": "dying_world:fortified_hold_plains",
       "weight": 6
     },
     {
-      "structure": "dying_world:scavenger_stronghold_taiga",
+      "structure": "dying_world:fortified_hold_taiga",
       "weight": 6
     },
     {
-      "structure": "dying_world:scavenger_stronghold_savanna",
+      "structure": "dying_world:fortified_hold_savanna",
       "weight": 6
     },
     {
-      "structure": "dying_world:scavenger_stronghold_desert",
+      "structure": "dying_world:fortified_hold_desert",
       "weight": 6
     },
     {
-      "structure": "dying_world:scavenger_stronghold_snowy",
+      "structure": "dying_world:fortified_hold_snowy",
       "weight": 6
     },
     {
