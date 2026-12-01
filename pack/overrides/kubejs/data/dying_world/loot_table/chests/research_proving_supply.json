@@ -37,7 +37,8 @@
               "id": "minecraft:poison"
             }
           ],
-          "name": "minecraft:tipped_arrow"
+          "name": "minecraft:tipped_arrow",
+          "quality": 1
         },
         {
           "type": "minecraft:item",
@@ -56,7 +57,8 @@
               "id": "minecraft:slowness"
             }
           ],
-          "name": "minecraft:tipped_arrow"
+          "name": "minecraft:tipped_arrow",
+          "quality": 1
         },
         {
           "type": "minecraft:item",
@@ -103,7 +105,8 @@
               "function": "minecraft:set_count"
             }
           ],
-          "name": "minecraft:acacia_planks"
+          "name": "minecraft:acacia_planks",
+          "quality": 1
         },
         {
           "type": "minecraft:item",
@@ -118,7 +121,8 @@
               "function": "minecraft:set_count"
             }
           ],
-          "name": "minecraft:moss_block"
+          "name": "minecraft:moss_block",
+          "quality": 1
         },
         {
           "type": "minecraft:item",
@@ -133,7 +137,8 @@
               "function": "minecraft:set_count"
             }
           ],
-          "name": "minecraft:bone_meal"
+          "name": "minecraft:bone_meal",
+          "quality": 1
         },
         {
           "type": "minecraft:item",
@@ -148,7 +153,8 @@
               "function": "minecraft:set_count"
             }
           ],
-          "name": "minecraft:tuff"
+          "name": "minecraft:tuff",
+          "quality": 1
         },
         {
           "type": "minecraft:item",
@@ -163,7 +169,8 @@
               "function": "minecraft:set_count"
             }
           ],
-          "name": "minecraft:torch"
+          "name": "minecraft:torch",
+          "quality": 1
         },
         {
           "type": "minecraft:item",
@@ -178,7 +185,8 @@
               "id": "minecraft:regeneration"
             }
           ],
-          "name": "minecraft:potion"
+          "name": "minecraft:potion",
+          "quality": 1
         },
         {
           "type": "minecraft:item",
@@ -193,7 +201,8 @@
               "id": "minecraft:strength"
             }
           ],
-          "name": "minecraft:potion"
+          "name": "minecraft:potion",
+          "quality": 1
         },
         {
           "type": "minecraft:item",
@@ -225,7 +234,8 @@
               "function": "minecraft:set_count"
             }
           ],
-          "name": "minecraft:milk_bucket"
+          "name": "minecraft:milk_bucket",
+          "quality": 1
         }
       ],
       "rolls": {
@@ -255,11 +265,13 @@
         {
           "type": "minecraft:item",
           "name": "minecraft:ominous_trial_key",
-          "weight": 1
+          "weight": 1,
+          "quality": 2
         },
         {
           "type": "minecraft:empty",
-          "weight": 3
+          "weight": 3,
+          "quality": -1
         }
       ]
     }

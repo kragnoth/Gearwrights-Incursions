@@ -26,7 +26,8 @@
               "options": "#minecraft:on_random_loot"
             }
           ],
-          "name": "minecraft:iron_axe"
+          "name": "minecraft:iron_axe",
+          "quality": 1
         },
         {
           "type": "minecraft:item",
@@ -41,7 +42,8 @@
               "function": "minecraft:set_count"
             }
           ],
-          "name": "minecraft:honeycomb"
+          "name": "minecraft:honeycomb",
+          "quality": 1
         },
         {
           "type": "minecraft:item",

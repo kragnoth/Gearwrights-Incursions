@@ -18,7 +18,8 @@
             }
           ],
           "name": "minecraft:diamond",
-          "weight": 5
+          "weight": 5,
+          "quality": 1
         },
         {
           "type": "minecraft:item",
@@ -66,7 +67,8 @@
             }
           ],
           "name": "minecraft:emerald",
-          "weight": 2
+          "weight": 2,
+          "quality": 2
         },
         {
           "type": "minecraft:item",
@@ -82,24 +84,29 @@
             }
           ],
           "name": "minecraft:beetroot_seeds",
-          "weight": 5
+          "weight": 5,
+          "quality": 1
         },
         {
           "type": "minecraft:item",
           "name": "minecraft:saddle",
-          "weight": 3
+          "weight": 3,
+          "quality": 2
         },
         {
           "type": "minecraft:item",
-          "name": "minecraft:iron_horse_armor"
+          "name": "minecraft:iron_horse_armor",
+          "quality": 3
         },
         {
           "type": "minecraft:item",
-          "name": "minecraft:golden_horse_armor"
+          "name": "minecraft:golden_horse_armor",
+          "quality": 3
         },
         {
           "type": "minecraft:item",
-          "name": "minecraft:diamond_horse_armor"
+          "name": "minecraft:diamond_horse_armor",
+          "quality": 3
         },
         {
           "type": "minecraft:item",
@@ -115,7 +122,8 @@
             }
           ],
           "name": "minecraft:diamond_sword",
-          "weight": 3
+          "weight": 3,
+          "quality": 2
         },
         {
           "type": "minecraft:item",
@@ -131,7 +139,8 @@
             }
           ],
           "name": "minecraft:diamond_boots",
-          "weight": 3
+          "weight": 3,
+          "quality": 2
         },
         {
           "type": "minecraft:item",
@@ -147,7 +156,8 @@
             }
           ],
           "name": "minecraft:diamond_chestplate",
-          "weight": 3
+          "weight": 3,
+          "quality": 2
         },
         {
           "type": "minecraft:item",
@@ -163,7 +173,8 @@
             }
           ],
           "name": "minecraft:diamond_leggings",
-          "weight": 3
+          "weight": 3,
+          "quality": 2
         },
         {
           "type": "minecraft:item",
@@ -179,7 +190,8 @@
             }
           ],
           "name": "minecraft:diamond_helmet",
-          "weight": 3
+          "weight": 3,
+          "quality": 2
         },
         {
           "type": "minecraft:item",
@@ -195,7 +207,8 @@
             }
           ],
           "name": "minecraft:diamond_pickaxe",
-          "weight": 3
+          "weight": 3,
+          "quality": 2
         },
         {
           "type": "minecraft:item",
@@ -211,7 +224,8 @@
             }
           ],
           "name": "minecraft:diamond_shovel",
-          "weight": 3
+          "weight": 3,
+          "quality": 2
         },
         {
           "type": "minecraft:item",
@@ -227,7 +241,8 @@
             }
           ],
           "name": "minecraft:iron_sword",
-          "weight": 3
+          "weight": 3,
+          "quality": 2
         },
         {
           "type": "minecraft:item",
@@ -243,7 +258,8 @@
             }
           ],
           "name": "minecraft:iron_boots",
-          "weight": 3
+          "weight": 3,
+          "quality": 2
         },
         {
           "type": "minecraft:item",
@@ -259,7 +275,8 @@
             }
           ],
           "name": "minecraft:iron_chestplate",
-          "weight": 3
+          "weight": 3,
+          "quality": 2
         },
         {
           "type": "minecraft:item",
@@ -275,7 +292,8 @@
             }
           ],
           "name": "minecraft:iron_leggings",
-          "weight": 3
+          "weight": 3,
+          "quality": 2
         },
         {
           "type": "minecraft:item",
@@ -291,7 +309,8 @@
             }
           ],
           "name": "minecraft:iron_helmet",
-          "weight": 3
+          "weight": 3,
+          "quality": 2
         },
         {
           "type": "minecraft:item",
@@ -307,7 +326,8 @@
             }
           ],
           "name": "minecraft:iron_pickaxe",
-          "weight": 3
+          "weight": 3,
+          "quality": 2
         },
         {
           "type": "minecraft:item",
@@ -323,7 +343,8 @@
             }
           ],
           "name": "minecraft:iron_shovel",
-          "weight": 3
+          "weight": 3,
+          "quality": 2
         }
       ],
       "rolls": {
@@ -337,11 +358,13 @@
       "entries": [
         {
           "type": "minecraft:empty",
-          "weight": 14
+          "weight": 14,
+          "quality": -1
         },
         {
           "type": "minecraft:item",
-          "name": "minecraft:spire_armor_trim_smithing_template"
+          "name": "minecraft:spire_armor_trim_smithing_template",
+          "quality": 3
         }
       ],
       "rolls": 1.0

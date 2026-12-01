@@ -26,17 +26,20 @@
                 "max": 6
               }
             }
-          ]
+          ],
+          "quality": -1
         },
         {
           "type": "minecraft:item",
           "name": "minecraft:map",
-          "weight": 2
+          "weight": 2,
+          "quality": 1
         },
         {
           "type": "minecraft:item",
           "name": "minecraft:compass",
-          "weight": 2
+          "weight": 2,
+          "quality": 1
         },
         {
           "type": "minecraft:item",
@@ -66,7 +69,8 @@
                 "max": 3
               }
             }
-          ]
+          ],
+          "quality": 1
         },
         {
           "type": "minecraft:item",
@@ -96,7 +100,8 @@
                 "max": 2
               }
             }
-          ]
+          ],
+          "quality": 1
         },
         {
           "type": "minecraft:item",
@@ -126,7 +131,8 @@
                 "max": 2
               }
             }
-          ]
+          ],
+          "quality": 1
         },
         {
           "type": "minecraft:item",
@@ -141,7 +147,8 @@
                 "max": 3
               }
             }
-          ]
+          ],
+          "quality": 1
         },
         {
           "type": "minecraft:item",
@@ -156,7 +163,8 @@
                 "max": 5
               }
             }
-          ]
+          ],
+          "quality": -1
         }
       ]
     }

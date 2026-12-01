@@ -17,7 +17,8 @@
                 "max": 9
               }
             }
-          ]
+          ],
+          "quality": -1
         },
         {
           "type": "minecraft:item",
@@ -42,22 +43,26 @@
             {
               "function": "minecraft:enchant_randomly"
             }
-          ]
+          ],
+          "quality": 1
         },
         {
           "type": "minecraft:item",
           "name": "minecraft:writable_book",
-          "weight": 2
+          "weight": 2,
+          "quality": 2
         },
         {
           "type": "minecraft:item",
           "name": "minecraft:compass",
-          "weight": 2
+          "weight": 2,
+          "quality": 2
         },
         {
           "type": "minecraft:item",
           "name": "minecraft:map",
-          "weight": 3
+          "weight": 3,
+          "quality": 1
         },
         {
           "type": "minecraft:item",
@@ -72,7 +77,8 @@
                 "max": 4
               }
             }
-          ]
+          ],
+          "quality": 1
         }
       ]
     },
@@ -141,7 +147,8 @@
                 "max": 2
               }
             }
-          ]
+          ],
+          "quality": 1
         },
         {
           "type": "minecraft:item",
@@ -156,7 +163,8 @@
                 "max": 2
               }
             }
-          ]
+          ],
+          "quality": 1
         },
         {
           "type": "minecraft:item",
@@ -182,7 +190,8 @@
               "function": "minecraft:set_potion",
               "id": "minecraft:slow_falling"
             }
-          ]
+          ],
+          "quality": 1
         }
       ]
     }

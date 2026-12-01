@@ -63,7 +63,7 @@ PROGRESS_hollow.md for superseded scripts and the independent ones):
 9_14, 9_20, 9_19, 9_22, 9_16, 9_33, 9_76, 9_78, 9_82, 9_83, 9_91, 9_92, 9_93, 9_95, 8_9
 ```
 (`N` = `tools/gen_passN.py`; 9_96 retired in I-5), then the Incursions generators: `gen_i2` (needs the cog-and-cultivar
-repo's data dir), `gen_i3` (needs the Windswept jar), `gen_i5` (Incision scrub), `gen_i10` (pre-corruption settlements), `gen_i13` (living hamlets), `gen_i14` (active stations, no lore), `gen_i36` (Hollow system out), `gen_i37` (pre-Incursion landmarks), `gen_i39` (researchers + notes), `gen_i41` (chapel), `gen_i42` (minehead), `gen_i43` (place notes), `gen_i44` (living leftovers + id renames; generators after it must use the new ids), `gen_i45` (piglin hold), `gen_i49` (skill trees + ledger; gen_i40 retired - it edited the old skill_tree category), `gen_i51` (Thin Places + Salt and Vis quest chapters, faction advancements, structure tags), `gen_i52` (Relearning the Old Ways: Thaumaturgy chapter), `gen_i53` (Relearning the Old Ways: Vitaemancy chapter), `gen_i56` (LAST: placed villagers get their Offers), then `python3 build.py data` from the root.
+repo's data dir), `gen_i3` (needs the Windswept jar), `gen_i5` (Incision scrub), `gen_i10` (pre-corruption settlements), `gen_i13` (living hamlets), `gen_i14` (active stations, no lore), `gen_i36` (Hollow system out), `gen_i37` (pre-Incursion landmarks), `gen_i39` (researchers + notes), `gen_i41` (chapel), `gen_i42` (minehead), `gen_i43` (place notes), `gen_i44` (living leftovers + id renames; generators after it must use the new ids), `gen_i45` (piglin hold), `gen_i49` (skill trees + ledger; gen_i40 retired - it edited the old skill_tree category), `gen_i51` (Thin Places + Salt and Vis quest chapters, faction advancements, structure tags), `gen_i52` (Relearning the Old Ways: Thaumaturgy chapter), `gen_i53` (Relearning the Old Ways: Vitaemancy chapter), `gen_i56` (placed villagers get their Offers), `gen_i59` (LAST: chest loot quality for Luck), then `python3 build.py data` from the root.
 
 ## Roadmap (pencilled in 2026-12-01, Kragnoth away from his PC; passes that need no in-game testing)
 1. DONE (I-51): quests for new content - Thin Places (sites, researchers, the Convergence choice) and Salt and Vis
@@ -989,3 +989,13 @@ tool-type nodes for real effects, and use bigger steps - "I'd like to feel it ev
   Spirits: Puffish fortune is fortune LEVELS (a fraction = chance of +1): Dealer 0.05 -> 0.5, Brandt's Bargain 0.1 -> 1.
 - Stacking: Homestead's Pit alone x2.4 mining speed x1.55 break speed (about x3.7); every tree maxed about x9.4, which is
   near instant-mining stone with an iron pickaxe - fine as endgame across three trees, tune down if it's too much.
+
+## Pass I-59 (2026-12-01) - our chest loot responds to Luck; client 0.1.35 Dev
+Kragnoth: add quality values to our own chest tables (Luck only moves entries that set "quality": weight + quality*luck;
+a chest rolls with the opener's Luck; none of ours had any).
+- NEW `worldgen/tools/gen_i59.py`, LAST in the regen order: every chest table in dying_world / reality_incursions
+  (generator output, kubejs_base and Kragnoth's user_overrides - quality only added there) gets, per pool of 2+ entries:
+  rarity (heaviest weight / own weight) <2 -> 0, <4 -> +1, <8 -> +2, >=8 -> +3; junk (rotten flesh, bones, string,
+  sticks, dirt, gravel, paper, coal, ...) and empty entries -> -1; existing qualities untouched.
+  114 tables, 105 changed, 1446 entries.
+- Not touched: notes/archaeology/entity tables, other mods' chests (NeoVitae's dungeons already use quality).

@@ -50,7 +50,8 @@
                 "max": 2
               }
             }
-          ]
+          ],
+          "quality": 1
         },
         {
           "type": "minecraft:item",
@@ -65,7 +66,8 @@
                 "max": 4
               }
             }
-          ]
+          ],
+          "quality": 1
         },
         {
           "type": "minecraft:item",
@@ -80,7 +82,8 @@
                 "max": 12
               }
             }
-          ]
+          ],
+          "quality": 1
         },
         {
           "type": "minecraft:item",
@@ -95,12 +98,14 @@
                 "max": 2
               }
             }
-          ]
+          ],
+          "quality": 1
         },
         {
           "type": "minecraft:item",
           "name": "minecraft:golden_apple",
-          "weight": 1
+          "weight": 1,
+          "quality": 2
         },
         {
           "type": "minecraft:item",
@@ -120,7 +125,8 @@
         {
           "type": "minecraft:item",
           "name": "minecraft:name_tag",
-          "weight": 1
+          "weight": 1,
+          "quality": 2
         },
         {
           "type": "minecraft:item",
@@ -130,7 +136,8 @@
             {
               "function": "minecraft:enchant_randomly"
             }
-          ]
+          ],
+          "quality": 1
         }
       ]
     }

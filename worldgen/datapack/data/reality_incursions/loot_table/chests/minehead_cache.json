@@ -51,7 +51,8 @@
                 "max": 10
               }
             }
-          ]
+          ],
+          "quality": -1
         },
         {
           "type": "minecraft:item",
@@ -81,7 +82,8 @@
                 "max": 3
               }
             }
-          ]
+          ],
+          "quality": 1
         },
         {
           "type": "minecraft:item",
@@ -96,7 +98,8 @@
                 "max": 6
               }
             }
-          ]
+          ],
+          "quality": 1
         },
         {
           "type": "minecraft:item",
@@ -111,7 +114,8 @@
                 "max": 4
               }
             }
-          ]
+          ],
+          "quality": 2
         },
         {
           "type": "minecraft:item",
@@ -126,7 +130,8 @@
                 "max": 4
               }
             }
-          ]
+          ],
+          "quality": -1
         },
         {
           "type": "minecraft:item",
@@ -156,7 +161,8 @@
                 "max": 24
               }
             }
-          ]
+          ],
+          "quality": -1
         }
       ]
     }

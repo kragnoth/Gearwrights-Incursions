@@ -81,7 +81,8 @@
                 "max": 3
               }
             }
-          ]
+          ],
+          "quality": 1
         },
         {
           "type": "minecraft:item",
@@ -111,7 +112,8 @@
                 "max": 8
               }
             }
-          ]
+          ],
+          "quality": 1
         },
         {
           "type": "minecraft:item",
@@ -126,12 +128,14 @@
                 "max": 6
               }
             }
-          ]
+          ],
+          "quality": -1
         },
         {
           "type": "minecraft:item",
           "name": "minecraft:lead",
-          "weight": 2
+          "weight": 2,
+          "quality": 1
         },
         {
           "type": "minecraft:item",
@@ -146,7 +150,8 @@
                 "max": 6
               }
             }
-          ]
+          ],
+          "quality": -1
         },
         {
           "type": "minecraft:item",
@@ -161,7 +166,8 @@
                 "max": 6
               }
             }
-          ]
+          ],
+          "quality": 1
         },
         {
           "type": "minecraft:item",
@@ -220,7 +226,8 @@
         {
           "type": "minecraft:item",
           "name": "minecraft:nautilus_shell",
-          "weight": 1
+          "weight": 1,
+          "quality": 1
         },
         {
           "type": "minecraft:item",
@@ -240,7 +247,8 @@
         {
           "type": "minecraft:item",
           "name": "minecraft:name_tag",
-          "weight": 1
+          "weight": 1,
+          "quality": 1
         },
         {
           "type": "minecraft:item",
@@ -255,7 +263,8 @@
                 "max": 0.8
               }
             }
-          ]
+          ],
+          "quality": 1
         }
       ]
     }

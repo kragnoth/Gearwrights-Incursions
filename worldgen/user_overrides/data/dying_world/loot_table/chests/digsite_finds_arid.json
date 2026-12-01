@@ -18,7 +18,8 @@
             }
           ],
           "name": "minecraft:diamond",
-          "weight": 5
+          "weight": 5,
+          "quality": 2
         },
         {
           "type": "minecraft:item",
@@ -82,7 +83,8 @@
             }
           ],
           "name": "minecraft:bone",
-          "weight": 25
+          "weight": 25,
+          "quality": -1
         },
         {
           "type": "minecraft:item",
@@ -98,7 +100,8 @@
             }
           ],
           "name": "minecraft:spider_eye",
-          "weight": 25
+          "weight": 25,
+          "quality": -1
         },
         {
           "type": "minecraft:item",
@@ -114,7 +117,8 @@
             }
           ],
           "name": "minecraft:rotten_flesh",
-          "weight": 25
+          "weight": 25,
+          "quality": -1
         },
         {
           "type": "minecraft:item",
@@ -129,12 +133,14 @@
         {
           "type": "minecraft:item",
           "name": "minecraft:golden_horse_armor",
-          "weight": 10
+          "weight": 10,
+          "quality": 1
         },
         {
           "type": "minecraft:item",
           "name": "minecraft:diamond_horse_armor",
-          "weight": 5
+          "weight": 5,
+          "quality": 2
         },
         {
           "type": "minecraft:item",
@@ -155,11 +161,13 @@
         {
           "type": "minecraft:item",
           "name": "minecraft:enchanted_golden_apple",
-          "weight": 2
+          "weight": 2,
+          "quality": 3
         },
         {
           "type": "minecraft:empty",
-          "weight": 15
+          "weight": 15,
+          "quality": -1
         }
       ],
       "rolls": 2
@@ -181,7 +189,8 @@
             }
           ],
           "name": "minecraft:bone",
-          "weight": 10
+          "weight": 10,
+          "quality": -1
         },
         {
           "type": "minecraft:item",
@@ -213,7 +222,8 @@
             }
           ],
           "name": "minecraft:rotten_flesh",
-          "weight": 10
+          "weight": 10,
+          "quality": -1
         },
         {
           "type": "minecraft:item",
@@ -229,7 +239,8 @@
             }
           ],
           "name": "minecraft:string",
-          "weight": 10
+          "weight": 10,
+          "quality": -1
         },
         {
           "type": "minecraft:item",
@@ -255,7 +266,8 @@
       "entries": [
         {
           "type": "minecraft:empty",
-          "weight": 6
+          "weight": 6,
+          "quality": -1
         },
         {
           "type": "minecraft:item",
@@ -266,7 +278,8 @@
               "function": "minecraft:set_count"
             }
           ],
-          "name": "minecraft:dune_armor_trim_smithing_template"
+          "name": "minecraft:dune_armor_trim_smithing_template",
+          "quality": 2
         }
       ],
       "rolls": 1.0

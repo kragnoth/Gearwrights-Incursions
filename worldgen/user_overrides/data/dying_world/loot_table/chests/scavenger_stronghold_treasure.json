@@ -50,7 +50,8 @@
             }
           ],
           "name": "minecraft:ancient_debris",
-          "weight": 4
+          "weight": 4,
+          "quality": 1
         },
         {
           "type": "minecraft:item",
@@ -70,7 +71,8 @@
             }
           ],
           "name": "minecraft:diamond_sword",
-          "weight": 6
+          "weight": 6,
+          "quality": 1
         },
         {
           "type": "minecraft:item",
@@ -90,7 +92,8 @@
             }
           ],
           "name": "minecraft:diamond_chestplate",
-          "weight": 6
+          "weight": 6,
+          "quality": 1
         },
         {
           "type": "minecraft:item",
@@ -110,7 +113,8 @@
             }
           ],
           "name": "minecraft:diamond_helmet",
-          "weight": 6
+          "weight": 6,
+          "quality": 1
         },
         {
           "type": "minecraft:item",
@@ -130,7 +134,8 @@
             }
           ],
           "name": "minecraft:diamond_leggings",
-          "weight": 6
+          "weight": 6,
+          "quality": 1
         },
         {
           "type": "minecraft:item",
@@ -150,32 +155,38 @@
             }
           ],
           "name": "minecraft:diamond_boots",
-          "weight": 6
+          "weight": 6,
+          "quality": 1
         },
         {
           "type": "minecraft:item",
           "name": "minecraft:diamond_sword",
-          "weight": 6
+          "weight": 6,
+          "quality": 1
         },
         {
           "type": "minecraft:item",
           "name": "minecraft:diamond_chestplate",
-          "weight": 5
+          "weight": 5,
+          "quality": 1
         },
         {
           "type": "minecraft:item",
           "name": "minecraft:diamond_helmet",
-          "weight": 5
+          "weight": 5,
+          "quality": 1
         },
         {
           "type": "minecraft:item",
           "name": "minecraft:diamond_boots",
-          "weight": 5
+          "weight": 5,
+          "quality": 1
         },
         {
           "type": "minecraft:item",
           "name": "minecraft:diamond_leggings",
-          "weight": 5
+          "weight": 5,
+          "quality": 1
         },
         {
           "type": "minecraft:item",
@@ -191,7 +202,8 @@
             }
           ],
           "name": "minecraft:diamond",
-          "weight": 5
+          "weight": 5,
+          "quality": 1
         },
         {
           "type": "minecraft:item",
@@ -203,11 +215,13 @@
             }
           ],
           "name": "minecraft:enchanted_golden_apple",
-          "weight": 2
+          "weight": 2,
+          "quality": 2
         },
         {
           "type": "minecraft:empty",
-          "weight": 9
+          "weight": 9,
+          "quality": -1
         }
       ],
       "rolls": 1
@@ -358,11 +372,13 @@
       "entries": [
         {
           "type": "minecraft:empty",
-          "weight": 11
+          "weight": 11,
+          "quality": -1
         },
         {
           "type": "minecraft:item",
-          "name": "minecraft:snout_armor_trim_smithing_template"
+          "name": "minecraft:snout_armor_trim_smithing_template",
+          "quality": 3
         }
       ],
       "rolls": 1.0
@@ -372,11 +388,13 @@
       "entries": [
         {
           "type": "minecraft:item",
-          "name": "minecraft:netherite_upgrade_smithing_template"
+          "name": "minecraft:netherite_upgrade_smithing_template",
+          "quality": 1
         },
         {
           "type": "minecraft:empty",
-          "weight": 2
+          "weight": 2,
+          "quality": -1
         }
       ],
       "rolls": 1
@@ -387,11 +405,13 @@
         {
           "type": "minecraft:item",
           "name": "minecraft:vex_armor_trim_smithing_template",
-          "weight": 3
+          "weight": 3,
+          "quality": 2
         },
         {
           "type": "minecraft:empty",
-          "weight": 17
+          "weight": 17,
+          "quality": -1
         }
       ],
       "dw_marker": "9-13 vex"

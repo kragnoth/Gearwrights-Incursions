@@ -20,7 +20,8 @@
                 "max": 8
               }
             }
-          ]
+          ],
+          "quality": -1
         },
         {
           "type": "minecraft:item",
@@ -50,7 +51,8 @@
                 "max": 4
               }
             }
-          ]
+          ],
+          "quality": 1
         },
         {
           "type": "minecraft:item",
@@ -65,7 +67,8 @@
                 "max": 4
               }
             }
-          ]
+          ],
+          "quality": -1
         },
         {
           "type": "minecraft:item",
@@ -80,7 +83,8 @@
                 "max": 3
               }
             }
-          ]
+          ],
+          "quality": 1
         }
       ]
     },
@@ -105,7 +109,8 @@
         {
           "type": "minecraft:item",
           "name": "minecraft:spyglass",
-          "weight": 1
+          "weight": 1,
+          "quality": 1
         },
         {
           "type": "minecraft:item",
@@ -125,7 +130,8 @@
         {
           "type": "minecraft:item",
           "name": "minecraft:name_tag",
-          "weight": 1
+          "weight": 1,
+          "quality": 1
         },
         {
           "type": "minecraft:item",
@@ -134,7 +140,8 @@
         },
         {
           "type": "minecraft:empty",
-          "weight": 3
+          "weight": 3,
+          "quality": -1
         }
       ]
     }

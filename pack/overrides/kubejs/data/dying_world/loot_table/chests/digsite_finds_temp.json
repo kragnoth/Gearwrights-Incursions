@@ -18,7 +18,8 @@
             }
           ],
           "name": "minecraft:diamond",
-          "weight": 3
+          "weight": 3,
+          "quality": 2
         },
         {
           "type": "minecraft:item",
@@ -34,7 +35,8 @@
             }
           ],
           "name": "minecraft:iron_ingot",
-          "weight": 10
+          "weight": 10,
+          "quality": 1
         },
         {
           "type": "minecraft:item",
@@ -82,7 +84,8 @@
             }
           ],
           "name": "minecraft:emerald",
-          "weight": 2
+          "weight": 2,
+          "quality": 3
         },
         {
           "type": "minecraft:item",
@@ -98,7 +101,8 @@
             }
           ],
           "name": "minecraft:bone",
-          "weight": 20
+          "weight": 20,
+          "quality": -1
         },
         {
           "type": "minecraft:item",
@@ -114,24 +118,29 @@
             }
           ],
           "name": "minecraft:rotten_flesh",
-          "weight": 16
+          "weight": 16,
+          "quality": -1
         },
         {
           "type": "minecraft:item",
           "name": "minecraft:saddle",
-          "weight": 3
+          "weight": 3,
+          "quality": 2
         },
         {
           "type": "minecraft:item",
-          "name": "minecraft:iron_horse_armor"
+          "name": "minecraft:iron_horse_armor",
+          "quality": 3
         },
         {
           "type": "minecraft:item",
-          "name": "minecraft:golden_horse_armor"
+          "name": "minecraft:golden_horse_armor",
+          "quality": 3
         },
         {
           "type": "minecraft:item",
-          "name": "minecraft:diamond_horse_armor"
+          "name": "minecraft:diamond_horse_armor",
+          "quality": 3
         },
         {
           "type": "minecraft:item",
@@ -142,7 +151,8 @@
               "options": "#minecraft:on_random_loot"
             }
           ],
-          "name": "minecraft:book"
+          "name": "minecraft:book",
+          "quality": 3
         }
       ],
       "rolls": 3
@@ -152,7 +162,8 @@
       "entries": [
         {
           "type": "minecraft:empty",
-          "weight": 2
+          "weight": 2,
+          "quality": -1
         },
         {
           "type": "minecraft:item",
@@ -163,7 +174,8 @@
               "function": "minecraft:set_count"
             }
           ],
-          "name": "minecraft:wild_armor_trim_smithing_template"
+          "name": "minecraft:wild_armor_trim_smithing_template",
+          "quality": 1
         }
       ],
       "rolls": 1.0

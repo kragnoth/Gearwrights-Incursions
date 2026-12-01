@@ -26,7 +26,8 @@
               "options": "#minecraft:on_random_loot"
             }
           ],
-          "name": "minecraft:diamond_axe"
+          "name": "minecraft:diamond_axe",
+          "quality": 3
         },
         {
           "type": "minecraft:item",
@@ -46,7 +47,8 @@
               "function": "minecraft:set_damage"
             }
           ],
-          "name": "minecraft:diamond_pickaxe"
+          "name": "minecraft:diamond_pickaxe",
+          "quality": 3
         },
         {
           "type": "minecraft:item",
@@ -61,7 +63,8 @@
               "function": "minecraft:set_count"
             }
           ],
-          "name": "minecraft:diamond"
+          "name": "minecraft:diamond",
+          "quality": 3
         },
         {
           "type": "minecraft:item",
@@ -81,7 +84,8 @@
               "function": "minecraft:set_damage"
             }
           ],
-          "name": "minecraft:compass"
+          "name": "minecraft:compass",
+          "quality": 3
         },
         {
           "type": "minecraft:item",
@@ -96,7 +100,8 @@
               "function": "minecraft:set_count"
             }
           ],
-          "name": "minecraft:bucket"
+          "name": "minecraft:bucket",
+          "quality": 3
         },
         {
           "type": "minecraft:item",
@@ -117,7 +122,8 @@
             }
           ],
           "name": "minecraft:golden_axe",
-          "weight": 4
+          "weight": 4,
+          "quality": 1
         },
         {
           "type": "minecraft:item",
@@ -138,7 +144,8 @@
             }
           ],
           "name": "minecraft:golden_pickaxe",
-          "weight": 4
+          "weight": 4,
+          "quality": 1
         },
         {
           "type": "minecraft:item",

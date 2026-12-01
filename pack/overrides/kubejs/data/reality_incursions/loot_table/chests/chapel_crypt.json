@@ -36,7 +36,8 @@
                 "max": 6
               }
             }
-          ]
+          ],
+          "quality": -1
         },
         {
           "type": "minecraft:item",
@@ -51,7 +52,8 @@
                 "max": 4
               }
             }
-          ]
+          ],
+          "quality": -1
         },
         {
           "type": "minecraft:item",
@@ -66,7 +68,8 @@
                 "max": 2
               }
             }
-          ]
+          ],
+          "quality": 2
         },
         {
           "type": "minecraft:item",
@@ -96,7 +99,8 @@
                 "max": 3
               }
             }
-          ]
+          ],
+          "quality": 1
         },
         {
           "type": "minecraft:item",
@@ -111,12 +115,14 @@
                 "max": 4
               }
             }
-          ]
+          ],
+          "quality": 1
         },
         {
           "type": "minecraft:item",
           "name": "minecraft:book",
-          "weight": 3
+          "weight": 3,
+          "quality": 1
         },
         {
           "type": "minecraft:item",
@@ -146,7 +152,8 @@
                 "max": 2
               }
             }
-          ]
+          ],
+          "quality": 1
         },
         {
           "type": "minecraft:item",
@@ -161,7 +168,8 @@
                 "max": 3
               }
             }
-          ]
+          ],
+          "quality": 1
         },
         {
           "type": "minecraft:item",
@@ -176,7 +184,8 @@
                 "max": 2
               }
             }
-          ]
+          ],
+          "quality": 2
         },
         {
           "type": "minecraft:item",
@@ -191,7 +200,8 @@
                 "max": 3
               }
             }
-          ]
+          ],
+          "quality": 1
         },
         {
           "type": "minecraft:item",
@@ -206,7 +216,8 @@
                 "max": 3
               }
             }
-          ]
+          ],
+          "quality": 1
         }
       ]
     }

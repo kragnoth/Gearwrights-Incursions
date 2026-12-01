@@ -13,11 +13,13 @@
               "function": "minecraft:set_count"
             }
           ],
-          "name": "minecraft:lodestone"
+          "name": "minecraft:lodestone",
+          "quality": 1
         },
         {
           "type": "minecraft:empty",
-          "weight": 2
+          "weight": 2,
+          "quality": -1
         }
       ],
       "rolls": 1
@@ -42,7 +44,8 @@
               "options": "#minecraft:on_random_loot"
             }
           ],
-          "name": "minecraft:crossbow"
+          "name": "minecraft:crossbow",
+          "quality": 3
         },
         {
           "type": "minecraft:item",
@@ -57,7 +60,8 @@
               "function": "minecraft:set_count"
             }
           ],
-          "name": "minecraft:spectral_arrow"
+          "name": "minecraft:spectral_arrow",
+          "quality": 3
         },
         {
           "type": "minecraft:item",
@@ -72,7 +76,8 @@
               "function": "minecraft:set_count"
             }
           ],
-          "name": "minecraft:gilded_blackstone"
+          "name": "minecraft:gilded_blackstone",
+          "quality": 3
         },
         {
           "type": "minecraft:item",
@@ -87,7 +92,8 @@
               "function": "minecraft:set_count"
             }
           ],
-          "name": "minecraft:crying_obsidian"
+          "name": "minecraft:crying_obsidian",
+          "quality": 3
         },
         {
           "type": "minecraft:item",
@@ -98,7 +104,8 @@
               "function": "minecraft:set_count"
             }
           ],
-          "name": "minecraft:gold_block"
+          "name": "minecraft:gold_block",
+          "quality": 3
         },
         {
           "type": "minecraft:item",
@@ -113,7 +120,8 @@
               "function": "minecraft:set_count"
             }
           ],
-          "name": "minecraft:gold_ingot"
+          "name": "minecraft:gold_ingot",
+          "quality": 3
         },
         {
           "type": "minecraft:item",
@@ -128,7 +136,8 @@
               "function": "minecraft:set_count"
             }
           ],
-          "name": "minecraft:iron_ingot"
+          "name": "minecraft:iron_ingot",
+          "quality": 3
         },
         {
           "type": "minecraft:item",
@@ -139,22 +148,8 @@
               "function": "minecraft:set_count"
             }
           ],
-          "name": "minecraft:golden_sword"
-        },
-        {
-          "type": "minecraft:item",
-          "functions": [
-            {
-              "add": false,
-              "count": 1.0,
-              "function": "minecraft:set_count"
-            },
-            {
-              "function": "minecraft:enchant_randomly",
-              "options": "#minecraft:on_random_loot"
-            }
-          ],
-          "name": "minecraft:golden_chestplate"
+          "name": "minecraft:golden_sword",
+          "quality": 3
         },
         {
           "type": "minecraft:item",
@@ -169,7 +164,8 @@
               "options": "#minecraft:on_random_loot"
             }
           ],
-          "name": "minecraft:golden_helmet"
+          "name": "minecraft:golden_chestplate",
+          "quality": 3
         },
         {
           "type": "minecraft:item",
@@ -184,7 +180,8 @@
               "options": "#minecraft:on_random_loot"
             }
           ],
-          "name": "minecraft:golden_leggings"
+          "name": "minecraft:golden_helmet",
+          "quality": 3
         },
         {
           "type": "minecraft:item",
@@ -199,7 +196,8 @@
               "options": "#minecraft:on_random_loot"
             }
           ],
-          "name": "minecraft:golden_boots"
+          "name": "minecraft:golden_leggings",
+          "quality": 3
         },
         {
           "type": "minecraft:item",
@@ -214,11 +212,29 @@
               "options": "#minecraft:on_random_loot"
             }
           ],
-          "name": "minecraft:golden_axe"
+          "name": "minecraft:golden_boots",
+          "quality": 3
+        },
+        {
+          "type": "minecraft:item",
+          "functions": [
+            {
+              "add": false,
+              "count": 1.0,
+              "function": "minecraft:set_count"
+            },
+            {
+              "function": "minecraft:enchant_randomly",
+              "options": "#minecraft:on_random_loot"
+            }
+          ],
+          "name": "minecraft:golden_axe",
+          "quality": 3
         },
         {
           "type": "minecraft:empty",
-          "weight": 15
+          "weight": 15,
+          "quality": -1
         }
       ],
       "rolls": 1
@@ -239,7 +255,8 @@
               "function": "minecraft:set_count"
             }
           ],
-          "name": "minecraft:string"
+          "name": "minecraft:string",
+          "quality": -1
         },
         {
           "type": "minecraft:item",
@@ -254,7 +271,8 @@
               "function": "minecraft:set_count"
             }
           ],
-          "name": "minecraft:leather"
+          "name": "minecraft:leather",
+          "quality": -1
         },
         {
           "type": "minecraft:item",
@@ -303,7 +321,8 @@
         },
         {
           "type": "minecraft:empty",
-          "weight": 1
+          "weight": 1,
+          "quality": -1
         }
       ],
       "rolls": 1
@@ -313,11 +332,13 @@
       "entries": [
         {
           "type": "minecraft:empty",
-          "weight": 11
+          "weight": 11,
+          "quality": -1
         },
         {
           "type": "minecraft:item",
-          "name": "minecraft:snout_armor_trim_smithing_template"
+          "name": "minecraft:snout_armor_trim_smithing_template",
+          "quality": 3
         }
       ],
       "rolls": 1.0
@@ -327,11 +348,13 @@
       "entries": [
         {
           "type": "minecraft:empty",
-          "weight": 9
+          "weight": 9,
+          "quality": -1
         },
         {
           "type": "minecraft:item",
-          "name": "minecraft:netherite_upgrade_smithing_template"
+          "name": "minecraft:netherite_upgrade_smithing_template",
+          "quality": 3
         }
       ],
       "rolls": 1.0
@@ -442,7 +465,8 @@
                 "max": 16
               }
             }
-          ]
+          ],
+          "quality": 1
         },
         {
           "type": "minecraft:item",
@@ -457,7 +481,8 @@
                 "max": 32
               }
             }
-          ]
+          ],
+          "quality": 1
         },
         {
           "type": "minecraft:item",
@@ -472,7 +497,8 @@
                 "max": 32
               }
             }
-          ]
+          ],
+          "quality": 1
         },
         {
           "type": "minecraft:item",
@@ -487,7 +513,8 @@
                 "max": 32
               }
             }
-          ]
+          ],
+          "quality": 1
         },
         {
           "type": "minecraft:item",
@@ -502,7 +529,8 @@
                 "max": 6
               }
             }
-          ]
+          ],
+          "quality": 1
         },
         {
           "type": "minecraft:item",
@@ -517,7 +545,8 @@
                 "max": 12
               }
             }
-          ]
+          ],
+          "quality": 1
         },
         {
           "type": "minecraft:item",
@@ -532,7 +561,8 @@
                 "max": 24
               }
             }
-          ]
+          ],
+          "quality": 1
         },
         {
           "type": "minecraft:item",
@@ -547,7 +577,8 @@
                 "max": 16
               }
             }
-          ]
+          ],
+          "quality": 1
         },
         {
           "type": "minecraft:item",
@@ -562,11 +593,13 @@
                 "max": 4
               }
             }
-          ]
+          ],
+          "quality": 2
         },
         {
           "type": "minecraft:empty",
-          "weight": 5
+          "weight": 5,
+          "quality": -1
         }
       ]
     }

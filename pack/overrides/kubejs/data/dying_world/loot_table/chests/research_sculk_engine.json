@@ -17,11 +17,13 @@
               "function": "minecraft:set_count"
             }
           ],
-          "name": "minecraft:enchanted_golden_apple"
+          "name": "minecraft:enchanted_golden_apple",
+          "quality": 2
         },
         {
           "type": "minecraft:item",
-          "name": "minecraft:music_disc_otherside"
+          "name": "minecraft:music_disc_otherside",
+          "quality": 2
         },
         {
           "type": "minecraft:item",
@@ -33,7 +35,8 @@
             }
           ],
           "name": "minecraft:compass",
-          "weight": 2
+          "weight": 2,
+          "quality": 1
         },
         {
           "type": "minecraft:item",
@@ -49,12 +52,14 @@
             }
           ],
           "name": "minecraft:sculk_catalyst",
-          "weight": 2
+          "weight": 2,
+          "quality": 1
         },
         {
           "type": "minecraft:item",
           "name": "minecraft:name_tag",
-          "weight": 2
+          "weight": 2,
+          "quality": 1
         },
         {
           "type": "minecraft:item",
@@ -84,7 +89,8 @@
             }
           ],
           "name": "minecraft:diamond_hoe",
-          "weight": 2
+          "weight": 2,
+          "quality": 1
         },
         {
           "type": "minecraft:item",
@@ -96,7 +102,8 @@
             }
           ],
           "name": "minecraft:lead",
-          "weight": 2
+          "weight": 2,
+          "quality": 1
         },
         {
           "type": "minecraft:item",
@@ -108,7 +115,8 @@
             }
           ],
           "name": "minecraft:diamond_horse_armor",
-          "weight": 2
+          "weight": 2,
+          "quality": 1
         },
         {
           "type": "minecraft:item",
@@ -120,17 +128,20 @@
             }
           ],
           "name": "minecraft:saddle",
-          "weight": 2
+          "weight": 2,
+          "quality": 1
         },
         {
           "type": "minecraft:item",
           "name": "minecraft:music_disc_13",
-          "weight": 2
+          "weight": 2,
+          "quality": 1
         },
         {
           "type": "minecraft:item",
           "name": "minecraft:music_disc_cat",
-          "weight": 2
+          "weight": 2,
+          "quality": 1
         },
         {
           "type": "minecraft:item",
@@ -146,7 +157,8 @@
             }
           ],
           "name": "minecraft:diamond_leggings",
-          "weight": 2
+          "weight": 2,
+          "quality": 1
         },
         {
           "type": "minecraft:item",
@@ -157,7 +169,8 @@
             }
           ],
           "name": "minecraft:book",
-          "weight": 3
+          "weight": 3,
+          "quality": 1
         },
         {
           "type": "minecraft:item",
@@ -173,7 +186,8 @@
             }
           ],
           "name": "minecraft:sculk",
-          "weight": 3
+          "weight": 3,
+          "quality": 1
         },
         {
           "type": "minecraft:item",
@@ -189,7 +203,8 @@
             }
           ],
           "name": "minecraft:sculk_sensor",
-          "weight": 3
+          "weight": 3,
+          "quality": 1
         },
         {
           "type": "minecraft:item",
@@ -205,7 +220,8 @@
             }
           ],
           "name": "minecraft:candle",
-          "weight": 3
+          "weight": 3,
+          "quality": 1
         },
         {
           "type": "minecraft:item",
@@ -221,7 +237,8 @@
             }
           ],
           "name": "minecraft:amethyst_shard",
-          "weight": 3
+          "weight": 3,
+          "quality": 1
         },
         {
           "type": "minecraft:item",
@@ -237,7 +254,8 @@
             }
           ],
           "name": "minecraft:experience_bottle",
-          "weight": 3
+          "weight": 3,
+          "quality": 1
         },
         {
           "type": "minecraft:item",
@@ -253,7 +271,8 @@
             }
           ],
           "name": "minecraft:glow_berries",
-          "weight": 3
+          "weight": 3,
+          "quality": 1
         },
         {
           "type": "minecraft:item",
@@ -269,7 +288,8 @@
             }
           ],
           "name": "minecraft:iron_leggings",
-          "weight": 3
+          "weight": 3,
+          "quality": 1
         },
         {
           "type": "minecraft:item",
@@ -364,7 +384,8 @@
             }
           ],
           "name": "minecraft:bone",
-          "weight": 5
+          "weight": 5,
+          "quality": -1
         },
         {
           "type": "minecraft:item",
@@ -396,7 +417,8 @@
             }
           ],
           "name": "minecraft:coal",
-          "weight": 7
+          "weight": 7,
+          "quality": -1
         }
       ],
       "rolls": {
@@ -410,16 +432,19 @@
       "entries": [
         {
           "type": "minecraft:empty",
-          "weight": 75
+          "weight": 75,
+          "quality": -1
         },
         {
           "type": "minecraft:item",
           "name": "minecraft:ward_armor_trim_smithing_template",
-          "weight": 4
+          "weight": 4,
+          "quality": 3
         },
         {
           "type": "minecraft:item",
-          "name": "minecraft:silence_armor_trim_smithing_template"
+          "name": "minecraft:silence_armor_trim_smithing_template",
+          "quality": 3
         }
       ],
       "rolls": 1.0

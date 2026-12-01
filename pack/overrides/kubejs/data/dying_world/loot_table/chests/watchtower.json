@@ -51,7 +51,8 @@
                 "max": 3
               }
             }
-          ]
+          ],
+          "quality": 1
         },
         {
           "type": "minecraft:item",
@@ -66,7 +67,8 @@
                 "max": 4
               }
             }
-          ]
+          ],
+          "quality": 1
         },
         {
           "type": "minecraft:item",
@@ -96,7 +98,8 @@
                 "max": 6
               }
             }
-          ]
+          ],
+          "quality": -1
         },
         {
           "type": "minecraft:item",
@@ -111,7 +114,8 @@
                 "max": 5
               }
             }
-          ]
+          ],
+          "quality": -1
         },
         {
           "type": "minecraft:item",
@@ -126,7 +130,8 @@
                 "max": 9
               }
             }
-          ]
+          ],
+          "quality": 1
         },
         {
           "type": "minecraft:item",
@@ -141,7 +146,8 @@
                 "max": 4
               }
             }
-          ]
+          ],
+          "quality": -1
         }
       ]
     },
@@ -200,7 +206,8 @@
                 "max": 0.8
               }
             }
-          ]
+          ],
+          "quality": 1
         },
         {
           "type": "minecraft:item",
@@ -215,7 +222,8 @@
                 "max": 0.8
               }
             }
-          ]
+          ],
+          "quality": 1
         },
         {
           "type": "minecraft:item",
@@ -230,17 +238,20 @@
                 "max": 0.8
               }
             }
-          ]
+          ],
+          "quality": 1
         },
         {
           "type": "minecraft:item",
           "name": "minecraft:map",
-          "weight": 2
+          "weight": 2,
+          "quality": 1
         },
         {
           "type": "minecraft:item",
           "name": "minecraft:goat_horn",
-          "weight": 1
+          "weight": 1,
+          "quality": 2
         }
       ]
     }

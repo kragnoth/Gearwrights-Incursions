@@ -17,7 +17,8 @@
                 "max": 9
               }
             }
-          ]
+          ],
+          "quality": -1
         },
         {
           "type": "minecraft:item",
@@ -42,22 +43,26 @@
             {
               "function": "minecraft:enchant_randomly"
             }
-          ]
+          ],
+          "quality": 1
         },
         {
           "type": "minecraft:item",
           "name": "minecraft:writable_book",
-          "weight": 2
+          "weight": 2,
+          "quality": 2
         },
         {
           "type": "minecraft:item",
           "name": "minecraft:compass",
-          "weight": 2
+          "weight": 2,
+          "quality": 2
         },
         {
           "type": "minecraft:item",
           "name": "minecraft:map",
-          "weight": 3
+          "weight": 3,
+          "quality": 1
         },
         {
           "type": "minecraft:item",
@@ -72,7 +77,8 @@
                 "max": 4
               }
             }
-          ]
+          ],
+          "quality": 1
         }
       ]
     },
@@ -107,12 +113,14 @@
                 "max": 2
               }
             }
-          ]
+          ],
+          "quality": 1
         },
         {
           "type": "minecraft:item",
           "name": "minecraft:ghast_tear",
-          "weight": 1
+          "weight": 1,
+          "quality": 2
         },
         {
           "type": "minecraft:item",
@@ -162,7 +170,8 @@
         {
           "type": "minecraft:item",
           "name": "minecraft:flint_and_steel",
-          "weight": 3
+          "weight": 3,
+          "quality": 1
         },
         {
           "type": "minecraft:item",
@@ -177,7 +186,8 @@
                 "max": 3
               }
             }
-          ]
+          ],
+          "quality": 1
         }
       ]
     }

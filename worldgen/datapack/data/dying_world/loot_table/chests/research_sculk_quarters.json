@@ -38,7 +38,8 @@
               "function": "minecraft:set_count"
             }
           ],
-          "name": "minecraft:suspicious_stew"
+          "name": "minecraft:suspicious_stew",
+          "quality": 2
         },
         {
           "type": "minecraft:item",
@@ -53,7 +54,8 @@
               "function": "minecraft:set_count"
             }
           ],
-          "name": "minecraft:golden_carrot"
+          "name": "minecraft:golden_carrot",
+          "quality": 2
         },
         {
           "type": "minecraft:item",
@@ -68,7 +70,8 @@
               "function": "minecraft:set_count"
             }
           ],
-          "name": "minecraft:baked_potato"
+          "name": "minecraft:baked_potato",
+          "quality": 2
         },
         {
           "type": "minecraft:item",
@@ -84,7 +87,8 @@
             }
           ],
           "name": "minecraft:packed_ice",
-          "weight": 2
+          "weight": 2,
+          "quality": 1
         },
         {
           "type": "minecraft:item",

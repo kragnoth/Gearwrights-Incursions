@@ -17,7 +17,8 @@
               "function": "minecraft:set_count"
             }
           ],
-          "name": "minecraft:emerald"
+          "name": "minecraft:emerald",
+          "quality": 1
         },
         {
           "type": "minecraft:item",
@@ -81,7 +82,8 @@
             }
           ],
           "name": "minecraft:cobweb",
-          "weight": 3
+          "weight": 3,
+          "quality": -1
         },
         {
           "type": "minecraft:item",
@@ -128,7 +130,8 @@
               "function": "minecraft:set_damage"
             }
           ],
-          "name": "windswept:wooden_bucket"
+          "name": "windswept:wooden_bucket",
+          "quality": 1
         }
       ],
       "rolls": {

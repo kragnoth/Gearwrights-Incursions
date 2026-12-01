@@ -13,7 +13,8 @@
               "function": "minecraft:set_count"
             }
           ],
-          "name": "minecraft:trial_key"
+          "name": "minecraft:trial_key",
+          "quality": 3
         },
         {
           "type": "minecraft:item",
@@ -29,7 +30,8 @@
             }
           ],
           "name": "minecraft:stick",
-          "weight": 5
+          "weight": 5,
+          "quality": -1
         },
         {
           "type": "minecraft:item",

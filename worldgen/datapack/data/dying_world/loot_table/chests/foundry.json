@@ -18,7 +18,8 @@
             }
           ],
           "name": "minecraft:diamond",
-          "weight": 5
+          "weight": 5,
+          "quality": 1
         },
         {
           "type": "minecraft:item",
@@ -34,7 +35,8 @@
             }
           ],
           "name": "minecraft:iron_ingot",
-          "weight": 5
+          "weight": 5,
+          "quality": 1
         },
         {
           "type": "minecraft:item",
@@ -55,17 +57,20 @@
         {
           "type": "minecraft:item",
           "name": "minecraft:golden_sword",
-          "weight": 5
+          "weight": 5,
+          "quality": 1
         },
         {
           "type": "minecraft:item",
           "name": "minecraft:golden_chestplate",
-          "weight": 5
+          "weight": 5,
+          "quality": 1
         },
         {
           "type": "minecraft:item",
           "name": "minecraft:flint_and_steel",
-          "weight": 5
+          "weight": 5,
+          "quality": 1
         },
         {
           "type": "minecraft:item",
@@ -81,7 +86,8 @@
             }
           ],
           "name": "minecraft:nether_wart",
-          "weight": 5
+          "weight": 5,
+          "quality": 1
         },
         {
           "type": "minecraft:item",
@@ -96,12 +102,14 @@
         {
           "type": "minecraft:item",
           "name": "minecraft:iron_horse_armor",
-          "weight": 5
+          "weight": 5,
+          "quality": 1
         },
         {
           "type": "minecraft:item",
           "name": "minecraft:diamond_horse_armor",
-          "weight": 3
+          "weight": 3,
+          "quality": 2
         },
         {
           "type": "minecraft:item",
@@ -117,7 +125,8 @@
             }
           ],
           "name": "minecraft:obsidian",
-          "weight": 2
+          "weight": 2,
+          "quality": 2
         }
       ],
       "rolls": {
@@ -131,11 +140,13 @@
       "entries": [
         {
           "type": "minecraft:empty",
-          "weight": 14
+          "weight": 14,
+          "quality": -1
         },
         {
           "type": "minecraft:item",
-          "name": "minecraft:rib_armor_trim_smithing_template"
+          "name": "minecraft:rib_armor_trim_smithing_template",
+          "quality": 3
         }
       ],
       "rolls": 1.0
@@ -146,11 +157,13 @@
         {
           "type": "minecraft:item",
           "name": "minecraft:rib_armor_trim_smithing_template",
-          "weight": 3
+          "weight": 3,
+          "quality": 2
         },
         {
           "type": "minecraft:empty",
-          "weight": 17
+          "weight": 17,
+          "quality": -1
         }
       ]
     }

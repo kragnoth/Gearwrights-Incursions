@@ -17,7 +17,8 @@
               "function": "minecraft:set_count"
             }
           ],
-          "name": "minecraft:gold_ingot"
+          "name": "minecraft:gold_ingot",
+          "quality": 2
         },
         {
           "type": "minecraft:item",
@@ -48,7 +49,8 @@
               "function": "minecraft:set_damage"
             }
           ],
-          "name": "windswept:snow_boots"
+          "name": "windswept:snow_boots",
+          "quality": 2
         },
         {
           "type": "minecraft:item",
@@ -64,7 +66,8 @@
             }
           ],
           "name": "minecraft:book",
-          "weight": 2
+          "weight": 2,
+          "quality": 1
         },
         {
           "type": "minecraft:item",
@@ -79,11 +82,13 @@
               "function": "minecraft:set_damage"
             }
           ],
-          "name": "windswept:wooden_bucket"
+          "name": "windswept:wooden_bucket",
+          "quality": 2
         },
         {
           "type": "minecraft:item",
-          "name": "windswept:sweet_snow_cone"
+          "name": "windswept:sweet_snow_cone",
+          "quality": 2
         },
         {
           "type": "minecraft:item",
@@ -115,7 +120,8 @@
             }
           ],
           "name": "windswept:icicles",
-          "weight": 2
+          "weight": 2,
+          "quality": 1
         },
         {
           "type": "minecraft:item",
@@ -147,7 +153,8 @@
             }
           ],
           "name": "minecraft:cobweb",
-          "weight": 3
+          "weight": 3,
+          "quality": -1
         },
         {
           "type": "minecraft:item",
@@ -163,7 +170,8 @@
             }
           ],
           "name": "windswept:holly_sapling",
-          "weight": 2
+          "weight": 2,
+          "quality": 1
         },
         {
           "type": "minecraft:item",
@@ -179,7 +187,8 @@
             }
           ],
           "name": "windswept:cooked_goat",
-          "weight": 2
+          "weight": 2,
+          "quality": 1
         }
       ],
       "rolls": {

@@ -13,7 +13,8 @@
               "function": "minecraft:set_count"
             }
           ],
-          "name": "minecraft:diamond_block"
+          "name": "minecraft:diamond_block",
+          "quality": 3
         },
         {
           "type": "minecraft:item",
@@ -29,7 +30,8 @@
             }
           ],
           "name": "minecraft:emerald_block",
-          "weight": 5
+          "weight": 5,
+          "quality": 2
         },
         {
           "type": "minecraft:item",
@@ -50,7 +52,8 @@
             }
           ],
           "name": "minecraft:diamond_axe",
-          "weight": 5
+          "weight": 5,
+          "quality": 2
         },
         {
           "type": "minecraft:item",
@@ -71,7 +74,8 @@
             }
           ],
           "name": "minecraft:diamond_pickaxe",
-          "weight": 5
+          "weight": 5,
+          "quality": 2
         },
         {
           "type": "minecraft:item",
@@ -87,7 +91,8 @@
             }
           ],
           "name": "minecraft:diamond",
-          "weight": 10
+          "weight": 10,
+          "quality": 1
         },
         {
           "type": "minecraft:item",

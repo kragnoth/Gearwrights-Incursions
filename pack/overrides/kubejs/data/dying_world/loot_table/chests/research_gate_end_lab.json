@@ -77,7 +77,8 @@
                 "max": 5
               }
             }
-          ]
+          ],
+          "quality": 1
         },
         {
           "type": "minecraft:item",
@@ -92,7 +93,8 @@
                 "max": 2
               }
             }
-          ]
+          ],
+          "quality": 1
         },
         {
           "type": "minecraft:item",
@@ -107,7 +109,8 @@
                 "max": 5
               }
             }
-          ]
+          ],
+          "quality": 1
         }
       ]
     },
@@ -157,7 +160,8 @@
                 "max": 2
               }
             }
-          ]
+          ],
+          "quality": 2
         },
         {
           "type": "minecraft:item",
@@ -172,7 +176,8 @@
                 "max": 5
               }
             }
-          ]
+          ],
+          "quality": 1
         },
         {
           "type": "minecraft:item",
@@ -183,7 +188,8 @@
               "function": "minecraft:set_potion",
               "id": "minecraft:night_vision"
             }
-          ]
+          ],
+          "quality": 2
         }
       ]
     }

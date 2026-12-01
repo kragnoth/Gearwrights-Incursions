@@ -17,12 +17,14 @@
         {
           "type": "minecraft:item",
           "name": "minecraft:enchanted_golden_apple",
-          "weight": 2
+          "weight": 2,
+          "quality": 3
         },
         {
           "type": "minecraft:item",
           "name": "minecraft:music_disc_otherside",
-          "weight": 2
+          "weight": 2,
+          "quality": 3
         },
         {
           "type": "minecraft:item",
@@ -42,7 +44,8 @@
         {
           "type": "minecraft:item",
           "name": "minecraft:golden_horse_armor",
-          "weight": 10
+          "weight": 10,
+          "quality": 1
         },
         {
           "type": "minecraft:item",
@@ -52,7 +55,8 @@
         {
           "type": "minecraft:item",
           "name": "minecraft:diamond_horse_armor",
-          "weight": 5
+          "weight": 5,
+          "quality": 2
         },
         {
           "type": "minecraft:item",
@@ -63,7 +67,8 @@
             }
           ],
           "name": "minecraft:book",
-          "weight": 10
+          "weight": 10,
+          "quality": 1
         }
       ],
       "rolls": {
@@ -89,7 +94,8 @@
             }
           ],
           "name": "minecraft:iron_ingot",
-          "weight": 10
+          "weight": 10,
+          "quality": 1
         },
         {
           "type": "minecraft:item",
@@ -105,7 +111,8 @@
             }
           ],
           "name": "minecraft:gold_ingot",
-          "weight": 5
+          "weight": 5,
+          "quality": 2
         },
         {
           "type": "minecraft:item",
@@ -131,7 +138,8 @@
         {
           "type": "minecraft:item",
           "name": "minecraft:bucket",
-          "weight": 10
+          "weight": 10,
+          "quality": 1
         },
         {
           "type": "minecraft:item",
@@ -163,7 +171,8 @@
             }
           ],
           "name": "minecraft:coal",
-          "weight": 15
+          "weight": 15,
+          "quality": -1
         },
         {
           "type": "minecraft:item",
@@ -179,7 +188,8 @@
             }
           ],
           "name": "minecraft:melon_seeds",
-          "weight": 10
+          "weight": 10,
+          "quality": 1
         },
         {
           "type": "minecraft:item",
@@ -195,7 +205,8 @@
             }
           ],
           "name": "minecraft:pumpkin_seeds",
-          "weight": 10
+          "weight": 10,
+          "quality": 1
         },
         {
           "type": "minecraft:item",
@@ -211,7 +222,8 @@
             }
           ],
           "name": "minecraft:beetroot_seeds",
-          "weight": 10
+          "weight": 10,
+          "quality": 1
         }
       ],
       "rolls": {
@@ -237,7 +249,8 @@
             }
           ],
           "name": "minecraft:bone",
-          "weight": 10
+          "weight": 10,
+          "quality": -1
         },
         {
           "type": "minecraft:item",
@@ -269,7 +282,8 @@
             }
           ],
           "name": "minecraft:rotten_flesh",
-          "weight": 10
+          "weight": 10,
+          "quality": -1
         },
         {
           "type": "minecraft:item",
@@ -285,7 +299,8 @@
             }
           ],
           "name": "minecraft:string",
-          "weight": 10
+          "weight": 10,
+          "quality": -1
         }
       ],
       "rolls": 3.0
