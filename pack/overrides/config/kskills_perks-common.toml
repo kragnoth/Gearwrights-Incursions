@@ -138,9 +138,9 @@
 	# Range: 1 ~ 60
 	rancher_seconds = 4
 	#Overclock radius for levels 1/2/3
-	overclock_radius = [6, 8, 12]
+	overclock_radius = [6, 8, 12, 14]
 	#Extra ticks per game tick for levels 1/2/3 (1 = 2x speed)
-	overclock_extra_ticks = [1, 2, 4]
+	overclock_extra_ticks = [1, 2, 4, 6]
 	# Default: 48
 	# Range: 1 ~ 1024
 	overclock_max_per_player = 48

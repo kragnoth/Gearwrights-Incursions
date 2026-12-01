@@ -68,10 +68,11 @@ side of the late-game choice. Their Hallmarked uniques (kept, currently unobtain
   Chandler Brandt (sunken lab) as named master traders; 9 found notes in station chests (2 each + Guild Circular No. 7).
   Their voices in the notes: Gale blunt and practical, Marsh uneasy and curious, the Penitent grave, Brandt cryptic.
 
+- I-40: 'The Convergence' node (30 points spent) leads to four exclusive faction keystones: Gale's Bracing, Marsh's
+  Survey, the Penitent's Vigil, Brandt's Bargain. Tags faction_guild / _thaumic / _blood / _spirits mark the choice.
+
 ## Open
 - Each researcher's fuller backstory (homes decided: one per station, I-39).
-- The four faction keystones: placement on the wheel, costs, effects, and the "one per player" rule (kskills_perks or
-  Pufferfish exclusivity).
-- Whether the Guild uniques come from the keystones, from each side's quest capstone, or both.
+- Mod-specific keystone hooks for later (Create stress, warp, LP, contracts).
 - Found-note system (written books in loot via global loot modifiers, as the Hollow's lore_* modifiers were).
 - Rename the internal plague_house / abandoned_* ids once their new names are settled.

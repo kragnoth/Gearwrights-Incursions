@@ -625,3 +625,20 @@ Kragnoth: researchers one per station; faction keystones = mutually exclusive sk
     in their station's archive/quarters/lab/store chests, plus the Guild's 'Convergence Board, Circular No. 7' in both
     gate archives. Pre-event vocabulary only (the Convergence, the thinning).
 - Open: faction keystones (I-40); unverified in game: researchers spawn inside, trades load, notes roll.
+
+## Pass I-40 (2026-12-01) - faction keystones: the Convergence; client 0.1.16 Dev
+Kragnoth: inner ring gated, existing perks only for now, powers as proposed.
+- NEW `worldgen/tools/gen_i40.py` (edits kubejs_base skill tree; safe to re-run). Fields checked in the Pufferfish's Skills
+  0.19.2 jar: required_spent_points, exclusive connections, puffish_skills:tag, puffish_skills:command (unlock_command runs
+  with server permission, @s = the player).
+  - 'The Convergence' (0,95) off the root: cost 1, needs 30 points spent, tag convergence_seen.
+  - Four keystones below it (y 150), cost 5, need 30 spent, pairwise EXCLUSIVE (one per player; a respec reopens):
+    Gale's Bracing (Guild: Overclock IV, +4 armor, +2 toughness, +20% KB res), Marsh's Survey (Thaumic: Prospector,
+    +10% thaumaturge:vis_discount, +1 luck), the Penitent's Vigil (Blood: Bloodrush, Last Stand, +4 max health),
+    Brandt's Bargain (Spirits: Treasure Hunter, Magnet II, +2 luck). Each: tag faction_<guild|thaumic|blood|spirits> and,
+    on unlock, `hallmarked generate for @s 1 unique=<gales_bank_shovel|marshs_field_boots|penitents_lamp|brandts_waxed_hood>`
+    (arrives Unappraised).
+- kskills_perks-common.toml: overclock_radius [6, 8, 12, 14], overclock_extra_ticks [1, 2, 4, 6] (Overclock IV = 7x, r 14).
+  A regenerated config falls back to 3 entries (level 4 then acts as level 3).
+- Open: unique re-granted after a respec + re-unlock (respec is op-only today); later kskills hooks (Create stress, warp,
+  LP, contracts); quest chapter/notes for the choice; verify in game (gate at 30 spent, exclusion, tags, uniques).

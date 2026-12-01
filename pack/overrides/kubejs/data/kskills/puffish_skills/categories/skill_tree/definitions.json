@@ -22903,5 +22903,464 @@
 				"color": "dark_aqua"
 			}
 		]
+	},
+	"x_convergence": {
+		"title": {
+			"text": "The Convergence",
+			"color": "gold",
+			"bold": true
+		},
+		"description": [
+			"",
+			{
+				"text": "Four researchers, four answers to the thinning.\n",
+				"color": "gray"
+			},
+			{
+				"text": "Beyond this node you may follow only one.",
+				"color": "yellow"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:ender_eye"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "goal"
+			}
+		},
+		"size": 1.1,
+		"cost": 1,
+		"required_spent_points": 30,
+		"rewards": [
+			{
+				"type": "puffish_skills:tag",
+				"data": {
+					"tag": "convergence_seen"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "The Guild calls it progress.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Convergence • Gate • Cost 1 • Needs 30 points spent",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"x_faction_guild": {
+		"title": {
+			"text": "Gale's Bracing",
+			"color": "#c08a4a",
+			"bold": true
+		},
+		"description": [
+			"",
+			{
+				"text": "✦ Overclock IV: machines near you run much faster\n",
+				"color": "light_purple"
+			},
+			{
+				"text": "+4 Armor\n",
+				"color": "green"
+			},
+			{
+				"text": "+2 Armor Toughness\n",
+				"color": "green"
+			},
+			{
+				"text": "+20% Knockback Resistance\n",
+				"color": "green"
+			},
+			{
+				"text": "✦ Gale's Bank Shovel",
+				"color": "light_purple"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "create:cogwheel"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "challenge"
+			}
+		},
+		"size": 1.35,
+		"cost": 5,
+		"required_spent_points": 30,
+		"rewards": [
+			{
+				"type": "kskills_perks:perk",
+				"data": {
+					"perk": "overclock",
+					"level": 4
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.armor",
+					"value": 4,
+					"operation": "add"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.armor_toughness",
+					"value": 2,
+					"operation": "add"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.knockback_resistance",
+					"value": 0.2,
+					"operation": "add"
+				}
+			},
+			{
+				"type": "puffish_skills:tag",
+				"data": {
+					"tag": "faction_guild"
+				}
+			},
+			{
+				"type": "puffish_skills:command",
+				"data": {
+					"unlock_command": "hallmarked generate for @s 1 unique=gales_bank_shovel"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Brace the gates with machinery and order.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Guild • Faction Keystone • Cost 5 • excludes the other three\n",
+				"color": "dark_aqua"
+			},
+			{
+				"text": "Requires: kskills_perks, create, hallmarked",
+				"color": "dark_purple"
+			}
+		],
+		"required_mods": [
+			"kskills_perks",
+			"create",
+			"hallmarked"
+		]
+	},
+	"x_faction_thaumic": {
+		"title": {
+			"text": "Marsh's Survey",
+			"color": "#b070e0",
+			"bold": true
+		},
+		"description": [
+			"",
+			{
+				"text": "✦ Prospector: sense ore around you\n",
+				"color": "light_purple"
+			},
+			{
+				"text": "+10% Vis Discount\n",
+				"color": "green"
+			},
+			{
+				"text": "+1 Luck\n",
+				"color": "green"
+			},
+			{
+				"text": "✦ Marsh's Field Boots",
+				"color": "light_purple"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "thaumaturge:salis_mundus"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "challenge"
+			}
+		},
+		"size": 1.35,
+		"cost": 5,
+		"required_spent_points": 30,
+		"rewards": [
+			{
+				"type": "kskills_perks:perk",
+				"data": {
+					"perk": "prospector",
+					"level": 1
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "thaumaturge:vis_discount",
+					"value": 0.1,
+					"operation": "add"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.luck",
+					"value": 1,
+					"operation": "add"
+				}
+			},
+			{
+				"type": "puffish_skills:tag",
+				"data": {
+					"tag": "faction_thaumic"
+				}
+			},
+			{
+				"type": "puffish_skills:command",
+				"data": {
+					"unlock_command": "hallmarked generate for @s 1 unique=marshs_field_boots"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Learn the thinning, and use what you learn.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Thaumic • Faction Keystone • Cost 5 • excludes the other three\n",
+				"color": "dark_aqua"
+			},
+			{
+				"text": "Requires: kskills_perks, thaumaturge, hallmarked",
+				"color": "dark_purple"
+			}
+		],
+		"required_mods": [
+			"kskills_perks",
+			"thaumaturge",
+			"hallmarked"
+		]
+	},
+	"x_faction_blood": {
+		"title": {
+			"text": "the Penitent's Vigil",
+			"color": "#c0392b",
+			"bold": true
+		},
+		"description": [
+			"",
+			{
+				"text": "✦ Bloodrush: hits heal you after you take damage\n",
+				"color": "light_purple"
+			},
+			{
+				"text": "✦ Last Stand\n",
+				"color": "light_purple"
+			},
+			{
+				"text": "+4 Max Health\n",
+				"color": "green"
+			},
+			{
+				"text": "✦ the Penitent's Lamp",
+				"color": "light_purple"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "neovitae:blood_orb_weak"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "challenge"
+			}
+		},
+		"size": 1.35,
+		"cost": 5,
+		"required_spent_points": 30,
+		"rewards": [
+			{
+				"type": "kskills_perks:perk",
+				"data": {
+					"perk": "bloodrush",
+					"level": 1
+				}
+			},
+			{
+				"type": "kskills_perks:perk",
+				"data": {
+					"perk": "last_stand",
+					"level": 1
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.max_health",
+					"value": 4,
+					"operation": "add"
+				}
+			},
+			{
+				"type": "puffish_skills:tag",
+				"data": {
+					"tag": "faction_blood"
+				}
+			},
+			{
+				"type": "puffish_skills:command",
+				"data": {
+					"unlock_command": "hallmarked generate for @s 1 unique=penitents_lamp"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "What the gates took must be paid back in life.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Blood • Faction Keystone • Cost 5 • excludes the other three\n",
+				"color": "dark_aqua"
+			},
+			{
+				"text": "Requires: kskills_perks, neovitae, hallmarked",
+				"color": "dark_purple"
+			}
+		],
+		"required_mods": [
+			"kskills_perks",
+			"neovitae",
+			"hallmarked"
+		]
+	},
+	"x_faction_spirits": {
+		"title": {
+			"text": "Brandt's Bargain",
+			"color": "#5fb8a0",
+			"bold": true
+		},
+		"description": [
+			"",
+			{
+				"text": "✦ Treasure Hunter\n",
+				"color": "light_purple"
+			},
+			{
+				"text": "✦ Magnet II: items come to you\n",
+				"color": "light_purple"
+			},
+			{
+				"text": "+2 Luck\n",
+				"color": "green"
+			},
+			{
+				"text": "✦ Brandt's Waxed Hood",
+				"color": "light_purple"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "tarbound:blank_contract"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "challenge"
+			}
+		},
+		"size": 1.35,
+		"cost": 5,
+		"required_spent_points": 30,
+		"rewards": [
+			{
+				"type": "kskills_perks:perk",
+				"data": {
+					"perk": "treasure_hunter",
+					"level": 1
+				}
+			},
+			{
+				"type": "kskills_perks:perk",
+				"data": {
+					"perk": "magnet",
+					"level": 2
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.luck",
+					"value": 2,
+					"operation": "add"
+				}
+			},
+			{
+				"type": "puffish_skills:tag",
+				"data": {
+					"tag": "faction_spirits"
+				}
+			},
+			{
+				"type": "puffish_skills:command",
+				"data": {
+					"unlock_command": "hallmarked generate for @s 1 unique=brandts_waxed_hood"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Something already lives between the worlds. Answer it.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Spirits • Faction Keystone • Cost 5 • excludes the other three\n",
+				"color": "dark_aqua"
+			},
+			{
+				"text": "Requires: kskills_perks, tarbound, hallmarked",
+				"color": "dark_purple"
+			}
+		],
+		"required_mods": [
+			"kskills_perks",
+			"tarbound",
+			"hallmarked"
+		]
 	}
 }

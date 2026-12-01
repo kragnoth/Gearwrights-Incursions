@@ -3279,5 +3279,30 @@
 		"x": -40,
 		"y": -308,
 		"definition": "b_ring_e"
+	},
+	"convergence_1": {
+		"x": 0,
+		"y": 95,
+		"definition": "x_convergence"
+	},
+	"faction_guild_1": {
+		"x": -54,
+		"y": 150,
+		"definition": "x_faction_guild"
+	},
+	"faction_thaumic_1": {
+		"x": -18,
+		"y": 150,
+		"definition": "x_faction_thaumic"
+	},
+	"faction_blood_1": {
+		"x": 18,
+		"y": 150,
+		"definition": "x_faction_blood"
+	},
+	"faction_spirits_1": {
+		"x": 54,
+		"y": 150,
+		"definition": "x_faction_spirits"
 	}
 }

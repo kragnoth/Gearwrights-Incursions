@@ -3056,6 +3056,54 @@
 			[
 				"b_stealth_101",
 				"b_magprot_110"
+			],
+			[
+				"awakening_1",
+				"convergence_1"
+			],
+			[
+				"convergence_1",
+				"faction_guild_1"
+			],
+			[
+				"convergence_1",
+				"faction_thaumic_1"
+			],
+			[
+				"convergence_1",
+				"faction_blood_1"
+			],
+			[
+				"convergence_1",
+				"faction_spirits_1"
+			]
+		]
+	},
+	"exclusive": {
+		"bidirectional": [
+			[
+				"faction_guild_1",
+				"faction_thaumic_1"
+			],
+			[
+				"faction_guild_1",
+				"faction_blood_1"
+			],
+			[
+				"faction_guild_1",
+				"faction_spirits_1"
+			],
+			[
+				"faction_thaumic_1",
+				"faction_blood_1"
+			],
+			[
+				"faction_thaumic_1",
+				"faction_spirits_1"
+			],
+			[
+				"faction_blood_1",
+				"faction_spirits_1"
 			]
 		]
 	}
