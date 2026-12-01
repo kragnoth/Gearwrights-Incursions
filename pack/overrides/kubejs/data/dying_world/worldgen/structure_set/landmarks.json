@@ -143,6 +143,10 @@
     {
       "structure": "reality_incursions:chapel",
       "weight": 5
+    },
+    {
+      "structure": "reality_incursions:minehead",
+      "weight": 9
     }
   ],
   "placement": {

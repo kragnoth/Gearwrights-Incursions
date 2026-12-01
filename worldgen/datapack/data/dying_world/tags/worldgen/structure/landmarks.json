@@ -10,7 +10,6 @@
     "dying_world:tinker_workshop",
     "dying_world:plague_house",
     "dying_world:charnel_crypt",
-    "dying_world:collapsed_minehead",
     "dying_world:concrete_pad_temperate",
     "dying_world:concrete_pad_cold",
     "dying_world:concrete_pad_arid",
@@ -21,6 +20,7 @@
     "dying_world:wayside_shrine",
     "dying_world:lighthouse",
     "dying_world:drowned_radio",
-    "reality_incursions:chapel"
+    "reality_incursions:chapel",
+    "reality_incursions:minehead"
   ]
 }

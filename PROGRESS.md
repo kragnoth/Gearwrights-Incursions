@@ -63,7 +63,7 @@ PROGRESS_hollow.md for superseded scripts and the independent ones):
 9_14, 9_20, 9_19, 9_22, 9_16, 9_33, 9_76, 9_78, 9_82, 9_83, 9_91, 9_92, 9_93, 9_95, 8_9
 ```
 (`N` = `tools/gen_passN.py`; 9_96 retired in I-5), then the Incursions generators: `gen_i2` (needs the cog-and-cultivar
-repo's data dir), `gen_i3` (needs the Windswept jar), `gen_i5` (Incision scrub), `gen_i10` (pre-corruption settlements), `gen_i13` (living hamlets), `gen_i14` (active stations, no lore), `gen_i36` (Hollow system out), `gen_i37` (pre-Incursion landmarks), `gen_i39` (researchers + notes), `gen_i41` (chapel), then `python3 build.py data` from the root.
+repo's data dir), `gen_i3` (needs the Windswept jar), `gen_i5` (Incision scrub), `gen_i10` (pre-corruption settlements), `gen_i13` (living hamlets), `gen_i14` (active stations, no lore), `gen_i36` (Hollow system out), `gen_i37` (pre-Incursion landmarks), `gen_i39` (researchers + notes), `gen_i41` (chapel), `gen_i42` (minehead), then `python3 build.py data` from the root.
 
 ## Open items
 **Verify in game**
@@ -662,4 +662,29 @@ candles, end rods, spooky cathedral dressing.
 - DELETED (dying_world stub): worldgen/structure/ruined_chapel.json, worldgen/template_pool/landmarks/ruined_chapel.json,
   tags/worldgen/biome/has_structure/ruined_chapel.json.
 - Open: verify in game (`/place structure reality_incursions:chapel`: pieces join, crypt stair, roofs, candles/holders
-  survive, clerics stay, no flux); chapel lore later; active minehead still stubbed (weight 9).
+  survive, clerics stay, no flux); chapel lore later.
+
+## Pass I-42 (2026-12-01) - the minehead: collapsed_minehead stub replaced by a working jigsaw mine; client 0.1.18 Dev
+Kragnoth: mostly neutral ore mines, some neutral and some faction-themed buried finds; miners alive around the entrance
+with a few below, not in the way; "obelisk" = an obsidian shape (Thaumaturge's eldritch obelisk for the thaumic find).
+- NEW `worldgen/tools/gen_i42.py` (regen order: after gen_i41; imports gen_i41's helpers). `reality_incursions:minehead`,
+  23 pieces in `reality_incursions/structure/minehead/`, pools `reality_incursions:minehead/*`; size 6, radius 80, beard_box.
+  - head (start): timber headframe + Create large cogwheel sheave over a ladder shaft, winding house, lean-to tool shed
+    (stores chest, smithing table, stonecutter, grindstone), spoil heap, cart line; miners: toolsmith + mason.
+  - shaft: 16 deep, timbered, ladder; vertical jigsaws 'aligned' so every piece keeps the head's rotation (ladders line up).
+  - bottom pool: seam_hub 6 (rail drifts: straights, bend, tee, two stopes, ore-face ends; ore in walls incl. Create
+    zinc; miner at the hub, one in stope_1), probe_hub 2 (1-wide survey probes, forks, core-sample ends, a fenced breach
+    into a void; cartographer), excavation 2 (19x16x19 cut dome, ladder tower, props, scaffolds; cartographer + mason).
+  - finds (inside the excavation): obsidian obelisk 3, amethyst geode 2, fossil 2 (suspicious gravel corners), thaumic 1
+    (eldritch obelisk, all six parts placed, on glyphed ancient stone/tile), blood 1 (NeoVitae ritual stone ring, dungeon
+    altar, red candles), spirits 1 (Tarbound tar pool, weeping seep, votive skulls/rack, pitch cask), guild 1 (Create
+    cogwork set in smooth basalt). Unbreakable Thaumaturge stones not used.
+  - Loot: minehead_store, minehead_cache, minehead_dig. Ids checked (Create/Tarbound from the reference index,
+    Thaumaturge/NeoVitae sources).
+- Sim (rotation + connector alignment + overlap + inside-parent rule): all three bottoms build; seam 5-12 drift pieces,
+  probes 3-11; finds always fit.
+- Placement: dying_world landmarks weight 9 (old collapsed_minehead slot); biomes #gearwrights:has_structure/collapsed_minehead.
+- DELETED (dying_world stub): worldgen/structure/collapsed_minehead.json, worldgen/template_pool/landmarks/
+  collapsed_minehead.json, tags/worldgen/biome/has_structure/collapsed_minehead.json.
+- Open: verify in game (`/place structure reality_incursions:minehead` a few times: ladder continuity head->shaft->bottom,
+  drift joins, villagers stay put, obelisk parts render, tar doesn't spread); finds' lore/notes later.

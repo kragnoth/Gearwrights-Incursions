@@ -62,7 +62,8 @@ side of the late-game choice. Their Hallmarked uniques (kept, currently unobtain
 - Hermit cottage, tinker workshop, smithies, trapper/hunter cabins: frontier locals.
 - Nether foundry: the Guild's industry in the Nether (lore pass later).
 - The chapel is built (I-41, reality_incursions:chapel; blood and thaumic transepts, crypt); its lore is still open.
-- Stub waiting for an active build: a working minehead.
+- The minehead is built (I-42, reality_incursions:minehead): mostly plain ore mines; an excavation variant digs to a
+  buried find, neutral (obsidian obelisk, geode, fossil) or one per side. Finds' lore/notes still open.
 
 ## Built so far
 - I-39: Foundation-Master Gale (proving grounds), Surveyor Marsh (sculk research site), the Penitent (Nether station),
