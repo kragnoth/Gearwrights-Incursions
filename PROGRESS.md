@@ -501,3 +501,10 @@ corruption. Choices: thaumic = warp with local flux boosting; NeoVitae = soul ne
   server-mods 0.24.5 line removed). When on CurseForge: drop the jars, re-add via manifest + `build.py add-mod`.
 - Not previewed in game. Note: defaultconfigs/wastelandvision-server.toml still has forceVision = true (occult_foundry);
   corruption locks override it and hand back to it when they lift.
+
+## Open (2026-11-30, from Kragnoth)
+- Angry zombies use the wrong textures (they pick up the Marauder zombie skins); they need their own texture overrides if
+  we keep them.
+- Sanguine Rot vision didn't trigger in his test: check `/wastelandvision status`, the instance's [corruption_visions]
+  config + jar, logs for "Corruption vision", and the OP bypass (creativeBypass/bypassPermissionLevel). Option: make
+  per-player locks apply to ops (bypass only escapes forceVision).
