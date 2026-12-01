@@ -139,6 +139,10 @@
     {
       "structure": "dying_world:drowned_radio",
       "weight": 12
+    },
+    {
+      "structure": "reality_incursions:chapel",
+      "weight": 5
     }
   ],
   "placement": {

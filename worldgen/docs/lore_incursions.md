@@ -61,7 +61,8 @@ side of the late-game choice. Their Hallmarked uniques (kept, currently unobtain
 - Plague house: the Reclusive Scholar's house (name/backstory still to write; *draft*: he left the Guild over the gates).
 - Hermit cottage, tinker workshop, smithies, trapper/hunter cabins: frontier locals.
 - Nether foundry: the Guild's industry in the Nether (lore pass later).
-- Stubs waiting for active builds: a lively chapel, a working minehead.
+- The chapel is built (I-41, reality_incursions:chapel; blood and thaumic transepts, crypt); its lore is still open.
+- Stub waiting for an active build: a working minehead.
 
 ## Built so far
 - I-39: Foundation-Master Gale (proving grounds), Surveyor Marsh (sculk research site), the Penitent (Nether station),

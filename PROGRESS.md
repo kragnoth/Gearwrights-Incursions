@@ -63,7 +63,7 @@ PROGRESS_hollow.md for superseded scripts and the independent ones):
 9_14, 9_20, 9_19, 9_22, 9_16, 9_33, 9_76, 9_78, 9_82, 9_83, 9_91, 9_92, 9_93, 9_95, 8_9
 ```
 (`N` = `tools/gen_passN.py`; 9_96 retired in I-5), then the Incursions generators: `gen_i2` (needs the cog-and-cultivar
-repo's data dir), `gen_i3` (needs the Windswept jar), `gen_i5` (Incision scrub), `gen_i10` (pre-corruption settlements), `gen_i13` (living hamlets), `gen_i14` (active stations, no lore), `gen_i36` (Hollow system out), `gen_i37` (pre-Incursion landmarks), `gen_i39` (researchers + notes), then `python3 build.py data` from the root.
+repo's data dir), `gen_i3` (needs the Windswept jar), `gen_i5` (Incision scrub), `gen_i10` (pre-corruption settlements), `gen_i13` (living hamlets), `gen_i14` (active stations, no lore), `gen_i36` (Hollow system out), `gen_i37` (pre-Incursion landmarks), `gen_i39` (researchers + notes), `gen_i41` (chapel), then `python3 build.py data` from the root.
 
 ## Open items
 **Verify in game**
@@ -642,3 +642,24 @@ Kragnoth: inner ring gated, existing perks only for now, powers as proposed.
   A regenerated config falls back to 3 entries (level 4 then acts as level 3).
 - Open: unique re-granted after a respec + re-unlock (respec is op-only today); later kskills hooks (Create stress, warp,
   LP, contracts); quest chapter/notes for the choice; verify in game (gate at 30 spent, exclusion, tags, uniques).
+
+## Pass I-41 (2026-12-01) - the chapel: ruined_chapel stub replaced by a jigsaw cathedral; client 0.1.17 Dev
+Kragnoth: repair the chapel as a large jigsaw structure (dungeon-like, one structure) using NeoVitae + Thaumaturge blocks,
+candles, end rods, spooky cathedral dressing.
+- NEW `worldgen/tools/gen_i41.py` (regen order: after gen_i39). `reality_incursions:chapel`, 13 script-built pieces in
+  `reality_incursions/structure/chapel/`, pools `reality_incursions:chapel/*`; size 5, radius 80, beard_box, one floor level.
+  Cross plan: crossing (start; tower, belfry + bell, slate spire, inlay ring, candle crown) -> nave (2 variants) -> narthex
+  (facade, rose window, two bell turrets, fonts, crimson cult banners); apse (raised sanctuary, altar, end rods, stair down)
+  -> crypt (entry pool: corridors/ossuaries; then corridors, ossuaries, tombs; caps fallback), 6-17 crypt pieces in a sim;
+  W blood transept (Blood Altar on bloodstone, blood glass, blood lanterns, incense altar); E thaumic transept (arcane stone,
+  inlay ring, arcane pedestal, arcane lamp, amber + amethyst plinths, stone tables, books). Arm pieces are built canonical
+  (attached side south) and turned by jigsaw rotation. Two clerics (crossing, apse); brewing stand in the narthex.
+- Thaumaturge crystals were left out on purpose: in ordinary aura they turn into flux (vitium) crystals.
+- Loot: `reality_incursions:chests/chapel_crypt` (ossuaries) and `chapel_tomb` (tombs; curios, thaumium nuggets, rare weak
+  blood orb); Thaumaturge loot urns drop their own loot. Item/block ids checked against both mods' sources.
+- Placement: dying_world landmarks set weight 5 (the old ruined_chapel slot), in #dying_world:landmarks; biomes
+  #gearwrights:has_structure/ruined_chapel (plains, forests, meadow).
+- DELETED (dying_world stub): worldgen/structure/ruined_chapel.json, worldgen/template_pool/landmarks/ruined_chapel.json,
+  tags/worldgen/biome/has_structure/ruined_chapel.json.
+- Open: verify in game (`/place structure reality_incursions:chapel`: pieces join, crypt stair, roofs, candles/holders
+  survive, clerics stay, no flux); chapel lore later; active minehead still stubbed (weight 9).
