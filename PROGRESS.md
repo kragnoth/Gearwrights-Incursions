@@ -63,7 +63,7 @@ PROGRESS_hollow.md for superseded scripts and the independent ones):
 9_14, 9_20, 9_19, 9_22, 9_16, 9_33, 9_76, 9_78, 9_82, 9_83, 9_91, 9_92, 9_93, 9_95, 8_9
 ```
 (`N` = `tools/gen_passN.py`; 9_96 retired in I-5), then the Incursions generators: `gen_i2` (needs the cog-and-cultivar
-repo's data dir), `gen_i3` (needs the Windswept jar), `gen_i5` (Incision scrub), `gen_i10` (pre-corruption settlements), `gen_i13` (living hamlets), `gen_i14` (active stations, no lore), `gen_i36` (Hollow system out), `gen_i37` (pre-Incursion landmarks), `gen_i39` (researchers + notes), `gen_i41` (chapel), `gen_i42` (minehead), `gen_i43` (place notes), `gen_i44` (living leftovers + id renames; generators after it must use the new ids), `gen_i45` (piglin hold), `gen_i49` (skill trees + ledger; gen_i40 retired - it edited the old skill_tree category), `gen_i51` (Thin Places + Salt and Vis quest chapters, faction advancements, structure tags), then `python3 build.py data` from the root.
+repo's data dir), `gen_i3` (needs the Windswept jar), `gen_i5` (Incision scrub), `gen_i10` (pre-corruption settlements), `gen_i13` (living hamlets), `gen_i14` (active stations, no lore), `gen_i36` (Hollow system out), `gen_i37` (pre-Incursion landmarks), `gen_i39` (researchers + notes), `gen_i41` (chapel), `gen_i42` (minehead), `gen_i43` (place notes), `gen_i44` (living leftovers + id renames; generators after it must use the new ids), `gen_i45` (piglin hold), `gen_i49` (skill trees + ledger; gen_i40 retired - it edited the old skill_tree category), `gen_i51` (Thin Places + Salt and Vis quest chapters, faction advancements, structure tags), `gen_i52` (Relearning the Old Ways: Thaumaturgy chapter), then `python3 build.py data` from the root.
 
 ## Roadmap (pencilled in 2026-12-01, Kragnoth away from his PC; passes that need no in-game testing)
 1. DONE (I-51): quests for new content - Thin Places (sites, researchers, the Convergence choice) and Salt and Vis
@@ -874,3 +874,28 @@ Kragnoth: roadmap stage 1 - quests for the new content (Incursion endgame decide
   dependency id exists, no duplicate quest/task ids, lang entries present.
 - Open: verify in game - both chapters show in their groups, structure tasks tick on entry, a keystone completes its
   choice quest (and a respec leaves it complete - the advancement stays), {@pagebreak} pages.
+
+## Pass I-52 (2026-12-01) - Relearning the Old Ways: Thaumaturgy + ponders; kskills_perks 1.7.0; client 0.1.28 Dev
+Kragnoth: separate standalone "Relearning the Old Ways" chains for NeoVitae and Thaumaturge (Thaumaturge first), from
+square one through each stage of progression; where a stage needs visuals, the quest says to ponder an item and the
+ponder is registered on that item (hold [W] in JEI/inventory, like Create's); ponder code in kskills_perks; keep Salt and
+Vis alongside.
+- kskills_perks 1.7.0 (kskills-perks 5eec911): client/ponder - a Ponder plugin (Create 6's bundled Ponder library,
+  compile-only, optional dep; only registers when ponder + thaumaturge are loaded) with 5 Thaumaturge scenes:
+  Salis Mundus (on salis_mundus, thaumonomicon, arcane_workbench: bookshelf/crafting table/cauldron transmutations),
+  Research Table (research_table, scribing_tools, table_wood), Crucible, Infusion Altar (infusion_matrix,
+  pedestal_arcane, stone_arcane; layout from the infusion_altar blueprint), Essentia Smelter (smelter_basic, alembic).
+  Schematics from tools/gen_ponder_schematics.py; scene text in its en_us.json (Ponder reads it through I18n).
+  Jar in pack/overrides/mods; **DELETED** kskills_perks-1.6.2.jar.
+- NEW `worldgen/tools/gen_i52.py` (after gen_i51): chapter **Relearning the Old Ways: Thaumaturgy** (Arcana, order 2,
+  chapters/2c9223145e2a67e0.snbt, 29 quests, no outside dependencies): crystals -> strange dreams -> salis mundus ->
+  Thaumonomicon -> First Steps (arcane workbench) -> thaumometer -> scanning; scribing tools + two tables -> research
+  table -> research notes; crucible (alchemy) -> nitor, a word on flux (ties to the Thaumic Taint vision), brass,
+  thaumium, alumentum; wand (auromancy) -> drawing vis, first focus; goggles (artifice); essentia smelter -> jars,
+  alembics; runic matrix (infusion) -> thaumium caps; clockwork mind (golemancy); capstone (2 Arcana points) pointing
+  on to Salt and Vis. Five quests carry a pink ponder nudge (salis, workbench, research table x2, crucible, smelter,
+  infusion). Facts from the Thaumaturge 1.1.1 jar (research entries, recipes, lang, progression events).
+- gen_i51: Salt and Vis moved to Arcana order 3 (after the new chain).
+- Open: verify in game - ponders appear on those items ([W] in JEI) and play (block states, BER-rendered blocks like
+  the research table/crucible may need tweaks), scene text shows (not raw keys); the chain's checkmark steps read right.
+  NeoVitae's Relearning chain next.

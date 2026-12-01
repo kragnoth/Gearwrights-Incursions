@@ -704,4 +704,73 @@
 	quest.6131765E9CE9CC7C.title: "Primordial Pearl"
 	quest.6131765E9CE9CC7C.quest_subtitle: "Salt and Vis, complete"
 	quest.6131765E9CE9CC7C.quest_desc: ["Something left over from before the world set hard. Marsh wrote that the thinning tastes the same as these do, and then stopped writing for a month."]
+	chapter.2C9223145E2A67E0.title: "Relearning the Old Ways: Thaumaturgy"
+	chapter.2C9223145E2A67E0.chapter_subtitle: ["Thaumaturge, from square one"]
+	quest.73B0D087C9F3889D.title: "Relearning the Old Ways"
+	quest.73B0D087C9F3889D.quest_subtitle: "Thaumaturgy, from the first crystal"
+	quest.73B0D087C9F3889D.quest_desc: ["Thaumaturgy is not new. The Guild's surveyors keep digging up the proof: stone with no tool marks, old circles, scrolls in hands nobody can name. Marsh relearned the craft from those scrolls. So can you.", "This chain walks the mod from the very first crystal. The &eThaumonomicon&r is the real teacher; these quests keep you pointed the right way.", "{@pagebreak}", "&dWhen a step is hard to picture, the item can show you: hover over it in JEI or your inventory and hold &e[W]&d to ponder it.&r"]
+	quest.8D31894C20DA07EB.title: "Crystals in the Dark"
+	quest.8D31894C20DA07EB.quest_desc: ["Vis crystals grow in clusters in caves and other dark places, one colour for each primal aspect. Break a few and pick them up.", "Your fingers will tingle. That is the point.", "Collect at least three of &edifferent&r colours: the next steps need them."]
+	quest.E55FDA99188760BB.title: "Strange Dreams"
+	quest.E55FDA99188760BB.quest_desc: ["Once the crystals have set your fingers tingling, sleep in a bed. You wake with a journal of a very strange dream.", "Read it. It is the recipe for everything that follows."]
+	quest.4834E59EB5EC5FBC.title: "Salis Mundus"
+	quest.4834E59EB5EC5FBC.quest_subtitle: "The salt of the world"
+	quest.4834E59EB5EC5FBC.quest_desc: ["In a crafting grid: three vis crystals of &edifferent&r aspects, a redstone dust, a bowl and a piece of flint. The bowl and flint come back to you.", "&dIf a pinch of salt has you puzzled, ponder it: hold [W] over the Salis Mundus.&r"]
+	quest.AEA18AED14E2D2F7.title: "The Thaumonomicon"
+	quest.AEA18AED14E2D2F7.quest_desc: ["Right-click a bookshelf with Salis Mundus. What you get is mostly blank pages, for now.", "Everything you learn fills it in. When a quest in this chain says &eresearch&r, it means an entry in this book: open it, read the entry, and do what its requirement page asks."]
+	quest.3C18EA14740737D1.title: "First Steps"
+	quest.3C18EA14740737D1.quest_subtitle: "The Arcane Workbench"
+	quest.3C18EA14740737D1.quest_desc: ["The book's first entry, &eFirst Steps&r: sprinkle Salis Mundus on a crafting table to turn it into an Arcane Workbench.", "It crafts like a normal table, but arcane recipes also draw vis from the aura around it and use vis crystals as a focus.", "&dThe book draws you a picture. The ponder draws a better one: [W] over the Arcane Workbench.&r"]
+	quest.2E4F716460A0B419.title: "The Thaumometer"
+	quest.2E4F716460A0B419.quest_desc: ["Gold ingots around a glass pane, with one crystal of each of the six primal aspects, made at the Arcane Workbench.", "Without it you can't measure the vis around you."]
+	quest.A1F79A721BB4C268.title: "Look Closer"
+	quest.A1F79A721BB4C268.quest_desc: ["Point the Thaumometer at blocks, items and creatures and hold right-click to examine them. Each scan shows their aspects and earns research points. The first time you find an aspect pays extra.", "You can only read things whose aspects you already know, so start simple: stone, dirt, wood, water, animals.", "Some scans unlock whole new lines of research. So does travel: go deep underground, climb high, and visit the Nether and the End."]
+	quest.2339BFF98ED2315E.title: "Scribing Tools"
+	quest.2339BFF98ED2315E.quest_desc: ["An empty phial, black dye and a feather in the crafting grid. The ink runs out, so expect to refill it."]
+	quest.EB78751A3EE5EC44.title: "Two Tables"
+	quest.EB78751A3EE5EC44.quest_desc: ["Wooden tables: three wooden slabs over two planks. You need two."]
+	quest.6F8919C8B5983E67.title: "The Research Table"
+	quest.6F8919C8B5983E67.quest_desc: ["Place the two wooden tables side by side and right-click one with the Scribing Tools.", "&dTwo tables and a quill shouldn't need a diagram, but there is one: [W] over the Scribing Tools.&r"]
+	quest.9CAFFC034932655D.title: "Theory into Practice"
+	quest.9CAFFC034932655D.quest_desc: ["Research that has to be worked out on paper lists its theories in the book. Click one with &epaper&r and your Scribing Tools on you, and you get a research note.", "Put the note in the Research Table and link its aspects across the hex grid. Every aspect you place costs a research point, and mistakes aren't refunded.", "{@pagebreak}", "Finish the pattern and the note becomes a discovery. Use it to commit the knowledge to memory. The table also combines the aspects you know into new compound aspects.", "&dThe Research Table's ponder covers the whole routine: [W] over it.&r"]
+	quest.CEF25AFF6319D458.title: "The Crucible"
+	quest.CEF25AFF6319D458.quest_subtitle: "Alchemy"
+	quest.CEF25AFF6319D458.quest_desc: ["Research &eAlchemy&r. It asks for observations, so scan more things first. Then Salis Mundus on a cauldron makes a Crucible.", "Heat under it, water in it, wait for the boil. Whatever you drop in boils down into essentia, and a catalyst thrown in last turns that essentia into something new.", "&dBoiling things down is an art. Ponder the Crucible ([W]) before you waste an afternoon of essentia.&r"]
+	quest.2698FB9ADB4041B8.title: "Nitor"
+	quest.2698FB9ADB4041B8.quest_desc: ["The book's first alchemy: glowstone transmuted into Nitor, a steady magical light. It heats a crucible too."]
+	quest.171618E6AD5540FC.title: "A Word on Flux"
+	quest.171618E6AD5540FC.quest_desc: ["Wasted essentia doesn't vanish. It becomes &5flux&r, and flux settles into the aura around you. Too much of it and the land starts to sicken.", "Steep yourself in it, carrying enough warp, and you'll start seeing the taint everywhere, whether anyone else can or not.", "Measure your crucible carefully, and don't build your workshop in your bedroom."]
+	quest.EFEDCA5512357077.title: "Alchemical Brass"
+	quest.EFEDCA5512357077.quest_subtitle: "Metallurgy"
+	quest.EFEDCA5512357077.quest_desc: ["Research &eMetallurgy&r. Its first lesson is brass, transmuted in the crucible."]
+	quest.1A29DA7EB7C254D9.title: "Thaumium"
+	quest.1A29DA7EB7C254D9.quest_desc: ["The second lesson: an iron ingot thrown into a crucible holding &ePraecantatio&r and &eTerra&r comes out as Thaumium. Harder than iron, and it takes enchantments iron can't.", "Most of what comes next is built from it."]
+	quest.66D137702ECEEAB5.title: "Alumentum"
+	quest.66D137702ECEEAB5.quest_desc: ["Coal with more of its own essentia boiled into it, and a little Perditio for kick. It burns three times as long as coal.", "It is also energetic. Don't throw it at anything you like."]
+	quest.4A5C2C9AF01F7480.title: "A Simple Wand"
+	quest.4A5C2C9AF01F7480.quest_subtitle: "Auromancy"
+	quest.4A5C2C9AF01F7480.quest_desc: ["Research &eAuromancy&r, then build your first wand: two iron caps (five iron nuggets each) and a stick.", "It is rough. Iron caps waste a tenth of every drop of vis, and a wooden rod holds only 25 of each primal. Better caps and rods come later."]
+	quest.3A54D30FEFC94A51.title: "Drawing Vis"
+	quest.3A54D30FEFC94A51.quest_desc: ["Hold the wand up to slowly condense raw aura into vis. It works, but it's slow and wasteful.", "Aura nodes are richer: the Thaumometer shows them. Right-click and hold on one to tap it. Don't drain an aspect dry, or the node withers.", "Creatures you kill shed motes of vis, and vis plants give a little when harvested."]
+	quest.EDC0903F10182A1D.title: "A First Focus"
+	quest.EDC0903F10182A1D.quest_desc: ["A focus is grown, not built: an Ordo crystal core in the crucible, absorbing Praecantatio and Auram.", "The Focal Manipulator (Arcane Workbench) imprints spell patterns into it. Root, Touch and Fire are the first you learn."]
+	quest.86132F0E0A15CE64.title: "Goggles of Revealing"
+	quest.86132F0E0A15CE64.quest_subtitle: "Artifice"
+	quest.86132F0E0A15CE64.quest_desc: ["Research &eArtifice&r. The goggles reveal hidden things, show the essentia in what you look at, and make some vis work cheaper."]
+	quest.90B920E71CBFC18D.title: "Essentia Smelting"
+	quest.90B920E71CBFC18D.quest_desc: ["The Essentia Smelter burns items straight down into essentia: a crucible without the water.", "&dA smelter, alembics and a row of jars: [W] over the Essentia Smelter sorts out which goes where.&r"]
+	quest.8D8B7B4237C82358.title: "Warded Jars"
+	quest.8D8B7B4237C82358.quest_desc: ["Each jar holds one aspect of essentia. Label them, or regret it later."]
+	quest.CDB6A9FC41B04896.title: "Alembics"
+	quest.CDB6A9FC41B04896.quest_desc: ["Stack them on the smelter to catch what it boils off."]
+	quest.1AA070CBB74BFE6C.title: "The Runic Matrix"
+	quest.1AA070CBB74BFE6C.quest_subtitle: "Infusion"
+	quest.1AA070CBB74BFE6C.quest_desc: ["Research &eInfusion&r. Pedestals, arcane stone and a Runic Matrix make an altar that forces aspects into an item, along with the items on pedestals around it.", "&dFour pillars and a floating rune: ponder the Infusion Matrix ([W]) before you build it wrong in front of witnesses.&r"]
+	quest.C2B5564A78F60E50.title: "Thaumium Caps"
+	quest.C2B5564A78F60E50.quest_desc: ["Your first infusion worth bragging about: thaumium caps, infused rather than cast. Put them on a better wand."]
+	quest.6B31D18096E96BA2.title: "A Clockwork Mind"
+	quest.6B31D18096E96BA2.quest_subtitle: "Golemancy"
+	quest.6B31D18096E96BA2.quest_desc: ["Research &eGolemancy&r, then design a mind that does what it's told: a clockwork mind for your first golem.", "Golems haul, harvest and guard. The bell tells them where."]
+	quest.7569C977CF2A916D.title: "The Old Ways, Relearned"
+	quest.7569C977CF2A916D.quest_desc: ["Alchemy, auromancy, artifice, infusion and golemancy. You know as much as Marsh did when the Board came calling.", "&6Salt and Vis&r carries on from here: void metal, and the primordial pearl."]
 }

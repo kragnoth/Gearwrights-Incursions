@@ -224,7 +224,7 @@ SALT_Q = [
 
 CHAPTERS = [  # file id, group, order, title, subtitle, icon, quests
     (THIN, "09EDFE5080C9B796", 6, "Thin Places", "Following the thinning", "minecraft:ender_eye", THIN_Q),
-    (SALT, "1C6C41D6798C3267", 2, "Salt and Vis", "Thaumaturge", T + "salis_mundus", SALT_Q),
+    (SALT, "1C6C41D6798C3267", 3, "Salt and Vis", "Thaumaturge", T + "salis_mundus", SALT_Q),
 ]
 
 
