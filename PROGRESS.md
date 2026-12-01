@@ -63,7 +63,7 @@ PROGRESS_hollow.md for superseded scripts and the independent ones):
 9_14, 9_20, 9_19, 9_22, 9_16, 9_33, 9_76, 9_78, 9_82, 9_83, 9_91, 9_92, 9_93, 9_95, 8_9
 ```
 (`N` = `tools/gen_passN.py`; 9_96 retired in I-5), then the Incursions generators: `gen_i2` (needs the cog-and-cultivar
-repo's data dir), `gen_i3` (needs the Windswept jar), `gen_i5` (Incision scrub), `gen_i10` (pre-corruption settlements), `gen_i13` (living hamlets), `gen_i14` (active stations, no lore), `gen_i36` (Hollow system out), `gen_i37` (pre-Incursion landmarks), `gen_i39` (researchers + notes), `gen_i41` (chapel), `gen_i42` (minehead), `gen_i43` (place notes), `gen_i44` (living leftovers + id renames; generators after it must use the new ids), `gen_i45` (piglin hold), `gen_i49` (skill trees + ledger; gen_i40 retired - it edited the old skill_tree category), `gen_i51` (Thin Places + Salt and Vis quest chapters, faction advancements, structure tags), `gen_i52` (Relearning the Old Ways: Thaumaturgy chapter), then `python3 build.py data` from the root.
+repo's data dir), `gen_i3` (needs the Windswept jar), `gen_i5` (Incision scrub), `gen_i10` (pre-corruption settlements), `gen_i13` (living hamlets), `gen_i14` (active stations, no lore), `gen_i36` (Hollow system out), `gen_i37` (pre-Incursion landmarks), `gen_i39` (researchers + notes), `gen_i41` (chapel), `gen_i42` (minehead), `gen_i43` (place notes), `gen_i44` (living leftovers + id renames; generators after it must use the new ids), `gen_i45` (piglin hold), `gen_i49` (skill trees + ledger; gen_i40 retired - it edited the old skill_tree category), `gen_i51` (Thin Places + Salt and Vis quest chapters, faction advancements, structure tags), `gen_i52` (Relearning the Old Ways: Thaumaturgy chapter), `gen_i53` (Relearning the Old Ways: Vitaemancy chapter), then `python3 build.py data` from the root.
 
 ## Roadmap (pencilled in 2026-12-01, Kragnoth away from his PC; passes that need no in-game testing)
 1. DONE (I-51): quests for new content - Thin Places (sites, researchers, the Convergence choice) and Salt and Vis
@@ -899,3 +899,25 @@ Vis alongside.
 - Open: verify in game - ponders appear on those items ([W] in JEI) and play (block states, BER-rendered blocks like
   the research table/crucible may need tweaks), scene text shows (not raw keys); the chain's checkmark steps read right.
   NeoVitae's Relearning chain next.
+
+## Pass I-53 (2026-12-01) - Relearning the Old Ways: Vitaemancy (NeoVitae basics); client 0.1.29 Dev
+Kragnoth: NeoVitae basics, filling in the super-grindy parts with useful rewards from the previous quests so it progresses
+smoothly. (He playtests the Thaumaturge chain before any trim.)
+- NEW `worldgen/tools/gen_i53.py` (after gen_i52): chapter **Relearning the Old Ways: Vitaemancy** (Arcana, order 3,
+  chapters/0752362eb87147e8.snbt, 28 quests, standalone): Scriptura Vitae, Ara Vitae, Novicius orb, the off-hand orb
+  kill trick, Tabula Rasa, Tabula Vitae, daggers, arcane scribe tool, divination, Incense Altar, Tier One (8 runes),
+  Discipulus orb, Tabula Robur, runes of self-sacrifice / sacrifice (optional), blood-stained glass, Tier Two (proved by
+  a Tabula Animata), the four inscription tools, ritual diviner, ritual stones + master stone, weak activation crystal,
+  first ritual (NeoVitae advancement), Hellfire Forge -> Spiritus -> Petty gem -> Sentient Sword, capstone Veneficus Orb
+  (2 Blood points) pointing on to Blood and Ritual.
+  - Grind smoothing: each reward pays down the next wall. 72 Tabula Ampoules (500 EV each when crushed beside the altar,
+    unaffected by runes) = 36,000 EV of the ~125,000 EV the chain costs; 192 deepslate (most of the ~200 the slates and
+    24 runes eat); regeneration potions + golden carrots before the orb bleeds you; 12 wood brick paths (first incense
+    ring); redstone block (Discipulus), gold (runes, Veneficus block), glowstone, soul sand route, ghast tear + magma
+    cream + lapis block (three of the four inscription tools), obsidian + 4 Tabula Robur (ritual stones), diamonds
+    (diviner, lava crystal), iron/string (daggers), lapis/gold (petty gem), an iron sword (sentient sword).
+  - No ponders: the Scriptura Vitae already projects every altar tier and ritual in-world (Visualize); quests nudge to it.
+- gen_i51: build_chapter learns item rewards (give(), potion()); Salt and Vis moves to Arcana order 4.
+- Facts from the NeoVitae 1.1.53 jar (recipes, modonomicon guide, advancements).
+- Open: verify in game - reward potions are regeneration, ampoules crush into the altar, the first-ritual advancement
+  ticks; balance after a playthrough (ampoule count, deepslate).

@@ -1,0 +1,1034 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "0752362eb87147e8"
+	group: "1C6C41D6798C3267"
+	icon: {
+		id: "neovitae:blood_orb_weak"
+	}
+	id: "0752362EB87147E8"
+	images: [ ]
+	order_index: 3
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: [ ]
+			icon: {
+				id: "neovitae:blood_orb_weak"
+			}
+			id: "D9BB39ED63F861F7"
+			rewards: [
+				{
+					count: 32
+					id: "FE78C90253868FA1"
+					item: {
+						count: 1
+						id: "minecraft:deepslate"
+					}
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "B9CBBB45F1D46680"
+					type: "checkmark"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["D9BB39ED63F861F7"]
+			icon: {
+				id: "neovitae:guide_book"
+			}
+			id: "04AA6387BEE93B9D"
+			rewards: [
+				{
+					id: "D51C19514F24CAFE"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "4DD6DB7A23567B6B"
+					item: {
+						count: 1
+						id: "neovitae:guide_book"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["D9BB39ED63F861F7"]
+			icon: {
+				id: "neovitae:ara_vitae"
+			}
+			id: "A05832585D80887A"
+			rewards: [
+				{
+					count: 8
+					id: "D6B643CEF9309E0E"
+					item: {
+						count: 1
+						id: "minecraft:golden_carrot"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "7084583DE2CE2985"
+					item: {
+						components: {
+							"minecraft:potion_contents": {
+								potion: "minecraft:regeneration"
+							}
+						}
+						count: 1
+						id: "minecraft:potion"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "F74DD743DA1C2C2A"
+					item: {
+						count: 1
+						id: "neovitae:ara_vitae"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["A05832585D80887A"]
+			icon: {
+				id: "neovitae:blood_orb_weak"
+			}
+			id: "F72A613964447ECD"
+			rewards: [
+				{
+					count: 4
+					id: "C9FB2B68E67DF6A8"
+					item: {
+						count: 1
+						id: "neovitae:tabula_ampoule"
+					}
+					type: "item"
+				}
+				{
+					count: 32
+					id: "0C47FC73A1B9BAD0"
+					item: {
+						count: 1
+						id: "minecraft:deepslate"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "BD83F961DD2CBB56"
+					item: {
+						count: 1
+						id: "neovitae:blood_orb_weak"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["F72A613964447ECD"]
+			icon: {
+				id: "minecraft:iron_sword"
+			}
+			id: "C22119694E27F803"
+			rewards: [
+				{
+					count: 4
+					id: "917BE077BEFD3DB7"
+					item: {
+						count: 1
+						id: "neovitae:tabula_ampoule"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "21361A176929C7D2"
+					type: "checkmark"
+				}
+			]
+			x: 4.0d
+			y: -1.75d
+		}
+		{
+			dependencies: ["F72A613964447ECD"]
+			icon: {
+				id: "neovitae:tabula_rasa"
+			}
+			id: "588FAD51E2CCF54B"
+			rewards: [
+				{
+					count: 6
+					id: "C400DCABEB86016B"
+					item: {
+						count: 1
+						id: "neovitae:tabula_ampoule"
+					}
+					type: "item"
+				}
+				{
+					count: 64
+					id: "BA9D2A2E17636C8D"
+					item: {
+						count: 1
+						id: "minecraft:deepslate"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "26CF712416D2F960"
+					item: {
+						count: 1
+						id: "neovitae:tabula_rasa"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["588FAD51E2CCF54B"]
+			icon: {
+				id: "neovitae:tabula_vitae"
+			}
+			id: "9E0D0A0FB0F7E84B"
+			rewards: [
+				{
+					count: 6
+					id: "B1E0232F45851DB8"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "F55FC9FE8CE0F936"
+					item: {
+						count: 1
+						id: "minecraft:string"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "1A19EEF7315B5EE0"
+					item: {
+						count: 1
+						id: "neovitae:tabula_vitae"
+					}
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["9E0D0A0FB0F7E84B"]
+			icon: {
+				id: "neovitae:throwing_dagger"
+			}
+			id: "DA8D348B568BD5E1"
+			rewards: [
+				{
+					id: "68C72D80F2FFFE2F"
+					type: "xp"
+					xp: 75
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "3B1C9CC8D902BE93"
+					item: {
+						count: 1
+						id: "neovitae:throwing_dagger"
+					}
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["9E0D0A0FB0F7E84B"]
+			icon: {
+				id: "neovitae:arcane_scribe_tool"
+			}
+			id: "273ED3DAF2A34A84"
+			rewards: [
+				{
+					count: 8
+					id: "8D1C1190BF4ED378"
+					item: {
+						count: 1
+						id: "minecraft:redstone"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "6D361DE4D702BE95"
+					item: {
+						count: 1
+						id: "neovitae:arcane_scribe_tool"
+					}
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: -0.75d
+		}
+		{
+			dependencies: ["273ED3DAF2A34A84"]
+			icon: {
+				id: "neovitae:sigil_divination"
+			}
+			id: "BECD2783558B0E61"
+			rewards: [
+				{
+					count: 2
+					id: "D4CF13F6FB49CE36"
+					item: {
+						count: 1
+						id: "neovitae:tabula_ampoule"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "C7F4F41D616C4A55"
+					item: {
+						count: 1
+						id: "neovitae:sigil_divination"
+					}
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: -0.75d
+		}
+		{
+			dependencies: ["F72A613964447ECD"]
+			icon: {
+				id: "neovitae:incense_altar"
+			}
+			id: "F41FE2247819034E"
+			rewards: [
+				{
+					count: 12
+					id: "D447FC52A9EC047A"
+					item: {
+						count: 1
+						id: "neovitae:wood_brick_path"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "9ACB53D3EA54AA06"
+					item: {
+						count: 1
+						id: "minecraft:oak_sapling"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "7006224EA93DCD2F"
+					item: {
+						count: 1
+						id: "neovitae:incense_altar"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 1.75d
+		}
+		{
+			dependencies: ["588FAD51E2CCF54B"]
+			icon: {
+				id: "neovitae:rune_blank"
+			}
+			id: "AC5842675180F845"
+			rewards: [
+				{
+					id: "1DDE4A86989594E7"
+					item: {
+						count: 1
+						id: "minecraft:redstone_block"
+					}
+					type: "item"
+				}
+				{
+					count: 6
+					id: "C1113BA2EE97E662"
+					item: {
+						count: 1
+						id: "neovitae:tabula_ampoule"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "92C4FD5FFC445D4E"
+					item: {
+						count: 1
+						id: "neovitae:rune_blank"
+					}
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["AC5842675180F845"]
+			icon: {
+				id: "neovitae:blood_orb_apprentice"
+			}
+			id: "28C128C8C387012A"
+			rewards: [
+				{
+					count: 6
+					id: "208FDCC1D4EAE256"
+					item: {
+						count: 1
+						id: "minecraft:gold_ingot"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "FF96F322D0102EE2"
+					item: {
+						count: 1
+						id: "neovitae:tabula_ampoule"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "60B34E8AB7051034"
+					item: {
+						count: 1
+						id: "neovitae:blood_orb_apprentice"
+					}
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["AC5842675180F845"]
+			icon: {
+				id: "neovitae:tabula_robur"
+			}
+			id: "A3A878735E70C251"
+			rewards: [
+				{
+					count: 4
+					id: "401D82B66F9B5F76"
+					item: {
+						count: 1
+						id: "neovitae:tabula_ampoule"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "01EA82D384A15CB2"
+					item: {
+						count: 1
+						id: "minecraft:glowstone_dust"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "C63164C3ED73D4D4"
+					item: {
+						count: 1
+						id: "neovitae:tabula_robur"
+					}
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["28C128C8C387012A", "A3A878735E70C251"]
+			icon: {
+				id: "neovitae:rune_sacrifice_self"
+			}
+			id: "1410D4315C0F09F4"
+			rewards: [
+				{
+					count: 4
+					id: "C4EE0372EB68DEB2"
+					item: {
+						count: 1
+						id: "neovitae:tabula_ampoule"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 2L
+					id: "008A72517DF12F4E"
+					item: {
+						count: 1
+						id: "neovitae:rune_sacrifice_self"
+					}
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 1.75d
+		}
+		{
+			dependencies: ["28C128C8C387012A", "A3A878735E70C251"]
+			icon: {
+				id: "neovitae:rune_sacrifice"
+			}
+			id: "DE39311A73D2BFBD"
+			optional: true
+			rewards: [
+				{
+					id: "EA909A81AC631C2B"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					count: 2L
+					id: "5B07E42D3BA8A61A"
+					item: {
+						count: 1
+						id: "neovitae:rune_sacrifice"
+					}
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 3.25d
+		}
+		{
+			dependencies: ["AC5842675180F845"]
+			icon: {
+				id: "neovitae:blood_stained_glass"
+			}
+			id: "3A06E626C7DE5C04"
+			rewards: [
+				{
+					count: 64
+					id: "E69C19EE4B625F4D"
+					item: {
+						count: 1
+						id: "minecraft:deepslate"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "9B0BBE1AB48D63DA"
+					item: {
+						count: 1
+						id: "neovitae:tabula_ampoule"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "A44EE6F6D935BBE9"
+					item: {
+						count: 1
+						id: "neovitae:blood_stained_glass"
+					}
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["3A06E626C7DE5C04", "1410D4315C0F09F4"]
+			icon: {
+				id: "neovitae:tabula_animata"
+			}
+			id: "355113DDC889A9FF"
+			rewards: [
+				{
+					id: "8962BEEB7D07807C"
+					item: {
+						count: 1
+						id: "minecraft:ghast_tear"
+					}
+					type: "item"
+				}
+				{
+					id: "D7907993A70F8046"
+					item: {
+						count: 1
+						id: "minecraft:magma_cream"
+					}
+					type: "item"
+				}
+				{
+					id: "B6228651C6BD7F84"
+					item: {
+						count: 1
+						id: "minecraft:lapis_block"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "DFEF0400F069D9C0"
+					item: {
+						count: 1
+						id: "neovitae:tabula_ampoule"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "ABB70F31CB184D06"
+					item: {
+						count: 1
+						id: "neovitae:tabula_animata"
+					}
+					type: "item"
+				}
+			]
+			x: 14.0d
+			y: 1.75d
+		}
+		{
+			dependencies: ["355113DDC889A9FF"]
+			icon: {
+				id: "neovitae:fire_scribe_tool"
+			}
+			id: "C837870E35EF3D2C"
+			rewards: [
+				{
+					count: 2
+					id: "39917E23B257119D"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+				{
+					count: 16
+					id: "05C85090ECB08A20"
+					item: {
+						count: 1
+						id: "minecraft:obsidian"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "13A621D0F1B8038B"
+					item: {
+						count: 1
+						id: "neovitae:air_scribe_tool"
+					}
+					type: "item"
+				}
+				{
+					id: "BAAA960798C8EF0D"
+					item: {
+						count: 1
+						id: "neovitae:earth_scribe_tool"
+					}
+					type: "item"
+				}
+				{
+					id: "61059BB1C79D25F9"
+					item: {
+						count: 1
+						id: "neovitae:fire_scribe_tool"
+					}
+					type: "item"
+				}
+				{
+					id: "114A51A2332828A8"
+					item: {
+						count: 1
+						id: "neovitae:water_scribe_tool"
+					}
+					type: "item"
+				}
+			]
+			x: 16.0d
+			y: 0.75d
+		}
+		{
+			dependencies: ["C837870E35EF3D2C"]
+			icon: {
+				id: "neovitae:ritual_diviner"
+			}
+			id: "F55024067956C56C"
+			rewards: [
+				{
+					count: 4
+					id: "7F54855E0FCB7C8B"
+					item: {
+						count: 1
+						id: "neovitae:tabula_robur"
+					}
+					type: "item"
+				}
+				{
+					count: 8
+					id: "D89435B1EAC6F759"
+					item: {
+						count: 1
+						id: "minecraft:obsidian"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "4EFADF182E559D2F"
+					item: {
+						count: 1
+						id: "neovitae:ritual_diviner"
+					}
+					type: "item"
+				}
+			]
+			x: 18.0d
+			y: 0.75d
+		}
+		{
+			dependencies: ["F55024067956C56C"]
+			icon: {
+				id: "neovitae:master_ritual_stone"
+			}
+			id: "E95722193CCABB47"
+			rewards: [
+				{
+					id: "ED44B8286682D796"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+				{
+					count: 6
+					id: "F4B4EB53DB323693"
+					item: {
+						count: 1
+						id: "neovitae:tabula_ampoule"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "1588A0453ECA1052"
+					item: {
+						count: 1
+						id: "neovitae:ritual_stone"
+					}
+					type: "item"
+				}
+				{
+					id: "0E65ED50731EB04F"
+					item: {
+						count: 1
+						id: "neovitae:master_ritual_stone"
+					}
+					type: "item"
+				}
+			]
+			x: 20.0d
+			y: 0.75d
+		}
+		{
+			dependencies: ["E95722193CCABB47"]
+			icon: {
+				id: "neovitae:activation_crystal_weak"
+			}
+			id: "6BC0163BE7C6F751"
+			rewards: [
+				{
+					count: 6
+					id: "0889FE11270F23D1"
+					item: {
+						count: 1
+						id: "neovitae:tabula_ampoule"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "74CCD97F3A567550"
+					item: {
+						count: 1
+						id: "neovitae:activation_crystal_weak"
+					}
+					type: "item"
+				}
+			]
+			x: 22.0d
+			y: 0.75d
+		}
+		{
+			dependencies: ["6BC0163BE7C6F751"]
+			icon: {
+				id: "neovitae:master_ritual_stone"
+			}
+			id: "C474F67111E96F2F"
+			rewards: [
+				{
+					id: "0E003476FA650AE1"
+					item: {
+						count: 1
+						id: "minecraft:gold_block"
+					}
+					type: "item"
+				}
+				{
+					count: 10
+					id: "B1C9F2D96D19548C"
+					item: {
+						count: 1
+						id: "neovitae:tabula_ampoule"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					advancement: "neovitae:neovitae/first_ritual"
+					criterion: ""
+					id: "E06B3E5C6A6CB4A7"
+					type: "advancement"
+				}
+			]
+			x: 24.0d
+			y: 0.75d
+		}
+		{
+			dependencies: ["DA8D348B568BD5E1"]
+			icon: {
+				id: "neovitae:hellfire_forge"
+			}
+			id: "D1C91F552C11A577"
+			rewards: [
+				{
+					count: 4
+					id: "ACD857F644117458"
+					item: {
+						count: 1
+						id: "minecraft:lapis_lazuli"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "40E31302B4862D95"
+					item: {
+						count: 1
+						id: "minecraft:gold_ingot"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "4F35DB022F9A9935"
+					item: {
+						count: 1
+						id: "neovitae:hellfire_forge"
+					}
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["DA8D348B568BD5E1"]
+			icon: {
+				id: "neovitae:base_spiritus_soul_raw"
+			}
+			id: "5C62AAD1F1892476"
+			rewards: [
+				{
+					id: "4EA45384D49C802B"
+					type: "xp"
+					xp: 75
+				}
+			]
+			tasks: [
+				{
+					count: 16L
+					id: "A713D39CB34A57A5"
+					item: {
+						count: 1
+						id: "neovitae:base_spiritus_soul_raw"
+					}
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["D1C91F552C11A577", "5C62AAD1F1892476"]
+			icon: {
+				id: "neovitae:spiritus_gem_petty"
+			}
+			id: "6C05A986FF6BB672"
+			rewards: [
+				{
+					id: "E0096999146C570E"
+					item: {
+						count: 1
+						id: "minecraft:iron_sword"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "DA005F306034FC41"
+					item: {
+						count: 1
+						id: "neovitae:spiritus_gem_petty"
+					}
+					type: "item"
+				}
+			]
+			x: 14.0d
+			y: -3.25d
+		}
+		{
+			dependencies: ["6C05A986FF6BB672"]
+			icon: {
+				id: "neovitae:sentient_sword"
+			}
+			id: "B8289E7645F02454"
+			rewards: [
+				{
+					id: "F2D6187CB4259ED6"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					id: "E7CC1D5887635F6F"
+					item: {
+						count: 1
+						id: "neovitae:sentient_sword"
+					}
+					type: "item"
+				}
+			]
+			x: 16.0d
+			y: -3.25d
+		}
+		{
+			dependencies: ["C474F67111E96F2F", "B8289E7645F02454", "BECD2783558B0E61"]
+			icon: {
+				id: "neovitae:blood_orb_magician"
+			}
+			id: "21EC599969F3845C"
+			rewards: [
+				{
+					id: "D745F9D491B67F7E"
+					type: "xp"
+					xp: 500
+				}
+				{
+					command: "/puffish_skills points add {p} kskills:blood 2"
+					id: "10F00F2FEF3A6AA3"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					count: 8
+					id: "683354FA47B5893A"
+					item: {
+						count: 1
+						id: "neovitae:tabula_ampoule"
+					}
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 1.6d
+			tasks: [
+				{
+					id: "B45D2E770E698D06"
+					item: {
+						count: 1
+						id: "neovitae:blood_orb_magician"
+					}
+					type: "item"
+				}
+			]
+			x: 26.0d
+			y: 0.0d
+		}
+	]
+}

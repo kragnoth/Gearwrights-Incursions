@@ -39,6 +39,8 @@ IRON = "2341219980923606"          # Iron Resolve (Awakening)
 def xp(n): return ("xp", n)
 def pts(tree, n): return ("pts", tree, n)
 def item(i, n=1): return ("item", i, n)
+def give(i, n=1, comp=None): return ("give", i, n, comp)
+def potion(p, n=1): return ("give", "minecraft:potion", n, {"minecraft:potion_contents": {"potion": p}})
 def struct(s): return ("structure", s)
 def adv(a): return ("advancement", a)
 def check(): return ("checkmark",)
@@ -224,7 +226,7 @@ SALT_Q = [
 
 CHAPTERS = [  # file id, group, order, title, subtitle, icon, quests
     (THIN, "09EDFE5080C9B796", 6, "Thin Places", "Following the thinning", "minecraft:ender_eye", THIN_Q),
-    (SALT, "1C6C41D6798C3267", 3, "Salt and Vis", "Thaumaturge", T + "salis_mundus", SALT_Q),
+    (SALT, "1C6C41D6798C3267", 4, "Salt and Vis", "Thaumaturge", T + "salis_mundus", SALT_Q),
 ]
 
 
@@ -248,6 +250,12 @@ def build_chapter(cname, group, order, icon, qs):
         for r in q["rewards"]:
             rid = hexid(qid, *map(str, r))
             if r[0] == "xp": rewards.append({"id": rid, "type": "xp", "xp": r[1]})
+            elif r[0] == "give":   # ("give", item, count[, components]) - I-53
+                it = {"count": 1, "id": r[1]}
+                if len(r) > 3 and r[3]: it["components"] = r[3]
+                d = {"id": rid, "item": it, "type": "item"}
+                if r[2] > 1: d["count"] = r[2]
+                rewards.append(d)
             else: rewards.append({"command": f"/puffish_skills points add {{p}} kskills:{r[1]} {r[2]}", "id": rid,
                                   "permission_level": 2, "silent": True, "type": "command"})
         d = {"dependencies": [ids.get(x, x) for x in q["deps"]], "icon": {"id": q["icon"]}, "id": qid,
