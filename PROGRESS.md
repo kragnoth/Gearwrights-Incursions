@@ -776,3 +776,16 @@ Kragnoth: no floating pillars (a pillar standing in lava is fine).
   or below the lava sea (y 31); decks now y 54-70, tallest parts ~y 96.
 - Server check (fresh world, /place in the Nether): bastion floor y 66, base y 26; all 495 hold pillar feet grounded -
   301 on netherrack, 194 in the lava sea, 0 in air.
+
+## Pass I-48 (2026-12-01) - unifier.js filtered to the pack; client 0.1.24 Dev
+Kragnoth (after the I-47 audit): make unifier.js useful for this pack or remove it; leave Thaumaturge cinnabar/amber
+skipped in ore processing (they aren't crush/wash products).
+- kubejs/server_scripts/unification/unifier.js (a generic tag-compat script from another pack): every event.add kept only
+  if its tag's namespace is installed and its entries exist - checked against a registry built from the server's 232
+  mod jars (+ jar-in-jar), the 1.21.1 client jar and KubeJS-registered items (VanillaBackport puts pale oak, resin,
+  eyeblossoms under minecraft:, so those stay). 200 tag calls -> 147, 781 entries -> 575. Gone: AE2/ExtendedAE/AE2WTLib,
+  Ars Nouveau/Additions/Delight, Alex's Caves/Mobs, Powah, Cognition, Fruits Delight, Lootr, Flux Networks, Simply Swords,
+  Not Enough Shears, Create Diesel Generators, Accessories, Carry On entries. node --check clean; lint clean.
+- Audit results kept for later (not changed): dead leftovers listed in the I-47 audit reply (IP configs,
+  spawnbiomes_old.txt, 62 *_base templates, 5 old single-piece wells, village_worn processor, chests/watchtower table,
+  4 structure_tiers.js lines for removed mods' chests).
