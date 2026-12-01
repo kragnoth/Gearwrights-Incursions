@@ -600,6 +600,6 @@ replacements (minehead's worn set too worn to use); abandoned smithies and cabin
   - STUBS: ruined_chapel, collapsed_minehead out of dying_world:landmarks (restore weights 5 / 9); structure json + biome
     tag kept with `_todo`, template pool EMPTY. DELETED: structure/landmarks/ruined_chapel_chapel.nbt,
     collapsed_minehead_minehead.nbt.
-- Ids still say abandoned_* / plague_house (internal only). The minehead was a core-sample source for the oil quest;
-  other Tier B landmarks still roll survey gear (seismic probe) - check the oil quest still has a source.
+- Ids still say abandoned_* / plague_house (internal only). The minehead's "core sample for the oil quest" loot
+  note is stale: no quest needs a core sample since IE left (I-17); other Tier B landmarks still roll survey gear.
 - Open: build the active chapel and minehead; lore pass (nether foundry, plague house name).
