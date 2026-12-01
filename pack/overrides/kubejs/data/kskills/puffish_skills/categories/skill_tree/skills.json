@@ -2265,21 +2265,6 @@
 		"y": -584,
 		"definition": "i_workaholic"
 	},
-	"hollowed_1": {
-		"x": -800,
-		"y": 228,
-		"definition": "x_hollowed"
-	},
-	"hollow_sight_1": {
-		"x": -800,
-		"y": 296,
-		"definition": "x_hollow_sight"
-	},
-	"lens_sight_1": {
-		"x": -800,
-		"y": 356,
-		"definition": "x_lens_sight"
-	},
 	"x_seam_11_454": {
 		"x": 443,
 		"y": -101,

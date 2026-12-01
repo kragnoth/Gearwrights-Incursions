@@ -63,7 +63,7 @@ PROGRESS_hollow.md for superseded scripts and the independent ones):
 9_14, 9_20, 9_19, 9_22, 9_16, 9_33, 9_76, 9_78, 9_82, 9_83, 9_91, 9_92, 9_93, 9_95, 8_9
 ```
 (`N` = `tools/gen_passN.py`; 9_96 retired in I-5), then the Incursions generators: `gen_i2` (needs the cog-and-cultivar
-repo's data dir), `gen_i3` (needs the Windswept jar), `gen_i5` (Incision scrub), `gen_i10` (pre-corruption settlements), `gen_i13` (living hamlets), `gen_i14` (active stations, no lore), then `python3 build.py data` from the root.
+repo's data dir), `gen_i3` (needs the Windswept jar), `gen_i5` (Incision scrub), `gen_i10` (pre-corruption settlements), `gen_i13` (living hamlets), `gen_i14` (active stations, no lore), `gen_i36` (Hollow system out), then `python3 build.py data` from the root.
 
 ## Open items
 **Verify in game**
@@ -94,8 +94,8 @@ repo's data dir), `gen_i3` (needs the Windswept jar), `gen_i5` (Incision scrub),
   Hollow endgame details, Windows server scripts. Full list in PROGRESS_hollow.md "Open items".
 
 **To do**
-- Thaumaturge is in (I-18): its cultists replace the interim wither-skeleton stand-in (gen_i5 MOB,
-  gen_pass9_44/46/48, kskills_perks-common.toml `revenant`); magic-tree notes: proficiency rebalance, vis_discount nodes,
+- Thaumaturge is in (I-18): its cultists can replace the interim wither-skeleton stand-in where it still matters
+  (gen_i5 MOB; the Hollow uses of it are gone since I-36); magic-tree notes: proficiency rebalance, vis_discount nodes,
   Hallmarked Thaumaturge set; a Thaumaturge quest chapter.
 - Gearwright's Incursions branding: CurseForge page, logo (`worldgen/tools/logo/logo.py` still draws the Hollow title),
   in-game texts that name Gearwright's Hollow (final quest "Thank you for playing Gearwright's Hollow.").
@@ -107,8 +107,8 @@ repo's data dir), `gen_i3` (needs the Windswept jar), `gen_i5` (Incision scrub),
 - Thaumaturge flavouring for the Nether later (bastions and fortresses stay off; wild piglins only).
 - Retired quest generators (I-14; do not run, they would bring the Hollow chapters back): tools/quests/
   gen_occult_quests.py (Incursion chapter), add_hollow_quests.py, add_escapement_quests.py, add_unique_rewards.py.
-- Still Hollow-era and untouched: the_hollow structure (boss arena) + its map tag, the nether foundries, gh_residue
-  tags / Hollow items (foundry residue, escapement), dying_world:map/* structure tags (now unused).
+- Hollow system removed in I-36. Still from the Hollow era and kept: the Nether foundry (fortress replacement),
+  dying_world:map/* structure tags (unused), kskills_perks' Hollow code (off: [hollow] enabled = false).
 - Kept on purpose (I-9): lava lakes -> Caverns & Chasms magma lakes, Nether lava springs off, canyon carver retune.
 - coherence/theme audits: score reality_incursions structures too.
 - Carried over from the Hollow: scrambled journals (designed, not built); Excalibur textures for the Hollow items;
@@ -556,3 +556,19 @@ from the configs/defaults (gone in this pack). Wasteland Vision mod itself uncha
   Lens), mobrules dying_world:foundry_haunting (wv_occult_foundry tag), skill tree Hollowed node while_tags
   wv_occult_foundry, kskills [hollow] vision_tag. Decide whether the Hollow system stays in the prequel at all.
 - Open: Sanguine Rot trigger + final look (rework).
+
+## Pass I-36 (2026-12-01) - the Hollow system removed; client 0.1.13 Dev
+Kragnoth: the Hollow system won't be in this pack (it's a prequel, built on new systems) - clean up its loose ends.
+- NEW `worldgen/tools/gen_i36.py` (regen order: after gen_i14) deletes the Hollow outputs from worldgen/datapack and the
+  Hollow nodes from the skill tree: structure dying_world:the_hollow (structure, set, map tag, station/hollow pools +
+  4 templates); Mob Rules the_hollow, the_hollow_echo, hollow_taken, foundry_haunting; Hallmarked set hollowed and
+  uniques revenants_shroud, kiln_hook, hollow_bell; skill tree hollowed_1, hollow_sight_1, lens_sight_1 (no connections).
+- kubejs DELETED: server_scripts/progression/60_the_hollow.js (altar, doppelganger, Foundry lock) and 70_escapement.js
+  (Escapement chain + creative-item recipes - creative items are now creative-only), startup_scripts/hollow_items.js,
+  client_scripts/hollow_items_tooltips.js, the 7 item textures (gearwrights: foundry/distilled residue, incomplete/
+  unwound/bled/wound movement, escapement), assets/mobrules/lang/en_us.json (doppelganger = "Hollow").
+  gh_progression_config.js: hollowEndgame switch gone. dying_world lang: 12 Hollowed set / Hollow unique keys gone.
+- kskills_perks-common.toml [hollow]: enabled = false, locked_uniques = [] (the mod keeps the code for the Hollow pack).
+- Kept: Nether foundry (replaces fortresses), dying_world:map/* tags, HollowDead.zip (zombie skins), Gearwright's Seal +
+  incursion alloys (still in other recipes). Quests had no Hollow references left (I-14).
+- Generators that write the removed files (gen_pass9_44/46/48/53 etc.) stay in the Hollow chain; gen_i36 undoes them.

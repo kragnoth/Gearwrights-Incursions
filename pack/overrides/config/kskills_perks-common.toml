@@ -168,7 +168,7 @@
 
 #The Hollow (Gearwright's Hollow endgame). Residue tier 1-4 comes from quests (tags gh_residue_<n>), 5 = Hollowed.
 [hollow]
-	enabled = true
+	enabled = false
 	#Wasteland Vision vision a Hollowed player is held in
 	vision = ""
 	#Tag Wasteland Vision gives players who see that vision
@@ -208,7 +208,7 @@
 	# Default: 0.02
 	# Range: 0.0 ~ 1.0
 	locked_unique_chance = 0.02
-	locked_uniques = ["revenants_shroud", "kiln_hook", "hollow_bell"]
+	locked_uniques = []
 	#Hallmarked set whose pieces (and the locked uniques) go cold on released players
 	hollowed_set = "hallmarked.set.hollowed"
 
