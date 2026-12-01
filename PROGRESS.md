@@ -65,6 +65,17 @@ PROGRESS_hollow.md for superseded scripts and the independent ones):
 (`N` = `tools/gen_passN.py`; 9_96 retired in I-5), then the Incursions generators: `gen_i2` (needs the cog-and-cultivar
 repo's data dir), `gen_i3` (needs the Windswept jar), `gen_i5` (Incision scrub), `gen_i10` (pre-corruption settlements), `gen_i13` (living hamlets), `gen_i14` (active stations, no lore), `gen_i36` (Hollow system out), `gen_i37` (pre-Incursion landmarks), `gen_i39` (researchers + notes), `gen_i41` (chapel), `gen_i42` (minehead), `gen_i43` (place notes), `gen_i44` (living leftovers + id renames; generators after it must use the new ids), `gen_i45` (piglin hold), `gen_i49` (skill trees + ledger; gen_i40 retired - it edited the old skill_tree category), then `python3 build.py data` from the root.
 
+## Roadmap (pencilled in 2026-12-01, Kragnoth away from his PC; passes that need no in-game testing)
+1. Quests for new content: chapel, minehead, piglin hold, researchers (I-44 sites), the Convergence faction choice +
+   uniques, a Thaumaturge chapter; retire the "Gearwright's Hollow" final quest text.
+2. Test checklist: every open "verify in game" item here as a Pass/Fail Sheet for Kragnoth's next session.
+3. Cleanup + branding: the I-48 leftover list, remaining Hollow texts, logo script title, CurseForge page draft,
+   player-facing changelog, version scheme past 0.1.x Dev.
+4. Loose mechanics: Thaumaturge cultists replace the wither-skeleton stand-in, a Sanguine Rot trigger, uniques
+   re-granted after a respec.
+5. Endgame (Kragnoth, 2026-12-01): an Incursion event. Late game the gates break open: an incursion site or boss per
+   faction path, ending in the chosen researcher's ending. Design pass first, then build.
+
 ## Open items
 **Verify in game**
 - I-2/I-3: `/locate structure reality_incursions:derelict_conservatory` (plains/forest/savanna/taiga/swamp/meadow),
