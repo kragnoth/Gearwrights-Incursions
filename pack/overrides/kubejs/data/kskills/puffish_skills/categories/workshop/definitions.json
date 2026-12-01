@@ -512,7 +512,11 @@
     "description": [
       "",
       {
-        "text": "-10% Anvil Repair Cost",
+        "text": "-10% Anvil Repair Cost\n",
+        "color": "green"
+      },
+      {
+        "text": "+5% Block Break Speed",
         "color": "green"
       }
     ],
@@ -537,6 +541,14 @@
           "attribute": "puffish_attributes:repair_cost",
           "value": -0.1,
           "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:player.block_break_speed",
+          "value": 0.05,
+          "operation": "add"
         }
       }
     ],
@@ -1028,7 +1040,11 @@
     "description": [
       "",
       {
-        "text": "-10% Anvil Repair Cost",
+        "text": "-10% Anvil Repair Cost\n",
+        "color": "green"
+      },
+      {
+        "text": "+1 Armor",
         "color": "green"
       }
     ],
@@ -1053,6 +1069,14 @@
           "attribute": "puffish_attributes:repair_cost",
           "value": -0.1,
           "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.armor",
+          "value": 1,
+          "operation": "add"
         }
       }
     ],

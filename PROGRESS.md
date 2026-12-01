@@ -963,3 +963,13 @@ cartographers (26) carry explorer-map trades (and Supplementaries' adventurer ma
 - build.py check: a villager without Offers in one of our templates is an error.
 - Not ours: other mods' structures that place cartographers with no trades can hit the same vanilla bug.
 - Open: verify in game - exploring new chunks no longer locks; a placed cartographer trades paper and maps.
+
+## Pass I-57 (2026-12-01) - durability/anvil skills get a real second reward; literal & escaped; client 0.1.33 Dev
+Kragnoth: the pack runs a zero-durability mod, so every skill that gives durability or anvil repair cost must also give
+an equally good second reward; escape literal & in quest text (FTB's escape \& - his choice after the bytecode showed
+FTB Library 2101.1.40's TextComponentParser only honours a backslash before &).
+- gen_i49: Careful Hands +10% mining speed; Ironclad +2 armor; Tidy Bench +5% XP gained; Patch & Mend +0.25 luck; Shop
+  Discipline +5% block break speed; Smith's Eye +1 armor; Scribe's Desk +0.25 luck; Wax Seal +5% XP gained. (Master of
+  the House and Master Smith already had two other rewards.)
+- gen_i51 esc(): a literal & (not followed by a format code 0-9 a-f k-o r or #) becomes \& in the lang; fixed "Cog &
+  Cultivar" on the welcome quest. build.py check fails on an unescaped literal & in the FTB Quests lang.

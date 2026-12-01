@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """gen_i49.py - Incursions pass I-49: the Tinkerer's Ledger - the skill tree rebuilt as seven trees.
 Run after gen_i45, before `build.py data`. Safe to re-run.
+Durability/anvil-cost nodes also carry an equal second reward: the pack runs a zero-durability mod (I-57).
 No magic_proficiency (stacks multiplicatively with Lodestone magic damage) or cooldown_reduction (nothing reads it) - I-50. (The old PoE wheel is in backups/kskills_tree_backup_2026-12-01.zip.)
 
 Kragnoth: separate trees; base building + bonuses every player wants in their own easily-levelled tree (the ultimate
@@ -148,20 +149,20 @@ TREES["homestead"] = dict(title="Homestead", colour="#8fbf5a", icon=H + "oak_doo
         ("Spadework", H + "iron_shovel", [A("puffish_attributes:shovel_speed", 0.1, "multiply_base")], "Dirt is just impatient rock."),
         ("Vein Sense", H + "raw_iron", [A("ftbultimine:max_blocks_modifier", 8)], "Follow the seam."),
         ("Hard Rock", H + "deepslate", [A("apothic_attributes:mining_speed", 0.05)], "The deep stuff fights back."),
-        ("Careful Hands", H + "iron_ingot", [Pk("careful_hands")], "Tools last when you're kind to them."),
+        ("Careful Hands", H + "iron_ingot", [Pk("careful_hands"), A("apothic_attributes:mining_speed", 0.1)], "Tools last when you're kind to them."),
         ("Timber", H + "iron_axe", [A("puffish_attributes:axe_speed", 0.1, "multiply_base")], "Fell it, split it, stack it."),
         ("Know Your Rock", H + "stone", [A(H + "player.mining_efficiency", 1)], "Every stone has a grain."),
         ("Pitman", H + "diamond_pickaxe", [A("apothic_attributes:mining_speed", 0.1), A("ftbultimine:max_blocks_modifier", 8)], "Twenty years underground, and still curious.")],
      [("Lucky Strike", H + "emerald", [A(H + "generic.luck", 0.25)], "Sometimes the rock pays out."),
       ("Wet Work", H + "prismarine_shard", [A(H + "player.submerged_mining_speed", 0.6)], "Flooded drifts are still drifts.")]),
     ("Hall", "#ffcc80", [
-        ("Tidy Bench", H + "crafting_table", [A("puffish_attributes:repair_cost", -0.05, "multiply_base")], "A place for every tool."),
+        ("Tidy Bench", H + "crafting_table", [A("puffish_attributes:repair_cost", -0.05, "multiply_base"), A("apothic_attributes:experience_gained", 0.05)], "A place for every tool."),
         ("Item Magnet", H + "iron_nugget", [Pk("magnet", 1)], "Drops find their way to you."),
         ("Long Arms", H + "stick", [A(H + "player.block_interaction_range", 0.5)], "Reach the top shelf."),
         ("Stoker", H + "furnace", [Pk("stoker")], "Feed the fire right and it eats less."),
         ("Ledgerwork", H + "writable_book", [A("apothic_attributes:experience_gained", 0.05)], "Write it down, learn it twice."),
         ("Soft Step", H + "white_wool", [A(H + "player.sneaking_speed", 0.15)], "Don't wake the house."),
-        ("Patch & Mend", H + "anvil", [A("puffish_attributes:repair_cost", -0.1, "multiply_base")], "Waste not."),
+        ("Patch & Mend", H + "anvil", [A("puffish_attributes:repair_cost", -0.1, "multiply_base"), A(H + "generic.luck", 0.25)], "Waste not."),
         ("Good Neighbour", H + "bell", [A(H + "generic.luck", 0.25)], "Help comes back around."),
         ("Shelf Reach", H + "ladder", [A(H + "player.block_interaction_range", 0.5)], "Built for your own height."),
         ("Master of the House", H + "chest", [A(H + "generic.luck", 0.5), A("apothic_attributes:experience_gained", 0.1), A("puffish_attributes:repair_cost", -0.1, "multiply_base")], "Everything in its place, and you know where.")],
@@ -193,7 +194,7 @@ TREES["frontier"] = dict(title="Frontier", colour="#e57373", icon=H + "iron_swor
         ("Shield Wall", H + "shield", [Pk("shield_wall")], "Stand behind me."),
         ("Hardened", H + "iron_block", [A(H + "generic.armor_toughness", 1)], "Dents, not holes."),
         ("Stout", H + "cooked_beef", [A(H + "generic.max_health", 2)], "Eat like a smith."),
-        ("Ironclad", H + "chainmail_chestplate", [Pk("ironclad_upkeep")], "Look after your kit and it looks after you."),
+        ("Ironclad", H + "chainmail_chestplate", [Pk("ironclad_upkeep"), A(H + "generic.armor", 2)], "Look after your kit and it looks after you."),
         ("Brace", H + "tnt", [A(H + "generic.explosion_knockback_resistance", 0.2)], "Blasts move other people."),
         ("Second Wind", H + "golden_apple", [A("apothic_attributes:healing_received", 0.1)], "Get up."),
         ("Revenant", H + "totem_of_undying", [Pk("last_stand"), A("apothic_attributes:ghost_health", 4)], "Too stubborn to die today.")],
@@ -253,7 +254,7 @@ TREES["workshop"] = dict(title="Workshop", colour="#c08a4a", icon=C + "cogwheel"
         ("Overclock II", C + "rotation_speed_controller", [Pk("overclock", 2)], "Push the governor."),
         ("Tolerances", C + "precision_mechanism", [A(H + "player.block_break_speed", 0.05)], "A thou is a mile."),
         ("Spanner Reach", C + "mechanical_arm", [A(H + "player.block_interaction_range", 0.5)], "Get in there."),
-        ("Shop Discipline", C + "brass_ingot", [A("puffish_attributes:repair_cost", -0.1, "multiply_base")], "Clean bench, clean work."),
+        ("Shop Discipline", C + "brass_ingot", [A("puffish_attributes:repair_cost", -0.1, "multiply_base"), A(H + "player.block_break_speed", 0.05)], "Clean bench, clean work."),
         ("Clockwork Mind", C + "clockwork_bearing", [A(H + "player.mining_efficiency", 1)], "You think in gears now."),
         ("Overclock III", C + "steam_engine", [Pk("overclock", 3), A(H + "player.block_interaction_range", 1)], "Everything near you runs hot.")],
      [("Boilerplate", CE + "steel_sheet", [A(H + "generic.armor", 1)], "Steel where it matters."),
@@ -265,7 +266,7 @@ TREES["workshop"] = dict(title="Workshop", colour="#c08a4a", icon=C + "cogwheel"
         ("Annealed", CE + "blister_steel_ingot", [A(H + "generic.armor_toughness", 1)], "Slow cooling, hard heart."),
         ("Forge Lungs", H + "blast_furnace", [A(H + "generic.burning_time", -0.15)], "Breathing smoke for years."),
         ("Steelwright", CE + "steel_ingot", [A("hallmarked:damage_resistance", 0.02)], "Good steel saves lives."),
-        ("Smith's Eye", H + "smithing_table", [A("puffish_attributes:repair_cost", -0.1, "multiply_base")], "Spot the flaw before it fails."),
+        ("Smith's Eye", H + "smithing_table", [A("puffish_attributes:repair_cost", -0.1, "multiply_base"), A(H + "generic.armor", 1)], "Spot the flaw before it fails."),
         ("Heavy Plate", CE + "steel_gear", [A(H + "generic.armor", 1)], "Wear the work."),
         ("Quench", H + "water_bucket", [A(H + "generic.armor_toughness", 1)], "Hiss."),
         ("Master Smith", CE + "steel_ingot", [A("hallmarked:damage_resistance", 0.04), A("puffish_attributes:repair_cost", -0.15, "multiply_base"), A(H + "generic.armor_toughness", 1)], "The Guild's finest hands.")],
@@ -426,7 +427,7 @@ TREES["spirits"] = dict(title="Spirits", colour="#5c6bc0", icon=TB + "tar_bucket
         ("Haggler", H + "emerald", [A(H + "generic.luck", 0.25)], "Never take the first price."),
         ("Contract", TB + "blank_contract", [A("apothic_attributes:experience_gained", 0.05)], "Read the small print."),
         ("Fair Trade", H + "gold_nugget", [A(H + "generic.luck", 0.25)], "Fair is negotiable."),
-        ("Scribe's Desk", TB + "scribing_lectern", [A("puffish_attributes:repair_cost", -0.1, "multiply_base")], "Everything has a price, written."),
+        ("Scribe's Desk", TB + "scribing_lectern", [A("puffish_attributes:repair_cost", -0.1, "multiply_base"), A(H + "generic.luck", 0.25)], "Everything has a price, written."),
         ("Votive", TB + "votive_rack", [A(H + "generic.luck", 0.25)], "A coin for the box."),
         ("Reliquary", TB + "reliquary", [A("apothic_attributes:experience_gained", 0.05)], "They work while you sleep."),
         ("Treasure Hunter", H + "gold_ingot", [Pk("treasure_hunter")], "The rock gives up its secrets."),
@@ -434,7 +435,7 @@ TREES["spirits"] = dict(title="Spirits", colour="#5c6bc0", icon=TB + "tar_bucket
         ("Dealer", H + "emerald_block", [A("puffish_attributes:fortune", 0.05)], "Always a little extra."),
         ("Brandt's Bargain", TB + "spirit_board", [A(H + "generic.luck", 1), A("puffish_attributes:fortune", 0.1)], "You've started answering.")],
      [("Tithe Box", H + "chest", [A(H + "generic.luck", 0.25)], "They count it."),
-      ("Wax Seal", TB + "plant_wax", [A("puffish_attributes:repair_cost", -0.05, "multiply_base")], "Sealed and binding.")]),
+      ("Wax Seal", TB + "plant_wax", [A("puffish_attributes:repair_cost", -0.05, "multiply_base"), A("apothic_attributes:experience_gained", 0.05)], "Sealed and binding.")]),
     ("Pull", "#9fa8da", [
         ("Reach Out", H + "fishing_rod", [A(H + "player.entity_interaction_range", 0.5)], "Things come closer."),
         ("Antenna", TB + "tar_antenna", [A(H + "player.block_interaction_range", 0.5)], "Hear further."),

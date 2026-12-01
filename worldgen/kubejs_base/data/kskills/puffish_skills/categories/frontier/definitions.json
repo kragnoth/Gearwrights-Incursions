@@ -410,8 +410,12 @@
     "description": [
       "",
       {
-        "text": "\u2726 Armor wears 50% slower; a full set regenerates out of combat",
+        "text": "\u2726 Armor wears 50% slower; a full set regenerates out of combat\n",
         "color": "light_purple"
+      },
+      {
+        "text": "+2 Armor",
+        "color": "green"
       }
     ],
     "icon": {
@@ -434,6 +438,14 @@
         "data": {
           "perk": "ironclad_upkeep",
           "level": 1
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.armor",
+          "value": 2,
+          "operation": "add"
         }
       }
     ],

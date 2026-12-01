@@ -167,6 +167,8 @@ def check_text(errs):
         for i, line in enumerate(lang.read_text(encoding="utf-8").split("\n"), 1):
             if re.search(r"%(?!%|\d*\$?[sd])", line.replace("%%", "")):
                 errs.append(f"ftbquests lang line {i}: lone '%' (write %%)")
+            if re.search(r"(?<!\\\\)&(?![0-9a-fk-orA-FK-OR#])", line):
+                errs.append(f"ftbquests lang line {i}: literal '&' (write \\\\& in the snbt)")
     qdir = OVERRIDES / "config/ftbquests/quests"
     for f in sorted(qdir.rglob("*.snbt")):           # FTB Quests ids go through Long.parseLong(hex, 16): 0-7 first
         for m in sorted(set(re.findall(r'(?<![0-9A-Fa-f])[89A-F][0-9A-F]{15}(?![0-9A-Fa-f])', f.read_text(encoding="utf-8")))):

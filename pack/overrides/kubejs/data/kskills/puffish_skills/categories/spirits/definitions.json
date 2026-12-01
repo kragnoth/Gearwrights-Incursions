@@ -208,7 +208,11 @@
     "description": [
       "",
       {
-        "text": "-10% Anvil Repair Cost",
+        "text": "-10% Anvil Repair Cost\n",
+        "color": "green"
+      },
+      {
+        "text": "+0.25 Luck",
         "color": "green"
       }
     ],
@@ -233,6 +237,14 @@
           "attribute": "puffish_attributes:repair_cost",
           "value": -0.1,
           "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.luck",
+          "value": 0.25,
+          "operation": "add"
         }
       }
     ],
@@ -460,7 +472,11 @@
     "description": [
       "",
       {
-        "text": "-5% Anvil Repair Cost",
+        "text": "-5% Anvil Repair Cost\n",
+        "color": "green"
+      },
+      {
+        "text": "+5% Experience Gained",
         "color": "green"
       }
     ],
@@ -485,6 +501,14 @@
           "attribute": "puffish_attributes:repair_cost",
           "value": -0.05,
           "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:experience_gained",
+          "value": 0.05,
+          "operation": "add"
         }
       }
     ],

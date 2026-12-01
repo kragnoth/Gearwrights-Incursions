@@ -271,9 +271,11 @@ def build_chapter(cname, group, order, icon, qs):
 
 
 def esc(s):
-    """SNBT string escape; a lone % becomes %% (FTB Quests formats lang text: a bare % is a 'Format error')."""
+    """SNBT string escape; a lone % becomes %% (FTB Quests formats lang text: a bare % is a 'Format error'), and a
+    literal & becomes \\& (FTB Library's TextComponentParser treats & as a format code; I-57)."""
     import re as _re
     s = _re.sub(r"%(?!%)", "%%", s.replace("%%", "\0")).replace("\0", "%%")
+    s = _re.sub(r"&(?![0-9a-fk-orA-FK-OR#])", r"\\&", s)   # literal & -> \& (FTB's escape; &x stays a format code)
     return s.replace("\\", "\\\\").replace('"', '\\"')
 
 
