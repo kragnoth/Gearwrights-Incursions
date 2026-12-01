@@ -769,3 +769,10 @@ Kragnoth asked for a headless server run and a 3/4 picture of the piglin hold.
 - Not ours: create_connected / createcasing / sfm block loot tables reference missing items (mod bugs, harmless).
 - Test-dir note: /tmp/srv held files from an older run (Hollow mobrules, Incision refs); unzipping a server over an
   old install leaves such files behind - clear kubejs/data before updating a server.
+
+## Pass I-47 (2026-12-01) - piglin hold pillars reach the bottom; client 0.1.23 Dev
+Kragnoth: no floating pillars (a pillar standing in lava is fine).
+- gen_i45: deck level F 18 -> 40 above the template base, start height y 40-56 -> 14-30, so every support pillar ends at
+  or below the lava sea (y 31); decks now y 54-70, tallest parts ~y 96.
+- Server check (fresh world, /place in the Nether): bastion floor y 66, base y 26; all 495 hold pillar feet grounded -
+  301 on netherrack, 194 in the lava sea, 0 in air.

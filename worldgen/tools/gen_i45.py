@@ -13,6 +13,7 @@ Guild avoids it). One jigsaw structure, everything on one deck level F over tall
       at least 2): nether-brick towers, ladder to a top chamber with a blaze spawner behind fence windows.
   fortress ring (from the four gates): 5-wide nether-brick bridges (long/short), crossings, tees, enclosed corridors and
       turns, nether wart rooms (soul sand + wart), chest corridors (minecraft:chests/nether_bridge); caps as fallback.
+Pillars run 40 blocks down to the template base (I-47; base y 14-30, below the lava sea).
 Natural spawns (spawn_overrides, piece boxes): wither skeleton 10, skeleton 2, blaze 3, magma cube 3.
 Placement: own set reality_incursions:piglin_holds (random_spread 27/6), all Nether biomes, y 40-56 start.
 """
@@ -28,7 +29,7 @@ RI = DP / "reality_incursions"
 NBT = RI / "structure/piglin_hold"
 POOL = RI / "worldgen/template_pool/piglin_hold"
 NSP = "reality_incursions:piglin_hold"
-F = 18                                    # deck level (support pillars below)
+F = 40                                    # deck level above the template base: pillars run down to the base (I-47: long enough to reach the lava sea)
 OUTN, FORT_IN, TOWER_IN = f"{NSP}_out", f"{NSP}_fort", f"{NSP}_tower"
 VAULT = "reality_incursions:chests/piglin_hold_vault"
 
@@ -327,7 +328,7 @@ def main():
         "spawn_overrides": {"monster": {"bounding_box": "piece", "spawns": [sp("wither_skeleton", 10, 2, 4), sp("skeleton", 2, 2, 3),
                                                                            sp("blaze", 3, 1, 2), sp("magma_cube", 3, 2, 3)]}},
         "terrain_adaptation": "none", "start_pool": f"{NSP}/bastion", "size": 7,
-        "start_height": {"type": "minecraft:uniform", "min_inclusive": {"absolute": 40}, "max_inclusive": {"absolute": 56}},
+        "start_height": {"type": "minecraft:uniform", "min_inclusive": {"absolute": 14}, "max_inclusive": {"absolute": 30}},
         "max_distance_from_center": 112, "use_expansion_hack": False})
     w(RI / "worldgen/structure_set/piglin_holds.json", {"structures": [{"structure": f"{NSP}", "weight": 1}],
         "placement": {"type": "minecraft:random_spread", "spacing": 27, "separation": 6, "salt": 1452089877}})
