@@ -31,7 +31,7 @@
 			tasks: [
 				{
 					count: 4L
-					id: "867B67A45002177F"
+					id: "067B67A45002177F"
 					item: { count: 1, id: "creativeengineering:carbon_packed_iron" }
 					type: "item"
 				}
@@ -80,7 +80,7 @@
 				{
 					advancement: "creativeengineering:shear_forged"
 					criterion: ""
-					id: "E89F6FAB0CA21D53"
+					id: "689F6FAB0CA21D53"
 					type: "advancement"
 				}
 			]
@@ -151,7 +151,7 @@
 			tasks: [
 				{
 					count: 9L
-					id: "89B6648DBB7FDF1C"
+					id: "09B6648DBB7FDF1C"
 					item: { count: 1, id: "creativeengineering:blast_furnace_bricks" }
 					type: "item"
 				}
@@ -209,7 +209,7 @@
 				{
 					advancement: "creativeengineering:press_die"
 					criterion: ""
-					id: "8A12C80B6F6BB579"
+					id: "0A12C80B6F6BB579"
 					type: "advancement"
 				}
 			]
@@ -236,13 +236,13 @@
 				}
 				{
 					count: 4L
-					id: "A385E76B46FC9A19"
+					id: "2385E76B46FC9A19"
 					item: { count: 1, id: "creativeengineering:steel_rod" }
 					type: "item"
 				}
 				{
 					count: 4L
-					id: "A1ED14941F037DF9"
+					id: "21ED14941F037DF9"
 					item: { count: 1, id: "creativeengineering:steel_gear" }
 					type: "item"
 				}
@@ -285,7 +285,7 @@
 			}]
 			tasks: [
 				{
-					id: "B405C8B66D2D241F"
+					id: "3405C8B66D2D241F"
 					item: { count: 1, id: "creativeengineering:flintlock_pistol" }
 					type: "item"
 				}
@@ -339,7 +339,7 @@
 				{
 					advancement: "creativeengineering:drink"
 					criterion: ""
-					id: "E7BCEE2704DE84E6"
+					id: "67BCEE2704DE84E6"
 					type: "advancement"
 				}
 			]
@@ -360,7 +360,7 @@
 			tasks: [
 				{
 					count: 2L
-					id: "B1E172134F5707FA"
+					id: "31E172134F5707FA"
 					item: { count: 1, id: "creativeengineering:distilling_tank" }
 					type: "item"
 				}
@@ -381,7 +381,7 @@
 			}]
 			tasks: [
 				{
-					id: "9D4D0E6E4465E2C7"
+					id: "1D4D0E6E4465E2C7"
 					item: { count: 1, id: "creativeengineering:crude_oil_bucket" }
 					type: "item"
 				}
@@ -463,7 +463,7 @@
 					type: "item"
 				}
 				{
-					id: "E548B31C1BFEC6F5"
+					id: "6548B31C1BFEC6F5"
 					item: { count: 1, id: "creativeengineering:kerosene_bucket" }
 					type: "item"
 				}
@@ -538,19 +538,19 @@
 			tasks: [
 				{
 					count: 8L
-					id: "C0A95CF83E1F2911"
+					id: "40A95CF83E1F2911"
 					item: { count: 1, id: "creativeengineering:steel_mechanism" }
 					type: "item"
 				}
 				{
 					count: 4L
-					id: "E281CFCD1C37BA24"
+					id: "6281CFCD1C37BA24"
 					item: { count: 1, id: "creativeengineering:diesel_cylinder" }
 					type: "item"
 				}
 				{
 					count: 32L
-					id: "F5DE9ECFC6636D43"
+					id: "75DE9ECFC6636D43"
 					item: { count: 1, id: "creativeengineering:steel_ingot" }
 					type: "item"
 				}

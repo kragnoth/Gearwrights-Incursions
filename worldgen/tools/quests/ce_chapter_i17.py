@@ -96,7 +96,8 @@ QUESTS = [
 
 
 def hexid(*parts):
-    return f"{zlib.crc32(('|'.join(parts)).encode()):08X}{zlib.crc32(('#'.join(parts)).encode()):08X}"
+    # top bit clear: FTB Quests parses ids with Long.parseLong(hex, 16), so an id starting 8-F breaks (I-55)
+    return f"{zlib.crc32(('|'.join(parts)).encode()) & 0x7FFFFFFF:08X}{zlib.crc32(('#'.join(parts)).encode()):08X}"
 
 
 def main():

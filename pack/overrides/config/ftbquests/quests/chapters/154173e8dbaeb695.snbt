@@ -1,12 +1,12 @@
 {
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
-	filename: "954173e8dbaeb695"
+	filename: "154173e8dbaeb695"
 	group: "09EDFE5080C9B796"
 	icon: {
 		id: "minecraft:ender_eye"
 	}
-	id: "954173E8DBAEB695"
+	id: "154173E8DBAEB695"
 	images: [ ]
 	order_index: 6
 	quest_links: [ ]
@@ -16,10 +16,10 @@
 			icon: {
 				id: "minecraft:ender_eye"
 			}
-			id: "8D05ED433746B559"
+			id: "0D05ED433746B559"
 			rewards: [
 				{
-					id: "DCAAE070469233DF"
+					id: "65E9C670FFD115DF"
 					type: "xp"
 					xp: 50
 				}
@@ -28,7 +28,7 @@
 			size: 1.5d
 			tasks: [
 				{
-					id: "99BD72CED1A2AF0B"
+					id: "4C945F72848B82B7"
 					type: "checkmark"
 				}
 			]
@@ -36,7 +36,7 @@
 			y: 0.0d
 		}
 		{
-			dependencies: ["8D05ED433746B559"]
+			dependencies: ["0D05ED433746B559"]
 			icon: {
 				id: "minecraft:lectern"
 			}
@@ -89,14 +89,14 @@
 			id: "5A655628E0260E32"
 			rewards: [
 				{
-					id: "D72D28ED4D15FB42"
+					id: "572D28ED4D15FB42"
 					type: "xp"
 					xp: 75
 				}
 			]
 			tasks: [
 				{
-					id: "B2771477CE012158"
+					id: "32771477CE012158"
 					structure: "#reality_incursions:scouting_sites"
 					type: "structure"
 				}
@@ -109,17 +109,17 @@
 			icon: {
 				id: "minecraft:bell"
 			}
-			id: "85C47DA95059E4F7"
+			id: "05C47DA95059E4F7"
 			rewards: [
 				{
-					id: "8E7D90CCC88E1666"
+					id: "0EC4D3EAC8375540"
 					type: "xp"
 					xp: 150
 				}
 			]
 			tasks: [
 				{
-					id: "1600CF610BD4D049"
+					id: "6E85238BF3513CA3"
 					structure: "reality_incursions:chapel"
 					type: "structure"
 				}
@@ -128,7 +128,7 @@
 			y: -2.0d
 		}
 		{
-			dependencies: ["8D05ED433746B559"]
+			dependencies: ["0D05ED433746B559"]
 			icon: {
 				id: "minecraft:obsidian"
 			}
@@ -142,7 +142,7 @@
 			]
 			tasks: [
 				{
-					id: "A5A7456DD9D17042"
+					id: "25A7456DD9D17042"
 					structure: "#reality_incursions:research_gates"
 					type: "structure"
 				}
@@ -155,16 +155,16 @@
 			icon: {
 				id: "create:cogwheel"
 			}
-			id: "A1C114D51B824CCF"
+			id: "21C114D51B824CCF"
 			rewards: [
 				{
-					id: "D56E58B2939DDE18"
+					id: "25D6F26BE32574C1"
 					type: "xp"
 					xp: 150
 				}
 				{
 					command: "/puffish_skills points add {p} kskills:convergence 1"
-					id: "EF10A00CC1FD16EC"
+					id: "7A941F3F5479A9DF"
 					permission_level: 2
 					silent: true
 					type: "command"
@@ -172,7 +172,7 @@
 			]
 			tasks: [
 				{
-					id: "5C009D928C552319"
+					id: "196BA768C93E19E3"
 					structure: "dying_world:proving_grounds"
 					type: "structure"
 				}
@@ -194,7 +194,7 @@
 				}
 				{
 					command: "/puffish_skills points add {p} kskills:convergence 1"
-					id: "CED03C82E03D8A62"
+					id: "4ED03C82E03D8A62"
 					permission_level: 2
 					silent: true
 					type: "command"
@@ -202,7 +202,7 @@
 			]
 			tasks: [
 				{
-					id: "D67EF23062F96BD5"
+					id: "567EF23062F96BD5"
 					structure: "dying_world:sculk_research_site"
 					type: "structure"
 				}
@@ -218,7 +218,7 @@
 			id: "548F754DF964FBEA"
 			rewards: [
 				{
-					id: "C5C68E3A83350890"
+					id: "45C68E3A83350890"
 					type: "xp"
 					xp: 200
 				}
@@ -248,7 +248,7 @@
 			id: "78070642AD9A9F1C"
 			rewards: [
 				{
-					id: "B8FC7131FE0FF79B"
+					id: "38FC7131FE0FF79B"
 					type: "xp"
 					xp: 200
 				}
@@ -271,21 +271,21 @@
 			y: 5.25d
 		}
 		{
-			dependencies: ["8D05ED433746B559", "070E24F3E92D4B6F"]
+			dependencies: ["0D05ED433746B559", "070E24F3E92D4B6F"]
 			icon: {
 				id: "minecraft:blast_furnace"
 			}
-			id: "EB4CA23D674A4357"
+			id: "6B4CA23D674A4357"
 			rewards: [
 				{
-					id: "2979650A6F8AE3A0"
+					id: "59C1CFD31F324979"
 					type: "xp"
 					xp: 150
 				}
 			]
 			tasks: [
 				{
-					id: "2C4A718719E20D62"
+					id: "182CFEAAAD84824F"
 					structure: "dying_world:nether_foundry"
 					type: "structure"
 				}
@@ -294,21 +294,21 @@
 			y: 4.375d
 		}
 		{
-			dependencies: ["8D05ED433746B559", "070E24F3E92D4B6F"]
+			dependencies: ["0D05ED433746B559", "070E24F3E92D4B6F"]
 			icon: {
 				id: "minecraft:gilded_blackstone"
 			}
-			id: "843B191F3E784105"
+			id: "043B191F3E784105"
 			rewards: [
 				{
-					id: "C5CEB736833D319C"
+					id: "4577F410838472BA"
 					type: "xp"
 					xp: 250
 				}
 			]
 			tasks: [
 				{
-					id: "BB74DAC73753083B"
+					id: "7E2249E7F2059B1B"
 					structure: "reality_incursions:piglin_hold"
 					type: "structure"
 				}
@@ -321,17 +321,17 @@
 			icon: {
 				id: "minecraft:purpur_block"
 			}
-			id: "952A9B7106448485"
+			id: "152A9B7106448485"
 			rewards: [
 				{
-					id: "A90BD782EFF85128"
+					id: "29B294A4EF41120E"
 					type: "xp"
 					xp: 250
 				}
 			]
 			tasks: [
 				{
-					id: "01A97A6462A63674"
+					id: "66EBF9B985E4B5A9"
 					structure: "dying_world:research_end"
 					type: "structure"
 				}
@@ -340,7 +340,7 @@
 			y: 5.25d
 		}
 		{
-			dependencies: ["A1C114D51B824CCF", "27E3C2A4DA3B7886", "548F754DF964FBEA", "78070642AD9A9F1C"]
+			dependencies: ["21C114D51B824CCF", "27E3C2A4DA3B7886", "548F754DF964FBEA", "78070642AD9A9F1C"]
 			icon: {
 				id: "minecraft:nether_star"
 			}
@@ -356,7 +356,7 @@
 			size: 1.6d
 			tasks: [
 				{
-					id: "DE0B03849614DE41"
+					id: "5E0B03849614DE41"
 					type: "checkmark"
 				}
 			]
@@ -372,7 +372,7 @@
 			optional: true
 			rewards: [
 				{
-					id: "9552CD51D3A14BFB"
+					id: "1552CD51D3A14BFB"
 					type: "xp"
 					xp: 500
 				}
@@ -397,7 +397,7 @@
 			optional: true
 			rewards: [
 				{
-					id: "831F331BC5ECB5B1"
+					id: "031F331BC5ECB5B1"
 					type: "xp"
 					xp: 500
 				}
@@ -406,7 +406,7 @@
 				{
 					advancement: "reality_incursions:faction/thaumic"
 					criterion: ""
-					id: "D695676B297C9462"
+					id: "5695676B297C9462"
 					type: "advancement"
 				}
 			]
@@ -418,11 +418,11 @@
 			icon: {
 				id: "neovitae:blood_orb_weak"
 			}
-			id: "ACE6ACFD513E16DF"
+			id: "2CE6ACFD513E16DF"
 			optional: true
 			rewards: [
 				{
-					id: "269AB39C60693536"
+					id: "5622194510D19FEF"
 					type: "xp"
 					xp: 500
 				}
@@ -431,7 +431,7 @@
 				{
 					advancement: "reality_incursions:faction/blood"
 					criterion: ""
-					id: "77E2AE068DC77649"
+					id: "50250109AA00D946"
 					type: "advancement"
 				}
 			]
@@ -456,7 +456,7 @@
 				{
 					advancement: "reality_incursions:faction/spirits"
 					criterion: ""
-					id: "EBFA28E81413DBE1"
+					id: "6BFA28E81413DBE1"
 					type: "advancement"
 				}
 			]

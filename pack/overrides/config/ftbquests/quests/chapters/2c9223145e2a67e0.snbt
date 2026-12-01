@@ -19,7 +19,7 @@
 			id: "73B0D087C9F3889D"
 			rewards: [
 				{
-					id: "F39C756369A4A6CC"
+					id: "739C756369A4A6CC"
 					type: "xp"
 					xp: 25
 				}
@@ -28,7 +28,7 @@
 			size: 1.5d
 			tasks: [
 				{
-					id: "D7E1E3409FFE3E85"
+					id: "57E1E3409FFE3E85"
 					type: "checkmark"
 				}
 			]
@@ -40,10 +40,10 @@
 			icon: {
 				id: "thaumaturge:essentia_crystal"
 			}
-			id: "8D31894C20DA07EB"
+			id: "0D31894C20DA07EB"
 			rewards: [
 				{
-					id: "5DA405FEC79CD651"
+					id: "64E723FE7EDFF051"
 					type: "xp"
 					xp: 50
 				}
@@ -51,7 +51,7 @@
 			tasks: [
 				{
 					count: 3L
-					id: "1E958B3863EED627"
+					id: "661067D29B6B3ACD"
 					item: {
 						count: 1
 						id: "thaumaturge:essentia_crystal"
@@ -63,21 +63,21 @@
 			y: 0.0d
 		}
 		{
-			dependencies: ["8D31894C20DA07EB"]
+			dependencies: ["0D31894C20DA07EB"]
 			icon: {
 				id: "minecraft:red_bed"
 			}
-			id: "E55FDA99188760BB"
+			id: "655FDA99188760BB"
 			rewards: [
 				{
-					id: "08AF5E2092978D8F"
+					id: "5AF1082540C9DB8A"
 					type: "xp"
 					xp: 50
 				}
 			]
 			tasks: [
 				{
-					id: "61B94CFE29A6913B"
+					id: "72B32DEC3AACF029"
 					type: "checkmark"
 				}
 			]
@@ -85,14 +85,14 @@
 			y: 0.0d
 		}
 		{
-			dependencies: ["E55FDA99188760BB"]
+			dependencies: ["655FDA99188760BB"]
 			icon: {
 				id: "thaumaturge:salis_mundus"
 			}
 			id: "4834E59EB5EC5FBC"
 			rewards: [
 				{
-					id: "C6F7929F5CCF4130"
+					id: "46F7929F5CCF4130"
 					type: "xp"
 					xp: 75
 				}
@@ -100,7 +100,7 @@
 			tasks: [
 				{
 					count: 4L
-					id: "8F1F86236D01A478"
+					id: "0F1F86236D01A478"
 					item: {
 						count: 1
 						id: "thaumaturge:salis_mundus"
@@ -116,17 +116,17 @@
 			icon: {
 				id: "thaumaturge:thaumonomicon"
 			}
-			id: "AEA18AED14E2D2F7"
+			id: "2EA18AED14E2D2F7"
 			rewards: [
 				{
-					id: "DC92C86B9A614EC1"
+					id: "2C2A62B2EAD9E418"
 					type: "xp"
 					xp: 100
 				}
 			]
 			tasks: [
 				{
-					id: "6068C235C6F07C7D"
+					id: "572CACB0F1B412F8"
 					item: {
 						count: 1
 						id: "thaumaturge:thaumonomicon"
@@ -138,7 +138,7 @@
 			y: 0.0d
 		}
 		{
-			dependencies: ["AEA18AED14E2D2F7"]
+			dependencies: ["2EA18AED14E2D2F7"]
 			icon: {
 				id: "thaumaturge:arcane_workbench"
 			}
@@ -171,14 +171,14 @@
 			id: "2E4F716460A0B419"
 			rewards: [
 				{
-					id: "8F3134B3C9C2B219"
+					id: "0F3134B3C9C2B219"
 					type: "xp"
 					xp: 100
 				}
 			]
 			tasks: [
 				{
-					id: "E59C0D6485334F53"
+					id: "659C0D6485334F53"
 					item: {
 						count: 1
 						id: "thaumaturge:thaumometer"
@@ -194,17 +194,17 @@
 			icon: {
 				id: "minecraft:spyglass"
 			}
-			id: "A1F79A721BB4C268"
+			id: "21F79A721BB4C268"
 			rewards: [
 				{
-					id: "ED172003ABE4A6A9"
+					id: "1DAF8ADADB5C0C70"
 					type: "xp"
 					xp: 100
 				}
 			]
 			tasks: [
 				{
-					id: "21436B06695CB6C3"
+					id: "32490A147A56D7D1"
 					type: "checkmark"
 				}
 			]
@@ -212,7 +212,7 @@
 			y: 0.0d
 		}
 		{
-			dependencies: ["AEA18AED14E2D2F7"]
+			dependencies: ["2EA18AED14E2D2F7"]
 			icon: {
 				id: "thaumaturge:scribing_tools"
 			}
@@ -238,14 +238,14 @@
 			y: -2.0d
 		}
 		{
-			dependencies: ["AEA18AED14E2D2F7"]
+			dependencies: ["2EA18AED14E2D2F7"]
 			icon: {
 				id: "thaumaturge:table_wood"
 			}
-			id: "EB78751A3EE5EC44"
+			id: "6B78751A3EE5EC44"
 			rewards: [
 				{
-					id: "11AF752A8B97A685"
+					id: "43F1232F59C9F080"
 					type: "xp"
 					xp: 25
 				}
@@ -253,7 +253,7 @@
 			tasks: [
 				{
 					count: 2L
-					id: "C0C88EA919F361C8"
+					id: "00E04E12D9DBA173"
 					item: {
 						count: 1
 						id: "thaumaturge:table_wood"
@@ -265,7 +265,7 @@
 			y: -2.0d
 		}
 		{
-			dependencies: ["2339BFF98ED2315E", "EB78751A3EE5EC44"]
+			dependencies: ["2339BFF98ED2315E", "6B78751A3EE5EC44"]
 			icon: {
 				id: "thaumaturge:research_table"
 			}
@@ -286,7 +286,7 @@
 			]
 			tasks: [
 				{
-					id: "FC6DBFC2B4726207"
+					id: "7C6DBFC2B4726207"
 					type: "checkmark"
 				}
 			]
@@ -294,21 +294,21 @@
 			y: -2.0d
 		}
 		{
-			dependencies: ["6F8919C8B5983E67", "A1F79A721BB4C268"]
+			dependencies: ["6F8919C8B5983E67", "21F79A721BB4C268"]
 			icon: {
 				id: "minecraft:paper"
 			}
-			id: "9CAFFC034932655D"
+			id: "1CAFFC034932655D"
 			rewards: [
 				{
-					id: "919B0AD6D7688C7C"
+					id: "112249F0D7D1CF5A"
 					type: "xp"
 					xp: 150
 				}
 			]
 			tasks: [
 				{
-					id: "E98410F2A19BCD37"
+					id: "3CAD3D4EF4B2E08B"
 					type: "checkmark"
 				}
 			]
@@ -316,21 +316,21 @@
 			y: -1.0d
 		}
 		{
-			dependencies: ["9CAFFC034932655D"]
+			dependencies: ["1CAFFC034932655D"]
 			icon: {
 				id: "thaumaturge:crucible"
 			}
-			id: "CEF25AFF6319D458"
+			id: "4EF25AFF6319D458"
 			rewards: [
 				{
-					id: "812F40B0C7DCC61A"
+					id: "71CB4BFAB738CD50"
 					type: "xp"
 					xp: 150
 				}
 			]
 			tasks: [
 				{
-					id: "92D5EFCBA2C8678F"
+					id: "44EDEA8F74F062CB"
 					item: {
 						count: 1
 						id: "thaumaturge:crucible"
@@ -342,14 +342,14 @@
 			y: 0.0d
 		}
 		{
-			dependencies: ["CEF25AFF6319D458"]
+			dependencies: ["4EF25AFF6319D458"]
 			icon: {
 				id: "thaumaturge:nitor_yellow"
 			}
 			id: "2698FB9ADB4041B8"
 			rewards: [
 				{
-					id: "86CCF73F1CF42490"
+					id: "06CCF73F1CF42490"
 					type: "xp"
 					xp: 75
 				}
@@ -368,7 +368,7 @@
 			y: -1.5d
 		}
 		{
-			dependencies: ["CEF25AFF6319D458"]
+			dependencies: ["4EF25AFF6319D458"]
 			icon: {
 				id: "minecraft:fermented_spider_eye"
 			}
@@ -382,7 +382,7 @@
 			]
 			tasks: [
 				{
-					id: "82829029CA9D4DEC"
+					id: "02829029CA9D4DEC"
 					type: "checkmark"
 				}
 			]
@@ -390,14 +390,14 @@
 			y: 1.5d
 		}
 		{
-			dependencies: ["CEF25AFF6319D458"]
+			dependencies: ["4EF25AFF6319D458"]
 			icon: {
 				id: "thaumaturge:ingot_brass"
 			}
-			id: "EFEDCA5512357077"
+			id: "6FEDCA5512357077"
 			rewards: [
 				{
-					id: "C622AFFC80D12956"
+					id: "369A0525F069838F"
 					type: "xp"
 					xp: 100
 				}
@@ -405,7 +405,7 @@
 			tasks: [
 				{
 					count: 4L
-					id: "8769C185E7C683B2"
+					id: "5B1A8341BBB5C176"
 					item: {
 						count: 1
 						id: "thaumaturge:ingot_brass"
@@ -417,7 +417,7 @@
 			y: 0.0d
 		}
 		{
-			dependencies: ["EFEDCA5512357077"]
+			dependencies: ["6FEDCA5512357077"]
 			icon: {
 				id: "thaumaturge:ingot_thaumium"
 			}
@@ -444,7 +444,7 @@
 			y: 0.0d
 		}
 		{
-			dependencies: ["CEF25AFF6319D458"]
+			dependencies: ["4EF25AFF6319D458"]
 			icon: {
 				id: "thaumaturge:alumentum"
 			}
@@ -471,7 +471,7 @@
 			y: 1.5d
 		}
 		{
-			dependencies: ["CEF25AFF6319D458"]
+			dependencies: ["4EF25AFF6319D458"]
 			icon: {
 				id: "thaumaturge:wand"
 			}
@@ -485,7 +485,7 @@
 			]
 			tasks: [
 				{
-					id: "FBC57A9D6191F4AB"
+					id: "7BC57A9D6191F4AB"
 					item: {
 						count: 1
 						id: "thaumaturge:wand"
@@ -504,14 +504,14 @@
 			id: "3A54D30FEFC94A51"
 			rewards: [
 				{
-					id: "F60AEE086C323DA7"
+					id: "760AEE086C323DA7"
 					type: "xp"
 					xp: 75
 				}
 			]
 			tasks: [
 				{
-					id: "CD3C8CF385235136"
+					id: "4D3C8CF385235136"
 					type: "checkmark"
 				}
 			]
@@ -523,17 +523,17 @@
 			icon: {
 				id: "thaumaturge:focal_manipulator"
 			}
-			id: "EDC0903F10182A1D"
+			id: "6DC0903F10182A1D"
 			rewards: [
 				{
-					id: "B6E8D283F01B5429"
+					id: "4650785A80A3FEF0"
 					type: "xp"
 					xp: 150
 				}
 			]
 			tasks: [
 				{
-					id: "EF67979381E73782"
+					id: "46FFE69EA87F468F"
 					item: {
 						count: 1
 						id: "thaumaturge:focus_1"
@@ -541,7 +541,7 @@
 					type: "item"
 				}
 				{
-					id: "DC70CCD70BC69269"
+					id: "681643FABFA01D44"
 					item: {
 						count: 1
 						id: "thaumaturge:focal_manipulator"
@@ -557,17 +557,17 @@
 			icon: {
 				id: "thaumaturge:goggles_revealing"
 			}
-			id: "86132F0E0A15CE64"
+			id: "06132F0E0A15CE64"
 			rewards: [
 				{
-					id: "4971BC460F823AEC"
+					id: "49C8FF600F3B79CA"
 					type: "xp"
 					xp: 100
 				}
 			]
 			tasks: [
 				{
-					id: "4FF38BF79845D549"
+					id: "0FD4057DD8625BC3"
 					item: {
 						count: 1
 						id: "thaumaturge:goggles_revealing"
@@ -583,17 +583,17 @@
 			icon: {
 				id: "thaumaturge:smelter_basic"
 			}
-			id: "90B920E71CBFC18D"
+			id: "10B920E71CBFC18D"
 			rewards: [
 				{
-					id: "41C50FEC07368946"
+					id: "417C4CCA078FCA60"
 					type: "xp"
 					xp: 150
 				}
 			]
 			tasks: [
 				{
-					id: "D8C6DDB77E5E63FF"
+					id: "7921B0A9DFB90EE1"
 					item: {
 						count: 1
 						id: "thaumaturge:smelter_basic"
@@ -605,14 +605,14 @@
 			y: 1.5d
 		}
 		{
-			dependencies: ["90B920E71CBFC18D"]
+			dependencies: ["10B920E71CBFC18D"]
 			icon: {
 				id: "thaumaturge:jar_normal"
 			}
-			id: "8D8B7B4237C82358"
+			id: "0D8B7B4237C82358"
 			rewards: [
 				{
-					id: "C22EAD4258167EED"
+					id: "7B6D8B42E15558ED"
 					type: "xp"
 					xp: 75
 				}
@@ -620,7 +620,7 @@
 			tasks: [
 				{
 					count: 4L
-					id: "AB2EB68D721559EC"
+					id: "638066973ABB89F6"
 					item: {
 						count: 1
 						id: "thaumaturge:jar_normal"
@@ -632,14 +632,14 @@
 			y: 0.75d
 		}
 		{
-			dependencies: ["90B920E71CBFC18D"]
+			dependencies: ["10B920E71CBFC18D"]
 			icon: {
 				id: "thaumaturge:alembic"
 			}
-			id: "CDB6A9FC41B04896"
+			id: "4DB6A9FC41B04896"
 			rewards: [
 				{
-					id: "3D9CB7B0A7A4641F"
+					id: "336372B5295BA11A"
 					type: "xp"
 					xp: 75
 				}
@@ -647,7 +647,7 @@
 			tasks: [
 				{
 					count: 2L
-					id: "F1D2DD319F527D20"
+					id: "1F74719171F4D180"
 					item: {
 						count: 1
 						id: "thaumaturge:alembic"
@@ -666,7 +666,7 @@
 			id: "1AA070CBB74BFE6C"
 			rewards: [
 				{
-					id: "CC67ED7F8A946BD5"
+					id: "4C67ED7F8A946BD5"
 					type: "xp"
 					xp: 200
 				}
@@ -689,10 +689,10 @@
 			icon: {
 				id: "thaumaturge:wand_cap_thaumium"
 			}
-			id: "C2B5564A78F60E50"
+			id: "42B5564A78F60E50"
 			rewards: [
 				{
-					id: "5E1FCEBA18EC4810"
+					id: "2EFBC5F06808435A"
 					type: "xp"
 					xp: 150
 				}
@@ -700,7 +700,7 @@
 			tasks: [
 				{
 					count: 2L
-					id: "7654B4F0A1E2EA4E"
+					id: "6221FC983597A226"
 					item: {
 						count: 1
 						id: "thaumaturge:wand_cap_thaumium"
@@ -712,7 +712,7 @@
 			y: -1.5d
 		}
 		{
-			dependencies: ["1AA070CBB74BFE6C", "86132F0E0A15CE64", "8D8B7B4237C82358"]
+			dependencies: ["1AA070CBB74BFE6C", "06132F0E0A15CE64", "0D8B7B4237C82358"]
 			icon: {
 				id: "thaumaturge:mind_clockwork"
 			}
@@ -738,7 +738,7 @@
 			y: 0.75d
 		}
 		{
-			dependencies: ["6B31D18096E96BA2", "C2B5564A78F60E50", "EDC0903F10182A1D", "CDB6A9FC41B04896", "3A54D30FEFC94A51"]
+			dependencies: ["6B31D18096E96BA2", "42B5564A78F60E50", "6DC0903F10182A1D", "4DB6A9FC41B04896", "3A54D30FEFC94A51"]
 			icon: {
 				id: "thaumaturge:salis_mundus"
 			}

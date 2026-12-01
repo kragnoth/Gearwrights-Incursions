@@ -167,6 +167,10 @@ def check_text(errs):
         for i, line in enumerate(lang.read_text(encoding="utf-8").split("\n"), 1):
             if re.search(r"%(?!%|\d*\$?[sd])", line.replace("%%", "")):
                 errs.append(f"ftbquests lang line {i}: lone '%' (write %%)")
+    qdir = OVERRIDES / "config/ftbquests/quests"
+    for f in sorted(qdir.rglob("*.snbt")):           # FTB Quests ids go through Long.parseLong(hex, 16): 0-7 first
+        for m in sorted(set(re.findall(r'(?<![0-9A-Fa-f])[89A-F][0-9A-F]{15}(?![0-9A-Fa-f])', f.read_text(encoding="utf-8")))):
+            errs.append(f"{f.relative_to(qdir)}: quest id {m} has its top bit set (FTB can't parse it)")
     for f in sorted((OVERRIDES / "kubejs/data").glob("*/puffish_skills/categories/*/experience.json")):
         for m in re.finditer(r'"(?:expression|experience)":\s*"([^"]*)"', f.read_text(encoding="utf-8")):
             if re.search(r"\d[eE][-+]?\d", m.group(1)):

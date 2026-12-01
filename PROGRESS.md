@@ -856,7 +856,7 @@ popup explaining the Ledger (they already get the starter kit).
 Kragnoth: roadmap stage 1 - quests for the new content (Incursion endgame decided: an incursion event, later stage).
 - NEW `worldgen/tools/gen_i51.py` (regen order: after gen_i49; re-runnable, fixed crc ids). Writes the two chapter files
   straight into pack/overrides/config/ftbquests/quests (like ce_chapter_i17.py) and their en_us lang lines.
-  - **Thin Places** (Foundations, order 6, chapters/954173e8dbaeb695.snbt, 18 quests; root after The Lay of the Land):
+  - **Thin Places** (Foundations, order 6, chapters/154173e8dbaeb695.snbt, 18 quests; root after The Lay of the Land):
     scholar's house -> minehead / survey camp (#scouting_sites) -> chapel; Gate One (#research_gates) -> the four
     researchers' sites (Gale proving grounds, Marsh sculk site, the Penitent Nether station [+Through the Gate], Brandt
     sunken lab; 1 Convergence point each); Nether foundry + piglin hold (after Through the Gate); End station (after
@@ -936,3 +936,16 @@ form; Puffish reads `5e` as a variable). Quest text with a bare `%` showed forma
   reference predates e.g. the newer Creative Engineering). Also checked by hand: all 72 attribute ids in the trees exist
   in the jars, all 26 perk ids exist in kskills_perks, overclock level 4 is configured.
 - Open: verify in game - the seven trees show (puffish log has no 'could not be loaded'), quest text with % reads right.
+
+## Pass I-55 (2026-12-01) - quest ids FTB can parse ("Unnamed" chapter); client 0.1.31 Dev
+Kragnoth's 0.1.30 run: the skill trees load now (puffish: "Data pack kskills loaded successfully"), but Thin Places shows
+as "Unnamed". Cause: FTB Quests 2101 reads ids with Long.parseLong(hex, 16), so a 16-hex id whose first digit is 8-F
+overflows; FTB's own editor never makes those, but the crc-based hexid() in gen_i51 / ce_chapter_i17 did (177 refs in
+Thin Places, Salt and Vis, both Relearning chapters and Coke and Steel).
+- hexid() now clears the top bit (ids that were already 0-7 are unchanged); the 177 existing refs were remapped the same
+  way in the chapter files and lang (no collisions). Thin Places' file renamed: **DELETED**
+  chapters/954173e8dbaeb695.snbt, new chapters/154173e8dbaeb695.snbt (same content, new id).
+- build.py check: fails on any quest id with the top bit set.
+- Quest progress on the remapped quests resets in existing test worlds (dev only).
+- Noted, not fixed: NeoForge logs "kskills_perks-common.toml is not correct. Correcting" - every key/section and value
+  in the pack file matches the 1.7.0 spec (types, ranges, lists checked); valid values survive the correction.
