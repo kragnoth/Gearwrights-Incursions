@@ -688,3 +688,5 @@ with a few below, not in the way; "obelisk" = an obsidian shape (Thaumaturge's e
   collapsed_minehead.json, tags/worldgen/biome/has_structure/collapsed_minehead.json.
 - Open: verify in game (`/place structure reality_incursions:minehead` a few times: ladder continuity head->shaft->bottom,
   drift joins, villagers stay put, obelisk parts render, tar doesn't spread); finds' lore/notes later.
+- Note for future builds (Kragnoth): moving Create parts in a structure = a hidden water wheel behind a deployer that
+  places a bucket of water when the structure loads, starting the wheel. The guild find's cogwork stays static for now.
