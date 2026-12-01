@@ -529,3 +529,11 @@ the kskills Marauder code, keep the corruption visions; keep his I-32-era kskill
   chapter (only regenerated task IDs).
 - marauders.py / marauders_kitbash.py stay in worldgen/tools/textures as retired tools.
 - Angry-zombie texture item: done by Marauders_Thaumaturge.zip (his).
+
+## Pass I-34 (2026-12-01) - kskills_perks 1.6.1: the pack's Crop Growth tuning becomes the default
+Kragnoth: bake the raised stats into kskills so a regenerated config keeps them.
+- Only crop_chance differed from the source defaults as a stat (pack 0.05/0.1/0.2 since Hollow RC 3; no recorded reason).
+  kskills_perks 1.6.1 (kskills-perks, see git log) makes that the default. Other non-default pack values are choices, not
+  stats: revenant = wither_skeleton and nether_biome_swaps = [] (defaults point at Incision, not in this pack),
+  corruption_visions.enabled = true, overclock_blacklist_mods + storagehub.
+- Jar in pack/overrides/mods (1.6.0 jar DELETED).
