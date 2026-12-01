@@ -1,0 +1,33 @@
+{
+  "parent": "reality_incursions:ledger/spirits/root",
+  "display": {
+    "icon": {
+      "id": "tarbound:scrying_font"
+    },
+    "title": {
+      "text": "Scrying Font"
+    },
+    "description": {
+      "text": "+2 Spirits points",
+      "color": "#5c6bc0"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "tarbound:scrying_font"
+          }
+        ]
+      }
+    }
+  },
+  "rewards": {
+    "function": "reality_incursions:ledger/spirits/2"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "parent": "reality_incursions:ledger/root",
+  "display": {
+    "icon": {
+      "id": "minecraft:ender_eye"
+    },
+    "title": {
+      "text": "Convergence",
+      "color": "#ffd54f"
+    },
+    "description": {
+      "text": "What the Guild is building toward. Points come from finding the places where the world runs thin; at the end you may follow only one researcher."
+    },
+    "frame": "task",
+    "show_toast": false,
+    "announce_to_chat": false
+  },
+  "criteria": {
+    "start": {
+      "trigger": "minecraft:tick"
+    }
+  }
+}

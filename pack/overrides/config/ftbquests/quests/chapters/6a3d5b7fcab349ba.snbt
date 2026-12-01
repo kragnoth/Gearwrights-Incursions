@@ -40,7 +40,7 @@
 			id: "60D4C0E4C7720E32"
 			rewards: [
 				{
-					command: "/puffish_skills points add {p} kskills:skill_tree 1"
+					command: "/puffish_skills points add {p} kskills:frontier 1"
 					id: "193FE7A3FEB093FE"
 					permission_level: 2
 					silent: true
@@ -132,7 +132,7 @@
 			id: "4965BC2D6846DA0F"
 			rewards: [
 				{
-					command: "/puffish_skills points add {p} kskills:skill_tree 1"
+					command: "/puffish_skills points add {p} kskills:frontier 1"
 					id: "1BF1E4A539AD48F2"
 					permission_level: 2
 					silent: true
@@ -221,7 +221,7 @@
 			id: "4A437BA327C9FF46"
 			rewards: [
 				{
-					command: "/puffish_skills points add {p} kskills:skill_tree 2"
+					command: "/puffish_skills points add {p} kskills:frontier 2"
 					id: "1A512CA12CCE0C80"
 					permission_level: 2
 					silent: true

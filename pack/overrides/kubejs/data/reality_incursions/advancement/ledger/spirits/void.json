@@ -1,0 +1,33 @@
+{
+  "parent": "reality_incursions:ledger/spirits/root",
+  "display": {
+    "icon": {
+      "id": "tarbound:essence_of_the_void"
+    },
+    "title": {
+      "text": "Essence of the Void"
+    },
+    "description": {
+      "text": "+3 Spirits points",
+      "color": "#5c6bc0"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "tarbound:essence_of_the_void"
+          }
+        ]
+      }
+    }
+  },
+  "rewards": {
+    "function": "reality_incursions:ledger/spirits/3"
+  }
+}

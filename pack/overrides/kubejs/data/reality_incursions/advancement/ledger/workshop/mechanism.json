@@ -1,0 +1,33 @@
+{
+  "parent": "reality_incursions:ledger/workshop/root",
+  "display": {
+    "icon": {
+      "id": "create:precision_mechanism"
+    },
+    "title": {
+      "text": "Precision"
+    },
+    "description": {
+      "text": "+2 Workshop points",
+      "color": "#c08a4a"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "create:precision_mechanism"
+          }
+        ]
+      }
+    }
+  },
+  "rewards": {
+    "function": "reality_incursions:ledger/workshop/2"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "parent": "reality_incursions:ledger/arcana/root",
+  "display": {
+    "icon": {
+      "id": "thaumaturge:ingot_thaumium"
+    },
+    "title": {
+      "text": "Thaumium"
+    },
+    "description": {
+      "text": "+2 Arcana points",
+      "color": "#b388ff"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "thaumaturge:ingot_thaumium"
+          }
+        ]
+      }
+    }
+  },
+  "rewards": {
+    "function": "reality_incursions:ledger/arcana/2"
+  }
+}

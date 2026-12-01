@@ -1,0 +1,2540 @@
+{
+  "root": {
+    "title": {
+      "text": "Homesteader",
+      "color": "#8fbf5a",
+      "bold": true
+    },
+    "description": [
+      "",
+      {
+        "text": "+2 Max Health",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:campfire"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "goal"
+      }
+    },
+    "size": 1.1,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 2,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Four walls and a fire. The rest is work.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Homestead \u2022 Origin \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "fields_0": {
+    "title": {
+      "text": "Early Riser",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+10% Eating Speed",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:wheat_seeds"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:consuming_speed",
+          "value": 0.1,
+          "operation": "multiply_base"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Breakfast in the saddle.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Homestead \u2022 Fields \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "fields_1": {
+    "title": {
+      "text": "Green Thumb",
+      "color": "#9ccc65",
+      "bold": true
+    },
+    "description": [
+      "",
+      {
+        "text": "\u2726 Crops within 5 blocks grow ~2x faster",
+        "color": "light_purple"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:wheat"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "goal"
+      }
+    },
+    "size": 1.1,
+    "cost": 2,
+    "rewards": [
+      {
+        "type": "kskills_perks:perk",
+        "data": {
+          "perk": "crop_growth",
+          "level": 1
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Things grow when you're around.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Homestead \u2022 Fields \u2022 Cost 2",
+        "color": "dark_aqua"
+      }
+    ],
+    "required_mods": [
+      "kskills_perks"
+    ]
+  },
+  "fields_2": {
+    "title": {
+      "text": "Good Air",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+5% Natural Regeneration",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:oak_sapling"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:natural_regeneration",
+          "value": 0.05,
+          "operation": "multiply_base"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Fresh air does wonders.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Homestead \u2022 Fields \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "fields_3": {
+    "title": {
+      "text": "Second Planting",
+      "color": "#9ccc65",
+      "bold": true
+    },
+    "description": [
+      "",
+      {
+        "text": "\u2726 Harvested crops replant themselves",
+        "color": "light_purple"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:carrot"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "goal"
+      }
+    },
+    "size": 1.1,
+    "cost": 2,
+    "rewards": [
+      {
+        "type": "kskills_perks:perk",
+        "data": {
+          "perk": "auto_replant",
+          "level": 1
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "The field remembers its rows.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Homestead \u2022 Fields \u2022 Cost 2",
+        "color": "dark_aqua"
+      }
+    ],
+    "required_mods": [
+      "kskills_perks"
+    ]
+  },
+  "fields_s0": {
+    "title": {
+      "text": "Almanac",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+0.25 Luck",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:book"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.luck",
+          "value": 0.25,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "You know when to plant.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Homestead \u2022 Fields \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "fields_4": {
+    "title": {
+      "text": "Hearty Fare",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+1 Max Health",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:bread"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 1,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Bread and something to put on it.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Homestead \u2022 Fields \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "fields_5": {
+    "title": {
+      "text": "Quick Bite",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+10% Eating Speed",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:apple"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:consuming_speed",
+          "value": 0.1,
+          "operation": "multiply_base"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "No time to sit down.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Homestead \u2022 Fields \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "fields_6": {
+    "title": {
+      "text": "Rancher",
+      "color": "#9ccc65",
+      "bold": true
+    },
+    "description": [
+      "",
+      {
+        "text": "\u2726 Baby animals within 8 blocks grow ~3x faster",
+        "color": "light_purple"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:egg"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "goal"
+      }
+    },
+    "size": 1.1,
+    "cost": 2,
+    "rewards": [
+      {
+        "type": "kskills_perks:perk",
+        "data": {
+          "perk": "rancher",
+          "level": 1
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Calves and chicks grow up fast around you.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Homestead \u2022 Fields \u2022 Cost 2",
+        "color": "dark_aqua"
+      }
+    ],
+    "required_mods": [
+      "kskills_perks"
+    ]
+  },
+  "fields_s1": {
+    "title": {
+      "text": "Hearth",
+      "color": "#9ccc65",
+      "bold": true
+    },
+    "description": [
+      "",
+      {
+        "text": "\u2726 Regeneration I within 24 blocks of your bed / respawn point",
+        "color": "light_purple"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:lantern"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "goal"
+      }
+    },
+    "size": 1.1,
+    "cost": 2,
+    "rewards": [
+      {
+        "type": "kskills_perks:perk",
+        "data": {
+          "perk": "hearth",
+          "level": 1
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "There's no place like home.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Homestead \u2022 Fields \u2022 Cost 2",
+        "color": "dark_aqua"
+      }
+    ],
+    "required_mods": [
+      "kskills_perks"
+    ]
+  },
+  "fields_7": {
+    "title": {
+      "text": "Mended Days",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+10% Natural Regeneration",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:honey_bottle"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:natural_regeneration",
+          "value": 0.1,
+          "operation": "multiply_base"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Rest is a skill too.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Homestead \u2022 Fields \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "fields_8": {
+    "title": {
+      "text": "Farmhand",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+2 Max Health",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:hay_block"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 2,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Lifting bales builds a back.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Homestead \u2022 Fields \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "fields_9": {
+    "title": {
+      "text": "Green Thumb II",
+      "color": "gold",
+      "bold": true
+    },
+    "description": [
+      "",
+      {
+        "text": "\u2726 Crops within 7 blocks grow ~2.7x faster\n",
+        "color": "light_purple"
+      },
+      {
+        "text": "+10% Natural Regeneration",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:golden_carrot"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "challenge"
+      }
+    },
+    "size": 1.3,
+    "cost": 4,
+    "rewards": [
+      {
+        "type": "kskills_perks:perk",
+        "data": {
+          "perk": "crop_growth",
+          "level": 2
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:natural_regeneration",
+          "value": 0.1,
+          "operation": "multiply_base"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "The whole field, not just your row.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Homestead \u2022 Fields \u2022 Cost 4",
+        "color": "dark_aqua"
+      }
+    ],
+    "required_mods": [
+      "kskills_perks"
+    ]
+  },
+  "pit_0": {
+    "title": {
+      "text": "Sharp Pick",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+5% Mining Speed",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:stone_pickaxe"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:mining_speed",
+          "value": 0.05,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Sharpen it twice a day.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Homestead \u2022 Pit \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "pit_1": {
+    "title": {
+      "text": "Pick Work",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+10% Pickaxe Speed",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:iron_pickaxe"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:pickaxe_speed",
+          "value": 0.1,
+          "operation": "multiply_base"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Rock gives way.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Homestead \u2022 Pit \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "pit_2": {
+    "title": {
+      "text": "Steady Swing",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+5% Mining Speed",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:cobblestone"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:mining_speed",
+          "value": 0.05,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Rhythm beats strength.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Homestead \u2022 Pit \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "pit_3": {
+    "title": {
+      "text": "Spadework",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+10% Shovel Speed",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:iron_shovel"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:shovel_speed",
+          "value": 0.1,
+          "operation": "multiply_base"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Dirt is just impatient rock.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Homestead \u2022 Pit \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "pit_s0": {
+    "title": {
+      "text": "Lucky Strike",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+0.25 Luck",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:emerald"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.luck",
+          "value": 0.25,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Sometimes the rock pays out.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Homestead \u2022 Pit \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "pit_4": {
+    "title": {
+      "text": "Vein Sense",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+8 Ultimine Max Blocks",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:raw_iron"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "ftbultimine:max_blocks_modifier",
+          "value": 8,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Follow the seam.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Homestead \u2022 Pit \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "pit_5": {
+    "title": {
+      "text": "Hard Rock",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+5% Mining Speed",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:deepslate"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:mining_speed",
+          "value": 0.05,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "The deep stuff fights back.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Homestead \u2022 Pit \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "pit_6": {
+    "title": {
+      "text": "Careful Hands",
+      "color": "#bcaaa4",
+      "bold": true
+    },
+    "description": [
+      "",
+      {
+        "text": "\u2726 Tools wear 40% slower",
+        "color": "light_purple"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:iron_ingot"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "goal"
+      }
+    },
+    "size": 1.1,
+    "cost": 2,
+    "rewards": [
+      {
+        "type": "kskills_perks:perk",
+        "data": {
+          "perk": "careful_hands",
+          "level": 1
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Tools last when you're kind to them.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Homestead \u2022 Pit \u2022 Cost 2",
+        "color": "dark_aqua"
+      }
+    ],
+    "required_mods": [
+      "kskills_perks"
+    ]
+  },
+  "pit_s1": {
+    "title": {
+      "text": "Wet Work",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+60% Underwater Mining",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:prismarine_shard"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:player.submerged_mining_speed",
+          "value": 0.6,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Flooded drifts are still drifts.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Homestead \u2022 Pit \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "pit_7": {
+    "title": {
+      "text": "Timber",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+10% Axe Speed",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:iron_axe"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:axe_speed",
+          "value": 0.1,
+          "operation": "multiply_base"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Fell it, split it, stack it.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Homestead \u2022 Pit \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "pit_8": {
+    "title": {
+      "text": "Know Your Rock",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+1 Mining Efficiency",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:stone"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:player.mining_efficiency",
+          "value": 1,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Every stone has a grain.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Homestead \u2022 Pit \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "pit_9": {
+    "title": {
+      "text": "Pitman",
+      "color": "gold",
+      "bold": true
+    },
+    "description": [
+      "",
+      {
+        "text": "+10% Mining Speed\n",
+        "color": "green"
+      },
+      {
+        "text": "+8 Ultimine Max Blocks",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:diamond_pickaxe"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "challenge"
+      }
+    },
+    "size": 1.3,
+    "cost": 4,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:mining_speed",
+          "value": 0.1,
+          "operation": "add"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "ftbultimine:max_blocks_modifier",
+          "value": 8,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Twenty years underground, and still curious.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Homestead \u2022 Pit \u2022 Cost 4",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "hall_0": {
+    "title": {
+      "text": "Tidy Bench",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "-5% Anvil Repair Cost",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:crafting_table"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:repair_cost",
+          "value": -0.05,
+          "operation": "multiply_base"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "A place for every tool.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Homestead \u2022 Hall \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "hall_1": {
+    "title": {
+      "text": "Item Magnet",
+      "color": "#ffcc80",
+      "bold": true
+    },
+    "description": [
+      "",
+      {
+        "text": "\u2726 Pulls items and XP within 5 blocks (Item Magnet key)",
+        "color": "light_purple"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:iron_nugget"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "goal"
+      }
+    },
+    "size": 1.1,
+    "cost": 2,
+    "rewards": [
+      {
+        "type": "kskills_perks:perk",
+        "data": {
+          "perk": "magnet",
+          "level": 1
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Drops find their way to you.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Homestead \u2022 Hall \u2022 Cost 2",
+        "color": "dark_aqua"
+      }
+    ],
+    "required_mods": [
+      "kskills_perks"
+    ]
+  },
+  "hall_2": {
+    "title": {
+      "text": "Long Arms",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+0.5 Block Reach",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:stick"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:player.block_interaction_range",
+          "value": 0.5,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Reach the top shelf.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Homestead \u2022 Hall \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "hall_3": {
+    "title": {
+      "text": "Stoker",
+      "color": "#ffcc80",
+      "bold": true
+    },
+    "description": [
+      "",
+      {
+        "text": "\u2726 Furnaces within 8 blocks burn fuel 50% longer",
+        "color": "light_purple"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:furnace"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "goal"
+      }
+    },
+    "size": 1.1,
+    "cost": 2,
+    "rewards": [
+      {
+        "type": "kskills_perks:perk",
+        "data": {
+          "perk": "stoker",
+          "level": 1
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Feed the fire right and it eats less.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Homestead \u2022 Hall \u2022 Cost 2",
+        "color": "dark_aqua"
+      }
+    ],
+    "required_mods": [
+      "kskills_perks"
+    ]
+  },
+  "hall_s0": {
+    "title": {
+      "text": "Step Up",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+0.5 Step Height",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:oak_stairs"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.step_height",
+          "value": 0.5,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Stairs are for other people.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Homestead \u2022 Hall \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "hall_4": {
+    "title": {
+      "text": "Ledgerwork",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+5% Experience Gained",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:writable_book"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:experience_gained",
+          "value": 0.05,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Write it down, learn it twice.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Homestead \u2022 Hall \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "hall_5": {
+    "title": {
+      "text": "Soft Step",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+15% Sneaking Speed",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:white_wool"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:player.sneaking_speed",
+          "value": 0.15,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Don't wake the house.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Homestead \u2022 Hall \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "hall_6": {
+    "title": {
+      "text": "Patch & Mend",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "-10% Anvil Repair Cost",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:anvil"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:repair_cost",
+          "value": -0.1,
+          "operation": "multiply_base"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Waste not.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Homestead \u2022 Hall \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "hall_s1": {
+    "title": {
+      "text": "Warm Kitchen",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+10% Eating Speed",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:smoker"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:consuming_speed",
+          "value": 0.1,
+          "operation": "multiply_base"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Something's always on the stove.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Homestead \u2022 Hall \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "hall_7": {
+    "title": {
+      "text": "Good Neighbour",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+0.25 Luck",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:bell"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.luck",
+          "value": 0.25,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Help comes back around.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Homestead \u2022 Hall \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "hall_8": {
+    "title": {
+      "text": "Shelf Reach",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+0.5 Block Reach",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:ladder"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:player.block_interaction_range",
+          "value": 0.5,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Built for your own height.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Homestead \u2022 Hall \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "hall_9": {
+    "title": {
+      "text": "Master of the House",
+      "color": "gold",
+      "bold": true
+    },
+    "description": [
+      "",
+      {
+        "text": "+0.5 Luck\n",
+        "color": "green"
+      },
+      {
+        "text": "+10% Experience Gained\n",
+        "color": "green"
+      },
+      {
+        "text": "-10% Anvil Repair Cost",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:chest"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "challenge"
+      }
+    },
+    "size": 1.3,
+    "cost": 4,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.luck",
+          "value": 0.5,
+          "operation": "add"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:experience_gained",
+          "value": 0.1,
+          "operation": "add"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:repair_cost",
+          "value": -0.1,
+          "operation": "multiply_base"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Everything in its place, and you know where.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Homestead \u2022 Hall \u2022 Cost 4",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "road_0": {
+    "title": {
+      "text": "Bent Knees",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "-10% Fall Damage Taken",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:leather_boots"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.fall_damage_multiplier",
+          "value": -0.1,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Land like you mean it.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Homestead \u2022 Road \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "road_1": {
+    "title": {
+      "text": "Swimmer",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+10% Swim Speed",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:cod"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "neoforge:swim_speed",
+          "value": 0.1,
+          "operation": "multiply_base"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "River crossings are routine.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Homestead \u2022 Road \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "road_2": {
+    "title": {
+      "text": "Road Legs",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+2% Movement Speed",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:dirt_path"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.movement_speed",
+          "value": 0.02,
+          "operation": "multiply_base"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Miles get shorter.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Homestead \u2022 Road \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "road_3": {
+    "title": {
+      "text": "Safe Drop",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+1 Safe Fall Distance",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:hay_block"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.safe_fall_distance",
+          "value": 1,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Know how far is too far.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Homestead \u2022 Road \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "road_s0": {
+    "title": {
+      "text": "Fire Drill",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "-15% Burning Time",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:flint_and_steel"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.burning_time",
+          "value": -0.15,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Stop, drop, roll.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Homestead \u2022 Road \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "road_4": {
+    "title": {
+      "text": "Deep Breath",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+1 Oxygen",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:turtle_scute"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.oxygen_bonus",
+          "value": 1,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Count to sixty.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Homestead \u2022 Road \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "road_5": {
+    "title": {
+      "text": "Rough Ground",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+10% Terrain Efficiency",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:coarse_dirt"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.movement_efficiency",
+          "value": 0.1,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Mud, sand, soul sand: just ground.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Homestead \u2022 Road \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "road_6": {
+    "title": {
+      "text": "Tuck and Roll",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "-15% Fall Damage Taken",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:slime_ball"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.fall_damage_multiplier",
+          "value": -0.15,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Gravity's bark is worse than its bite.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Homestead \u2022 Road \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "road_s1": {
+    "title": {
+      "text": "Long Haul",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+1 Stamina",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:leather"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:stamina",
+          "value": 1,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Pack heavy, walk far.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Homestead \u2022 Road \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "road_7": {
+    "title": {
+      "text": "Wader",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+20% Water Movement",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:kelp"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.water_movement_efficiency",
+          "value": 0.2,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Water drags less.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Homestead \u2022 Road \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "road_8": {
+    "title": {
+      "text": "Pathfinder's Pace",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+2% Movement Speed",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:compass"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.movement_speed",
+          "value": 0.02,
+          "operation": "multiply_base"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "You know a shortcut.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Homestead \u2022 Road \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "road_9": {
+    "title": {
+      "text": "Sure-Footed",
+      "color": "gold",
+      "bold": true
+    },
+    "description": [
+      "",
+      {
+        "text": "-20% Fall Damage Taken\n",
+        "color": "green"
+      },
+      {
+        "text": "+2 Safe Fall Distance\n",
+        "color": "green"
+      },
+      {
+        "text": "+0.5 Step Height",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:feather"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "challenge"
+      }
+    },
+    "size": 1.3,
+    "cost": 4,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.fall_damage_multiplier",
+          "value": -0.2,
+          "operation": "add"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.safe_fall_distance",
+          "value": 2,
+          "operation": "add"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.step_height",
+          "value": 0.5,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "You never seem to fall wrong.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Homestead \u2022 Road \u2022 Cost 4",
+        "color": "dark_aqua"
+      }
+    ]
+  }
+}

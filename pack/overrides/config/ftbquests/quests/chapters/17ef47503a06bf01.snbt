@@ -101,7 +101,7 @@
 			id: "60BFC287AF8AA251"
 			rewards: [
 				{
-					command: "/puffish_skills points add {p} kskills:skill_tree 1"
+					command: "/puffish_skills points add {p} kskills:workshop 1"
 					id: "13ABC616434466D4"
 					permission_level: 2
 					silent: true
@@ -473,7 +473,7 @@
 			id: "1BDACC7A44BE3DCC"
 			rewards: [
 				{
-					command: "/puffish_skills points add {p} kskills:skill_tree 1"
+					command: "/puffish_skills points add {p} kskills:workshop 1"
 					id: "2A47BBF1FE7A2B88"
 					permission_level: 2
 					silent: true
@@ -555,7 +555,7 @@
 			id: "1E87B61D56F45826"
 			rewards: [
 				{
-					command: "/puffish_skills points add {p} kskills:skill_tree 1"
+					command: "/puffish_skills points add {p} kskills:workshop 1"
 					id: "55CDDB3C74AE4A1D"
 					permission_level: 2
 					silent: true
@@ -597,7 +597,7 @@
 			id: "1A1744C38956C9AA"
 			rewards: [
 				{
-					command: "/puffish_skills points add {p} kskills:skill_tree 1"
+					command: "/puffish_skills points add {p} kskills:workshop 1"
 					id: "1BB598BBEA37C889"
 					permission_level: 2
 					silent: true
@@ -628,7 +628,7 @@
 			id: "254FBCAD082090D6"
 			rewards: [
 				{
-					command: "/puffish_skills points add {p} kskills:skill_tree 2"
+					command: "/puffish_skills points add {p} kskills:workshop 2"
 					id: "1A0183BBD65C9397"
 					permission_level: 2
 					silent: true

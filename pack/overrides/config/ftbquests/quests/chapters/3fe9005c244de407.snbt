@@ -50,7 +50,7 @@
 			}
 			id: "6CBDDBA7400112B7"
 			rewards: [{
-				command: "/puffish_skills points add {p} kskills:skill_tree 1"
+				command: "/puffish_skills points add {p} kskills:homestead 1"
 				id: "1C4069D7D47C3226"
 				permission_level: 2
 				silent: true
@@ -257,7 +257,7 @@
 					xp: 50
 				}
 				{
-					command: "/puffish_skills points add {p} kskills:skill_tree 1"
+					command: "/puffish_skills points add {p} kskills:homestead 1"
 					id: "2E9440A5F4A904AD"
 					permission_level: 2
 					silent: true

@@ -63,7 +63,7 @@ PROGRESS_hollow.md for superseded scripts and the independent ones):
 9_14, 9_20, 9_19, 9_22, 9_16, 9_33, 9_76, 9_78, 9_82, 9_83, 9_91, 9_92, 9_93, 9_95, 8_9
 ```
 (`N` = `tools/gen_passN.py`; 9_96 retired in I-5), then the Incursions generators: `gen_i2` (needs the cog-and-cultivar
-repo's data dir), `gen_i3` (needs the Windswept jar), `gen_i5` (Incision scrub), `gen_i10` (pre-corruption settlements), `gen_i13` (living hamlets), `gen_i14` (active stations, no lore), `gen_i36` (Hollow system out), `gen_i37` (pre-Incursion landmarks), `gen_i39` (researchers + notes), `gen_i41` (chapel), `gen_i42` (minehead), `gen_i43` (place notes), `gen_i44` (living leftovers + id renames; generators after it must use the new ids), `gen_i45` (piglin hold), then `python3 build.py data` from the root.
+repo's data dir), `gen_i3` (needs the Windswept jar), `gen_i5` (Incision scrub), `gen_i10` (pre-corruption settlements), `gen_i13` (living hamlets), `gen_i14` (active stations, no lore), `gen_i36` (Hollow system out), `gen_i37` (pre-Incursion landmarks), `gen_i39` (researchers + notes), `gen_i41` (chapel), `gen_i42` (minehead), `gen_i43` (place notes), `gen_i44` (living leftovers + id renames; generators after it must use the new ids), `gen_i45` (piglin hold), `gen_i49` (skill trees + ledger; gen_i40 retired - it edited the old skill_tree category), then `python3 build.py data` from the root.
 
 ## Open items
 **Verify in game**
@@ -789,3 +789,38 @@ skipped in ore processing (they aren't crush/wash products).
 - Audit results kept for later (not changed): dead leftovers listed in the I-47 audit reply (IP configs,
   spawnbiomes_old.txt, 62 *_base templates, 5 old single-piece wells, village_worn processor, chests/watchtower table,
   4 structure_tiers.js lines for removed mods' chests).
+
+## Pass I-49 (2026-12-01) - the Tinkerer's Ledger: skill tree rebuilt as seven trees; client 0.1.25 Dev
+Kragnoth: rebuild from the ground up; separate trees; everyday base-building/QoL bonuses in their own easily-levelled
+tree, the ultimate version of each in its ledger tree; ~50 skills per tree, each one mattering; XP from both milestones
+(free full points) and activities (slower, grindable, not insignificant); existing kskills_perks perks only.
+Backup of the old wheel: backups/kskills_tree_backup_2026-12-01.zip (kskills source + puffish/kskills_perks configs).
+- NEW `worldgen/tools/gen_i49.py` (regen order: after gen_i45). Writes worldgen/kubejs_base/data/kskills/puffish_skills
+  (7 categories), the Ledger advancements/functions (datapack reality_incursions) and craft-XP item tags (datapack kskills).
+  gen_i40 is retired (it patched the deleted skill_tree category; its keystones now live in the convergence tree).
+  - Trees (49 skills each: root + 4 branches x (10-node path + 2 side nodes); minor 1 pt, perk notable 2, capstone 4):
+    homestead (Fields/Pit/Hall/Road: crop growth I-II, auto-replant, rancher, hearth, magnet I, stoker, careful hands,
+    mining/ultimine, luck, fall damage, reach), frontier (Bulwark/Warpath/Deadeye/Pathfinder: shield wall, ironclad,
+    last stand, cleave, executioner, hunter's mark, ricochet, long shot, dash, wall cling, double jump), workshop
+    (Gearwork overclock I-III, Foundry auto-smelt + smithing, Field Works crop growth III, Excavation ultimine),
+    arcana (Vis Craft vis discount, Warding arcane ward, Hexcraft hex, Surveyor prospector), blood (Altar, Offering soul
+    siphon, Sigils, Sanguine bloodrush), spirits (Bargain treasure hunter, Pull magnet II, Shade, Tar), convergence
+    (Gale/Marsh/Penitent/Brandt branches in their own words, each ending in the I-40 faction keystone: cost 5, pairwise
+    exclusive, faction tag + Hallmarked unique; root grants tag convergence_seen).
+  - Points to master: 62-68 per tree. Level caps 60 (convergence 40); curves homestead 20+0.8L (fast), frontier 30+1.2L,
+    faction trees 40+1.5L, convergence 60+3L. Every tree starts with 1 point.
+  - Activity XP: homestead = mining (hardness, ores, crops), smelting, fishing, eating, any crafting, breeding;
+    frontier = kills, damage dealt/taken, travel; workshop/arcana/blood/spirits = crafting their mods' items (tags
+    kskills:crafts/<tree>, entries required=false); + arcana enchanting, blood taking damage/healing, spirits villager
+    trades; convergence = travel at half rate.
+  - Milestones: 91 'Tinkerer's Ledger' advancements (own advancement tab, root granted on login): homestead 12, frontier
+    12, workshop 14, arcana 12, blood 12, spirits 11, convergence 18 (entering the chapel, minehead, piglin hold, gates,
+    stations, labs, foundry, holds, ...). Reward function reality_incursions:ledger/<tree>/<n> runs
+    `puffish_skills points add @s kskills:<tree> <n>` (task 1, goal 2, challenge 3) - points outside the XP curve.
+  - Quests: 23 rewards that added points to kskills:skill_tree now go to the matching tree by chapter (workshop: Coke and
+    Steel, Gears and Steam, Sparks and Sails, Seed and Sprocket, Ender Engineering; homestead: Awakening, Hearth & Harvest,
+    Crates and Conduits; frontier: Into the Depths, Marks of the Maker; blood: Blood and Ritual; spirits: Tar and Spirits).
+  - Every icon, milestone item and structure checked against the server registry / datapack.
+- DELETED: kubejs/data/kskills/puffish_skills/categories/skill_tree/ (5 files: the old wheel).
+- Open: verify in game - trees load (Puffish logs), ledger tab shows, a milestone adds a point, quest point rewards land in
+  the right tree, perks fire from the new nodes; balance after play (XP rates, costs).

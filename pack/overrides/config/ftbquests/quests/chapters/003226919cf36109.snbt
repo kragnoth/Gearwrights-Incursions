@@ -416,7 +416,7 @@
 			id: "0D00FBD6E5D00B30"
 			rewards: [
 				{
-					command: "/puffish_skills points add {p} kskills:skill_tree 1"
+					command: "/puffish_skills points add {p} kskills:blood 1"
 					id: "1ECD789D95AE8507"
 					permission_level: 2
 					silent: true
@@ -446,7 +446,7 @@
 			id: "79956F1A7D01DDF1"
 			rewards: [
 				{
-					command: "/puffish_skills points add {p} kskills:skill_tree 1"
+					command: "/puffish_skills points add {p} kskills:blood 1"
 					id: "22F1E9712D140D4F"
 					permission_level: 2
 					silent: true
@@ -679,7 +679,7 @@
 					xp: 250
 				}
 				{
-					command: "/puffish_skills points add {p} kskills:skill_tree 1"
+					command: "/puffish_skills points add {p} kskills:blood 1"
 					id: "5846ED107602B9E9"
 					permission_level: 2
 					silent: true
@@ -761,7 +761,7 @@
 					xp: 500
 				}
 				{
-					command: "/puffish_skills points add {p} kskills:skill_tree 1"
+					command: "/puffish_skills points add {p} kskills:blood 1"
 					id: "1400E0FB3AC438F0"
 					permission_level: 2
 					silent: true

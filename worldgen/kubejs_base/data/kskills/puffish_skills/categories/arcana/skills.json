@@ -1,0 +1,248 @@
+{
+  "root": {
+    "x": 0,
+    "y": 0,
+    "definition": "root",
+    "root": true
+  },
+  "vis_craft_0": {
+    "x": 0,
+    "y": -70,
+    "definition": "vis_craft_0"
+  },
+  "vis_craft_1": {
+    "x": 0,
+    "y": -122,
+    "definition": "vis_craft_1"
+  },
+  "vis_craft_2": {
+    "x": 0,
+    "y": -174,
+    "definition": "vis_craft_2"
+  },
+  "vis_craft_3": {
+    "x": 0,
+    "y": -226,
+    "definition": "vis_craft_3"
+  },
+  "vis_craft_s0": {
+    "x": 58,
+    "y": -226,
+    "definition": "vis_craft_s0"
+  },
+  "vis_craft_4": {
+    "x": 0,
+    "y": -278,
+    "definition": "vis_craft_4"
+  },
+  "vis_craft_5": {
+    "x": 0,
+    "y": -330,
+    "definition": "vis_craft_5"
+  },
+  "vis_craft_6": {
+    "x": 0,
+    "y": -382,
+    "definition": "vis_craft_6"
+  },
+  "vis_craft_s1": {
+    "x": -58,
+    "y": -382,
+    "definition": "vis_craft_s1"
+  },
+  "vis_craft_7": {
+    "x": 0,
+    "y": -434,
+    "definition": "vis_craft_7"
+  },
+  "vis_craft_8": {
+    "x": 0,
+    "y": -486,
+    "definition": "vis_craft_8"
+  },
+  "vis_craft_9": {
+    "x": 0,
+    "y": -538,
+    "definition": "vis_craft_9"
+  },
+  "warding_0": {
+    "x": 70,
+    "y": 0,
+    "definition": "warding_0"
+  },
+  "warding_1": {
+    "x": 122,
+    "y": 0,
+    "definition": "warding_1"
+  },
+  "warding_2": {
+    "x": 174,
+    "y": 0,
+    "definition": "warding_2"
+  },
+  "warding_3": {
+    "x": 226,
+    "y": 0,
+    "definition": "warding_3"
+  },
+  "warding_s0": {
+    "x": 226,
+    "y": 58,
+    "definition": "warding_s0"
+  },
+  "warding_4": {
+    "x": 278,
+    "y": 0,
+    "definition": "warding_4"
+  },
+  "warding_5": {
+    "x": 330,
+    "y": 0,
+    "definition": "warding_5"
+  },
+  "warding_6": {
+    "x": 382,
+    "y": 0,
+    "definition": "warding_6"
+  },
+  "warding_s1": {
+    "x": 382,
+    "y": -58,
+    "definition": "warding_s1"
+  },
+  "warding_7": {
+    "x": 434,
+    "y": 0,
+    "definition": "warding_7"
+  },
+  "warding_8": {
+    "x": 486,
+    "y": 0,
+    "definition": "warding_8"
+  },
+  "warding_9": {
+    "x": 538,
+    "y": 0,
+    "definition": "warding_9"
+  },
+  "hexcraft_0": {
+    "x": 0,
+    "y": 70,
+    "definition": "hexcraft_0"
+  },
+  "hexcraft_1": {
+    "x": 0,
+    "y": 122,
+    "definition": "hexcraft_1"
+  },
+  "hexcraft_2": {
+    "x": 0,
+    "y": 174,
+    "definition": "hexcraft_2"
+  },
+  "hexcraft_3": {
+    "x": 0,
+    "y": 226,
+    "definition": "hexcraft_3"
+  },
+  "hexcraft_s0": {
+    "x": -58,
+    "y": 226,
+    "definition": "hexcraft_s0"
+  },
+  "hexcraft_4": {
+    "x": 0,
+    "y": 278,
+    "definition": "hexcraft_4"
+  },
+  "hexcraft_5": {
+    "x": 0,
+    "y": 330,
+    "definition": "hexcraft_5"
+  },
+  "hexcraft_6": {
+    "x": 0,
+    "y": 382,
+    "definition": "hexcraft_6"
+  },
+  "hexcraft_s1": {
+    "x": 58,
+    "y": 382,
+    "definition": "hexcraft_s1"
+  },
+  "hexcraft_7": {
+    "x": 0,
+    "y": 434,
+    "definition": "hexcraft_7"
+  },
+  "hexcraft_8": {
+    "x": 0,
+    "y": 486,
+    "definition": "hexcraft_8"
+  },
+  "hexcraft_9": {
+    "x": 0,
+    "y": 538,
+    "definition": "hexcraft_9"
+  },
+  "surveyor_0": {
+    "x": -70,
+    "y": 0,
+    "definition": "surveyor_0"
+  },
+  "surveyor_1": {
+    "x": -122,
+    "y": 0,
+    "definition": "surveyor_1"
+  },
+  "surveyor_2": {
+    "x": -174,
+    "y": 0,
+    "definition": "surveyor_2"
+  },
+  "surveyor_3": {
+    "x": -226,
+    "y": 0,
+    "definition": "surveyor_3"
+  },
+  "surveyor_s0": {
+    "x": -226,
+    "y": -58,
+    "definition": "surveyor_s0"
+  },
+  "surveyor_4": {
+    "x": -278,
+    "y": 0,
+    "definition": "surveyor_4"
+  },
+  "surveyor_5": {
+    "x": -330,
+    "y": 0,
+    "definition": "surveyor_5"
+  },
+  "surveyor_6": {
+    "x": -382,
+    "y": 0,
+    "definition": "surveyor_6"
+  },
+  "surveyor_s1": {
+    "x": -382,
+    "y": 58,
+    "definition": "surveyor_s1"
+  },
+  "surveyor_7": {
+    "x": -434,
+    "y": 0,
+    "definition": "surveyor_7"
+  },
+  "surveyor_8": {
+    "x": -486,
+    "y": 0,
+    "definition": "surveyor_8"
+  },
+  "surveyor_9": {
+    "x": -538,
+    "y": 0,
+    "definition": "surveyor_9"
+  }
+}

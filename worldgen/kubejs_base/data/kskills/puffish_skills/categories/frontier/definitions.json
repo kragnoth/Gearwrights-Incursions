@@ -1,0 +1,2534 @@
+{
+  "root": {
+    "title": {
+      "text": "Frontier Hand",
+      "color": "#e57373",
+      "bold": true
+    },
+    "description": [
+      "",
+      {
+        "text": "+0.5 Attack Damage",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:iron_sword"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "goal"
+      }
+    },
+    "size": 1.1,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.attack_damage",
+          "value": 0.5,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Everyone out here learns to swing.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Frontier \u2022 Origin \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "bulwark_0": {
+    "title": {
+      "text": "Thick Skin",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+2 Max Health",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:leather_chestplate"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 2,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Scar tissue is armor too.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Frontier \u2022 Bulwark \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "bulwark_1": {
+    "title": {
+      "text": "Plated",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+1 Armor",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:iron_chestplate"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.armor",
+          "value": 1,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Rivets where it counts.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Frontier \u2022 Bulwark \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "bulwark_2": {
+    "title": {
+      "text": "Rooted",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+10% Knockback Resistance",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:anvil"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.knockback_resistance",
+          "value": 0.1,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Plant your feet.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Frontier \u2022 Bulwark \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "bulwark_3": {
+    "title": {
+      "text": "Shield Wall",
+      "color": "#c8c8c8",
+      "bold": true
+    },
+    "description": [
+      "",
+      {
+        "text": "\u2726 While blocking, allies near you take 25% less damage; axes can't disable your shield",
+        "color": "light_purple"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:shield"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "goal"
+      }
+    },
+    "size": 1.1,
+    "cost": 2,
+    "rewards": [
+      {
+        "type": "kskills_perks:perk",
+        "data": {
+          "perk": "shield_wall",
+          "level": 1
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Stand behind me.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Frontier \u2022 Bulwark \u2022 Cost 2",
+        "color": "dark_aqua"
+      }
+    ],
+    "required_mods": [
+      "kskills_perks"
+    ]
+  },
+  "bulwark_s0": {
+    "title": {
+      "text": "Bulk",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+1 Armor",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:iron_chestplate"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.armor",
+          "value": 1,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Another layer.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Frontier \u2022 Bulwark \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "bulwark_4": {
+    "title": {
+      "text": "Hardened",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+1 Armor Toughness",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:iron_block"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.armor_toughness",
+          "value": 1,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Dents, not holes.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Frontier \u2022 Bulwark \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "bulwark_5": {
+    "title": {
+      "text": "Stout",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+2 Max Health",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:cooked_beef"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 2,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Eat like a smith.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Frontier \u2022 Bulwark \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "bulwark_6": {
+    "title": {
+      "text": "Ironclad",
+      "color": "#c8c8c8",
+      "bold": true
+    },
+    "description": [
+      "",
+      {
+        "text": "\u2726 Armor wears 50% slower; a full set regenerates out of combat",
+        "color": "light_purple"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:chainmail_chestplate"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "goal"
+      }
+    },
+    "size": 1.1,
+    "cost": 2,
+    "rewards": [
+      {
+        "type": "kskills_perks:perk",
+        "data": {
+          "perk": "ironclad_upkeep",
+          "level": 1
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Look after your kit and it looks after you.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Frontier \u2022 Bulwark \u2022 Cost 2",
+        "color": "dark_aqua"
+      }
+    ],
+    "required_mods": [
+      "kskills_perks"
+    ]
+  },
+  "bulwark_s1": {
+    "title": {
+      "text": "Sidestep",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+2% Dodge Chance",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:leather_boots"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:dodge_chance",
+          "value": 0.02,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Not there when it lands.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Frontier \u2022 Bulwark \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "bulwark_7": {
+    "title": {
+      "text": "Brace",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+20% Blast Knockback Resistance",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:tnt"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.explosion_knockback_resistance",
+          "value": 0.2,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Blasts move other people.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Frontier \u2022 Bulwark \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "bulwark_8": {
+    "title": {
+      "text": "Second Wind",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+10% Healing Received",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:golden_apple"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:healing_received",
+          "value": 0.1,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Get up.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Frontier \u2022 Bulwark \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "bulwark_9": {
+    "title": {
+      "text": "Revenant",
+      "color": "gold",
+      "bold": true
+    },
+    "description": [
+      "",
+      {
+        "text": "\u2726 Survive a lethal hit at 1 HP (5 min cooldown)\n",
+        "color": "light_purple"
+      },
+      {
+        "text": "+4 Ghost Health",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:totem_of_undying"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "challenge"
+      }
+    },
+    "size": 1.3,
+    "cost": 4,
+    "rewards": [
+      {
+        "type": "kskills_perks:perk",
+        "data": {
+          "perk": "last_stand",
+          "level": 1
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:ghost_health",
+          "value": 4,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Too stubborn to die today.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Frontier \u2022 Bulwark \u2022 Cost 4",
+        "color": "dark_aqua"
+      }
+    ],
+    "required_mods": [
+      "kskills_perks"
+    ]
+  },
+  "warpath_0": {
+    "title": {
+      "text": "Heavy Hand",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+0.5 Attack Damage",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:stone_sword"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.attack_damage",
+          "value": 0.5,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Hit it like you mean it.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Frontier \u2022 Warpath \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "warpath_1": {
+    "title": {
+      "text": "Quick Hands",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+4% Attack Speed",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:golden_sword"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.attack_speed",
+          "value": 0.04,
+          "operation": "multiply_base"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "First swing wins.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Frontier \u2022 Warpath \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "warpath_2": {
+    "title": {
+      "text": "Eye for Gaps",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+2% Crit Chance",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:spider_eye"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:crit_chance",
+          "value": 0.02,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Armour has seams.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Frontier \u2022 Warpath \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "warpath_3": {
+    "title": {
+      "text": "Cleave",
+      "color": "#e05050",
+      "bold": true
+    },
+    "description": [
+      "",
+      {
+        "text": "\u2726 Melee hits splash 30% damage around the target",
+        "color": "light_purple"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:iron_axe"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "goal"
+      }
+    },
+    "size": 1.1,
+    "cost": 2,
+    "rewards": [
+      {
+        "type": "kskills_perks:perk",
+        "data": {
+          "perk": "cleave",
+          "level": 1
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "One swing, many problems solved.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Frontier \u2022 Warpath \u2022 Cost 2",
+        "color": "dark_aqua"
+      }
+    ],
+    "required_mods": [
+      "kskills_perks"
+    ]
+  },
+  "warpath_s0": {
+    "title": {
+      "text": "Reach",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+0.5 Entity Reach",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:trident"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:player.entity_interaction_range",
+          "value": 0.5,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "A longer arm.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Frontier \u2022 Warpath \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "warpath_4": {
+    "title": {
+      "text": "Edge",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+0.5 Attack Damage",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:grindstone"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.attack_damage",
+          "value": 0.5,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "A keen blade.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Frontier \u2022 Warpath \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "warpath_5": {
+    "title": {
+      "text": "Brutal",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+10% Crit Damage",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:bone"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:crit_damage",
+          "value": 0.1,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Make it count.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Frontier \u2022 Warpath \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "warpath_6": {
+    "title": {
+      "text": "Wide Arc",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+20% Sweeping Damage",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:iron_sword"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:player.sweeping_damage_ratio",
+          "value": 0.2,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Swing through, not at.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Frontier \u2022 Warpath \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "warpath_s1": {
+    "title": {
+      "text": "Bruiser",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+0.3 Attack Knockback",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:piston"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.attack_knockback",
+          "value": 0.3,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Send them back.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Frontier \u2022 Warpath \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "warpath_7": {
+    "title": {
+      "text": "Shred",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+5% Armor Shred",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:flint"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:armor_shred",
+          "value": 0.05,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Find the rivets.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Frontier \u2022 Warpath \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "warpath_8": {
+    "title": {
+      "text": "Momentum",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+4% Attack Speed",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:blaze_powder"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.attack_speed",
+          "value": 0.04,
+          "operation": "multiply_base"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Keep swinging.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Frontier \u2022 Warpath \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "warpath_9": {
+    "title": {
+      "text": "Executioner",
+      "color": "gold",
+      "bold": true
+    },
+    "description": [
+      "",
+      {
+        "text": "\u2726 Double damage below 20% HP; non-bosses below 10% die\n",
+        "color": "light_purple"
+      },
+      {
+        "text": "+3% Current-HP Damage",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:wither_skeleton_skull"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "challenge"
+      }
+    },
+    "size": 1.3,
+    "cost": 4,
+    "rewards": [
+      {
+        "type": "kskills_perks:perk",
+        "data": {
+          "perk": "executioner",
+          "level": 1
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:current_hp_damage",
+          "value": 0.03,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "End it.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Frontier \u2022 Warpath \u2022 Cost 4",
+        "color": "dark_aqua"
+      }
+    ],
+    "required_mods": [
+      "kskills_perks"
+    ]
+  },
+  "deadeye_0": {
+    "title": {
+      "text": "Steady Draw",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+5% Draw Speed",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:bow"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:draw_speed",
+          "value": 0.05,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Breathe out, release.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Frontier \u2022 Deadeye \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "deadeye_1": {
+    "title": {
+      "text": "Fletching",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+5% Arrow Damage",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:arrow"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:arrow_damage",
+          "value": 0.05,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Straight shafts.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Frontier \u2022 Deadeye \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "deadeye_2": {
+    "title": {
+      "text": "Far Sight",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+10% Arrow Velocity",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:spyglass"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:arrow_velocity",
+          "value": 0.1,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Lead the target.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Frontier \u2022 Deadeye \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "deadeye_3": {
+    "title": {
+      "text": "Hunter's Mark",
+      "color": "#e8c55a",
+      "bold": true
+    },
+    "description": [
+      "",
+      {
+        "text": "\u2726 Your first hit makes a target glow and take +20% damage for 10s",
+        "color": "light_purple"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:target"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "goal"
+      }
+    },
+    "size": 1.1,
+    "cost": 2,
+    "rewards": [
+      {
+        "type": "kskills_perks:perk",
+        "data": {
+          "perk": "hunters_mark",
+          "level": 1
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Paint it, then everyone shoots.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Frontier \u2022 Deadeye \u2022 Cost 2",
+        "color": "dark_aqua"
+      }
+    ],
+    "required_mods": [
+      "kskills_perks"
+    ]
+  },
+  "deadeye_s0": {
+    "title": {
+      "text": "Still Hunter",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+8% Stealth",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:fern"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "caverns_and_chasms:stealth",
+          "value": 0.08,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "They never hear you.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Frontier \u2022 Deadeye \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "deadeye_4": {
+    "title": {
+      "text": "Pinpoint",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+2% Crit Chance",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:feather"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:crit_chance",
+          "value": 0.02,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Through the visor.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Frontier \u2022 Deadeye \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "deadeye_5": {
+    "title": {
+      "text": "Volley",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+5% Projectile Damage",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:crossbow"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:projectile_damage",
+          "value": 0.05,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Any missile will do.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Frontier \u2022 Deadeye \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "deadeye_6": {
+    "title": {
+      "text": "Ricochet",
+      "color": "#e8c55a",
+      "bold": true
+    },
+    "description": [
+      "",
+      {
+        "text": "\u2726 Arrows bounce once to another enemy within 6 blocks",
+        "color": "light_purple"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:dispenser"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "goal"
+      }
+    },
+    "size": 1.1,
+    "cost": 2,
+    "rewards": [
+      {
+        "type": "kskills_perks:perk",
+        "data": {
+          "perk": "ricochet",
+          "level": 1
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Bank shots.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Frontier \u2022 Deadeye \u2022 Cost 2",
+        "color": "dark_aqua"
+      }
+    ],
+    "required_mods": [
+      "kskills_perks"
+    ]
+  },
+  "deadeye_s1": {
+    "title": {
+      "text": "Hallmarked Aim",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+5% Projectile Damage (Hallmarked)",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:spectral_arrow"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "hallmarked:projectile_damage",
+          "value": 0.05,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Good kit shoots true.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Frontier \u2022 Deadeye \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "deadeye_7": {
+    "title": {
+      "text": "Quick Quiver",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+5% Draw Speed",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:leather"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:draw_speed",
+          "value": 0.05,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Nock, draw, loose.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Frontier \u2022 Deadeye \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "deadeye_8": {
+    "title": {
+      "text": "Broadhead",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+10% Arrow Damage",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:iron_ingot"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:arrow_damage",
+          "value": 0.1,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Big holes.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Frontier \u2022 Deadeye \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "deadeye_9": {
+    "title": {
+      "text": "Long Shot",
+      "color": "gold",
+      "bold": true
+    },
+    "description": [
+      "",
+      {
+        "text": "\u2726 Projectile damage grows with distance, up to +50% at 40 blocks\n",
+        "color": "light_purple"
+      },
+      {
+        "text": "+15% Crit Damage",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:creeper_head"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "challenge"
+      }
+    },
+    "size": 1.3,
+    "cost": 4,
+    "rewards": [
+      {
+        "type": "kskills_perks:perk",
+        "data": {
+          "perk": "long_shot",
+          "level": 1
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:crit_damage",
+          "value": 0.15,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Further is better.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Frontier \u2022 Deadeye \u2022 Cost 4",
+        "color": "dark_aqua"
+      }
+    ],
+    "required_mods": [
+      "kskills_perks"
+    ]
+  },
+  "pathfinder_0": {
+    "title": {
+      "text": "Light Step",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+2% Movement Speed",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:leather_boots"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.movement_speed",
+          "value": 0.02,
+          "operation": "multiply_base"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Travel light.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Frontier \u2022 Pathfinder \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "pathfinder_1": {
+    "title": {
+      "text": "Spring",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+0.03 Jump Strength",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:rabbit_foot"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.jump_strength",
+          "value": 0.03,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Up and over.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Frontier \u2022 Pathfinder \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "pathfinder_2": {
+    "title": {
+      "text": "Nimble",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+2% Dodge Chance",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:string"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:dodge_chance",
+          "value": 0.02,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Duck.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Frontier \u2022 Pathfinder \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "pathfinder_3": {
+    "title": {
+      "text": "Dash",
+      "color": "#7ec0ee",
+      "bold": true
+    },
+    "description": [
+      "",
+      {
+        "text": "\u2726 Dash key: burst forward with brief invulnerability",
+        "color": "light_purple"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:sugar"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "goal"
+      }
+    },
+    "size": 1.1,
+    "cost": 2,
+    "rewards": [
+      {
+        "type": "kskills_perks:perk",
+        "data": {
+          "perk": "dash",
+          "level": 1
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Gone in a blink.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Frontier \u2022 Pathfinder \u2022 Cost 2",
+        "color": "dark_aqua"
+      }
+    ],
+    "required_mods": [
+      "kskills_perks"
+    ]
+  },
+  "pathfinder_s0": {
+    "title": {
+      "text": "Mountaineer",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+15% Terrain Efficiency",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:ladder"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.movement_efficiency",
+          "value": 0.15,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Any slope is a road.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Frontier \u2022 Pathfinder \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "pathfinder_4": {
+    "title": {
+      "text": "Cat Fall",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "-15% Fall Damage Taken",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:slime_ball"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.fall_damage_multiplier",
+          "value": -0.15,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Land soft.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Frontier \u2022 Pathfinder \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "pathfinder_5": {
+    "title": {
+      "text": "Stride",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+0.5 Step Height",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:dirt_path"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.step_height",
+          "value": 0.5,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Ledges are steps.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Frontier \u2022 Pathfinder \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "pathfinder_6": {
+    "title": {
+      "text": "Wall Cling",
+      "color": "#7ec0ee",
+      "bold": true
+    },
+    "description": [
+      "",
+      {
+        "text": "\u2726 Hold sneak against a wall to slide slowly; jump to kick off",
+        "color": "light_purple"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:cobweb"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "goal"
+      }
+    },
+    "size": 1.1,
+    "cost": 2,
+    "rewards": [
+      {
+        "type": "kskills_perks:perk",
+        "data": {
+          "perk": "wall_cling",
+          "level": 1
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Hold on.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Frontier \u2022 Pathfinder \u2022 Cost 2",
+        "color": "dark_aqua"
+      }
+    ],
+    "required_mods": [
+      "kskills_perks"
+    ]
+  },
+  "pathfinder_s1": {
+    "title": {
+      "text": "Lungs",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+2 Oxygen",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:turtle_scute"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.oxygen_bonus",
+          "value": 2,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Hold your breath.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Frontier \u2022 Pathfinder \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "pathfinder_7": {
+    "title": {
+      "text": "Fleet",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+3% Movement Speed",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:sugar"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.movement_speed",
+          "value": 0.03,
+          "operation": "multiply_base"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Outrun trouble.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Frontier \u2022 Pathfinder \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "pathfinder_8": {
+    "title": {
+      "text": "Featherweight",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "-0.005 Gravity",
+        "color": "red"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:phantom_membrane"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.gravity",
+          "value": -0.005,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Lighter than you look.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Frontier \u2022 Pathfinder \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "pathfinder_9": {
+    "title": {
+      "text": "Double Jump",
+      "color": "gold",
+      "bold": true
+    },
+    "description": [
+      "",
+      {
+        "text": "\u2726 Jump once more in mid-air\n",
+        "color": "light_purple"
+      },
+      {
+        "text": "-20% Fall Damage Taken\n",
+        "color": "green"
+      },
+      {
+        "text": "+3 Safe Fall Distance",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:rabbit_foot"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "challenge"
+      }
+    },
+    "size": 1.3,
+    "cost": 4,
+    "rewards": [
+      {
+        "type": "kskills_perks:perk",
+        "data": {
+          "perk": "double_jump",
+          "level": 1
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.fall_damage_multiplier",
+          "value": -0.2,
+          "operation": "add"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.safe_fall_distance",
+          "value": 3,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "One more step, on air.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Frontier \u2022 Pathfinder \u2022 Cost 4",
+        "color": "dark_aqua"
+      }
+    ],
+    "required_mods": [
+      "kskills_perks"
+    ]
+  }
+}

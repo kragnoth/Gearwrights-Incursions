@@ -514,7 +514,7 @@
 			id: "1D08C7212F053161"
 			rewards: [
 				{
-					command: "/puffish_skills points add {p} kskills:skill_tree 1"
+					command: "/puffish_skills points add {p} kskills:workshop 1"
 					id: "64561AC15EAD071C"
 					permission_level: 2
 					silent: true

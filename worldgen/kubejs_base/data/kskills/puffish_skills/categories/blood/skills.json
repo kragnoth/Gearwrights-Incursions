@@ -1,0 +1,248 @@
+{
+  "root": {
+    "x": 0,
+    "y": 0,
+    "definition": "root",
+    "root": true
+  },
+  "altar_0": {
+    "x": 0,
+    "y": -70,
+    "definition": "altar_0"
+  },
+  "altar_1": {
+    "x": 0,
+    "y": -122,
+    "definition": "altar_1"
+  },
+  "altar_2": {
+    "x": 0,
+    "y": -174,
+    "definition": "altar_2"
+  },
+  "altar_3": {
+    "x": 0,
+    "y": -226,
+    "definition": "altar_3"
+  },
+  "altar_s0": {
+    "x": 58,
+    "y": -226,
+    "definition": "altar_s0"
+  },
+  "altar_4": {
+    "x": 0,
+    "y": -278,
+    "definition": "altar_4"
+  },
+  "altar_5": {
+    "x": 0,
+    "y": -330,
+    "definition": "altar_5"
+  },
+  "altar_6": {
+    "x": 0,
+    "y": -382,
+    "definition": "altar_6"
+  },
+  "altar_s1": {
+    "x": -58,
+    "y": -382,
+    "definition": "altar_s1"
+  },
+  "altar_7": {
+    "x": 0,
+    "y": -434,
+    "definition": "altar_7"
+  },
+  "altar_8": {
+    "x": 0,
+    "y": -486,
+    "definition": "altar_8"
+  },
+  "altar_9": {
+    "x": 0,
+    "y": -538,
+    "definition": "altar_9"
+  },
+  "offering_0": {
+    "x": 70,
+    "y": 0,
+    "definition": "offering_0"
+  },
+  "offering_1": {
+    "x": 122,
+    "y": 0,
+    "definition": "offering_1"
+  },
+  "offering_2": {
+    "x": 174,
+    "y": 0,
+    "definition": "offering_2"
+  },
+  "offering_3": {
+    "x": 226,
+    "y": 0,
+    "definition": "offering_3"
+  },
+  "offering_s0": {
+    "x": 226,
+    "y": 58,
+    "definition": "offering_s0"
+  },
+  "offering_4": {
+    "x": 278,
+    "y": 0,
+    "definition": "offering_4"
+  },
+  "offering_5": {
+    "x": 330,
+    "y": 0,
+    "definition": "offering_5"
+  },
+  "offering_6": {
+    "x": 382,
+    "y": 0,
+    "definition": "offering_6"
+  },
+  "offering_s1": {
+    "x": 382,
+    "y": -58,
+    "definition": "offering_s1"
+  },
+  "offering_7": {
+    "x": 434,
+    "y": 0,
+    "definition": "offering_7"
+  },
+  "offering_8": {
+    "x": 486,
+    "y": 0,
+    "definition": "offering_8"
+  },
+  "offering_9": {
+    "x": 538,
+    "y": 0,
+    "definition": "offering_9"
+  },
+  "sigils_0": {
+    "x": 0,
+    "y": 70,
+    "definition": "sigils_0"
+  },
+  "sigils_1": {
+    "x": 0,
+    "y": 122,
+    "definition": "sigils_1"
+  },
+  "sigils_2": {
+    "x": 0,
+    "y": 174,
+    "definition": "sigils_2"
+  },
+  "sigils_3": {
+    "x": 0,
+    "y": 226,
+    "definition": "sigils_3"
+  },
+  "sigils_s0": {
+    "x": -58,
+    "y": 226,
+    "definition": "sigils_s0"
+  },
+  "sigils_4": {
+    "x": 0,
+    "y": 278,
+    "definition": "sigils_4"
+  },
+  "sigils_5": {
+    "x": 0,
+    "y": 330,
+    "definition": "sigils_5"
+  },
+  "sigils_6": {
+    "x": 0,
+    "y": 382,
+    "definition": "sigils_6"
+  },
+  "sigils_s1": {
+    "x": 58,
+    "y": 382,
+    "definition": "sigils_s1"
+  },
+  "sigils_7": {
+    "x": 0,
+    "y": 434,
+    "definition": "sigils_7"
+  },
+  "sigils_8": {
+    "x": 0,
+    "y": 486,
+    "definition": "sigils_8"
+  },
+  "sigils_9": {
+    "x": 0,
+    "y": 538,
+    "definition": "sigils_9"
+  },
+  "sanguine_0": {
+    "x": -70,
+    "y": 0,
+    "definition": "sanguine_0"
+  },
+  "sanguine_1": {
+    "x": -122,
+    "y": 0,
+    "definition": "sanguine_1"
+  },
+  "sanguine_2": {
+    "x": -174,
+    "y": 0,
+    "definition": "sanguine_2"
+  },
+  "sanguine_3": {
+    "x": -226,
+    "y": 0,
+    "definition": "sanguine_3"
+  },
+  "sanguine_s0": {
+    "x": -226,
+    "y": -58,
+    "definition": "sanguine_s0"
+  },
+  "sanguine_4": {
+    "x": -278,
+    "y": 0,
+    "definition": "sanguine_4"
+  },
+  "sanguine_5": {
+    "x": -330,
+    "y": 0,
+    "definition": "sanguine_5"
+  },
+  "sanguine_6": {
+    "x": -382,
+    "y": 0,
+    "definition": "sanguine_6"
+  },
+  "sanguine_s1": {
+    "x": -382,
+    "y": 58,
+    "definition": "sanguine_s1"
+  },
+  "sanguine_7": {
+    "x": -434,
+    "y": 0,
+    "definition": "sanguine_7"
+  },
+  "sanguine_8": {
+    "x": -486,
+    "y": 0,
+    "definition": "sanguine_8"
+  },
+  "sanguine_9": {
+    "x": -538,
+    "y": 0,
+    "definition": "sanguine_9"
+  }
+}

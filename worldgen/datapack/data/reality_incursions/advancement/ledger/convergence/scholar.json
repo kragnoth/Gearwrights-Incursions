@@ -1,0 +1,39 @@
+{
+  "parent": "reality_incursions:ledger/convergence/root",
+  "display": {
+    "icon": {
+      "id": "minecraft:lectern"
+    },
+    "title": {
+      "text": "The Scholar's House"
+    },
+    "description": {
+      "text": "+1 Convergence point",
+      "color": "#ffd54f"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "structures": "dying_world:scholar_house"
+              }
+            }
+          }
+        ]
+      }
+    }
+  },
+  "rewards": {
+    "function": "reality_incursions:ledger/convergence/1"
+  }
+}

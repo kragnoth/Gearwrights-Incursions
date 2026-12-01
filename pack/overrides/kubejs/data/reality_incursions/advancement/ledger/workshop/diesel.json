@@ -1,0 +1,33 @@
+{
+  "parent": "reality_incursions:ledger/workshop/root",
+  "display": {
+    "icon": {
+      "id": "creativeengineering:diesel_bucket"
+    },
+    "title": {
+      "text": "Diesel"
+    },
+    "description": {
+      "text": "+3 Workshop points",
+      "color": "#c08a4a"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "creativeengineering:diesel_bucket"
+          }
+        ]
+      }
+    }
+  },
+  "rewards": {
+    "function": "reality_incursions:ledger/workshop/3"
+  }
+}

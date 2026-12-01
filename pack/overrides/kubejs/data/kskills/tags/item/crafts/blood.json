@@ -1,0 +1,2909 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "neovitae:activation_crystal_awakened",
+      "required": false
+    },
+    {
+      "id": "neovitae:activation_crystal_creative",
+      "required": false
+    },
+    {
+      "id": "neovitae:activation_crystal_divinus",
+      "required": false
+    },
+    {
+      "id": "neovitae:activation_crystal_weak",
+      "required": false
+    },
+    {
+      "id": "neovitae:advanced_cutting_fluid",
+      "required": false
+    },
+    {
+      "id": "neovitae:air_ritual_stone",
+      "required": false
+    },
+    {
+      "id": "neovitae:air_scribe_tool",
+      "required": false
+    },
+    {
+      "id": "neovitae:alchemy_array",
+      "required": false
+    },
+    {
+      "id": "neovitae:alchemy_flask",
+      "required": false
+    },
+    {
+      "id": "neovitae:alchemy_flask_lingering",
+      "required": false
+    },
+    {
+      "id": "neovitae:alchemy_flask_throwable",
+      "required": false
+    },
+    {
+      "id": "neovitae:alternator",
+      "required": false
+    },
+    {
+      "id": "neovitae:amethyst_dust",
+      "required": false
+    },
+    {
+      "id": "neovitae:amethyst_fragment",
+      "required": false
+    },
+    {
+      "id": "neovitae:amethyst_gravel",
+      "required": false
+    },
+    {
+      "id": "neovitae:amethyst_throwing_dagger",
+      "required": false
+    },
+    {
+      "id": "neovitae:animated_spiritus",
+      "required": false
+    },
+    {
+      "id": "neovitae:animated_spiritus_block",
+      "required": false
+    },
+    {
+      "id": "neovitae:animated_spiritus_bucket",
+      "required": false
+    },
+    {
+      "id": "neovitae:animus_mote",
+      "required": false
+    },
+    {
+      "id": "neovitae:ara_vitae",
+      "required": false
+    },
+    {
+      "id": "neovitae:arcane_scribe_tool",
+      "required": false
+    },
+    {
+      "id": "neovitae:array_bounce",
+      "required": false
+    },
+    {
+      "id": "neovitae:array_collection",
+      "required": false
+    },
+    {
+      "id": "neovitae:array_day",
+      "required": false
+    },
+    {
+      "id": "neovitae:array_deflection",
+      "required": false
+    },
+    {
+      "id": "neovitae:array_elevator",
+      "required": false
+    },
+    {
+      "id": "neovitae:array_ender_sever",
+      "required": false
+    },
+    {
+      "id": "neovitae:array_endless_fountain",
+      "required": false
+    },
+    {
+      "id": "neovitae:array_freeze",
+      "required": false
+    },
+    {
+      "id": "neovitae:array_furnace",
+      "required": false
+    },
+    {
+      "id": "neovitae:array_growth",
+      "required": false
+    },
+    {
+      "id": "neovitae:array_imprisonment",
+      "required": false
+    },
+    {
+      "id": "neovitae:array_light",
+      "required": false
+    },
+    {
+      "id": "neovitae:array_liquified_experience",
+      "required": false
+    },
+    {
+      "id": "neovitae:array_loyal_friends",
+      "required": false
+    },
+    {
+      "id": "neovitae:array_miner",
+      "required": false
+    },
+    {
+      "id": "neovitae:array_movement",
+      "required": false
+    },
+    {
+      "id": "neovitae:array_night",
+      "required": false
+    },
+    {
+      "id": "neovitae:array_rain",
+      "required": false
+    },
+    {
+      "id": "neovitae:array_repulsion",
+      "required": false
+    },
+    {
+      "id": "neovitae:array_signal",
+      "required": false
+    },
+    {
+      "id": "neovitae:array_spike",
+      "required": false
+    },
+    {
+      "id": "neovitae:array_spirit_siphon",
+      "required": false
+    },
+    {
+      "id": "neovitae:array_trigger",
+      "required": false
+    },
+    {
+      "id": "neovitae:array_undertow",
+      "required": false
+    },
+    {
+      "id": "neovitae:array_updraft",
+      "required": false
+    },
+    {
+      "id": "neovitae:array_vortex",
+      "required": false
+    },
+    {
+      "id": "neovitae:athanor",
+      "required": false
+    },
+    {
+      "id": "neovitae:aug_shaped_charge",
+      "required": false
+    },
+    {
+      "id": "neovitae:average_lengthening_catalyst",
+      "required": false
+    },
+    {
+      "id": "neovitae:average_power_catalyst",
+      "required": false
+    },
+    {
+      "id": "neovitae:base_spiritus_soul_invictus",
+      "required": false
+    },
+    {
+      "id": "neovitae:base_spiritus_soul_nihilum",
+      "required": false
+    },
+    {
+      "id": "neovitae:base_spiritus_soul_raw",
+      "required": false
+    },
+    {
+      "id": "neovitae:base_spiritus_soul_ruina",
+      "required": false
+    },
+    {
+      "id": "neovitae:base_spiritus_soul_vindicta",
+      "required": false
+    },
+    {
+      "id": "neovitae:basic_cutting_fluid",
+      "required": false
+    },
+    {
+      "id": "neovitae:blight_marrow",
+      "required": false
+    },
+    {
+      "id": "neovitae:blight_whetstone",
+      "required": false
+    },
+    {
+      "id": "neovitae:blood_battery",
+      "required": false
+    },
+    {
+      "id": "neovitae:blood_lantern",
+      "required": false
+    },
+    {
+      "id": "neovitae:blood_light",
+      "required": false
+    },
+    {
+      "id": "neovitae:blood_orb_apprentice",
+      "required": false
+    },
+    {
+      "id": "neovitae:blood_orb_archmage",
+      "required": false
+    },
+    {
+      "id": "neovitae:blood_orb_magician",
+      "required": false
+    },
+    {
+      "id": "neovitae:blood_orb_master",
+      "required": false
+    },
+    {
+      "id": "neovitae:blood_orb_transcendent",
+      "required": false
+    },
+    {
+      "id": "neovitae:blood_orb_weak",
+      "required": false
+    },
+    {
+      "id": "neovitae:blood_pearl",
+      "required": false
+    },
+    {
+      "id": "neovitae:blood_stained_glass",
+      "required": false
+    },
+    {
+      "id": "neovitae:blood_stained_glass_pane",
+      "required": false
+    },
+    {
+      "id": "neovitae:blood_sweat_and_tears",
+      "required": false
+    },
+    {
+      "id": "neovitae:blood_tank",
+      "required": false
+    },
+    {
+      "id": "neovitae:bloodstone",
+      "required": false
+    },
+    {
+      "id": "neovitae:bloodstone_brick",
+      "required": false
+    },
+    {
+      "id": "neovitae:book",
+      "required": false
+    },
+    {
+      "id": "neovitae:boss_key",
+      "required": false
+    },
+    {
+      "id": "neovitae:bottled_spite",
+      "required": false
+    },
+    {
+      "id": "neovitae:bow_power_anointment",
+      "required": false
+    },
+    {
+      "id": "neovitae:bow_power_anointment_2",
+      "required": false
+    },
+    {
+      "id": "neovitae:bow_power_anointment_3",
+      "required": false
+    },
+    {
+      "id": "neovitae:bow_power_anointment_l",
+      "required": false
+    },
+    {
+      "id": "neovitae:bow_power_anointment_strong",
+      "required": false
+    },
+    {
+      "id": "neovitae:bow_power_anointment_xl",
+      "required": false
+    },
+    {
+      "id": "neovitae:bow_velocity_anointment",
+      "required": false
+    },
+    {
+      "id": "neovitae:bow_velocity_anointment_2",
+      "required": false
+    },
+    {
+      "id": "neovitae:bow_velocity_anointment_3",
+      "required": false
+    },
+    {
+      "id": "neovitae:bow_velocity_anointment_l",
+      "required": false
+    },
+    {
+      "id": "neovitae:bow_velocity_anointment_xl",
+      "required": false
+    },
+    {
+      "id": "neovitae:cinder_heart_fragment",
+      "required": false
+    },
+    {
+      "id": "neovitae:coal_dust",
+      "required": false
+    },
+    {
+      "id": "neovitae:combinational_catalyst",
+      "required": false
+    },
+    {
+      "id": "neovitae:component_frame_parts",
+      "required": false
+    },
+    {
+      "id": "neovitae:copper_dust",
+      "required": false
+    },
+    {
+      "id": "neovitae:copper_fragment",
+      "required": false
+    },
+    {
+      "id": "neovitae:copper_gravel",
+      "required": false
+    },
+    {
+      "id": "neovitae:corrupted_dust",
+      "required": false
+    },
+    {
+      "id": "neovitae:corrupted_tiny_dust",
+      "required": false
+    },
+    {
+      "id": "neovitae:crystal_cluster",
+      "required": false
+    },
+    {
+      "id": "neovitae:crystal_cluster_brick",
+      "required": false
+    },
+    {
+      "id": "neovitae:crystallarium_maleficum",
+      "required": false
+    },
+    {
+      "id": "neovitae:cycling_catalyst",
+      "required": false
+    },
+    {
+      "id": "neovitae:daemonium_animaris_spawn_egg",
+      "required": false
+    },
+    {
+      "id": "neovitae:daemonium_corrodis_spawn_egg",
+      "required": false
+    },
+    {
+      "id": "neovitae:daemonium_cruoris_spawn_egg",
+      "required": false
+    },
+    {
+      "id": "neovitae:daemonium_doloris_spawn_egg",
+      "required": false
+    },
+    {
+      "id": "neovitae:daemonium_fervidis_spawn_egg",
+      "required": false
+    },
+    {
+      "id": "neovitae:daemonium_glaciaris_spawn_egg",
+      "required": false
+    },
+    {
+      "id": "neovitae:daemonium_ignis_spawn_egg",
+      "required": false
+    },
+    {
+      "id": "neovitae:daemonium_pestis_spawn_egg",
+      "required": false
+    },
+    {
+      "id": "neovitae:daemonium_rancoris_spawn_egg",
+      "required": false
+    },
+    {
+      "id": "neovitae:daemonium_voraxis_spawn_egg",
+      "required": false
+    },
+    {
+      "id": "neovitae:deforester_charge",
+      "required": false
+    },
+    {
+      "id": "neovitae:demon_lantern",
+      "required": false
+    },
+    {
+      "id": "neovitae:demonite_fragment",
+      "required": false
+    },
+    {
+      "id": "neovitae:demonite_gravel",
+      "required": false
+    },
+    {
+      "id": "neovitae:demonite_trim_ingot",
+      "required": false
+    },
+    {
+      "id": "neovitae:deus_cutting_fluid",
+      "required": false
+    },
+    {
+      "id": "neovitae:deus_hydration_cell",
+      "required": false
+    },
+    {
+      "id": "neovitae:deus_resonator",
+      "required": false
+    },
+    {
+      "id": "neovitae:deus_reverter",
+      "required": false
+    },
+    {
+      "id": "neovitae:deus_ritual_stone",
+      "required": false
+    },
+    {
+      "id": "neovitae:deus_scribe_tool",
+      "required": false
+    },
+    {
+      "id": "neovitae:deus_shard",
+      "required": false
+    },
+    {
+      "id": "neovitae:diamond_dust",
+      "required": false
+    },
+    {
+      "id": "neovitae:diamond_fragment",
+      "required": false
+    },
+    {
+      "id": "neovitae:diamond_gravel",
+      "required": false
+    },
+    {
+      "id": "neovitae:dungeon_brick1",
+      "required": false
+    },
+    {
+      "id": "neovitae:dungeon_brick1_c",
+      "required": false
+    },
+    {
+      "id": "neovitae:dungeon_brick1_d",
+      "required": false
+    },
+    {
+      "id": "neovitae:dungeon_brick1_st",
+      "required": false
+    },
+    {
+      "id": "neovitae:dungeon_brick1_v",
+      "required": false
+    },
+    {
+      "id": "neovitae:dungeon_brick2",
+      "required": false
+    },
+    {
+      "id": "neovitae:dungeon_brick2_c",
+      "required": false
+    },
+    {
+      "id": "neovitae:dungeon_brick2_d",
+      "required": false
+    },
+    {
+      "id": "neovitae:dungeon_brick2_st",
+      "required": false
+    },
+    {
+      "id": "neovitae:dungeon_brick2_v",
+      "required": false
+    },
+    {
+      "id": "neovitae:dungeon_brick3",
+      "required": false
+    },
+    {
+      "id": "neovitae:dungeon_brick3_c",
+      "required": false
+    },
+    {
+      "id": "neovitae:dungeon_brick3_d",
+      "required": false
+    },
+    {
+      "id": "neovitae:dungeon_brick3_st",
+      "required": false
+    },
+    {
+      "id": "neovitae:dungeon_brick3_v",
+      "required": false
+    },
+    {
+      "id": "neovitae:dungeon_brick_assorted",
+      "required": false
+    },
+    {
+      "id": "neovitae:dungeon_brick_gate",
+      "required": false
+    },
+    {
+      "id": "neovitae:dungeon_brick_gate_c",
+      "required": false
+    },
+    {
+      "id": "neovitae:dungeon_brick_gate_d",
+      "required": false
+    },
+    {
+      "id": "neovitae:dungeon_brick_gate_st",
+      "required": false
+    },
+    {
+      "id": "neovitae:dungeon_brick_gate_v",
+      "required": false
+    },
+    {
+      "id": "neovitae:dungeon_brick_slab",
+      "required": false
+    },
+    {
+      "id": "neovitae:dungeon_brick_slab_c",
+      "required": false
+    },
+    {
+      "id": "neovitae:dungeon_brick_slab_d",
+      "required": false
+    },
+    {
+      "id": "neovitae:dungeon_brick_slab_st",
+      "required": false
+    },
+    {
+      "id": "neovitae:dungeon_brick_slab_v",
+      "required": false
+    },
+    {
+      "id": "neovitae:dungeon_brick_stairs",
+      "required": false
+    },
+    {
+      "id": "neovitae:dungeon_brick_stairs_c",
+      "required": false
+    },
+    {
+      "id": "neovitae:dungeon_brick_stairs_d",
+      "required": false
+    },
+    {
+      "id": "neovitae:dungeon_brick_stairs_st",
+      "required": false
+    },
+    {
+      "id": "neovitae:dungeon_brick_stairs_v",
+      "required": false
+    },
+    {
+      "id": "neovitae:dungeon_brick_wall",
+      "required": false
+    },
+    {
+      "id": "neovitae:dungeon_brick_wall_c",
+      "required": false
+    },
+    {
+      "id": "neovitae:dungeon_brick_wall_d",
+      "required": false
+    },
+    {
+      "id": "neovitae:dungeon_brick_wall_st",
+      "required": false
+    },
+    {
+      "id": "neovitae:dungeon_brick_wall_v",
+      "required": false
+    },
+    {
+      "id": "neovitae:dungeon_controller",
+      "required": false
+    },
+    {
+      "id": "neovitae:dungeon_eye",
+      "required": false
+    },
+    {
+      "id": "neovitae:dungeon_eye_c",
+      "required": false
+    },
+    {
+      "id": "neovitae:dungeon_eye_d",
+      "required": false
+    },
+    {
+      "id": "neovitae:dungeon_eye_st",
+      "required": false
+    },
+    {
+      "id": "neovitae:dungeon_eye_v",
+      "required": false
+    },
+    {
+      "id": "neovitae:dungeon_metal",
+      "required": false
+    },
+    {
+      "id": "neovitae:dungeon_metal_c",
+      "required": false
+    },
+    {
+      "id": "neovitae:dungeon_metal_d",
+      "required": false
+    },
+    {
+      "id": "neovitae:dungeon_metal_st",
+      "required": false
+    },
+    {
+      "id": "neovitae:dungeon_metal_v",
+      "required": false
+    },
+    {
+      "id": "neovitae:dungeon_ore",
+      "required": false
+    },
+    {
+      "id": "neovitae:dungeon_pillar_cap",
+      "required": false
+    },
+    {
+      "id": "neovitae:dungeon_pillar_cap_c",
+      "required": false
+    },
+    {
+      "id": "neovitae:dungeon_pillar_cap_d",
+      "required": false
+    },
+    {
+      "id": "neovitae:dungeon_pillar_cap_st",
+      "required": false
+    },
+    {
+      "id": "neovitae:dungeon_pillar_cap_v",
+      "required": false
+    },
+    {
+      "id": "neovitae:dungeon_pillar_center",
+      "required": false
+    },
+    {
+      "id": "neovitae:dungeon_pillar_center_c",
+      "required": false
+    },
+    {
+      "id": "neovitae:dungeon_pillar_center_d",
+      "required": false
+    },
+    {
+      "id": "neovitae:dungeon_pillar_center_st",
+      "required": false
+    },
+    {
+      "id": "neovitae:dungeon_pillar_center_v",
+      "required": false
+    },
+    {
+      "id": "neovitae:dungeon_pillar_special",
+      "required": false
+    },
+    {
+      "id": "neovitae:dungeon_pillar_special_c",
+      "required": false
+    },
+    {
+      "id": "neovitae:dungeon_pillar_special_d",
+      "required": false
+    },
+    {
+      "id": "neovitae:dungeon_pillar_special_st",
+      "required": false
+    },
+    {
+      "id": "neovitae:dungeon_pillar_special_v",
+      "required": false
+    },
+    {
+      "id": "neovitae:dungeon_polished",
+      "required": false
+    },
+    {
+      "id": "neovitae:dungeon_polished_c",
+      "required": false
+    },
+    {
+      "id": "neovitae:dungeon_polished_d",
+      "required": false
+    },
+    {
+      "id": "neovitae:dungeon_polished_gate",
+      "required": false
+    },
+    {
+      "id": "neovitae:dungeon_polished_gate_c",
+      "required": false
+    },
+    {
+      "id": "neovitae:dungeon_polished_gate_d",
+      "required": false
+    },
+    {
+      "id": "neovitae:dungeon_polished_gate_st",
+      "required": false
+    },
+    {
+      "id": "neovitae:dungeon_polished_gate_v",
+      "required": false
+    },
+    {
+      "id": "neovitae:dungeon_polished_slab",
+      "required": false
+    },
+    {
+      "id": "neovitae:dungeon_polished_slab_c",
+      "required": false
+    },
+    {
+      "id": "neovitae:dungeon_polished_slab_d",
+      "required": false
+    },
+    {
+      "id": "neovitae:dungeon_polished_slab_st",
+      "required": false
+    },
+    {
+      "id": "neovitae:dungeon_polished_slab_v",
+      "required": false
+    },
+    {
+      "id": "neovitae:dungeon_polished_st",
+      "required": false
+    },
+    {
+      "id": "neovitae:dungeon_polished_stairs",
+      "required": false
+    },
+    {
+      "id": "neovitae:dungeon_polished_stairs_c",
+      "required": false
+    },
+    {
+      "id": "neovitae:dungeon_polished_stairs_d",
+      "required": false
+    },
+    {
+      "id": "neovitae:dungeon_polished_stairs_st",
+      "required": false
+    },
+    {
+      "id": "neovitae:dungeon_polished_stairs_v",
+      "required": false
+    },
+    {
+      "id": "neovitae:dungeon_polished_v",
+      "required": false
+    },
+    {
+      "id": "neovitae:dungeon_polished_wall",
+      "required": false
+    },
+    {
+      "id": "neovitae:dungeon_polished_wall_c",
+      "required": false
+    },
+    {
+      "id": "neovitae:dungeon_polished_wall_d",
+      "required": false
+    },
+    {
+      "id": "neovitae:dungeon_polished_wall_st",
+      "required": false
+    },
+    {
+      "id": "neovitae:dungeon_polished_wall_v",
+      "required": false
+    },
+    {
+      "id": "neovitae:dungeon_seal",
+      "required": false
+    },
+    {
+      "id": "neovitae:dungeon_seal_inaccessible",
+      "required": false
+    },
+    {
+      "id": "neovitae:dungeon_smallbrick",
+      "required": false
+    },
+    {
+      "id": "neovitae:dungeon_smallbrick_c",
+      "required": false
+    },
+    {
+      "id": "neovitae:dungeon_smallbrick_d",
+      "required": false
+    },
+    {
+      "id": "neovitae:dungeon_smallbrick_st",
+      "required": false
+    },
+    {
+      "id": "neovitae:dungeon_smallbrick_v",
+      "required": false
+    },
+    {
+      "id": "neovitae:dungeon_stone",
+      "required": false
+    },
+    {
+      "id": "neovitae:dungeon_stone_c",
+      "required": false
+    },
+    {
+      "id": "neovitae:dungeon_stone_d",
+      "required": false
+    },
+    {
+      "id": "neovitae:dungeon_stone_slab",
+      "required": false
+    },
+    {
+      "id": "neovitae:dungeon_stone_slab_c",
+      "required": false
+    },
+    {
+      "id": "neovitae:dungeon_stone_slab_d",
+      "required": false
+    },
+    {
+      "id": "neovitae:dungeon_stone_slab_st",
+      "required": false
+    },
+    {
+      "id": "neovitae:dungeon_stone_slab_v",
+      "required": false
+    },
+    {
+      "id": "neovitae:dungeon_stone_st",
+      "required": false
+    },
+    {
+      "id": "neovitae:dungeon_stone_stairs",
+      "required": false
+    },
+    {
+      "id": "neovitae:dungeon_stone_stairs_c",
+      "required": false
+    },
+    {
+      "id": "neovitae:dungeon_stone_stairs_d",
+      "required": false
+    },
+    {
+      "id": "neovitae:dungeon_stone_stairs_st",
+      "required": false
+    },
+    {
+      "id": "neovitae:dungeon_stone_stairs_v",
+      "required": false
+    },
+    {
+      "id": "neovitae:dungeon_stone_v",
+      "required": false
+    },
+    {
+      "id": "neovitae:dungeon_stone_wall",
+      "required": false
+    },
+    {
+      "id": "neovitae:dungeon_stone_wall_c",
+      "required": false
+    },
+    {
+      "id": "neovitae:dungeon_stone_wall_d",
+      "required": false
+    },
+    {
+      "id": "neovitae:dungeon_stone_wall_st",
+      "required": false
+    },
+    {
+      "id": "neovitae:dungeon_stone_wall_v",
+      "required": false
+    },
+    {
+      "id": "neovitae:dungeon_tester",
+      "required": false
+    },
+    {
+      "id": "neovitae:dungeon_tile",
+      "required": false
+    },
+    {
+      "id": "neovitae:dungeon_tile_c",
+      "required": false
+    },
+    {
+      "id": "neovitae:dungeon_tile_d",
+      "required": false
+    },
+    {
+      "id": "neovitae:dungeon_tile_slab",
+      "required": false
+    },
+    {
+      "id": "neovitae:dungeon_tile_slab_c",
+      "required": false
+    },
+    {
+      "id": "neovitae:dungeon_tile_slab_d",
+      "required": false
+    },
+    {
+      "id": "neovitae:dungeon_tile_slab_st",
+      "required": false
+    },
+    {
+      "id": "neovitae:dungeon_tile_slab_v",
+      "required": false
+    },
+    {
+      "id": "neovitae:dungeon_tile_st",
+      "required": false
+    },
+    {
+      "id": "neovitae:dungeon_tile_v",
+      "required": false
+    },
+    {
+      "id": "neovitae:dungeon_tile_wall",
+      "required": false
+    },
+    {
+      "id": "neovitae:dungeon_tile_wall_c",
+      "required": false
+    },
+    {
+      "id": "neovitae:dungeon_tile_wall_d",
+      "required": false
+    },
+    {
+      "id": "neovitae:dungeon_tile_wall_st",
+      "required": false
+    },
+    {
+      "id": "neovitae:dungeon_tile_wall_v",
+      "required": false
+    },
+    {
+      "id": "neovitae:dungeon_tilespecial",
+      "required": false
+    },
+    {
+      "id": "neovitae:dungeon_tilespecial_c",
+      "required": false
+    },
+    {
+      "id": "neovitae:dungeon_tilespecial_d",
+      "required": false
+    },
+    {
+      "id": "neovitae:dungeon_tilespecial_st",
+      "required": false
+    },
+    {
+      "id": "neovitae:dungeon_tilespecial_v",
+      "required": false
+    },
+    {
+      "id": "neovitae:earth_ritual_stone",
+      "required": false
+    },
+    {
+      "id": "neovitae:earth_scribe_tool",
+      "required": false
+    },
+    {
+      "id": "neovitae:ectoplasmic_residue",
+      "required": false
+    },
+    {
+      "id": "neovitae:emerald_dust",
+      "required": false
+    },
+    {
+      "id": "neovitae:emerald_fragment",
+      "required": false
+    },
+    {
+      "id": "neovitae:emerald_gravel",
+      "required": false
+    },
+    {
+      "id": "neovitae:enhanced_teleposer_focus",
+      "required": false
+    },
+    {
+      "id": "neovitae:essentia_vitae_block",
+      "required": false
+    },
+    {
+      "id": "neovitae:essentia_vitae_bucket",
+      "required": false
+    },
+    {
+      "id": "neovitae:ethereal_mimic",
+      "required": false
+    },
+    {
+      "id": "neovitae:experience_tome",
+      "required": false
+    },
+    {
+      "id": "neovitae:fire_ritual_stone",
+      "required": false
+    },
+    {
+      "id": "neovitae:fire_scribe_tool",
+      "required": false
+    },
+    {
+      "id": "neovitae:fortune_anointment",
+      "required": false
+    },
+    {
+      "id": "neovitae:fortune_anointment_2",
+      "required": false
+    },
+    {
+      "id": "neovitae:fortune_anointment_3",
+      "required": false
+    },
+    {
+      "id": "neovitae:fortune_anointment_l",
+      "required": false
+    },
+    {
+      "id": "neovitae:fortune_anointment_xl",
+      "required": false
+    },
+    {
+      "id": "neovitae:fragment_netherite_scrap",
+      "required": false
+    },
+    {
+      "id": "neovitae:frozen_marrow_shard",
+      "required": false
+    },
+    {
+      "id": "neovitae:fungal_charge",
+      "required": false
+    },
+    {
+      "id": "neovitae:furnacecell_primitive",
+      "required": false
+    },
+    {
+      "id": "neovitae:gold_dust",
+      "required": false
+    },
+    {
+      "id": "neovitae:gold_fragment",
+      "required": false
+    },
+    {
+      "id": "neovitae:gold_gravel",
+      "required": false
+    },
+    {
+      "id": "neovitae:gore_clotted_fang",
+      "required": false
+    },
+    {
+      "id": "neovitae:gravel_netherite_scrap",
+      "required": false
+    },
+    {
+      "id": "neovitae:guide_book",
+      "required": false
+    },
+    {
+      "id": "neovitae:guide_book_open",
+      "required": false
+    },
+    {
+      "id": "neovitae:hellfire_forge",
+      "required": false
+    },
+    {
+      "id": "neovitae:hellforged_block",
+      "required": false
+    },
+    {
+      "id": "neovitae:hellforged_dust",
+      "required": false
+    },
+    {
+      "id": "neovitae:hellforged_parts",
+      "required": false
+    },
+    {
+      "id": "neovitae:hellforged_resonator",
+      "required": false
+    },
+    {
+      "id": "neovitae:hellforged_sanguine_casing",
+      "required": false
+    },
+    {
+      "id": "neovitae:hidden_knowledge_anointment",
+      "required": false
+    },
+    {
+      "id": "neovitae:hidden_knowledge_anointment_2",
+      "required": false
+    },
+    {
+      "id": "neovitae:hidden_knowledge_anointment_3",
+      "required": false
+    },
+    {
+      "id": "neovitae:hidden_knowledge_anointment_l",
+      "required": false
+    },
+    {
+      "id": "neovitae:hidden_knowledge_anointment_xl",
+      "required": false
+    },
+    {
+      "id": "neovitae:hollow_gut",
+      "required": false
+    },
+    {
+      "id": "neovitae:holy_water_anointment",
+      "required": false
+    },
+    {
+      "id": "neovitae:holy_water_anointment_2",
+      "required": false
+    },
+    {
+      "id": "neovitae:holy_water_anointment_3",
+      "required": false
+    },
+    {
+      "id": "neovitae:holy_water_anointment_l",
+      "required": false
+    },
+    {
+      "id": "neovitae:holy_water_anointment_xl",
+      "required": false
+    },
+    {
+      "id": "neovitae:imperfect_ritual_stone",
+      "required": false
+    },
+    {
+      "id": "neovitae:incense_altar",
+      "required": false
+    },
+    {
+      "id": "neovitae:ingot_hellforged",
+      "required": false
+    },
+    {
+      "id": "neovitae:input_routing_node",
+      "required": false
+    },
+    {
+      "id": "neovitae:intermediate_cutting_fluid",
+      "required": false
+    },
+    {
+      "id": "neovitae:inversion_pillar",
+      "required": false
+    },
+    {
+      "id": "neovitae:inversion_pillar_cap",
+      "required": false
+    },
+    {
+      "id": "neovitae:inverted_master_ritual_stone",
+      "required": false
+    },
+    {
+      "id": "neovitae:iron_dust",
+      "required": false
+    },
+    {
+      "id": "neovitae:iron_fragment",
+      "required": false
+    },
+    {
+      "id": "neovitae:iron_gravel",
+      "required": false
+    },
+    {
+      "id": "neovitae:lapis_dust",
+      "required": false
+    },
+    {
+      "id": "neovitae:lapis_fragment",
+      "required": false
+    },
+    {
+      "id": "neovitae:lapis_gravel",
+      "required": false
+    },
+    {
+      "id": "neovitae:lava_crystal",
+      "required": false
+    },
+    {
+      "id": "neovitae:lex_vitae",
+      "required": false
+    },
+    {
+      "id": "neovitae:lex_vitae/axe_invictus",
+      "required": false
+    },
+    {
+      "id": "neovitae:lex_vitae/axe_invictus_combined",
+      "required": false
+    },
+    {
+      "id": "neovitae:lex_vitae/axe_invictus_in_hand",
+      "required": false
+    },
+    {
+      "id": "neovitae:lex_vitae/axe_nihilum",
+      "required": false
+    },
+    {
+      "id": "neovitae:lex_vitae/axe_nihilum_combined",
+      "required": false
+    },
+    {
+      "id": "neovitae:lex_vitae/axe_nihilum_in_hand",
+      "required": false
+    },
+    {
+      "id": "neovitae:lex_vitae/axe_raw",
+      "required": false
+    },
+    {
+      "id": "neovitae:lex_vitae/axe_raw_combined",
+      "required": false
+    },
+    {
+      "id": "neovitae:lex_vitae/axe_raw_in_hand",
+      "required": false
+    },
+    {
+      "id": "neovitae:lex_vitae/axe_ruina",
+      "required": false
+    },
+    {
+      "id": "neovitae:lex_vitae/axe_ruina_combined",
+      "required": false
+    },
+    {
+      "id": "neovitae:lex_vitae/axe_ruina_in_hand",
+      "required": false
+    },
+    {
+      "id": "neovitae:lex_vitae/axe_vindicta",
+      "required": false
+    },
+    {
+      "id": "neovitae:lex_vitae/axe_vindicta_combined",
+      "required": false
+    },
+    {
+      "id": "neovitae:lex_vitae/axe_vindicta_in_hand",
+      "required": false
+    },
+    {
+      "id": "neovitae:lex_vitae/base_dormant",
+      "required": false
+    },
+    {
+      "id": "neovitae:lex_vitae/base_dormant_combined",
+      "required": false
+    },
+    {
+      "id": "neovitae:lex_vitae/base_dormant_in_hand",
+      "required": false
+    },
+    {
+      "id": "neovitae:lex_vitae/base_invictus",
+      "required": false
+    },
+    {
+      "id": "neovitae:lex_vitae/base_invictus_combined",
+      "required": false
+    },
+    {
+      "id": "neovitae:lex_vitae/base_invictus_in_hand",
+      "required": false
+    },
+    {
+      "id": "neovitae:lex_vitae/base_nihilum",
+      "required": false
+    },
+    {
+      "id": "neovitae:lex_vitae/base_nihilum_combined",
+      "required": false
+    },
+    {
+      "id": "neovitae:lex_vitae/base_nihilum_in_hand",
+      "required": false
+    },
+    {
+      "id": "neovitae:lex_vitae/base_raw",
+      "required": false
+    },
+    {
+      "id": "neovitae:lex_vitae/base_raw_combined",
+      "required": false
+    },
+    {
+      "id": "neovitae:lex_vitae/base_raw_in_hand",
+      "required": false
+    },
+    {
+      "id": "neovitae:lex_vitae/base_ruina",
+      "required": false
+    },
+    {
+      "id": "neovitae:lex_vitae/base_ruina_combined",
+      "required": false
+    },
+    {
+      "id": "neovitae:lex_vitae/base_ruina_in_hand",
+      "required": false
+    },
+    {
+      "id": "neovitae:lex_vitae/base_vindicta",
+      "required": false
+    },
+    {
+      "id": "neovitae:lex_vitae/base_vindicta_combined",
+      "required": false
+    },
+    {
+      "id": "neovitae:lex_vitae/base_vindicta_in_hand",
+      "required": false
+    },
+    {
+      "id": "neovitae:lex_vitae/hoe_invictus",
+      "required": false
+    },
+    {
+      "id": "neovitae:lex_vitae/hoe_invictus_combined",
+      "required": false
+    },
+    {
+      "id": "neovitae:lex_vitae/hoe_invictus_in_hand",
+      "required": false
+    },
+    {
+      "id": "neovitae:lex_vitae/hoe_nihilum",
+      "required": false
+    },
+    {
+      "id": "neovitae:lex_vitae/hoe_nihilum_combined",
+      "required": false
+    },
+    {
+      "id": "neovitae:lex_vitae/hoe_nihilum_in_hand",
+      "required": false
+    },
+    {
+      "id": "neovitae:lex_vitae/hoe_raw",
+      "required": false
+    },
+    {
+      "id": "neovitae:lex_vitae/hoe_raw_combined",
+      "required": false
+    },
+    {
+      "id": "neovitae:lex_vitae/hoe_raw_in_hand",
+      "required": false
+    },
+    {
+      "id": "neovitae:lex_vitae/hoe_ruina",
+      "required": false
+    },
+    {
+      "id": "neovitae:lex_vitae/hoe_ruina_combined",
+      "required": false
+    },
+    {
+      "id": "neovitae:lex_vitae/hoe_ruina_in_hand",
+      "required": false
+    },
+    {
+      "id": "neovitae:lex_vitae/hoe_vindicta",
+      "required": false
+    },
+    {
+      "id": "neovitae:lex_vitae/hoe_vindicta_combined",
+      "required": false
+    },
+    {
+      "id": "neovitae:lex_vitae/hoe_vindicta_in_hand",
+      "required": false
+    },
+    {
+      "id": "neovitae:lex_vitae/pickaxe_invictus",
+      "required": false
+    },
+    {
+      "id": "neovitae:lex_vitae/pickaxe_invictus_combined",
+      "required": false
+    },
+    {
+      "id": "neovitae:lex_vitae/pickaxe_invictus_in_hand",
+      "required": false
+    },
+    {
+      "id": "neovitae:lex_vitae/pickaxe_nihilum",
+      "required": false
+    },
+    {
+      "id": "neovitae:lex_vitae/pickaxe_nihilum_combined",
+      "required": false
+    },
+    {
+      "id": "neovitae:lex_vitae/pickaxe_nihilum_in_hand",
+      "required": false
+    },
+    {
+      "id": "neovitae:lex_vitae/pickaxe_raw",
+      "required": false
+    },
+    {
+      "id": "neovitae:lex_vitae/pickaxe_raw_combined",
+      "required": false
+    },
+    {
+      "id": "neovitae:lex_vitae/pickaxe_raw_in_hand",
+      "required": false
+    },
+    {
+      "id": "neovitae:lex_vitae/pickaxe_ruina",
+      "required": false
+    },
+    {
+      "id": "neovitae:lex_vitae/pickaxe_ruina_combined",
+      "required": false
+    },
+    {
+      "id": "neovitae:lex_vitae/pickaxe_ruina_in_hand",
+      "required": false
+    },
+    {
+      "id": "neovitae:lex_vitae/pickaxe_vindicta",
+      "required": false
+    },
+    {
+      "id": "neovitae:lex_vitae/pickaxe_vindicta_combined",
+      "required": false
+    },
+    {
+      "id": "neovitae:lex_vitae/pickaxe_vindicta_in_hand",
+      "required": false
+    },
+    {
+      "id": "neovitae:lex_vitae/shovel_invictus",
+      "required": false
+    },
+    {
+      "id": "neovitae:lex_vitae/shovel_invictus_combined",
+      "required": false
+    },
+    {
+      "id": "neovitae:lex_vitae/shovel_invictus_in_hand",
+      "required": false
+    },
+    {
+      "id": "neovitae:lex_vitae/shovel_nihilum",
+      "required": false
+    },
+    {
+      "id": "neovitae:lex_vitae/shovel_nihilum_combined",
+      "required": false
+    },
+    {
+      "id": "neovitae:lex_vitae/shovel_nihilum_in_hand",
+      "required": false
+    },
+    {
+      "id": "neovitae:lex_vitae/shovel_raw",
+      "required": false
+    },
+    {
+      "id": "neovitae:lex_vitae/shovel_raw_combined",
+      "required": false
+    },
+    {
+      "id": "neovitae:lex_vitae/shovel_raw_in_hand",
+      "required": false
+    },
+    {
+      "id": "neovitae:lex_vitae/shovel_ruina",
+      "required": false
+    },
+    {
+      "id": "neovitae:lex_vitae/shovel_ruina_combined",
+      "required": false
+    },
+    {
+      "id": "neovitae:lex_vitae/shovel_ruina_in_hand",
+      "required": false
+    },
+    {
+      "id": "neovitae:lex_vitae/shovel_vindicta",
+      "required": false
+    },
+    {
+      "id": "neovitae:lex_vitae/shovel_vindicta_combined",
+      "required": false
+    },
+    {
+      "id": "neovitae:lex_vitae/shovel_vindicta_in_hand",
+      "required": false
+    },
+    {
+      "id": "neovitae:lex_vitae/sword_invictus",
+      "required": false
+    },
+    {
+      "id": "neovitae:lex_vitae/sword_invictus_combined",
+      "required": false
+    },
+    {
+      "id": "neovitae:lex_vitae/sword_invictus_in_hand",
+      "required": false
+    },
+    {
+      "id": "neovitae:lex_vitae/sword_nihilum",
+      "required": false
+    },
+    {
+      "id": "neovitae:lex_vitae/sword_nihilum_combined",
+      "required": false
+    },
+    {
+      "id": "neovitae:lex_vitae/sword_nihilum_in_hand",
+      "required": false
+    },
+    {
+      "id": "neovitae:lex_vitae/sword_raw",
+      "required": false
+    },
+    {
+      "id": "neovitae:lex_vitae/sword_raw_combined",
+      "required": false
+    },
+    {
+      "id": "neovitae:lex_vitae/sword_raw_in_hand",
+      "required": false
+    },
+    {
+      "id": "neovitae:lex_vitae/sword_ruina",
+      "required": false
+    },
+    {
+      "id": "neovitae:lex_vitae/sword_ruina_combined",
+      "required": false
+    },
+    {
+      "id": "neovitae:lex_vitae/sword_ruina_in_hand",
+      "required": false
+    },
+    {
+      "id": "neovitae:lex_vitae/sword_vindicta",
+      "required": false
+    },
+    {
+      "id": "neovitae:lex_vitae/sword_vindicta_combined",
+      "required": false
+    },
+    {
+      "id": "neovitae:lex_vitae/sword_vindicta_in_hand",
+      "required": false
+    },
+    {
+      "id": "neovitae:lex_vitae_in_hand",
+      "required": false
+    },
+    {
+      "id": "neovitae:liquified_experience_block",
+      "required": false
+    },
+    {
+      "id": "neovitae:liquified_experience_bucket",
+      "required": false
+    },
+    {
+      "id": "neovitae:looting_anointment",
+      "required": false
+    },
+    {
+      "id": "neovitae:looting_anointment_2",
+      "required": false
+    },
+    {
+      "id": "neovitae:looting_anointment_3",
+      "required": false
+    },
+    {
+      "id": "neovitae:looting_anointment_l",
+      "required": false
+    },
+    {
+      "id": "neovitae:looting_anointment_xl",
+      "required": false
+    },
+    {
+      "id": "neovitae:master_core",
+      "required": false
+    },
+    {
+      "id": "neovitae:master_core_speed",
+      "required": false
+    },
+    {
+      "id": "neovitae:master_ritual_stone",
+      "required": false
+    },
+    {
+      "id": "neovitae:master_routing_node",
+      "required": false
+    },
+    {
+      "id": "neovitae:melee_anointment",
+      "required": false
+    },
+    {
+      "id": "neovitae:melee_anointment_2",
+      "required": false
+    },
+    {
+      "id": "neovitae:melee_anointment_3",
+      "required": false
+    },
+    {
+      "id": "neovitae:melee_anointment_l",
+      "required": false
+    },
+    {
+      "id": "neovitae:melee_anointment_xl",
+      "required": false
+    },
+    {
+      "id": "neovitae:mimic",
+      "required": false
+    },
+    {
+      "id": "neovitae:mine_entrance_key",
+      "required": false
+    },
+    {
+      "id": "neovitae:mine_key",
+      "required": false
+    },
+    {
+      "id": "neovitae:mundane_lengthening_catalyst",
+      "required": false
+    },
+    {
+      "id": "neovitae:mundane_power_catalyst",
+      "required": false
+    },
+    {
+      "id": "neovitae:netherite_scrap_dust",
+      "required": false
+    },
+    {
+      "id": "neovitae:netherite_scrap_fragment",
+      "required": false
+    },
+    {
+      "id": "neovitae:netherite_scrap_gravel",
+      "required": false
+    },
+    {
+      "id": "neovitae:node_router",
+      "required": false
+    },
+    {
+      "id": "neovitae:obsidian_brick_path",
+      "required": false
+    },
+    {
+      "id": "neovitae:obsidian_tile_path",
+      "required": false
+    },
+    {
+      "id": "neovitae:omni_routing_node",
+      "required": false
+    },
+    {
+      "id": "neovitae:orb_filling_link",
+      "required": false
+    },
+    {
+      "id": "neovitae:output_routing_node",
+      "required": false
+    },
+    {
+      "id": "neovitae:permafrost_core",
+      "required": false
+    },
+    {
+      "id": "neovitae:phantom_bridge",
+      "required": false
+    },
+    {
+      "id": "neovitae:plant_oil",
+      "required": false
+    },
+    {
+      "id": "neovitae:primitive_crystalline_resonator",
+      "required": false
+    },
+    {
+      "id": "neovitae:primitive_hydration_cell",
+      "required": false
+    },
+    {
+      "id": "neovitae:prismatic_demonite",
+      "required": false
+    },
+    {
+      "id": "neovitae:prismatic_spiritus_gem",
+      "required": false
+    },
+    {
+      "id": "neovitae:quartz_dust",
+      "required": false
+    },
+    {
+      "id": "neovitae:quartz_fragment",
+      "required": false
+    },
+    {
+      "id": "neovitae:quartz_gravel",
+      "required": false
+    },
+    {
+      "id": "neovitae:quick_draw_anointment",
+      "required": false
+    },
+    {
+      "id": "neovitae:quick_draw_anointment_2",
+      "required": false
+    },
+    {
+      "id": "neovitae:quick_draw_anointment_3",
+      "required": false
+    },
+    {
+      "id": "neovitae:quick_draw_anointment_l",
+      "required": false
+    },
+    {
+      "id": "neovitae:quick_draw_anointment_xl",
+      "required": false
+    },
+    {
+      "id": "neovitae:raw_crystal_shard",
+      "required": false
+    },
+    {
+      "id": "neovitae:raw_demonite",
+      "required": false
+    },
+    {
+      "id": "neovitae:raw_demonite_block",
+      "required": false
+    },
+    {
+      "id": "neovitae:raw_spiritus",
+      "required": false
+    },
+    {
+      "id": "neovitae:raw_spiritus_catalyst",
+      "required": false
+    },
+    {
+      "id": "neovitae:raw_spiritus_crystal",
+      "required": false
+    },
+    {
+      "id": "neovitae:reagent_air",
+      "required": false
+    },
+    {
+      "id": "neovitae:reagent_binding",
+      "required": false
+    },
+    {
+      "id": "neovitae:reagent_blood_light",
+      "required": false
+    },
+    {
+      "id": "neovitae:reagent_fast_miner",
+      "required": false
+    },
+    {
+      "id": "neovitae:reagent_frost",
+      "required": false
+    },
+    {
+      "id": "neovitae:reagent_growth",
+      "required": false
+    },
+    {
+      "id": "neovitae:reagent_holding",
+      "required": false
+    },
+    {
+      "id": "neovitae:reagent_lava",
+      "required": false
+    },
+    {
+      "id": "neovitae:reagent_magnetism",
+      "required": false
+    },
+    {
+      "id": "neovitae:reagent_phantom_bridge",
+      "required": false
+    },
+    {
+      "id": "neovitae:reagent_sight",
+      "required": false
+    },
+    {
+      "id": "neovitae:reagent_suppression",
+      "required": false
+    },
+    {
+      "id": "neovitae:reagent_teleposition",
+      "required": false
+    },
+    {
+      "id": "neovitae:reagent_void",
+      "required": false
+    },
+    {
+      "id": "neovitae:reagent_water",
+      "required": false
+    },
+    {
+      "id": "neovitae:reinforced_teleposer_focus",
+      "required": false
+    },
+    {
+      "id": "neovitae:resonator",
+      "required": false
+    },
+    {
+      "id": "neovitae:revenant_plate",
+      "required": false
+    },
+    {
+      "id": "neovitae:revenant_plating",
+      "required": false
+    },
+    {
+      "id": "neovitae:ritual_anchor",
+      "required": false
+    },
+    {
+      "id": "neovitae:ritual_designer",
+      "required": false
+    },
+    {
+      "id": "neovitae:ritual_diviner",
+      "required": false
+    },
+    {
+      "id": "neovitae:ritual_diviner_deus",
+      "required": false
+    },
+    {
+      "id": "neovitae:ritual_diviner_tenebrae",
+      "required": false
+    },
+    {
+      "id": "neovitae:ritual_ledger",
+      "required": false
+    },
+    {
+      "id": "neovitae:ritual_reader",
+      "required": false
+    },
+    {
+      "id": "neovitae:ritual_stone",
+      "required": false
+    },
+    {
+      "id": "neovitae:routing_conduit",
+      "required": false
+    },
+    {
+      "id": "neovitae:rune_2_acceleration",
+      "required": false
+    },
+    {
+      "id": "neovitae:rune_2_capacity",
+      "required": false
+    },
+    {
+      "id": "neovitae:rune_2_capacity_augmented",
+      "required": false
+    },
+    {
+      "id": "neovitae:rune_2_charging",
+      "required": false
+    },
+    {
+      "id": "neovitae:rune_2_dislocation",
+      "required": false
+    },
+    {
+      "id": "neovitae:rune_2_efficiency",
+      "required": false
+    },
+    {
+      "id": "neovitae:rune_2_orb",
+      "required": false
+    },
+    {
+      "id": "neovitae:rune_2_sacrifice",
+      "required": false
+    },
+    {
+      "id": "neovitae:rune_2_sacrifice_self",
+      "required": false
+    },
+    {
+      "id": "neovitae:rune_2_speed",
+      "required": false
+    },
+    {
+      "id": "neovitae:rune_acceleration",
+      "required": false
+    },
+    {
+      "id": "neovitae:rune_blank",
+      "required": false
+    },
+    {
+      "id": "neovitae:rune_capacity",
+      "required": false
+    },
+    {
+      "id": "neovitae:rune_capacity_augmented",
+      "required": false
+    },
+    {
+      "id": "neovitae:rune_charging",
+      "required": false
+    },
+    {
+      "id": "neovitae:rune_dislocation",
+      "required": false
+    },
+    {
+      "id": "neovitae:rune_efficiency",
+      "required": false
+    },
+    {
+      "id": "neovitae:rune_orb",
+      "required": false
+    },
+    {
+      "id": "neovitae:rune_sacrifice",
+      "required": false
+    },
+    {
+      "id": "neovitae:rune_sacrifice_self",
+      "required": false
+    },
+    {
+      "id": "neovitae:rune_speed",
+      "required": false
+    },
+    {
+      "id": "neovitae:saltpeter",
+      "required": false
+    },
+    {
+      "id": "neovitae:sands_of_vitae",
+      "required": false
+    },
+    {
+      "id": "neovitae:sanguine_casing",
+      "required": false
+    },
+    {
+      "id": "neovitae:sanguine_crafter",
+      "required": false
+    },
+    {
+      "id": "neovitae:sanguine_deus_block",
+      "required": false
+    },
+    {
+      "id": "neovitae:sanguine_reverter",
+      "required": false
+    },
+    {
+      "id": "neovitae:sentient_axe",
+      "required": false
+    },
+    {
+      "id": "neovitae:sentient_boots",
+      "required": false
+    },
+    {
+      "id": "neovitae:sentient_helmet",
+      "required": false
+    },
+    {
+      "id": "neovitae:sentient_leggings",
+      "required": false
+    },
+    {
+      "id": "neovitae:sentient_pickaxe",
+      "required": false
+    },
+    {
+      "id": "neovitae:sentient_plate",
+      "required": false
+    },
+    {
+      "id": "neovitae:sentient_scythe",
+      "required": false
+    },
+    {
+      "id": "neovitae:sentient_shovel",
+      "required": false
+    },
+    {
+      "id": "neovitae:sentient_sword",
+      "required": false
+    },
+    {
+      "id": "neovitae:shaped_charge",
+      "required": false
+    },
+    {
+      "id": "neovitae:sigil_air",
+      "required": false
+    },
+    {
+      "id": "neovitae:sigil_blood_light",
+      "required": false
+    },
+    {
+      "id": "neovitae:sigil_bound_treasures",
+      "required": false
+    },
+    {
+      "id": "neovitae:sigil_damned",
+      "required": false
+    },
+    {
+      "id": "neovitae:sigil_divination",
+      "required": false
+    },
+    {
+      "id": "neovitae:sigil_fast_miner",
+      "required": false
+    },
+    {
+      "id": "neovitae:sigil_frost",
+      "required": false
+    },
+    {
+      "id": "neovitae:sigil_green_grove",
+      "required": false
+    },
+    {
+      "id": "neovitae:sigil_holding",
+      "required": false
+    },
+    {
+      "id": "neovitae:sigil_lava",
+      "required": false
+    },
+    {
+      "id": "neovitae:sigil_magnetism",
+      "required": false
+    },
+    {
+      "id": "neovitae:sigil_necromancy",
+      "required": false
+    },
+    {
+      "id": "neovitae:sigil_phantom_bridge",
+      "required": false
+    },
+    {
+      "id": "neovitae:sigil_seer",
+      "required": false
+    },
+    {
+      "id": "neovitae:sigil_suppression",
+      "required": false
+    },
+    {
+      "id": "neovitae:sigil_teleposition",
+      "required": false
+    },
+    {
+      "id": "neovitae:sigil_void",
+      "required": false
+    },
+    {
+      "id": "neovitae:sigil_water",
+      "required": false
+    },
+    {
+      "id": "neovitae:silk_touch_anointment",
+      "required": false
+    },
+    {
+      "id": "neovitae:silk_touch_anointment_l",
+      "required": false
+    },
+    {
+      "id": "neovitae:silk_touch_anointment_xl",
+      "required": false
+    },
+    {
+      "id": "neovitae:simple_catalyst",
+      "required": false
+    },
+    {
+      "id": "neovitae:simple_key",
+      "required": false
+    },
+    {
+      "id": "neovitae:slime_vitae_spawn_egg",
+      "required": false
+    },
+    {
+      "id": "neovitae:smelting_anointment",
+      "required": false
+    },
+    {
+      "id": "neovitae:smelting_anointment_l",
+      "required": false
+    },
+    {
+      "id": "neovitae:smelting_anointment_xl",
+      "required": false
+    },
+    {
+      "id": "neovitae:soul_sword_active",
+      "required": false
+    },
+    {
+      "id": "neovitae:spatial_rift",
+      "required": false
+    },
+    {
+      "id": "neovitae:spectral_block",
+      "required": false
+    },
+    {
+      "id": "neovitae:spike_trap",
+      "required": false
+    },
+    {
+      "id": "neovitae:spikes",
+      "required": false
+    },
+    {
+      "id": "neovitae:spira_infernalis",
+      "required": false
+    },
+    {
+      "id": "neovitae:spirit_accumulator",
+      "required": false
+    },
+    {
+      "id": "neovitae:spirit_cache",
+      "required": false
+    },
+    {
+      "id": "neovitae:spiritus_drain_anointment",
+      "required": false
+    },
+    {
+      "id": "neovitae:spiritus_gauge",
+      "required": false
+    },
+    {
+      "id": "neovitae:spiritus_gem_common",
+      "required": false
+    },
+    {
+      "id": "neovitae:spiritus_gem_grand",
+      "required": false
+    },
+    {
+      "id": "neovitae:spiritus_gem_greater",
+      "required": false
+    },
+    {
+      "id": "neovitae:spiritus_gem_lesser",
+      "required": false
+    },
+    {
+      "id": "neovitae:spiritus_gem_petty",
+      "required": false
+    },
+    {
+      "id": "neovitae:spiritus_invictus_catalyst",
+      "required": false
+    },
+    {
+      "id": "neovitae:spiritus_invictus_crystal",
+      "required": false
+    },
+    {
+      "id": "neovitae:spiritus_invictus_shard",
+      "required": false
+    },
+    {
+      "id": "neovitae:spiritus_nihilum_catalyst",
+      "required": false
+    },
+    {
+      "id": "neovitae:spiritus_nihilum_crystal",
+      "required": false
+    },
+    {
+      "id": "neovitae:spiritus_nihilum_shard",
+      "required": false
+    },
+    {
+      "id": "neovitae:spiritus_ruina_catalyst",
+      "required": false
+    },
+    {
+      "id": "neovitae:spiritus_ruina_crystal",
+      "required": false
+    },
+    {
+      "id": "neovitae:spiritus_ruina_shard",
+      "required": false
+    },
+    {
+      "id": "neovitae:spiritus_vindicta_catalyst",
+      "required": false
+    },
+    {
+      "id": "neovitae:spiritus_vindicta_crystal",
+      "required": false
+    },
+    {
+      "id": "neovitae:spiritus_vindicta_shard",
+      "required": false
+    },
+    {
+      "id": "neovitae:standard_filling_agent",
+      "required": false
+    },
+    {
+      "id": "neovitae:standard_key",
+      "required": false
+    },
+    {
+      "id": "neovitae:stone_brick_path",
+      "required": false
+    },
+    {
+      "id": "neovitae:stone_tile_path",
+      "required": false
+    },
+    {
+      "id": "neovitae:strengthened_catalyst",
+      "required": false
+    },
+    {
+      "id": "neovitae:strong_tau",
+      "required": false
+    },
+    {
+      "id": "neovitae:sulfur",
+      "required": false
+    },
+    {
+      "id": "neovitae:swift_sanguine_casing",
+      "required": false
+    },
+    {
+      "id": "neovitae:tabula_aetherea",
+      "required": false
+    },
+    {
+      "id": "neovitae:tabula_ampoule",
+      "required": false
+    },
+    {
+      "id": "neovitae:tabula_animata",
+      "required": false
+    },
+    {
+      "id": "neovitae:tabula_rasa",
+      "required": false
+    },
+    {
+      "id": "neovitae:tabula_robur",
+      "required": false
+    },
+    {
+      "id": "neovitae:tabula_spiritus",
+      "required": false
+    },
+    {
+      "id": "neovitae:tabula_vial",
+      "required": false
+    },
+    {
+      "id": "neovitae:tabula_vitae",
+      "required": false
+    },
+    {
+      "id": "neovitae:tainted_flesh",
+      "required": false
+    },
+    {
+      "id": "neovitae:tau_oil",
+      "required": false
+    },
+    {
+      "id": "neovitae:teleposer",
+      "required": false
+    },
+    {
+      "id": "neovitae:teleposer_focus",
+      "required": false
+    },
+    {
+      "id": "neovitae:tenebrae_ritual_stone",
+      "required": false
+    },
+    {
+      "id": "neovitae:tenebrae_scribe_tool",
+      "required": false
+    },
+    {
+      "id": "neovitae:test_energy_block",
+      "required": false
+    },
+    {
+      "id": "neovitae:throwing_dagger",
+      "required": false
+    },
+    {
+      "id": "neovitae:throwing_dagger_syringe",
+      "required": false
+    },
+    {
+      "id": "neovitae:tipped_throwing_dagger",
+      "required": false
+    },
+    {
+      "id": "neovitae:training_bracelet",
+      "required": false
+    },
+    {
+      "id": "neovitae:upgrade_tome",
+      "required": false
+    },
+    {
+      "id": "neovitae:variant/blood_orb_apprentice_empty",
+      "required": false
+    },
+    {
+      "id": "neovitae:variant/blood_orb_apprentice_fill_1",
+      "required": false
+    },
+    {
+      "id": "neovitae:variant/blood_orb_apprentice_fill_2",
+      "required": false
+    },
+    {
+      "id": "neovitae:variant/blood_orb_apprentice_fill_3",
+      "required": false
+    },
+    {
+      "id": "neovitae:variant/blood_orb_apprentice_fill_4",
+      "required": false
+    },
+    {
+      "id": "neovitae:variant/blood_orb_apprentice_fill_5",
+      "required": false
+    },
+    {
+      "id": "neovitae:variant/blood_orb_archmage_empty",
+      "required": false
+    },
+    {
+      "id": "neovitae:variant/blood_orb_archmage_fill_1",
+      "required": false
+    },
+    {
+      "id": "neovitae:variant/blood_orb_archmage_fill_2",
+      "required": false
+    },
+    {
+      "id": "neovitae:variant/blood_orb_archmage_fill_3",
+      "required": false
+    },
+    {
+      "id": "neovitae:variant/blood_orb_archmage_fill_4",
+      "required": false
+    },
+    {
+      "id": "neovitae:variant/blood_orb_archmage_fill_5",
+      "required": false
+    },
+    {
+      "id": "neovitae:variant/blood_orb_magician_empty",
+      "required": false
+    },
+    {
+      "id": "neovitae:variant/blood_orb_magician_fill_1",
+      "required": false
+    },
+    {
+      "id": "neovitae:variant/blood_orb_magician_fill_2",
+      "required": false
+    },
+    {
+      "id": "neovitae:variant/blood_orb_magician_fill_3",
+      "required": false
+    },
+    {
+      "id": "neovitae:variant/blood_orb_magician_fill_4",
+      "required": false
+    },
+    {
+      "id": "neovitae:variant/blood_orb_magician_fill_5",
+      "required": false
+    },
+    {
+      "id": "neovitae:variant/blood_orb_master_empty",
+      "required": false
+    },
+    {
+      "id": "neovitae:variant/blood_orb_master_fill_1",
+      "required": false
+    },
+    {
+      "id": "neovitae:variant/blood_orb_master_fill_2",
+      "required": false
+    },
+    {
+      "id": "neovitae:variant/blood_orb_master_fill_3",
+      "required": false
+    },
+    {
+      "id": "neovitae:variant/blood_orb_master_fill_4",
+      "required": false
+    },
+    {
+      "id": "neovitae:variant/blood_orb_master_fill_5",
+      "required": false
+    },
+    {
+      "id": "neovitae:variant/blood_orb_transcendent_empty",
+      "required": false
+    },
+    {
+      "id": "neovitae:variant/blood_orb_transcendent_fill_1",
+      "required": false
+    },
+    {
+      "id": "neovitae:variant/blood_orb_transcendent_fill_2",
+      "required": false
+    },
+    {
+      "id": "neovitae:variant/blood_orb_transcendent_fill_3",
+      "required": false
+    },
+    {
+      "id": "neovitae:variant/blood_orb_transcendent_fill_4",
+      "required": false
+    },
+    {
+      "id": "neovitae:variant/blood_orb_transcendent_fill_5",
+      "required": false
+    },
+    {
+      "id": "neovitae:variant/blood_orb_weak_empty",
+      "required": false
+    },
+    {
+      "id": "neovitae:variant/blood_orb_weak_fill_1",
+      "required": false
+    },
+    {
+      "id": "neovitae:variant/blood_orb_weak_fill_2",
+      "required": false
+    },
+    {
+      "id": "neovitae:variant/blood_orb_weak_fill_3",
+      "required": false
+    },
+    {
+      "id": "neovitae:variant/blood_orb_weak_fill_4",
+      "required": false
+    },
+    {
+      "id": "neovitae:variant/blood_orb_weak_fill_5",
+      "required": false
+    },
+    {
+      "id": "neovitae:variant/raw_spiritus_invictus",
+      "required": false
+    },
+    {
+      "id": "neovitae:variant/raw_spiritus_nihilum",
+      "required": false
+    },
+    {
+      "id": "neovitae:variant/raw_spiritus_raw",
+      "required": false
+    },
+    {
+      "id": "neovitae:variant/raw_spiritus_ruina",
+      "required": false
+    },
+    {
+      "id": "neovitae:variant/raw_spiritus_vindicta",
+      "required": false
+    },
+    {
+      "id": "neovitae:variant/sentient_axe_invictus",
+      "required": false
+    },
+    {
+      "id": "neovitae:variant/sentient_axe_nihilum",
+      "required": false
+    },
+    {
+      "id": "neovitae:variant/sentient_axe_ruina",
+      "required": false
+    },
+    {
+      "id": "neovitae:variant/sentient_axe_vindicta",
+      "required": false
+    },
+    {
+      "id": "neovitae:variant/sentient_pickaxe_invictus",
+      "required": false
+    },
+    {
+      "id": "neovitae:variant/sentient_pickaxe_nihilum",
+      "required": false
+    },
+    {
+      "id": "neovitae:variant/sentient_pickaxe_ruina",
+      "required": false
+    },
+    {
+      "id": "neovitae:variant/sentient_pickaxe_vindicta",
+      "required": false
+    },
+    {
+      "id": "neovitae:variant/sentient_scythe_invictus",
+      "required": false
+    },
+    {
+      "id": "neovitae:variant/sentient_scythe_nihilum",
+      "required": false
+    },
+    {
+      "id": "neovitae:variant/sentient_scythe_ruina",
+      "required": false
+    },
+    {
+      "id": "neovitae:variant/sentient_scythe_vindicta",
+      "required": false
+    },
+    {
+      "id": "neovitae:variant/sentient_shovel_invictus",
+      "required": false
+    },
+    {
+      "id": "neovitae:variant/sentient_shovel_nihilum",
+      "required": false
+    },
+    {
+      "id": "neovitae:variant/sentient_shovel_ruina",
+      "required": false
+    },
+    {
+      "id": "neovitae:variant/sentient_shovel_vindicta",
+      "required": false
+    },
+    {
+      "id": "neovitae:variant/sentient_sword_invictus",
+      "required": false
+    },
+    {
+      "id": "neovitae:variant/sentient_sword_nihilum",
+      "required": false
+    },
+    {
+      "id": "neovitae:variant/sentient_sword_ruina",
+      "required": false
+    },
+    {
+      "id": "neovitae:variant/sentient_sword_vindicta",
+      "required": false
+    },
+    {
+      "id": "neovitae:variant/spiritus_gem_common_invictus",
+      "required": false
+    },
+    {
+      "id": "neovitae:variant/spiritus_gem_common_nihilum",
+      "required": false
+    },
+    {
+      "id": "neovitae:variant/spiritus_gem_common_raw",
+      "required": false
+    },
+    {
+      "id": "neovitae:variant/spiritus_gem_common_ruina",
+      "required": false
+    },
+    {
+      "id": "neovitae:variant/spiritus_gem_common_vindicta",
+      "required": false
+    },
+    {
+      "id": "neovitae:variant/spiritus_gem_grand_invictus",
+      "required": false
+    },
+    {
+      "id": "neovitae:variant/spiritus_gem_grand_nihilum",
+      "required": false
+    },
+    {
+      "id": "neovitae:variant/spiritus_gem_grand_raw",
+      "required": false
+    },
+    {
+      "id": "neovitae:variant/spiritus_gem_grand_ruina",
+      "required": false
+    },
+    {
+      "id": "neovitae:variant/spiritus_gem_grand_vindicta",
+      "required": false
+    },
+    {
+      "id": "neovitae:variant/spiritus_gem_greater_invictus",
+      "required": false
+    },
+    {
+      "id": "neovitae:variant/spiritus_gem_greater_nihilum",
+      "required": false
+    },
+    {
+      "id": "neovitae:variant/spiritus_gem_greater_raw",
+      "required": false
+    },
+    {
+      "id": "neovitae:variant/spiritus_gem_greater_ruina",
+      "required": false
+    },
+    {
+      "id": "neovitae:variant/spiritus_gem_greater_vindicta",
+      "required": false
+    },
+    {
+      "id": "neovitae:variant/spiritus_gem_lesser_invictus",
+      "required": false
+    },
+    {
+      "id": "neovitae:variant/spiritus_gem_lesser_nihilum",
+      "required": false
+    },
+    {
+      "id": "neovitae:variant/spiritus_gem_lesser_raw",
+      "required": false
+    },
+    {
+      "id": "neovitae:variant/spiritus_gem_lesser_ruina",
+      "required": false
+    },
+    {
+      "id": "neovitae:variant/spiritus_gem_lesser_vindicta",
+      "required": false
+    },
+    {
+      "id": "neovitae:variant/spiritus_gem_petty_invictus",
+      "required": false
+    },
+    {
+      "id": "neovitae:variant/spiritus_gem_petty_nihilum",
+      "required": false
+    },
+    {
+      "id": "neovitae:variant/spiritus_gem_petty_raw",
+      "required": false
+    },
+    {
+      "id": "neovitae:variant/spiritus_gem_petty_ruina",
+      "required": false
+    },
+    {
+      "id": "neovitae:variant/spiritus_gem_petty_vindicta",
+      "required": false
+    },
+    {
+      "id": "neovitae:vas_maleficum",
+      "required": false
+    },
+    {
+      "id": "neovitae:veinmine_charge",
+      "required": false
+    },
+    {
+      "id": "neovitae:venomgland_sac",
+      "required": false
+    },
+    {
+      "id": "neovitae:vitae_link",
+      "required": false
+    },
+    {
+      "id": "neovitae:vitae_morsel",
+      "required": false
+    },
+    {
+      "id": "neovitae:voiding_anointment",
+      "required": false
+    },
+    {
+      "id": "neovitae:voiding_anointment_l",
+      "required": false
+    },
+    {
+      "id": "neovitae:voiding_anointment_xl",
+      "required": false
+    },
+    {
+      "id": "neovitae:water_ritual_stone",
+      "required": false
+    },
+    {
+      "id": "neovitae:water_scribe_tool",
+      "required": false
+    },
+    {
+      "id": "neovitae:weak_blood_shard",
+      "required": false
+    },
+    {
+      "id": "neovitae:weak_filling_agent",
+      "required": false
+    },
+    {
+      "id": "neovitae:weak_tau",
+      "required": false
+    },
+    {
+      "id": "neovitae:weapon_repair_anointment",
+      "required": false
+    },
+    {
+      "id": "neovitae:weapon_repair_anointment_2",
+      "required": false
+    },
+    {
+      "id": "neovitae:weapon_repair_anointment_3",
+      "required": false
+    },
+    {
+      "id": "neovitae:weapon_repair_anointment_l",
+      "required": false
+    },
+    {
+      "id": "neovitae:weapon_repair_anointment_xl",
+      "required": false
+    },
+    {
+      "id": "neovitae:wood_brick_path",
+      "required": false
+    },
+    {
+      "id": "neovitae:wood_tile_path",
+      "required": false
+    },
+    {
+      "id": "neovitae:worn_stone_brick_path",
+      "required": false
+    },
+    {
+      "id": "neovitae:worn_stone_tile_path",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,2530 @@
+{
+  "root": {
+    "title": {
+      "text": "Salted Fingers",
+      "color": "#b388ff",
+      "bold": true
+    },
+    "description": [
+      "",
+      {
+        "text": "+2% Vis Discount",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "thaumaturge:salis_mundus"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "goal"
+      }
+    },
+    "size": 1.1,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "thaumaturge:vis_discount",
+          "value": 0.02,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "The salts tell the truth.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Arcana \u2022 Origin \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "vis_craft_0": {
+    "title": {
+      "text": "Thrift",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+2% Vis Discount",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "thaumaturge:wand"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "thaumaturge:vis_discount",
+          "value": 0.02,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "A little vis goes a long way.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Arcana \u2022 Vis Craft \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "vis_craft_1": {
+    "title": {
+      "text": "Proficient",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+1 Magic Proficiency",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "thaumaturge:wand_cap_iron"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "lodestone:magic_proficiency",
+          "value": 1,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Practice.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Arcana \u2022 Vis Craft \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "vis_craft_2": {
+    "title": {
+      "text": "Thin Hands",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+2% Vis Discount",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "thaumaturge:amber"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "thaumaturge:vis_discount",
+          "value": 0.02,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Don't spill.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Arcana \u2022 Vis Craft \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "vis_craft_3": {
+    "title": {
+      "text": "Gold Caps",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+1 Magic Proficiency",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "thaumaturge:wand_cap_gold"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "lodestone:magic_proficiency",
+          "value": 1,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Better conductors.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Arcana \u2022 Vis Craft \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "vis_craft_s0": {
+    "title": {
+      "text": "Crucible Hands",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "-15% Burning Time",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "thaumaturge:crucible"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.burning_time",
+          "value": -0.15,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Used to the boil.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Arcana \u2022 Vis Craft \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "vis_craft_4": {
+    "title": {
+      "text": "Resonance",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+2% Vis Discount",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "thaumaturge:vis_resonator"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "thaumaturge:vis_discount",
+          "value": 0.02,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Tune it.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Arcana \u2022 Vis Craft \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "vis_craft_5": {
+    "title": {
+      "text": "Thaumium",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+1 Magic Proficiency",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "thaumaturge:ingot_thaumium"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "lodestone:magic_proficiency",
+          "value": 1,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Metal that remembers.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Arcana \u2022 Vis Craft \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "vis_craft_6": {
+    "title": {
+      "text": "Quicksilver Wits",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+5% Cooldown Reduction",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "thaumaturge:quicksilver"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:cooldown_reduction",
+          "value": 0.05,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Fast and slippery.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Arcana \u2022 Vis Craft \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "vis_craft_s1": {
+    "title": {
+      "text": "Alembic",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+5% Cooldown Reduction",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "thaumaturge:alembic"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:cooldown_reduction",
+          "value": 0.05,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Distil it down.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Arcana \u2022 Vis Craft \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "vis_craft_7": {
+    "title": {
+      "text": "Matrix",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+3% Vis Discount",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "thaumaturge:infusion_matrix"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "thaumaturge:vis_discount",
+          "value": 0.03,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Hold it all in balance.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Arcana \u2022 Vis Craft \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "vis_craft_8": {
+    "title": {
+      "text": "Scholar",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+10% Experience Gained",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "thaumaturge:thaumonomicon"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:experience_gained",
+          "value": 0.1,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Read the margins too.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Arcana \u2022 Vis Craft \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "vis_craft_9": {
+    "title": {
+      "text": "Thrifty Focus",
+      "color": "gold",
+      "bold": true
+    },
+    "description": [
+      "",
+      {
+        "text": "+5% Vis Discount\n",
+        "color": "green"
+      },
+      {
+        "text": "+2 Magic Proficiency",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "thaumaturge:wand_cap_thaumium"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "challenge"
+      }
+    },
+    "size": 1.3,
+    "cost": 4,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "thaumaturge:vis_discount",
+          "value": 0.05,
+          "operation": "add"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "lodestone:magic_proficiency",
+          "value": 2,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Marsh's own trick.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Arcana \u2022 Vis Craft \u2022 Cost 4",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "warding_0": {
+    "title": {
+      "text": "Warded",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+5% Magic Protection",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "thaumaturge:warded_glass"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "caverns_and_chasms:magic_protection",
+          "value": 0.05,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Glass that says no.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Arcana \u2022 Warding \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "warding_1": {
+    "title": {
+      "text": "Resist",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+1 Magic Resistance",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "thaumaturge:amber_block"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "lodestone:magic_resistance",
+          "value": 1,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Bend, don't break.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Arcana \u2022 Warding \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "warding_2": {
+    "title": {
+      "text": "Grounded",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+5% Magic Protection",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "thaumaturge:stone_arcane"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "caverns_and_chasms:magic_protection",
+          "value": 0.05,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Stand on old stone.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Arcana \u2022 Warding \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "warding_3": {
+    "title": {
+      "text": "Steady Mind",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+2 Max Health",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "thaumaturge:research_table"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 2,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Don't let it in.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Arcana \u2022 Warding \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "warding_s0": {
+    "title": {
+      "text": "Thick Hide",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+1 Armor",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:leather"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.armor",
+          "value": 1,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Mundane, but it works.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Arcana \u2022 Warding \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "warding_4": {
+    "title": {
+      "text": "Ward Lines",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+1 Magic Resistance",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "thaumaturge:inlay"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "lodestone:magic_resistance",
+          "value": 1,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Draw the circle.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Arcana \u2022 Warding \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "warding_5": {
+    "title": {
+      "text": "Amber Skin",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+5% Magic Protection",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "thaumaturge:amber"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "caverns_and_chasms:magic_protection",
+          "value": 0.05,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Preserved.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Arcana \u2022 Warding \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "warding_6": {
+    "title": {
+      "text": "Pedestal",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+1 Magic Resistance",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "thaumaturge:pedestal_arcane"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "lodestone:magic_resistance",
+          "value": 1,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Set it apart.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Arcana \u2022 Warding \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "warding_s1": {
+    "title": {
+      "text": "Calm",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+10% Natural Regeneration",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:lily_pad"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:natural_regeneration",
+          "value": 0.1,
+          "operation": "multiply_base"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Breathe.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Arcana \u2022 Warding \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "warding_7": {
+    "title": {
+      "text": "Clear Head",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+10% Healing Received",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:glass_bottle"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:healing_received",
+          "value": 0.1,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Bounce back.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Arcana \u2022 Warding \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "warding_8": {
+    "title": {
+      "text": "Inner Ward",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+5% Magic Protection",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "thaumaturge:goggles_revealing"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "caverns_and_chasms:magic_protection",
+          "value": 0.05,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "See it coming.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Arcana \u2022 Warding \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "warding_9": {
+    "title": {
+      "text": "Arcane Ward",
+      "color": "gold",
+      "bold": true
+    },
+    "description": [
+      "",
+      {
+        "text": "\u2726 A 4-12 point absorption shield that refills out of combat\n",
+        "color": "light_purple"
+      },
+      {
+        "text": "+2 Magic Resistance",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "thaumaturge:jar_normal"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "challenge"
+      }
+    },
+    "size": 1.3,
+    "cost": 4,
+    "rewards": [
+      {
+        "type": "kskills_perks:perk",
+        "data": {
+          "perk": "arcane_ward",
+          "level": 1
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "lodestone:magic_resistance",
+          "value": 2,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "A shield that refills itself.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Arcana \u2022 Warding \u2022 Cost 4",
+        "color": "dark_aqua"
+      }
+    ],
+    "required_mods": [
+      "kskills_perks"
+    ]
+  },
+  "hexcraft_0": {
+    "title": {
+      "text": "Spark",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+0.5 Magic Damage",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "thaumaturge:crystal_ignis"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "caverns_and_chasms:magic_damage",
+          "value": 0.5,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Ignis bites.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Arcana \u2022 Hexcraft \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "hexcraft_1": {
+    "title": {
+      "text": "Frost",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+1 Cold Damage",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "thaumaturge:crystal_aqua"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:cold_damage",
+          "value": 1,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Aqua chills.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Arcana \u2022 Hexcraft \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "hexcraft_2": {
+    "title": {
+      "text": "Burn",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+1 Fire Damage",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:blaze_powder"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:fire_damage",
+          "value": 1,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Make it hurt longer.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Arcana \u2022 Hexcraft \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "hexcraft_3": {
+    "title": {
+      "text": "Lodestar",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+0.25 Magic Damage (Lodestone)",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:lodestone"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "lodestone:magic_damage",
+          "value": 0.25,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Pull it true.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Arcana \u2022 Hexcraft \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "hexcraft_s0": {
+    "title": {
+      "text": "Thin Edge",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+2% Crit Chance",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:amethyst_shard"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:crit_chance",
+          "value": 0.02,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Cuts between.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Arcana \u2022 Hexcraft \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "hexcraft_4": {
+    "title": {
+      "text": "Hex",
+      "color": "#7e57c2",
+      "bold": true
+    },
+    "description": [
+      "",
+      {
+        "text": "\u2726 Hits have a 25% chance to stack Weakness and Wither",
+        "color": "light_purple"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "thaumaturge:crystal_perditio"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "goal"
+      }
+    },
+    "size": 1.1,
+    "cost": 2,
+    "rewards": [
+      {
+        "type": "kskills_perks:perk",
+        "data": {
+          "perk": "hex",
+          "level": 1
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Rot and weakness, on a whim.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Arcana \u2022 Hexcraft \u2022 Cost 2",
+        "color": "dark_aqua"
+      }
+    ],
+    "required_mods": [
+      "kskills_perks"
+    ]
+  },
+  "hexcraft_5": {
+    "title": {
+      "text": "Focus",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+0.5 Magic Damage",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "thaumaturge:focal_manipulator"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "caverns_and_chasms:magic_damage",
+          "value": 0.5,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Aim the spell.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Arcana \u2022 Hexcraft \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "hexcraft_6": {
+    "title": {
+      "text": "Blight",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+2% Current-HP Damage",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:wither_rose"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:current_hp_damage",
+          "value": 0.02,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Eats the strong.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Arcana \u2022 Hexcraft \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "hexcraft_s1": {
+    "title": {
+      "text": "Pierce",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+1 Protection Pierce",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:trident"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:prot_pierce",
+          "value": 1,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Through the ward.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Arcana \u2022 Hexcraft \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "hexcraft_7": {
+    "title": {
+      "text": "Cold Iron",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+1 Cold Damage",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:iron_ingot"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:cold_damage",
+          "value": 1,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Fey things hate it.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Arcana \u2022 Hexcraft \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "hexcraft_8": {
+    "title": {
+      "text": "Overload",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+0.5 Magic Damage (Lodestone)",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:end_crystal"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "lodestone:magic_damage",
+          "value": 0.5,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "More than it can hold.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Arcana \u2022 Hexcraft \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "hexcraft_9": {
+    "title": {
+      "text": "Arcane Overload",
+      "color": "gold",
+      "bold": true
+    },
+    "description": [
+      "",
+      {
+        "text": "+2 Magic Damage\n",
+        "color": "green"
+      },
+      {
+        "text": "+1 Fire Damage\n",
+        "color": "green"
+      },
+      {
+        "text": "+1 Cold Damage",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "thaumaturge:crystal_vitium"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "challenge"
+      }
+    },
+    "size": 1.3,
+    "cost": 4,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "caverns_and_chasms:magic_damage",
+          "value": 2,
+          "operation": "add"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:fire_damage",
+          "value": 1,
+          "operation": "add"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:cold_damage",
+          "value": 1,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Flux, thrown at people.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Arcana \u2022 Hexcraft \u2022 Cost 4",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "surveyor_0": {
+    "title": {
+      "text": "Field Stakes",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+0.25 Luck",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:stick"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.luck",
+          "value": 0.25,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Mark it.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Arcana \u2022 Surveyor \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "surveyor_1": {
+    "title": {
+      "text": "Counts",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+5% Experience Gained",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "thaumaturge:research_note"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:experience_gained",
+          "value": 0.05,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Write every number.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Arcana \u2022 Surveyor \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "surveyor_2": {
+    "title": {
+      "text": "Divining",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+0.25 Luck",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "thaumaturge:salis_mundus"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.luck",
+          "value": 0.25,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "The salts point.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Arcana \u2022 Surveyor \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "surveyor_3": {
+    "title": {
+      "text": "Ore Sense",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+5% Mining Speed",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "thaumaturge:ore_cinnabar"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:mining_speed",
+          "value": 0.05,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Cinnabar sings.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Arcana \u2022 Surveyor \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "surveyor_s0": {
+    "title": {
+      "text": "Pathfinding",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+10% Terrain Efficiency",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:compass"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.movement_efficiency",
+          "value": 0.1,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Any ground.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Arcana \u2022 Surveyor \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "surveyor_4": {
+    "title": {
+      "text": "Prospector",
+      "color": "#4db6ac",
+      "bold": true
+    },
+    "description": [
+      "",
+      {
+        "text": "\u2726 Prospector's Sense key: outline ores within 12 blocks through walls",
+        "color": "light_purple"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:spyglass"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "goal"
+      }
+    },
+    "size": 1.1,
+    "cost": 2,
+    "rewards": [
+      {
+        "type": "kskills_perks:perk",
+        "data": {
+          "perk": "prospector",
+          "level": 1
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "See the ore through the walls.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Arcana \u2022 Surveyor \u2022 Cost 2",
+        "color": "dark_aqua"
+      }
+    ],
+    "required_mods": [
+      "kskills_perks"
+    ]
+  },
+  "surveyor_5": {
+    "title": {
+      "text": "Footwork",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+2% Movement Speed",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:leather_boots"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.movement_speed",
+          "value": 0.02,
+          "operation": "multiply_base"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Walk every stake.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Arcana \u2022 Surveyor \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "surveyor_6": {
+    "title": {
+      "text": "Sleep in Boots",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+2 Max Health",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:white_bed"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 2,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Ready to move.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Arcana \u2022 Surveyor \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "surveyor_s1": {
+    "title": {
+      "text": "Collector",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+0.25 Luck",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:chest"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.luck",
+          "value": 0.25,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Specimens everywhere.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Arcana \u2022 Surveyor \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "surveyor_7": {
+    "title": {
+      "text": "Mapper",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+5% Experience Gained",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:map"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:experience_gained",
+          "value": 0.05,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Every soft spot logged.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Arcana \u2022 Surveyor \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "surveyor_8": {
+    "title": {
+      "text": "Lucky Find",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+0.25 Luck",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:emerald"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.luck",
+          "value": 0.25,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Somebody dropped this.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Arcana \u2022 Surveyor \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "surveyor_9": {
+    "title": {
+      "text": "Marsh's Eye",
+      "color": "gold",
+      "bold": true
+    },
+    "description": [
+      "",
+      {
+        "text": "+0.5 Luck\n",
+        "color": "green"
+      },
+      {
+        "text": "+15% Experience Gained\n",
+        "color": "green"
+      },
+      {
+        "text": "+10% Mining Speed",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "thaumaturge:goggles_revealing"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "challenge"
+      }
+    },
+    "size": 1.3,
+    "cost": 4,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.luck",
+          "value": 0.5,
+          "operation": "add"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:experience_gained",
+          "value": 0.15,
+          "operation": "add"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:mining_speed",
+          "value": 0.1,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Nothing in the field escapes you.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Arcana \u2022 Surveyor \u2022 Cost 4",
+        "color": "dark_aqua"
+      }
+    ]
+  }
+}

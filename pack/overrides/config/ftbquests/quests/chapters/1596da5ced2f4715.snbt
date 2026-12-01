@@ -420,7 +420,7 @@
 			id: "1473FE71148C64CD"
 			rewards: [
 				{
-					command: "/puffish_skills points add {p} kskills:skill_tree 2"
+					command: "/puffish_skills points add {p} kskills:workshop 2"
 					id: "45010FC4000A422F"
 					permission_level: 2
 					silent: true

@@ -1,0 +1,23 @@
+{
+  "parent": "reality_incursions:ledger/root",
+  "display": {
+    "icon": {
+      "id": "neovitae:blood_orb_weak"
+    },
+    "title": {
+      "text": "Blood",
+      "color": "#c62828"
+    },
+    "description": {
+      "text": "The Penitent's way: what the gates took must be paid back. Levels from NeoVitae crafting, bleeding and healing."
+    },
+    "frame": "task",
+    "show_toast": false,
+    "announce_to_chat": false
+  },
+  "criteria": {
+    "start": {
+      "trigger": "minecraft:tick"
+    }
+  }
+}

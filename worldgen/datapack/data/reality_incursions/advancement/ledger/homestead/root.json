@@ -1,0 +1,23 @@
+{
+  "parent": "reality_incursions:ledger/root",
+  "display": {
+    "icon": {
+      "id": "minecraft:oak_door"
+    },
+    "title": {
+      "text": "Homestead",
+      "color": "#8fbf5a"
+    },
+    "description": {
+      "text": "Home comforts every tinkerer wants. Levels from everything you do anyway: mining, farming, smelting, fishing, eating, breeding."
+    },
+    "frame": "task",
+    "show_toast": false,
+    "announce_to_chat": false
+  },
+  "criteria": {
+    "start": {
+      "trigger": "minecraft:tick"
+    }
+  }
+}

@@ -1,0 +1,5021 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "create:acacia_window",
+      "required": false
+    },
+    {
+      "id": "create:acacia_window_pane",
+      "required": false
+    },
+    {
+      "id": "create:adjustable_chain_gearshift",
+      "required": false
+    },
+    {
+      "id": "create:analog_lever",
+      "required": false
+    },
+    {
+      "id": "create:andesite_alloy",
+      "required": false
+    },
+    {
+      "id": "create:andesite_alloy_block",
+      "required": false
+    },
+    {
+      "id": "create:andesite_bars",
+      "required": false
+    },
+    {
+      "id": "create:andesite_belt_funnel",
+      "required": false
+    },
+    {
+      "id": "create:andesite_casing",
+      "required": false
+    },
+    {
+      "id": "create:andesite_door",
+      "required": false
+    },
+    {
+      "id": "create:andesite_encased_cogwheel",
+      "required": false
+    },
+    {
+      "id": "create:andesite_encased_large_cogwheel",
+      "required": false
+    },
+    {
+      "id": "create:andesite_encased_shaft",
+      "required": false
+    },
+    {
+      "id": "create:andesite_funnel",
+      "required": false
+    },
+    {
+      "id": "create:andesite_ladder",
+      "required": false
+    },
+    {
+      "id": "create:andesite_pillar",
+      "required": false
+    },
+    {
+      "id": "create:andesite_scaffolding",
+      "required": false
+    },
+    {
+      "id": "create:andesite_table_cloth",
+      "required": false
+    },
+    {
+      "id": "create:andesite_tunnel",
+      "required": false
+    },
+    {
+      "id": "create:asurine",
+      "required": false
+    },
+    {
+      "id": "create:asurine_pillar",
+      "required": false
+    },
+    {
+      "id": "create:attribute_filter",
+      "required": false
+    },
+    {
+      "id": "create:bamboo_window",
+      "required": false
+    },
+    {
+      "id": "create:bamboo_window_pane",
+      "required": false
+    },
+    {
+      "id": "create:bar_of_chocolate",
+      "required": false
+    },
+    {
+      "id": "create:basin",
+      "required": false
+    },
+    {
+      "id": "create:belt",
+      "required": false
+    },
+    {
+      "id": "create:belt_connector",
+      "required": false
+    },
+    {
+      "id": "create:birch_window",
+      "required": false
+    },
+    {
+      "id": "create:birch_window_pane",
+      "required": false
+    },
+    {
+      "id": "create:black_nixie_tube",
+      "required": false
+    },
+    {
+      "id": "create:black_postbox",
+      "required": false
+    },
+    {
+      "id": "create:black_sail",
+      "required": false
+    },
+    {
+      "id": "create:black_seat",
+      "required": false
+    },
+    {
+      "id": "create:black_table_cloth",
+      "required": false
+    },
+    {
+      "id": "create:black_toolbox",
+      "required": false
+    },
+    {
+      "id": "create:black_valve_handle",
+      "required": false
+    },
+    {
+      "id": "create:blaze_burner",
+      "required": false
+    },
+    {
+      "id": "create:blaze_cake",
+      "required": false
+    },
+    {
+      "id": "create:blaze_cake_base",
+      "required": false
+    },
+    {
+      "id": "create:blue_nixie_tube",
+      "required": false
+    },
+    {
+      "id": "create:blue_postbox",
+      "required": false
+    },
+    {
+      "id": "create:blue_sail",
+      "required": false
+    },
+    {
+      "id": "create:blue_seat",
+      "required": false
+    },
+    {
+      "id": "create:blue_table_cloth",
+      "required": false
+    },
+    {
+      "id": "create:blue_toolbox",
+      "required": false
+    },
+    {
+      "id": "create:blue_valve_handle",
+      "required": false
+    },
+    {
+      "id": "create:bound_cardboard_block",
+      "required": false
+    },
+    {
+      "id": "create:brass_bars",
+      "required": false
+    },
+    {
+      "id": "create:brass_belt_funnel",
+      "required": false
+    },
+    {
+      "id": "create:brass_block",
+      "required": false
+    },
+    {
+      "id": "create:brass_casing",
+      "required": false
+    },
+    {
+      "id": "create:brass_door",
+      "required": false
+    },
+    {
+      "id": "create:brass_encased_cogwheel",
+      "required": false
+    },
+    {
+      "id": "create:brass_encased_large_cogwheel",
+      "required": false
+    },
+    {
+      "id": "create:brass_encased_shaft",
+      "required": false
+    },
+    {
+      "id": "create:brass_funnel",
+      "required": false
+    },
+    {
+      "id": "create:brass_hand",
+      "required": false
+    },
+    {
+      "id": "create:brass_ingot",
+      "required": false
+    },
+    {
+      "id": "create:brass_ladder",
+      "required": false
+    },
+    {
+      "id": "create:brass_nugget",
+      "required": false
+    },
+    {
+      "id": "create:brass_scaffolding",
+      "required": false
+    },
+    {
+      "id": "create:brass_sheet",
+      "required": false
+    },
+    {
+      "id": "create:brass_table_cloth",
+      "required": false
+    },
+    {
+      "id": "create:brass_tunnel",
+      "required": false
+    },
+    {
+      "id": "create:brown_nixie_tube",
+      "required": false
+    },
+    {
+      "id": "create:brown_postbox",
+      "required": false
+    },
+    {
+      "id": "create:brown_sail",
+      "required": false
+    },
+    {
+      "id": "create:brown_seat",
+      "required": false
+    },
+    {
+      "id": "create:brown_table_cloth",
+      "required": false
+    },
+    {
+      "id": "create:brown_toolbox",
+      "required": false
+    },
+    {
+      "id": "create:brown_valve_handle",
+      "required": false
+    },
+    {
+      "id": "create:builders_tea",
+      "required": false
+    },
+    {
+      "id": "create:calcite_pillar",
+      "required": false
+    },
+    {
+      "id": "create:cardboard",
+      "required": false
+    },
+    {
+      "id": "create:cardboard_block",
+      "required": false
+    },
+    {
+      "id": "create:cardboard_boots",
+      "required": false
+    },
+    {
+      "id": "create:cardboard_boots_amethyst_trim",
+      "required": false
+    },
+    {
+      "id": "create:cardboard_boots_copper_trim",
+      "required": false
+    },
+    {
+      "id": "create:cardboard_boots_diamond_trim",
+      "required": false
+    },
+    {
+      "id": "create:cardboard_boots_emerald_trim",
+      "required": false
+    },
+    {
+      "id": "create:cardboard_boots_gold_trim",
+      "required": false
+    },
+    {
+      "id": "create:cardboard_boots_iron_trim",
+      "required": false
+    },
+    {
+      "id": "create:cardboard_boots_lapis_trim",
+      "required": false
+    },
+    {
+      "id": "create:cardboard_boots_netherite_trim",
+      "required": false
+    },
+    {
+      "id": "create:cardboard_boots_quartz_trim",
+      "required": false
+    },
+    {
+      "id": "create:cardboard_boots_redstone_trim",
+      "required": false
+    },
+    {
+      "id": "create:cardboard_chestplate",
+      "required": false
+    },
+    {
+      "id": "create:cardboard_chestplate_amethyst_trim",
+      "required": false
+    },
+    {
+      "id": "create:cardboard_chestplate_copper_trim",
+      "required": false
+    },
+    {
+      "id": "create:cardboard_chestplate_diamond_trim",
+      "required": false
+    },
+    {
+      "id": "create:cardboard_chestplate_emerald_trim",
+      "required": false
+    },
+    {
+      "id": "create:cardboard_chestplate_gold_trim",
+      "required": false
+    },
+    {
+      "id": "create:cardboard_chestplate_iron_trim",
+      "required": false
+    },
+    {
+      "id": "create:cardboard_chestplate_lapis_trim",
+      "required": false
+    },
+    {
+      "id": "create:cardboard_chestplate_netherite_trim",
+      "required": false
+    },
+    {
+      "id": "create:cardboard_chestplate_quartz_trim",
+      "required": false
+    },
+    {
+      "id": "create:cardboard_chestplate_redstone_trim",
+      "required": false
+    },
+    {
+      "id": "create:cardboard_helmet",
+      "required": false
+    },
+    {
+      "id": "create:cardboard_helmet_amethyst_trim",
+      "required": false
+    },
+    {
+      "id": "create:cardboard_helmet_copper_trim",
+      "required": false
+    },
+    {
+      "id": "create:cardboard_helmet_diamond_trim",
+      "required": false
+    },
+    {
+      "id": "create:cardboard_helmet_emerald_trim",
+      "required": false
+    },
+    {
+      "id": "create:cardboard_helmet_gold_trim",
+      "required": false
+    },
+    {
+      "id": "create:cardboard_helmet_iron_trim",
+      "required": false
+    },
+    {
+      "id": "create:cardboard_helmet_lapis_trim",
+      "required": false
+    },
+    {
+      "id": "create:cardboard_helmet_netherite_trim",
+      "required": false
+    },
+    {
+      "id": "create:cardboard_helmet_quartz_trim",
+      "required": false
+    },
+    {
+      "id": "create:cardboard_helmet_redstone_trim",
+      "required": false
+    },
+    {
+      "id": "create:cardboard_leggings",
+      "required": false
+    },
+    {
+      "id": "create:cardboard_leggings_amethyst_trim",
+      "required": false
+    },
+    {
+      "id": "create:cardboard_leggings_copper_trim",
+      "required": false
+    },
+    {
+      "id": "create:cardboard_leggings_diamond_trim",
+      "required": false
+    },
+    {
+      "id": "create:cardboard_leggings_emerald_trim",
+      "required": false
+    },
+    {
+      "id": "create:cardboard_leggings_gold_trim",
+      "required": false
+    },
+    {
+      "id": "create:cardboard_leggings_iron_trim",
+      "required": false
+    },
+    {
+      "id": "create:cardboard_leggings_lapis_trim",
+      "required": false
+    },
+    {
+      "id": "create:cardboard_leggings_netherite_trim",
+      "required": false
+    },
+    {
+      "id": "create:cardboard_leggings_quartz_trim",
+      "required": false
+    },
+    {
+      "id": "create:cardboard_leggings_redstone_trim",
+      "required": false
+    },
+    {
+      "id": "create:cardboard_package_10x12",
+      "required": false
+    },
+    {
+      "id": "create:cardboard_package_10x8",
+      "required": false
+    },
+    {
+      "id": "create:cardboard_package_12x10",
+      "required": false
+    },
+    {
+      "id": "create:cardboard_package_12x12",
+      "required": false
+    },
+    {
+      "id": "create:cardboard_sword",
+      "required": false
+    },
+    {
+      "id": "create:cardboard_sword/item",
+      "required": false
+    },
+    {
+      "id": "create:cardboard_sword/item_in_hand",
+      "required": false
+    },
+    {
+      "id": "create:cart_assembler",
+      "required": false
+    },
+    {
+      "id": "create:chain_conveyor",
+      "required": false
+    },
+    {
+      "id": "create:cherry_window",
+      "required": false
+    },
+    {
+      "id": "create:cherry_window_pane",
+      "required": false
+    },
+    {
+      "id": "create:chest_minecart_contraption",
+      "required": false
+    },
+    {
+      "id": "create:chocolate",
+      "required": false
+    },
+    {
+      "id": "create:chocolate_bucket",
+      "required": false
+    },
+    {
+      "id": "create:chocolate_glazed_berries",
+      "required": false
+    },
+    {
+      "id": "create:chromatic_compound",
+      "required": false
+    },
+    {
+      "id": "create:chute",
+      "required": false
+    },
+    {
+      "id": "create:cinder_flour",
+      "required": false
+    },
+    {
+      "id": "create:clipboard",
+      "required": false
+    },
+    {
+      "id": "create:clipboard_0",
+      "required": false
+    },
+    {
+      "id": "create:clipboard_1",
+      "required": false
+    },
+    {
+      "id": "create:clipboard_2",
+      "required": false
+    },
+    {
+      "id": "create:clockwork_bearing",
+      "required": false
+    },
+    {
+      "id": "create:clutch",
+      "required": false
+    },
+    {
+      "id": "create:cogwheel",
+      "required": false
+    },
+    {
+      "id": "create:content_observer",
+      "required": false
+    },
+    {
+      "id": "create:contraption_controls",
+      "required": false
+    },
+    {
+      "id": "create:controller_rail",
+      "required": false
+    },
+    {
+      "id": "create:controls",
+      "required": false
+    },
+    {
+      "id": "create:copper_backtank",
+      "required": false
+    },
+    {
+      "id": "create:copper_backtank_placeable",
+      "required": false
+    },
+    {
+      "id": "create:copper_bars",
+      "required": false
+    },
+    {
+      "id": "create:copper_casing",
+      "required": false
+    },
+    {
+      "id": "create:copper_diving_boots",
+      "required": false
+    },
+    {
+      "id": "create:copper_diving_helmet",
+      "required": false
+    },
+    {
+      "id": "create:copper_door",
+      "required": false
+    },
+    {
+      "id": "create:copper_ladder",
+      "required": false
+    },
+    {
+      "id": "create:copper_nugget",
+      "required": false
+    },
+    {
+      "id": "create:copper_scaffolding",
+      "required": false
+    },
+    {
+      "id": "create:copper_sheet",
+      "required": false
+    },
+    {
+      "id": "create:copper_shingle_slab",
+      "required": false
+    },
+    {
+      "id": "create:copper_shingle_stairs",
+      "required": false
+    },
+    {
+      "id": "create:copper_shingles",
+      "required": false
+    },
+    {
+      "id": "create:copper_table_cloth",
+      "required": false
+    },
+    {
+      "id": "create:copper_tile_slab",
+      "required": false
+    },
+    {
+      "id": "create:copper_tile_stairs",
+      "required": false
+    },
+    {
+      "id": "create:copper_tiles",
+      "required": false
+    },
+    {
+      "id": "create:copper_valve_handle",
+      "required": false
+    },
+    {
+      "id": "create:copycat_bars",
+      "required": false
+    },
+    {
+      "id": "create:copycat_base",
+      "required": false
+    },
+    {
+      "id": "create:copycat_panel",
+      "required": false
+    },
+    {
+      "id": "create:copycat_step",
+      "required": false
+    },
+    {
+      "id": "create:crafter_slot_cover",
+      "required": false
+    },
+    {
+      "id": "create:crafting_blueprint",
+      "required": false
+    },
+    {
+      "id": "create:creative_blaze_cake",
+      "required": false
+    },
+    {
+      "id": "create:creative_crate",
+      "required": false
+    },
+    {
+      "id": "create:creative_fluid_tank",
+      "required": false
+    },
+    {
+      "id": "create:creative_motor",
+      "required": false
+    },
+    {
+      "id": "create:crimsite",
+      "required": false
+    },
+    {
+      "id": "create:crimsite_pillar",
+      "required": false
+    },
+    {
+      "id": "create:crimson_window",
+      "required": false
+    },
+    {
+      "id": "create:crimson_window_pane",
+      "required": false
+    },
+    {
+      "id": "create:crushed_raw_aluminum",
+      "required": false
+    },
+    {
+      "id": "create:crushed_raw_copper",
+      "required": false
+    },
+    {
+      "id": "create:crushed_raw_gold",
+      "required": false
+    },
+    {
+      "id": "create:crushed_raw_iron",
+      "required": false
+    },
+    {
+      "id": "create:crushed_raw_lead",
+      "required": false
+    },
+    {
+      "id": "create:crushed_raw_nickel",
+      "required": false
+    },
+    {
+      "id": "create:crushed_raw_osmium",
+      "required": false
+    },
+    {
+      "id": "create:crushed_raw_platinum",
+      "required": false
+    },
+    {
+      "id": "create:crushed_raw_quicksilver",
+      "required": false
+    },
+    {
+      "id": "create:crushed_raw_silver",
+      "required": false
+    },
+    {
+      "id": "create:crushed_raw_tin",
+      "required": false
+    },
+    {
+      "id": "create:crushed_raw_uranium",
+      "required": false
+    },
+    {
+      "id": "create:crushed_raw_zinc",
+      "required": false
+    },
+    {
+      "id": "create:crushing_wheel",
+      "required": false
+    },
+    {
+      "id": "create:crushing_wheel_controller",
+      "required": false
+    },
+    {
+      "id": "create:cuckoo_clock",
+      "required": false
+    },
+    {
+      "id": "create:cut_andesite",
+      "required": false
+    },
+    {
+      "id": "create:cut_andesite_brick_slab",
+      "required": false
+    },
+    {
+      "id": "create:cut_andesite_brick_stairs",
+      "required": false
+    },
+    {
+      "id": "create:cut_andesite_brick_wall",
+      "required": false
+    },
+    {
+      "id": "create:cut_andesite_bricks",
+      "required": false
+    },
+    {
+      "id": "create:cut_andesite_slab",
+      "required": false
+    },
+    {
+      "id": "create:cut_andesite_stairs",
+      "required": false
+    },
+    {
+      "id": "create:cut_andesite_wall",
+      "required": false
+    },
+    {
+      "id": "create:cut_asurine",
+      "required": false
+    },
+    {
+      "id": "create:cut_asurine_brick_slab",
+      "required": false
+    },
+    {
+      "id": "create:cut_asurine_brick_stairs",
+      "required": false
+    },
+    {
+      "id": "create:cut_asurine_brick_wall",
+      "required": false
+    },
+    {
+      "id": "create:cut_asurine_bricks",
+      "required": false
+    },
+    {
+      "id": "create:cut_asurine_slab",
+      "required": false
+    },
+    {
+      "id": "create:cut_asurine_stairs",
+      "required": false
+    },
+    {
+      "id": "create:cut_asurine_wall",
+      "required": false
+    },
+    {
+      "id": "create:cut_calcite",
+      "required": false
+    },
+    {
+      "id": "create:cut_calcite_brick_slab",
+      "required": false
+    },
+    {
+      "id": "create:cut_calcite_brick_stairs",
+      "required": false
+    },
+    {
+      "id": "create:cut_calcite_brick_wall",
+      "required": false
+    },
+    {
+      "id": "create:cut_calcite_bricks",
+      "required": false
+    },
+    {
+      "id": "create:cut_calcite_slab",
+      "required": false
+    },
+    {
+      "id": "create:cut_calcite_stairs",
+      "required": false
+    },
+    {
+      "id": "create:cut_calcite_wall",
+      "required": false
+    },
+    {
+      "id": "create:cut_crimsite",
+      "required": false
+    },
+    {
+      "id": "create:cut_crimsite_brick_slab",
+      "required": false
+    },
+    {
+      "id": "create:cut_crimsite_brick_stairs",
+      "required": false
+    },
+    {
+      "id": "create:cut_crimsite_brick_wall",
+      "required": false
+    },
+    {
+      "id": "create:cut_crimsite_bricks",
+      "required": false
+    },
+    {
+      "id": "create:cut_crimsite_slab",
+      "required": false
+    },
+    {
+      "id": "create:cut_crimsite_stairs",
+      "required": false
+    },
+    {
+      "id": "create:cut_crimsite_wall",
+      "required": false
+    },
+    {
+      "id": "create:cut_deepslate",
+      "required": false
+    },
+    {
+      "id": "create:cut_deepslate_brick_slab",
+      "required": false
+    },
+    {
+      "id": "create:cut_deepslate_brick_stairs",
+      "required": false
+    },
+    {
+      "id": "create:cut_deepslate_brick_wall",
+      "required": false
+    },
+    {
+      "id": "create:cut_deepslate_bricks",
+      "required": false
+    },
+    {
+      "id": "create:cut_deepslate_slab",
+      "required": false
+    },
+    {
+      "id": "create:cut_deepslate_stairs",
+      "required": false
+    },
+    {
+      "id": "create:cut_deepslate_wall",
+      "required": false
+    },
+    {
+      "id": "create:cut_diorite",
+      "required": false
+    },
+    {
+      "id": "create:cut_diorite_brick_slab",
+      "required": false
+    },
+    {
+      "id": "create:cut_diorite_brick_stairs",
+      "required": false
+    },
+    {
+      "id": "create:cut_diorite_brick_wall",
+      "required": false
+    },
+    {
+      "id": "create:cut_diorite_bricks",
+      "required": false
+    },
+    {
+      "id": "create:cut_diorite_slab",
+      "required": false
+    },
+    {
+      "id": "create:cut_diorite_stairs",
+      "required": false
+    },
+    {
+      "id": "create:cut_diorite_wall",
+      "required": false
+    },
+    {
+      "id": "create:cut_dripstone",
+      "required": false
+    },
+    {
+      "id": "create:cut_dripstone_brick_slab",
+      "required": false
+    },
+    {
+      "id": "create:cut_dripstone_brick_stairs",
+      "required": false
+    },
+    {
+      "id": "create:cut_dripstone_brick_wall",
+      "required": false
+    },
+    {
+      "id": "create:cut_dripstone_bricks",
+      "required": false
+    },
+    {
+      "id": "create:cut_dripstone_slab",
+      "required": false
+    },
+    {
+      "id": "create:cut_dripstone_stairs",
+      "required": false
+    },
+    {
+      "id": "create:cut_dripstone_wall",
+      "required": false
+    },
+    {
+      "id": "create:cut_granite",
+      "required": false
+    },
+    {
+      "id": "create:cut_granite_brick_slab",
+      "required": false
+    },
+    {
+      "id": "create:cut_granite_brick_stairs",
+      "required": false
+    },
+    {
+      "id": "create:cut_granite_brick_wall",
+      "required": false
+    },
+    {
+      "id": "create:cut_granite_bricks",
+      "required": false
+    },
+    {
+      "id": "create:cut_granite_slab",
+      "required": false
+    },
+    {
+      "id": "create:cut_granite_stairs",
+      "required": false
+    },
+    {
+      "id": "create:cut_granite_wall",
+      "required": false
+    },
+    {
+      "id": "create:cut_limestone",
+      "required": false
+    },
+    {
+      "id": "create:cut_limestone_brick_slab",
+      "required": false
+    },
+    {
+      "id": "create:cut_limestone_brick_stairs",
+      "required": false
+    },
+    {
+      "id": "create:cut_limestone_brick_wall",
+      "required": false
+    },
+    {
+      "id": "create:cut_limestone_bricks",
+      "required": false
+    },
+    {
+      "id": "create:cut_limestone_slab",
+      "required": false
+    },
+    {
+      "id": "create:cut_limestone_stairs",
+      "required": false
+    },
+    {
+      "id": "create:cut_limestone_wall",
+      "required": false
+    },
+    {
+      "id": "create:cut_ochrum",
+      "required": false
+    },
+    {
+      "id": "create:cut_ochrum_brick_slab",
+      "required": false
+    },
+    {
+      "id": "create:cut_ochrum_brick_stairs",
+      "required": false
+    },
+    {
+      "id": "create:cut_ochrum_brick_wall",
+      "required": false
+    },
+    {
+      "id": "create:cut_ochrum_bricks",
+      "required": false
+    },
+    {
+      "id": "create:cut_ochrum_slab",
+      "required": false
+    },
+    {
+      "id": "create:cut_ochrum_stairs",
+      "required": false
+    },
+    {
+      "id": "create:cut_ochrum_wall",
+      "required": false
+    },
+    {
+      "id": "create:cut_scorchia",
+      "required": false
+    },
+    {
+      "id": "create:cut_scorchia_brick_slab",
+      "required": false
+    },
+    {
+      "id": "create:cut_scorchia_brick_stairs",
+      "required": false
+    },
+    {
+      "id": "create:cut_scorchia_brick_wall",
+      "required": false
+    },
+    {
+      "id": "create:cut_scorchia_bricks",
+      "required": false
+    },
+    {
+      "id": "create:cut_scorchia_slab",
+      "required": false
+    },
+    {
+      "id": "create:cut_scorchia_stairs",
+      "required": false
+    },
+    {
+      "id": "create:cut_scorchia_wall",
+      "required": false
+    },
+    {
+      "id": "create:cut_scoria",
+      "required": false
+    },
+    {
+      "id": "create:cut_scoria_brick_slab",
+      "required": false
+    },
+    {
+      "id": "create:cut_scoria_brick_stairs",
+      "required": false
+    },
+    {
+      "id": "create:cut_scoria_brick_wall",
+      "required": false
+    },
+    {
+      "id": "create:cut_scoria_bricks",
+      "required": false
+    },
+    {
+      "id": "create:cut_scoria_slab",
+      "required": false
+    },
+    {
+      "id": "create:cut_scoria_stairs",
+      "required": false
+    },
+    {
+      "id": "create:cut_scoria_wall",
+      "required": false
+    },
+    {
+      "id": "create:cut_tuff",
+      "required": false
+    },
+    {
+      "id": "create:cut_tuff_brick_slab",
+      "required": false
+    },
+    {
+      "id": "create:cut_tuff_brick_stairs",
+      "required": false
+    },
+    {
+      "id": "create:cut_tuff_brick_wall",
+      "required": false
+    },
+    {
+      "id": "create:cut_tuff_bricks",
+      "required": false
+    },
+    {
+      "id": "create:cut_tuff_slab",
+      "required": false
+    },
+    {
+      "id": "create:cut_tuff_stairs",
+      "required": false
+    },
+    {
+      "id": "create:cut_tuff_wall",
+      "required": false
+    },
+    {
+      "id": "create:cut_veridium",
+      "required": false
+    },
+    {
+      "id": "create:cut_veridium_brick_slab",
+      "required": false
+    },
+    {
+      "id": "create:cut_veridium_brick_stairs",
+      "required": false
+    },
+    {
+      "id": "create:cut_veridium_brick_wall",
+      "required": false
+    },
+    {
+      "id": "create:cut_veridium_bricks",
+      "required": false
+    },
+    {
+      "id": "create:cut_veridium_slab",
+      "required": false
+    },
+    {
+      "id": "create:cut_veridium_stairs",
+      "required": false
+    },
+    {
+      "id": "create:cut_veridium_wall",
+      "required": false
+    },
+    {
+      "id": "create:cyan_nixie_tube",
+      "required": false
+    },
+    {
+      "id": "create:cyan_postbox",
+      "required": false
+    },
+    {
+      "id": "create:cyan_sail",
+      "required": false
+    },
+    {
+      "id": "create:cyan_seat",
+      "required": false
+    },
+    {
+      "id": "create:cyan_table_cloth",
+      "required": false
+    },
+    {
+      "id": "create:cyan_toolbox",
+      "required": false
+    },
+    {
+      "id": "create:cyan_valve_handle",
+      "required": false
+    },
+    {
+      "id": "create:dark_oak_window",
+      "required": false
+    },
+    {
+      "id": "create:dark_oak_window_pane",
+      "required": false
+    },
+    {
+      "id": "create:deepslate_pillar",
+      "required": false
+    },
+    {
+      "id": "create:deepslate_zinc_ore",
+      "required": false
+    },
+    {
+      "id": "create:deployer",
+      "required": false
+    },
+    {
+      "id": "create:depot",
+      "required": false
+    },
+    {
+      "id": "create:desk_bell",
+      "required": false
+    },
+    {
+      "id": "create:diorite_pillar",
+      "required": false
+    },
+    {
+      "id": "create:display_board",
+      "required": false
+    },
+    {
+      "id": "create:display_link",
+      "required": false
+    },
+    {
+      "id": "create:dough",
+      "required": false
+    },
+    {
+      "id": "create:dripstone_pillar",
+      "required": false
+    },
+    {
+      "id": "create:electron_tube",
+      "required": false
+    },
+    {
+      "id": "create:elevator_contact",
+      "required": false
+    },
+    {
+      "id": "create:elevator_pulley",
+      "required": false
+    },
+    {
+      "id": "create:empty_blaze_burner",
+      "required": false
+    },
+    {
+      "id": "create:empty_schematic",
+      "required": false
+    },
+    {
+      "id": "create:encased_chain_drive",
+      "required": false
+    },
+    {
+      "id": "create:encased_fan",
+      "required": false
+    },
+    {
+      "id": "create:encased_fluid_pipe",
+      "required": false
+    },
+    {
+      "id": "create:experience_block",
+      "required": false
+    },
+    {
+      "id": "create:experience_nugget",
+      "required": false
+    },
+    {
+      "id": "create:exposed_copper_shingle_slab",
+      "required": false
+    },
+    {
+      "id": "create:exposed_copper_shingle_stairs",
+      "required": false
+    },
+    {
+      "id": "create:exposed_copper_shingles",
+      "required": false
+    },
+    {
+      "id": "create:exposed_copper_tile_slab",
+      "required": false
+    },
+    {
+      "id": "create:exposed_copper_tile_stairs",
+      "required": false
+    },
+    {
+      "id": "create:exposed_copper_tiles",
+      "required": false
+    },
+    {
+      "id": "create:extendo_grip",
+      "required": false
+    },
+    {
+      "id": "create:extendo_grip/cog",
+      "required": false
+    },
+    {
+      "id": "create:extendo_grip/item",
+      "required": false
+    },
+    {
+      "id": "create:extendo_grip/thin_long",
+      "required": false
+    },
+    {
+      "id": "create:extendo_grip/thin_short",
+      "required": false
+    },
+    {
+      "id": "create:extendo_grip/wide_long",
+      "required": false
+    },
+    {
+      "id": "create:extendo_grip/wide_short",
+      "required": false
+    },
+    {
+      "id": "create:factory_gauge",
+      "required": false
+    },
+    {
+      "id": "create:fake_track",
+      "required": false
+    },
+    {
+      "id": "create:filter",
+      "required": false
+    },
+    {
+      "id": "create:fluid_pipe",
+      "required": false
+    },
+    {
+      "id": "create:fluid_tank",
+      "required": false
+    },
+    {
+      "id": "create:fluid_valve",
+      "required": false
+    },
+    {
+      "id": "create:flywheel",
+      "required": false
+    },
+    {
+      "id": "create:framed_glass",
+      "required": false
+    },
+    {
+      "id": "create:framed_glass_door",
+      "required": false
+    },
+    {
+      "id": "create:framed_glass_pane",
+      "required": false
+    },
+    {
+      "id": "create:framed_glass_trapdoor",
+      "required": false
+    },
+    {
+      "id": "create:furnace_minecart_contraption",
+      "required": false
+    },
+    {
+      "id": "create:gantry_carriage",
+      "required": false
+    },
+    {
+      "id": "create:gantry_shaft",
+      "required": false
+    },
+    {
+      "id": "create:gearbox",
+      "required": false
+    },
+    {
+      "id": "create:gearshift",
+      "required": false
+    },
+    {
+      "id": "create:glass_fluid_pipe",
+      "required": false
+    },
+    {
+      "id": "create:goggles",
+      "required": false
+    },
+    {
+      "id": "create:golden_sheet",
+      "required": false
+    },
+    {
+      "id": "create:granite_pillar",
+      "required": false
+    },
+    {
+      "id": "create:gray_nixie_tube",
+      "required": false
+    },
+    {
+      "id": "create:gray_postbox",
+      "required": false
+    },
+    {
+      "id": "create:gray_sail",
+      "required": false
+    },
+    {
+      "id": "create:gray_seat",
+      "required": false
+    },
+    {
+      "id": "create:gray_table_cloth",
+      "required": false
+    },
+    {
+      "id": "create:gray_toolbox",
+      "required": false
+    },
+    {
+      "id": "create:gray_valve_handle",
+      "required": false
+    },
+    {
+      "id": "create:green_nixie_tube",
+      "required": false
+    },
+    {
+      "id": "create:green_postbox",
+      "required": false
+    },
+    {
+      "id": "create:green_sail",
+      "required": false
+    },
+    {
+      "id": "create:green_seat",
+      "required": false
+    },
+    {
+      "id": "create:green_table_cloth",
+      "required": false
+    },
+    {
+      "id": "create:green_toolbox",
+      "required": false
+    },
+    {
+      "id": "create:green_valve_handle",
+      "required": false
+    },
+    {
+      "id": "create:hand_crank",
+      "required": false
+    },
+    {
+      "id": "create:handheld_worldshaper",
+      "required": false
+    },
+    {
+      "id": "create:handheld_worldshaper/accelerator",
+      "required": false
+    },
+    {
+      "id": "create:handheld_worldshaper/core",
+      "required": false
+    },
+    {
+      "id": "create:handheld_worldshaper/core_glow",
+      "required": false
+    },
+    {
+      "id": "create:handheld_worldshaper/item",
+      "required": false
+    },
+    {
+      "id": "create:haunted_bell",
+      "required": false
+    },
+    {
+      "id": "create:honey",
+      "required": false
+    },
+    {
+      "id": "create:honey_bucket",
+      "required": false
+    },
+    {
+      "id": "create:honeyed_apple",
+      "required": false
+    },
+    {
+      "id": "create:horizontal_framed_glass",
+      "required": false
+    },
+    {
+      "id": "create:horizontal_framed_glass_pane",
+      "required": false
+    },
+    {
+      "id": "create:hose_pulley",
+      "required": false
+    },
+    {
+      "id": "create:incomplete_precision_mechanism",
+      "required": false
+    },
+    {
+      "id": "create:incomplete_track",
+      "required": false
+    },
+    {
+      "id": "create:industrial_iron_block",
+      "required": false
+    },
+    {
+      "id": "create:industrial_iron_window",
+      "required": false
+    },
+    {
+      "id": "create:industrial_iron_window_pane",
+      "required": false
+    },
+    {
+      "id": "create:iron_sheet",
+      "required": false
+    },
+    {
+      "id": "create:item_drain",
+      "required": false
+    },
+    {
+      "id": "create:item_hatch",
+      "required": false
+    },
+    {
+      "id": "create:item_vault",
+      "required": false
+    },
+    {
+      "id": "create:jungle_window",
+      "required": false
+    },
+    {
+      "id": "create:jungle_window_pane",
+      "required": false
+    },
+    {
+      "id": "create:large_bogey",
+      "required": false
+    },
+    {
+      "id": "create:large_cogwheel",
+      "required": false
+    },
+    {
+      "id": "create:large_water_wheel",
+      "required": false
+    },
+    {
+      "id": "create:layered_andesite",
+      "required": false
+    },
+    {
+      "id": "create:layered_asurine",
+      "required": false
+    },
+    {
+      "id": "create:layered_calcite",
+      "required": false
+    },
+    {
+      "id": "create:layered_crimsite",
+      "required": false
+    },
+    {
+      "id": "create:layered_deepslate",
+      "required": false
+    },
+    {
+      "id": "create:layered_diorite",
+      "required": false
+    },
+    {
+      "id": "create:layered_dripstone",
+      "required": false
+    },
+    {
+      "id": "create:layered_granite",
+      "required": false
+    },
+    {
+      "id": "create:layered_limestone",
+      "required": false
+    },
+    {
+      "id": "create:layered_ochrum",
+      "required": false
+    },
+    {
+      "id": "create:layered_scorchia",
+      "required": false
+    },
+    {
+      "id": "create:layered_scoria",
+      "required": false
+    },
+    {
+      "id": "create:layered_tuff",
+      "required": false
+    },
+    {
+      "id": "create:layered_veridium",
+      "required": false
+    },
+    {
+      "id": "create:lectern_controller",
+      "required": false
+    },
+    {
+      "id": "create:light_blue_nixie_tube",
+      "required": false
+    },
+    {
+      "id": "create:light_blue_postbox",
+      "required": false
+    },
+    {
+      "id": "create:light_blue_sail",
+      "required": false
+    },
+    {
+      "id": "create:light_blue_seat",
+      "required": false
+    },
+    {
+      "id": "create:light_blue_table_cloth",
+      "required": false
+    },
+    {
+      "id": "create:light_blue_toolbox",
+      "required": false
+    },
+    {
+      "id": "create:light_blue_valve_handle",
+      "required": false
+    },
+    {
+      "id": "create:light_gray_nixie_tube",
+      "required": false
+    },
+    {
+      "id": "create:light_gray_postbox",
+      "required": false
+    },
+    {
+      "id": "create:light_gray_sail",
+      "required": false
+    },
+    {
+      "id": "create:light_gray_seat",
+      "required": false
+    },
+    {
+      "id": "create:light_gray_table_cloth",
+      "required": false
+    },
+    {
+      "id": "create:light_gray_toolbox",
+      "required": false
+    },
+    {
+      "id": "create:light_gray_valve_handle",
+      "required": false
+    },
+    {
+      "id": "create:lime_nixie_tube",
+      "required": false
+    },
+    {
+      "id": "create:lime_postbox",
+      "required": false
+    },
+    {
+      "id": "create:lime_sail",
+      "required": false
+    },
+    {
+      "id": "create:lime_seat",
+      "required": false
+    },
+    {
+      "id": "create:lime_table_cloth",
+      "required": false
+    },
+    {
+      "id": "create:lime_toolbox",
+      "required": false
+    },
+    {
+      "id": "create:lime_valve_handle",
+      "required": false
+    },
+    {
+      "id": "create:limestone",
+      "required": false
+    },
+    {
+      "id": "create:limestone_pillar",
+      "required": false
+    },
+    {
+      "id": "create:linear_chassis",
+      "required": false
+    },
+    {
+      "id": "create:linked_controller",
+      "required": false
+    },
+    {
+      "id": "create:linked_controller/button",
+      "required": false
+    },
+    {
+      "id": "create:linked_controller/item",
+      "required": false
+    },
+    {
+      "id": "create:linked_controller/powered",
+      "required": false
+    },
+    {
+      "id": "create:lit_blaze_burner",
+      "required": false
+    },
+    {
+      "id": "create:magenta_nixie_tube",
+      "required": false
+    },
+    {
+      "id": "create:magenta_postbox",
+      "required": false
+    },
+    {
+      "id": "create:magenta_sail",
+      "required": false
+    },
+    {
+      "id": "create:magenta_seat",
+      "required": false
+    },
+    {
+      "id": "create:magenta_table_cloth",
+      "required": false
+    },
+    {
+      "id": "create:magenta_toolbox",
+      "required": false
+    },
+    {
+      "id": "create:magenta_valve_handle",
+      "required": false
+    },
+    {
+      "id": "create:mangrove_window",
+      "required": false
+    },
+    {
+      "id": "create:mangrove_window_pane",
+      "required": false
+    },
+    {
+      "id": "create:mechanical_arm",
+      "required": false
+    },
+    {
+      "id": "create:mechanical_bearing",
+      "required": false
+    },
+    {
+      "id": "create:mechanical_crafter",
+      "required": false
+    },
+    {
+      "id": "create:mechanical_drill",
+      "required": false
+    },
+    {
+      "id": "create:mechanical_harvester",
+      "required": false
+    },
+    {
+      "id": "create:mechanical_mixer",
+      "required": false
+    },
+    {
+      "id": "create:mechanical_piston",
+      "required": false
+    },
+    {
+      "id": "create:mechanical_piston_head",
+      "required": false
+    },
+    {
+      "id": "create:mechanical_plough",
+      "required": false
+    },
+    {
+      "id": "create:mechanical_press",
+      "required": false
+    },
+    {
+      "id": "create:mechanical_pump",
+      "required": false
+    },
+    {
+      "id": "create:mechanical_roller",
+      "required": false
+    },
+    {
+      "id": "create:mechanical_saw",
+      "required": false
+    },
+    {
+      "id": "create:metal_bracket",
+      "required": false
+    },
+    {
+      "id": "create:metal_girder",
+      "required": false
+    },
+    {
+      "id": "create:metal_girder_encased_shaft",
+      "required": false
+    },
+    {
+      "id": "create:millstone",
+      "required": false
+    },
+    {
+      "id": "create:minecart_anchor",
+      "required": false
+    },
+    {
+      "id": "create:minecart_contraption",
+      "required": false
+    },
+    {
+      "id": "create:minecart_coupling",
+      "required": false
+    },
+    {
+      "id": "create:mysterious_cuckoo_clock",
+      "required": false
+    },
+    {
+      "id": "create:netherite_backtank",
+      "required": false
+    },
+    {
+      "id": "create:netherite_backtank_placeable",
+      "required": false
+    },
+    {
+      "id": "create:netherite_diving_boots",
+      "required": false
+    },
+    {
+      "id": "create:netherite_diving_helmet",
+      "required": false
+    },
+    {
+      "id": "create:nixie_tube",
+      "required": false
+    },
+    {
+      "id": "create:nozzle",
+      "required": false
+    },
+    {
+      "id": "create:oak_window",
+      "required": false
+    },
+    {
+      "id": "create:oak_window_pane",
+      "required": false
+    },
+    {
+      "id": "create:ochrum",
+      "required": false
+    },
+    {
+      "id": "create:ochrum_pillar",
+      "required": false
+    },
+    {
+      "id": "create:orange_postbox",
+      "required": false
+    },
+    {
+      "id": "create:orange_sail",
+      "required": false
+    },
+    {
+      "id": "create:orange_seat",
+      "required": false
+    },
+    {
+      "id": "create:orange_table_cloth",
+      "required": false
+    },
+    {
+      "id": "create:orange_toolbox",
+      "required": false
+    },
+    {
+      "id": "create:orange_valve_handle",
+      "required": false
+    },
+    {
+      "id": "create:ornate_iron_window",
+      "required": false
+    },
+    {
+      "id": "create:ornate_iron_window_pane",
+      "required": false
+    },
+    {
+      "id": "create:oxidized_copper_shingle_slab",
+      "required": false
+    },
+    {
+      "id": "create:oxidized_copper_shingle_stairs",
+      "required": false
+    },
+    {
+      "id": "create:oxidized_copper_shingles",
+      "required": false
+    },
+    {
+      "id": "create:oxidized_copper_tile_slab",
+      "required": false
+    },
+    {
+      "id": "create:oxidized_copper_tile_stairs",
+      "required": false
+    },
+    {
+      "id": "create:oxidized_copper_tiles",
+      "required": false
+    },
+    {
+      "id": "create:package",
+      "required": false
+    },
+    {
+      "id": "create:package/cardboard_10x12",
+      "required": false
+    },
+    {
+      "id": "create:package/cardboard_10x8",
+      "required": false
+    },
+    {
+      "id": "create:package/cardboard_12x10",
+      "required": false
+    },
+    {
+      "id": "create:package/cardboard_12x12",
+      "required": false
+    },
+    {
+      "id": "create:package/custom_12x10",
+      "required": false
+    },
+    {
+      "id": "create:package/rigging_10x12",
+      "required": false
+    },
+    {
+      "id": "create:package/rigging_10x8",
+      "required": false
+    },
+    {
+      "id": "create:package/rigging_12x10",
+      "required": false
+    },
+    {
+      "id": "create:package/rigging_12x12",
+      "required": false
+    },
+    {
+      "id": "create:package_filter",
+      "required": false
+    },
+    {
+      "id": "create:package_frogport",
+      "required": false
+    },
+    {
+      "id": "create:package_transforms",
+      "required": false
+    },
+    {
+      "id": "create:packager",
+      "required": false
+    },
+    {
+      "id": "create:peculiar_bell",
+      "required": false
+    },
+    {
+      "id": "create:pink_nixie_tube",
+      "required": false
+    },
+    {
+      "id": "create:pink_postbox",
+      "required": false
+    },
+    {
+      "id": "create:pink_sail",
+      "required": false
+    },
+    {
+      "id": "create:pink_seat",
+      "required": false
+    },
+    {
+      "id": "create:pink_table_cloth",
+      "required": false
+    },
+    {
+      "id": "create:pink_toolbox",
+      "required": false
+    },
+    {
+      "id": "create:pink_valve_handle",
+      "required": false
+    },
+    {
+      "id": "create:piston_extension_pole",
+      "required": false
+    },
+    {
+      "id": "create:placard",
+      "required": false
+    },
+    {
+      "id": "create:polished_cut_andesite",
+      "required": false
+    },
+    {
+      "id": "create:polished_cut_andesite_slab",
+      "required": false
+    },
+    {
+      "id": "create:polished_cut_andesite_stairs",
+      "required": false
+    },
+    {
+      "id": "create:polished_cut_andesite_wall",
+      "required": false
+    },
+    {
+      "id": "create:polished_cut_asurine",
+      "required": false
+    },
+    {
+      "id": "create:polished_cut_asurine_slab",
+      "required": false
+    },
+    {
+      "id": "create:polished_cut_asurine_stairs",
+      "required": false
+    },
+    {
+      "id": "create:polished_cut_asurine_wall",
+      "required": false
+    },
+    {
+      "id": "create:polished_cut_calcite",
+      "required": false
+    },
+    {
+      "id": "create:polished_cut_calcite_slab",
+      "required": false
+    },
+    {
+      "id": "create:polished_cut_calcite_stairs",
+      "required": false
+    },
+    {
+      "id": "create:polished_cut_calcite_wall",
+      "required": false
+    },
+    {
+      "id": "create:polished_cut_crimsite",
+      "required": false
+    },
+    {
+      "id": "create:polished_cut_crimsite_slab",
+      "required": false
+    },
+    {
+      "id": "create:polished_cut_crimsite_stairs",
+      "required": false
+    },
+    {
+      "id": "create:polished_cut_crimsite_wall",
+      "required": false
+    },
+    {
+      "id": "create:polished_cut_deepslate",
+      "required": false
+    },
+    {
+      "id": "create:polished_cut_deepslate_slab",
+      "required": false
+    },
+    {
+      "id": "create:polished_cut_deepslate_stairs",
+      "required": false
+    },
+    {
+      "id": "create:polished_cut_deepslate_wall",
+      "required": false
+    },
+    {
+      "id": "create:polished_cut_diorite",
+      "required": false
+    },
+    {
+      "id": "create:polished_cut_diorite_slab",
+      "required": false
+    },
+    {
+      "id": "create:polished_cut_diorite_stairs",
+      "required": false
+    },
+    {
+      "id": "create:polished_cut_diorite_wall",
+      "required": false
+    },
+    {
+      "id": "create:polished_cut_dripstone",
+      "required": false
+    },
+    {
+      "id": "create:polished_cut_dripstone_slab",
+      "required": false
+    },
+    {
+      "id": "create:polished_cut_dripstone_stairs",
+      "required": false
+    },
+    {
+      "id": "create:polished_cut_dripstone_wall",
+      "required": false
+    },
+    {
+      "id": "create:polished_cut_granite",
+      "required": false
+    },
+    {
+      "id": "create:polished_cut_granite_slab",
+      "required": false
+    },
+    {
+      "id": "create:polished_cut_granite_stairs",
+      "required": false
+    },
+    {
+      "id": "create:polished_cut_granite_wall",
+      "required": false
+    },
+    {
+      "id": "create:polished_cut_limestone",
+      "required": false
+    },
+    {
+      "id": "create:polished_cut_limestone_slab",
+      "required": false
+    },
+    {
+      "id": "create:polished_cut_limestone_stairs",
+      "required": false
+    },
+    {
+      "id": "create:polished_cut_limestone_wall",
+      "required": false
+    },
+    {
+      "id": "create:polished_cut_ochrum",
+      "required": false
+    },
+    {
+      "id": "create:polished_cut_ochrum_slab",
+      "required": false
+    },
+    {
+      "id": "create:polished_cut_ochrum_stairs",
+      "required": false
+    },
+    {
+      "id": "create:polished_cut_ochrum_wall",
+      "required": false
+    },
+    {
+      "id": "create:polished_cut_scorchia",
+      "required": false
+    },
+    {
+      "id": "create:polished_cut_scorchia_slab",
+      "required": false
+    },
+    {
+      "id": "create:polished_cut_scorchia_stairs",
+      "required": false
+    },
+    {
+      "id": "create:polished_cut_scorchia_wall",
+      "required": false
+    },
+    {
+      "id": "create:polished_cut_scoria",
+      "required": false
+    },
+    {
+      "id": "create:polished_cut_scoria_slab",
+      "required": false
+    },
+    {
+      "id": "create:polished_cut_scoria_stairs",
+      "required": false
+    },
+    {
+      "id": "create:polished_cut_scoria_wall",
+      "required": false
+    },
+    {
+      "id": "create:polished_cut_tuff",
+      "required": false
+    },
+    {
+      "id": "create:polished_cut_tuff_slab",
+      "required": false
+    },
+    {
+      "id": "create:polished_cut_tuff_stairs",
+      "required": false
+    },
+    {
+      "id": "create:polished_cut_tuff_wall",
+      "required": false
+    },
+    {
+      "id": "create:polished_cut_veridium",
+      "required": false
+    },
+    {
+      "id": "create:polished_cut_veridium_slab",
+      "required": false
+    },
+    {
+      "id": "create:polished_cut_veridium_stairs",
+      "required": false
+    },
+    {
+      "id": "create:polished_cut_veridium_wall",
+      "required": false
+    },
+    {
+      "id": "create:polished_rose_quartz",
+      "required": false
+    },
+    {
+      "id": "create:portable_fluid_interface",
+      "required": false
+    },
+    {
+      "id": "create:portable_storage_interface",
+      "required": false
+    },
+    {
+      "id": "create:potato_cannon",
+      "required": false
+    },
+    {
+      "id": "create:potato_cannon/cog",
+      "required": false
+    },
+    {
+      "id": "create:potato_cannon/item",
+      "required": false
+    },
+    {
+      "id": "create:powdered_obsidian",
+      "required": false
+    },
+    {
+      "id": "create:powered_latch",
+      "required": false
+    },
+    {
+      "id": "create:powered_shaft",
+      "required": false
+    },
+    {
+      "id": "create:powered_toggle_latch",
+      "required": false
+    },
+    {
+      "id": "create:precision_mechanism",
+      "required": false
+    },
+    {
+      "id": "create:propeller",
+      "required": false
+    },
+    {
+      "id": "create:pulley_magnet",
+      "required": false
+    },
+    {
+      "id": "create:pulp",
+      "required": false
+    },
+    {
+      "id": "create:pulse_extender",
+      "required": false
+    },
+    {
+      "id": "create:pulse_repeater",
+      "required": false
+    },
+    {
+      "id": "create:pulse_timer",
+      "required": false
+    },
+    {
+      "id": "create:purple_nixie_tube",
+      "required": false
+    },
+    {
+      "id": "create:purple_postbox",
+      "required": false
+    },
+    {
+      "id": "create:purple_sail",
+      "required": false
+    },
+    {
+      "id": "create:purple_seat",
+      "required": false
+    },
+    {
+      "id": "create:purple_table_cloth",
+      "required": false
+    },
+    {
+      "id": "create:purple_toolbox",
+      "required": false
+    },
+    {
+      "id": "create:purple_valve_handle",
+      "required": false
+    },
+    {
+      "id": "create:radial_chassis",
+      "required": false
+    },
+    {
+      "id": "create:railway_casing",
+      "required": false
+    },
+    {
+      "id": "create:rare_creeper_package",
+      "required": false
+    },
+    {
+      "id": "create:rare_darcy_package",
+      "required": false
+    },
+    {
+      "id": "create:rare_evan_package",
+      "required": false
+    },
+    {
+      "id": "create:rare_jinx_package",
+      "required": false
+    },
+    {
+      "id": "create:rare_kryppers_package",
+      "required": false
+    },
+    {
+      "id": "create:rare_package",
+      "required": false
+    },
+    {
+      "id": "create:rare_simi_package",
+      "required": false
+    },
+    {
+      "id": "create:rare_starlotte_package",
+      "required": false
+    },
+    {
+      "id": "create:rare_thunder_package",
+      "required": false
+    },
+    {
+      "id": "create:rare_up_package",
+      "required": false
+    },
+    {
+      "id": "create:rare_vector_package",
+      "required": false
+    },
+    {
+      "id": "create:raw_zinc",
+      "required": false
+    },
+    {
+      "id": "create:raw_zinc_block",
+      "required": false
+    },
+    {
+      "id": "create:red_nixie_tube",
+      "required": false
+    },
+    {
+      "id": "create:red_postbox",
+      "required": false
+    },
+    {
+      "id": "create:red_sail",
+      "required": false
+    },
+    {
+      "id": "create:red_sand_paper",
+      "required": false
+    },
+    {
+      "id": "create:red_seat",
+      "required": false
+    },
+    {
+      "id": "create:red_table_cloth",
+      "required": false
+    },
+    {
+      "id": "create:red_toolbox",
+      "required": false
+    },
+    {
+      "id": "create:red_valve_handle",
+      "required": false
+    },
+    {
+      "id": "create:redstone_contact",
+      "required": false
+    },
+    {
+      "id": "create:redstone_link",
+      "required": false
+    },
+    {
+      "id": "create:redstone_requester",
+      "required": false
+    },
+    {
+      "id": "create:refined_radiance",
+      "required": false
+    },
+    {
+      "id": "create:refined_radiance_casing",
+      "required": false
+    },
+    {
+      "id": "create:repackager",
+      "required": false
+    },
+    {
+      "id": "create:rope",
+      "required": false
+    },
+    {
+      "id": "create:rope_pulley",
+      "required": false
+    },
+    {
+      "id": "create:rose_quartz",
+      "required": false
+    },
+    {
+      "id": "create:rose_quartz_block",
+      "required": false
+    },
+    {
+      "id": "create:rose_quartz_lamp",
+      "required": false
+    },
+    {
+      "id": "create:rose_quartz_tiles",
+      "required": false
+    },
+    {
+      "id": "create:rotation_speed_controller",
+      "required": false
+    },
+    {
+      "id": "create:sail_frame",
+      "required": false
+    },
+    {
+      "id": "create:sand_paper",
+      "required": false
+    },
+    {
+      "id": "create:schedule",
+      "required": false
+    },
+    {
+      "id": "create:schematic",
+      "required": false
+    },
+    {
+      "id": "create:schematic_and_quill",
+      "required": false
+    },
+    {
+      "id": "create:schematic_table",
+      "required": false
+    },
+    {
+      "id": "create:schematicannon",
+      "required": false
+    },
+    {
+      "id": "create:scorchia",
+      "required": false
+    },
+    {
+      "id": "create:scorchia_pillar",
+      "required": false
+    },
+    {
+      "id": "create:scoria",
+      "required": false
+    },
+    {
+      "id": "create:scoria_pillar",
+      "required": false
+    },
+    {
+      "id": "create:secondary_linear_chassis",
+      "required": false
+    },
+    {
+      "id": "create:sequenced_gearshift",
+      "required": false
+    },
+    {
+      "id": "create:shadow_steel",
+      "required": false
+    },
+    {
+      "id": "create:shadow_steel_casing",
+      "required": false
+    },
+    {
+      "id": "create:shaft",
+      "required": false
+    },
+    {
+      "id": "create:shopping_list",
+      "required": false
+    },
+    {
+      "id": "create:small_andesite_brick_slab",
+      "required": false
+    },
+    {
+      "id": "create:small_andesite_brick_stairs",
+      "required": false
+    },
+    {
+      "id": "create:small_andesite_brick_wall",
+      "required": false
+    },
+    {
+      "id": "create:small_andesite_bricks",
+      "required": false
+    },
+    {
+      "id": "create:small_asurine_brick_slab",
+      "required": false
+    },
+    {
+      "id": "create:small_asurine_brick_stairs",
+      "required": false
+    },
+    {
+      "id": "create:small_asurine_brick_wall",
+      "required": false
+    },
+    {
+      "id": "create:small_asurine_bricks",
+      "required": false
+    },
+    {
+      "id": "create:small_bogey",
+      "required": false
+    },
+    {
+      "id": "create:small_calcite_brick_slab",
+      "required": false
+    },
+    {
+      "id": "create:small_calcite_brick_stairs",
+      "required": false
+    },
+    {
+      "id": "create:small_calcite_brick_wall",
+      "required": false
+    },
+    {
+      "id": "create:small_calcite_bricks",
+      "required": false
+    },
+    {
+      "id": "create:small_crimsite_brick_slab",
+      "required": false
+    },
+    {
+      "id": "create:small_crimsite_brick_stairs",
+      "required": false
+    },
+    {
+      "id": "create:small_crimsite_brick_wall",
+      "required": false
+    },
+    {
+      "id": "create:small_crimsite_bricks",
+      "required": false
+    },
+    {
+      "id": "create:small_deepslate_brick_slab",
+      "required": false
+    },
+    {
+      "id": "create:small_deepslate_brick_stairs",
+      "required": false
+    },
+    {
+      "id": "create:small_deepslate_brick_wall",
+      "required": false
+    },
+    {
+      "id": "create:small_deepslate_bricks",
+      "required": false
+    },
+    {
+      "id": "create:small_diorite_brick_slab",
+      "required": false
+    },
+    {
+      "id": "create:small_diorite_brick_stairs",
+      "required": false
+    },
+    {
+      "id": "create:small_diorite_brick_wall",
+      "required": false
+    },
+    {
+      "id": "create:small_diorite_bricks",
+      "required": false
+    },
+    {
+      "id": "create:small_dripstone_brick_slab",
+      "required": false
+    },
+    {
+      "id": "create:small_dripstone_brick_stairs",
+      "required": false
+    },
+    {
+      "id": "create:small_dripstone_brick_wall",
+      "required": false
+    },
+    {
+      "id": "create:small_dripstone_bricks",
+      "required": false
+    },
+    {
+      "id": "create:small_granite_brick_slab",
+      "required": false
+    },
+    {
+      "id": "create:small_granite_brick_stairs",
+      "required": false
+    },
+    {
+      "id": "create:small_granite_brick_wall",
+      "required": false
+    },
+    {
+      "id": "create:small_granite_bricks",
+      "required": false
+    },
+    {
+      "id": "create:small_limestone_brick_slab",
+      "required": false
+    },
+    {
+      "id": "create:small_limestone_brick_stairs",
+      "required": false
+    },
+    {
+      "id": "create:small_limestone_brick_wall",
+      "required": false
+    },
+    {
+      "id": "create:small_limestone_bricks",
+      "required": false
+    },
+    {
+      "id": "create:small_ochrum_brick_slab",
+      "required": false
+    },
+    {
+      "id": "create:small_ochrum_brick_stairs",
+      "required": false
+    },
+    {
+      "id": "create:small_ochrum_brick_wall",
+      "required": false
+    },
+    {
+      "id": "create:small_ochrum_bricks",
+      "required": false
+    },
+    {
+      "id": "create:small_rose_quartz_tiles",
+      "required": false
+    },
+    {
+      "id": "create:small_scorchia_brick_slab",
+      "required": false
+    },
+    {
+      "id": "create:small_scorchia_brick_stairs",
+      "required": false
+    },
+    {
+      "id": "create:small_scorchia_brick_wall",
+      "required": false
+    },
+    {
+      "id": "create:small_scorchia_bricks",
+      "required": false
+    },
+    {
+      "id": "create:small_scoria_brick_slab",
+      "required": false
+    },
+    {
+      "id": "create:small_scoria_brick_stairs",
+      "required": false
+    },
+    {
+      "id": "create:small_scoria_brick_wall",
+      "required": false
+    },
+    {
+      "id": "create:small_scoria_bricks",
+      "required": false
+    },
+    {
+      "id": "create:small_tuff_brick_slab",
+      "required": false
+    },
+    {
+      "id": "create:small_tuff_brick_stairs",
+      "required": false
+    },
+    {
+      "id": "create:small_tuff_brick_wall",
+      "required": false
+    },
+    {
+      "id": "create:small_tuff_bricks",
+      "required": false
+    },
+    {
+      "id": "create:small_veridium_brick_slab",
+      "required": false
+    },
+    {
+      "id": "create:small_veridium_brick_stairs",
+      "required": false
+    },
+    {
+      "id": "create:small_veridium_brick_wall",
+      "required": false
+    },
+    {
+      "id": "create:small_veridium_bricks",
+      "required": false
+    },
+    {
+      "id": "create:smart_chute",
+      "required": false
+    },
+    {
+      "id": "create:smart_fluid_pipe",
+      "required": false
+    },
+    {
+      "id": "create:speedometer",
+      "required": false
+    },
+    {
+      "id": "create:spout",
+      "required": false
+    },
+    {
+      "id": "create:spruce_window",
+      "required": false
+    },
+    {
+      "id": "create:spruce_window_pane",
+      "required": false
+    },
+    {
+      "id": "create:steam_engine",
+      "required": false
+    },
+    {
+      "id": "create:steam_whistle",
+      "required": false
+    },
+    {
+      "id": "create:steam_whistle_extension",
+      "required": false
+    },
+    {
+      "id": "create:sticker",
+      "required": false
+    },
+    {
+      "id": "create:sticky_mechanical_piston",
+      "required": false
+    },
+    {
+      "id": "create:stock_link",
+      "required": false
+    },
+    {
+      "id": "create:stock_ticker",
+      "required": false
+    },
+    {
+      "id": "create:stockpile_switch",
+      "required": false
+    },
+    {
+      "id": "create:stressometer",
+      "required": false
+    },
+    {
+      "id": "create:sturdy_sheet",
+      "required": false
+    },
+    {
+      "id": "create:super_glue",
+      "required": false
+    },
+    {
+      "id": "create:sweet_roll",
+      "required": false
+    },
+    {
+      "id": "create:tiled_glass",
+      "required": false
+    },
+    {
+      "id": "create:tiled_glass_pane",
+      "required": false
+    },
+    {
+      "id": "create:track",
+      "required": false
+    },
+    {
+      "id": "create:track_observer",
+      "required": false
+    },
+    {
+      "id": "create:track_signal",
+      "required": false
+    },
+    {
+      "id": "create:track_station",
+      "required": false
+    },
+    {
+      "id": "create:train_door",
+      "required": false
+    },
+    {
+      "id": "create:train_trapdoor",
+      "required": false
+    },
+    {
+      "id": "create:transmitter",
+      "required": false
+    },
+    {
+      "id": "create:tree_fertilizer",
+      "required": false
+    },
+    {
+      "id": "create:tuff_pillar",
+      "required": false
+    },
+    {
+      "id": "create:turntable",
+      "required": false
+    },
+    {
+      "id": "create:unprocessed_obsidian_sheet",
+      "required": false
+    },
+    {
+      "id": "create:veridium",
+      "required": false
+    },
+    {
+      "id": "create:veridium_pillar",
+      "required": false
+    },
+    {
+      "id": "create:vertical_framed_glass",
+      "required": false
+    },
+    {
+      "id": "create:vertical_framed_glass_pane",
+      "required": false
+    },
+    {
+      "id": "create:vertical_gearbox",
+      "required": false
+    },
+    {
+      "id": "create:wand_of_symmetry",
+      "required": false
+    },
+    {
+      "id": "create:wand_of_symmetry/bits",
+      "required": false
+    },
+    {
+      "id": "create:wand_of_symmetry/core",
+      "required": false
+    },
+    {
+      "id": "create:wand_of_symmetry/core_glow",
+      "required": false
+    },
+    {
+      "id": "create:wand_of_symmetry/item",
+      "required": false
+    },
+    {
+      "id": "create:warped_window",
+      "required": false
+    },
+    {
+      "id": "create:warped_window_pane",
+      "required": false
+    },
+    {
+      "id": "create:water_wheel",
+      "required": false
+    },
+    {
+      "id": "create:water_wheel_structure",
+      "required": false
+    },
+    {
+      "id": "create:waxed_copper_shingle_slab",
+      "required": false
+    },
+    {
+      "id": "create:waxed_copper_shingle_stairs",
+      "required": false
+    },
+    {
+      "id": "create:waxed_copper_shingles",
+      "required": false
+    },
+    {
+      "id": "create:waxed_copper_tile_slab",
+      "required": false
+    },
+    {
+      "id": "create:waxed_copper_tile_stairs",
+      "required": false
+    },
+    {
+      "id": "create:waxed_copper_tiles",
+      "required": false
+    },
+    {
+      "id": "create:waxed_exposed_copper_shingle_slab",
+      "required": false
+    },
+    {
+      "id": "create:waxed_exposed_copper_shingle_stairs",
+      "required": false
+    },
+    {
+      "id": "create:waxed_exposed_copper_shingles",
+      "required": false
+    },
+    {
+      "id": "create:waxed_exposed_copper_tile_slab",
+      "required": false
+    },
+    {
+      "id": "create:waxed_exposed_copper_tile_stairs",
+      "required": false
+    },
+    {
+      "id": "create:waxed_exposed_copper_tiles",
+      "required": false
+    },
+    {
+      "id": "create:waxed_oxidized_copper_shingle_slab",
+      "required": false
+    },
+    {
+      "id": "create:waxed_oxidized_copper_shingle_stairs",
+      "required": false
+    },
+    {
+      "id": "create:waxed_oxidized_copper_shingles",
+      "required": false
+    },
+    {
+      "id": "create:waxed_oxidized_copper_tile_slab",
+      "required": false
+    },
+    {
+      "id": "create:waxed_oxidized_copper_tile_stairs",
+      "required": false
+    },
+    {
+      "id": "create:waxed_oxidized_copper_tiles",
+      "required": false
+    },
+    {
+      "id": "create:waxed_weathered_copper_shingle_slab",
+      "required": false
+    },
+    {
+      "id": "create:waxed_weathered_copper_shingle_stairs",
+      "required": false
+    },
+    {
+      "id": "create:waxed_weathered_copper_shingles",
+      "required": false
+    },
+    {
+      "id": "create:waxed_weathered_copper_tile_slab",
+      "required": false
+    },
+    {
+      "id": "create:waxed_weathered_copper_tile_stairs",
+      "required": false
+    },
+    {
+      "id": "create:waxed_weathered_copper_tiles",
+      "required": false
+    },
+    {
+      "id": "create:weathered_copper_shingle_slab",
+      "required": false
+    },
+    {
+      "id": "create:weathered_copper_shingle_stairs",
+      "required": false
+    },
+    {
+      "id": "create:weathered_copper_shingles",
+      "required": false
+    },
+    {
+      "id": "create:weathered_copper_tile_slab",
+      "required": false
+    },
+    {
+      "id": "create:weathered_copper_tile_stairs",
+      "required": false
+    },
+    {
+      "id": "create:weathered_copper_tiles",
+      "required": false
+    },
+    {
+      "id": "create:weathered_iron_block",
+      "required": false
+    },
+    {
+      "id": "create:weathered_iron_window",
+      "required": false
+    },
+    {
+      "id": "create:weathered_iron_window_pane",
+      "required": false
+    },
+    {
+      "id": "create:weighted_ejector",
+      "required": false
+    },
+    {
+      "id": "create:wheat_flour",
+      "required": false
+    },
+    {
+      "id": "create:whisk",
+      "required": false
+    },
+    {
+      "id": "create:white_nixie_tube",
+      "required": false
+    },
+    {
+      "id": "create:white_postbox",
+      "required": false
+    },
+    {
+      "id": "create:white_sail",
+      "required": false
+    },
+    {
+      "id": "create:white_seat",
+      "required": false
+    },
+    {
+      "id": "create:white_table_cloth",
+      "required": false
+    },
+    {
+      "id": "create:white_toolbox",
+      "required": false
+    },
+    {
+      "id": "create:white_valve_handle",
+      "required": false
+    },
+    {
+      "id": "create:windmill_bearing",
+      "required": false
+    },
+    {
+      "id": "create:wooden_bracket",
+      "required": false
+    },
+    {
+      "id": "create:wrench",
+      "required": false
+    },
+    {
+      "id": "create:wrench/gear",
+      "required": false
+    },
+    {
+      "id": "create:wrench/item",
+      "required": false
+    },
+    {
+      "id": "create:yellow_nixie_tube",
+      "required": false
+    },
+    {
+      "id": "create:yellow_postbox",
+      "required": false
+    },
+    {
+      "id": "create:yellow_sail",
+      "required": false
+    },
+    {
+      "id": "create:yellow_seat",
+      "required": false
+    },
+    {
+      "id": "create:yellow_table_cloth",
+      "required": false
+    },
+    {
+      "id": "create:yellow_toolbox",
+      "required": false
+    },
+    {
+      "id": "create:yellow_valve_handle",
+      "required": false
+    },
+    {
+      "id": "create:zinc_block",
+      "required": false
+    },
+    {
+      "id": "create:zinc_ingot",
+      "required": false
+    },
+    {
+      "id": "create:zinc_nugget",
+      "required": false
+    },
+    {
+      "id": "create:zinc_ore",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:ale",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:ale_bottle",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:ale_bucket",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:andesite_campfire_stand",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:anti_materiel_rifle",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:applejack",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:applejack_bottle",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:applejack_bucket",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:asphalt",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:asphalt_slab",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:asphalt_stairs",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:autoloading_pistol",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:blasphemy",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:blasphemy_blueprint",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:blast_furnace_bricks",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:blister_steel_axe",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:blister_steel_barrel",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:blister_steel_block",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:blister_steel_boots",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:blister_steel_chestplate",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:blister_steel_helmet",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:blister_steel_hoe",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:blister_steel_ingot",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:blister_steel_leggings",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:blister_steel_nugget",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:blister_steel_pickaxe",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:blister_steel_sheet",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:blister_steel_shovel",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:blister_steel_sword",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:blunderbuss",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:bolt_action_rifle",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:brandy",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:brandy_bottle",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:brandy_bucket",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:brass_air_rifle",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:brass_campfire_stand",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:brass_mechanism",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:buntline",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:canvas",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:canvas_undersuit",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:carbon_packed_iron",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:casing",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:casing_die",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:cast_iron_block",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:cast_iron_ingot",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:cast_iron_nugget",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:choir_rifle",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:choir_rifle_blueprint",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:cider",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:cider_bottle",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:cider_bucket",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:coach_gun",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:coal_coke",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:cogloader",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:coil_repeater",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:coke_block",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:coke_oven_bricks",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:copper_campfire_stand",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:creosote",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:creosote_bucket",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:crude_oil",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:crude_oil_bucket",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:dark_undersuit",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:diesel",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:diesel_bucket",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:diesel_canister",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:diesel_crankcase",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:diesel_cylinder",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:diesel_flywheel",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:diesel_gatling",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:distilling_tank",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:drive_belt",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:drive_pulley",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:drum_mortar",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:drum_shotgun",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:empty_canister",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:ethanol",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:ethanol_bucket",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:fan_pistol",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:fermenting_vat",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:field_gun",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:flare",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:flare_pistol",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:flintlock_pistol",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:fogwalker_boots",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:fogwalker_chestplate",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:fogwalker_helmet",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:fogwalker_leggings",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:foundry_blueprint",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:foundry_plate_boots",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:foundry_plate_chestplate",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:foundry_plate_helmet",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:foundry_plate_leggings",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:frontier_blueprint",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:gasoline",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:gasoline_bucket",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:gear_die",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:gilded_glory",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:grandle_volley_gun",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:grapeshot",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:grenade_launcher",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:grenade_round",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:gun_stock",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:hammer_launcher",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:harpoon_bolt",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:harpoon_gun",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:heavy_casing",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:heavy_oil",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:heavy_oil_bucket",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:heavy_round",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:hooch",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:hooch_bottle",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:hooch_bucket",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:incense",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:incomplete_armour",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:incomplete_blueprint",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:incomplete_cartridge",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:incomplete_firearm",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:iron_barrel",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:kerosene",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:kerosene_bucket",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:kerosene_canister",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:kerosene_flamethrower",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:kiln_mortar",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:leather_undersuit",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:lever_rifle",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:light_machine_gun",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:lightning_fork",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:lightning_fork_blueprint",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:lubricant",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:lubricant_bucket",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:magnum_revolver",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:magnum_round",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:marksman_rifle",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:mead",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:mead_bottle",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:mead_bucket",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:millwright_harness_boots",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:millwright_harness_chestplate",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:millwright_harness_helmet",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:millwright_harness_leggings",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:musket",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:napalm_canister",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:napalm_projector",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:night_choir_boots",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:night_choir_chestplate",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:night_choir_helmet",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:night_choir_leggings",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:niter",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:nitro_charge",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:oil_can",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:oilskin",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:oilskin_undersuit",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:olive_undersuit",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:ossuary_repeater",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:ossuary_repeater_blueprint",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:paraffin_wax",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:part/anti_materiel_rifle/body",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:part/anti_materiel_rifle/bolt",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:part/anti_materiel_rifle/full",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:part/anti_materiel_rifle/mag",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:part/autoloading_pistol/body",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:part/autoloading_pistol/full",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:part/autoloading_pistol/mag",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:part/autoloading_pistol/slide",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:part/blasphemy/body",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:part/blasphemy/full",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:part/blunderbuss/body",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:part/blunderbuss/full",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:part/blunderbuss/hammer",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:part/bolt_action_rifle/body",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:part/bolt_action_rifle/bolt",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:part/bolt_action_rifle/full",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:part/brass_air_rifle/body",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:part/brass_air_rifle/full",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:part/brass_air_rifle/hammer",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:part/buntline/body",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:part/buntline/drum",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:part/buntline/full",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:part/buntline/hammer",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:part/choir_rifle/body",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:part/choir_rifle/full",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:part/choir_rifle/mag",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:part/coach_gun/body",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:part/coach_gun/full",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:part/cogloader/body",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:part/cogloader/bolt",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:part/cogloader/full",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:part/cogloader/mag",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:part/coil_repeater/body",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:part/coil_repeater/full",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:part/diesel_gatling/barrels",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:part/diesel_gatling/body",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:part/diesel_gatling/full",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:part/drum_mortar/body",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:part/drum_mortar/drum",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:part/drum_mortar/full",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:part/drum_shotgun/body",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:part/drum_shotgun/bolt",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:part/drum_shotgun/full",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:part/drum_shotgun/mag",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:part/fan_pistol/body",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:part/fan_pistol/bolt",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:part/fan_pistol/full",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:part/field_gun/body",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:part/field_gun/full",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:part/flare_pistol/body",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:part/flare_pistol/full",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:part/flintlock_pistol/body",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:part/flintlock_pistol/full",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:part/flintlock_pistol/hammer",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:part/gilded_glory/body",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:part/gilded_glory/bolt",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:part/gilded_glory/full",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:part/grandle_volley_gun/body",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:part/grandle_volley_gun/bolt",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:part/grandle_volley_gun/full",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:part/grenade_launcher/body",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:part/grenade_launcher/full",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:part/hammer_launcher/body",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:part/hammer_launcher/full",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:part/hammer_launcher/mag",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:part/harpoon_gun/body",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:part/harpoon_gun/full",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:part/kerosene_flamethrower/body",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:part/kerosene_flamethrower/full",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:part/kiln_mortar/body",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:part/kiln_mortar/full",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:part/lever_rifle/body",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:part/lever_rifle/full",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:part/lever_rifle/hammer",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:part/light_machine_gun/body",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:part/light_machine_gun/full",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:part/lightning_fork/body",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:part/lightning_fork/bolt",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:part/lightning_fork/full",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:part/magnum_revolver/body",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:part/magnum_revolver/drum",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:part/magnum_revolver/full",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:part/magnum_revolver/hammer",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:part/marksman_rifle/body",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:part/marksman_rifle/bolt",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:part/marksman_rifle/full",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:part/marksman_rifle/mag",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:part/musket/body",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:part/musket/full",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:part/musket/hammer",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:part/napalm_projector/body",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:part/napalm_projector/full",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:part/ossuary_repeater/body",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:part/ossuary_repeater/bolt",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:part/ossuary_repeater/full",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:part/ossuary_repeater/mag",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:part/pipe_pistol/body",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:part/pipe_pistol/full",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:part/pipe_pistol/hammer",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:part/pump_shotgun/body",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:part/pump_shotgun/bolt",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:part/pump_shotgun/full",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:part/punt_gun/body",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:part/punt_gun/full",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:part/revolving_carbine/body",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:part/revolving_carbine/full",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:part/rivet_drill/body",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:part/rivet_drill/full",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:part/rivet_driver/body",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:part/rivet_driver/full",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:part/rivet_pistol/body",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:part/rivet_pistol/bolt",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:part/rivet_pistol/full",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:part/rivet_pistol/mag",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:part/rocket_tube/body",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:part/rocket_tube/full",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:part/rocket_tube/mag",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:part/scrap_shotgun/body",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:part/scrap_shotgun/full",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:part/scrap_shotgun/hammer",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:part/shard_culler/body",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:part/shard_culler/full",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:part/six_shot_revolver/body",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:part/six_shot_revolver/drum",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:part/six_shot_revolver/full",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:part/six_shot_revolver/hammer",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:part/spark_caster/body",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:part/spark_caster/full",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:part/the_censer/body",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:part/the_censer/full",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:part/the_flayed_god/body",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:part/the_flayed_god/full",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:part/the_penitent/body",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:part/the_penitent/full",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:part/thunderhead_volley_gun/body",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:part/thunderhead_volley_gun/full",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:part/trench_pike/body",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:part/trench_pike/full",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:part/trench_smg/body",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:part/trench_smg/bolt",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:part/trench_smg/full",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:part/trench_smg/mag",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:part/truss_line_thrower/body",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:part/truss_line_thrower/full",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:penitents_cage_boots",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:penitents_cage_chestplate",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:penitents_cage_helmet",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:penitents_cage_leggings",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:pipe_pistol",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:pistol_round",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:plant_oil",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:plant_oil_bucket",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:powder_and_ball",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:prospectors_kit_boots",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:prospectors_kit_chestplate",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:prospectors_kit_helmet",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:prospectors_kit_leggings",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:pump_shotgun",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:pumpjack",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:punt_gun",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:quilted_undersuit",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:refinery_blueprint",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:refinery_hazard_suit_boots",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:refinery_hazard_suit_chestplate",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:refinery_hazard_suit_helmet",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:refinery_hazard_suit_leggings",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:revolving_carbine",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:rifle_round",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:rivet",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:rivet_die",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:rivet_drill",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:rivet_driver",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:rivet_pistol",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:rocket",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:rocket_tube",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:rod_die",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:rubber_sheet",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:rubber_undersuit",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:sackcloth_undersuit",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:salvage_diver_boots",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:salvage_diver_chestplate",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:salvage_diver_helmet",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:salvage_diver_leggings",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:scrap_shotgun",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:scrapwright_rig_boots",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:scrapwright_rig_chestplate",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:scrapwright_rig_helmet",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:scrapwright_rig_leggings",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:seismic_probe",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:shard_culler",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:shard_culler_blueprint",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:shotgun_shell",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:shroud_undersuit",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:six_shot_revolver",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:slag",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:spark_caster",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:steel_barrel",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:steel_block",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:steel_gear",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:steel_ingot",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:steel_mechanism",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:steel_nugget",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:steel_pipe",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:steel_rod",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:steel_sheet",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:steel_tank",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:sulfur",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:tap",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:the_censer",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:the_censer_blueprint",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:the_flayed_god",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:the_flayed_god_blueprint",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:the_penitent",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:the_penitent_blueprint",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:thunderhead_volley_gun",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:treated_beam",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:treated_log",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:treated_planks",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:treated_slab",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:treated_stairs",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:treated_wood",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:trench_kit_boots",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:trench_kit_chestplate",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:trench_kit_helmet",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:trench_kit_leggings",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:trench_pike",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:trench_smg",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:truss_line_thrower",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:vodka",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:vodka_bottle",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:vodka_bucket",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:walking_beam_bearing",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:wellhead",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:whiskey",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:whiskey_bottle",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:whiskey_bucket",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:wine",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:wine_bottle",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:wine_bucket",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:workshop_blueprint",
+      "required": false
+    },
+    {
+      "id": "cultivar:agricultural_lime",
+      "required": false
+    },
+    {
+      "id": "cultivar:assaying_engine",
+      "required": false
+    },
+    {
+      "id": "cultivar:bell_cloche",
+      "required": false
+    },
+    {
+      "id": "cultivar:botanical_ledger",
+      "required": false
+    },
+    {
+      "id": "cultivar:brass_assaying_engine",
+      "required": false
+    },
+    {
+      "id": "cultivar:brass_dial",
+      "required": false
+    },
+    {
+      "id": "cultivar:chromatic_assaying_engine",
+      "required": false
+    },
+    {
+      "id": "cultivar:compost",
+      "required": false
+    },
+    {
+      "id": "cultivar:cutting",
+      "required": false
+    },
+    {
+      "id": "cultivar:field_crop",
+      "required": false
+    },
+    {
+      "id": "cultivar:iron_trellis",
+      "required": false
+    },
+    {
+      "id": "cultivar:lamp_cloche",
+      "required": false
+    },
+    {
+      "id": "cultivar:olla",
+      "required": false
+    },
+    {
+      "id": "cultivar:planter_bed",
+      "required": false
+    },
+    {
+      "id": "cultivar:pruning_shears",
+      "required": false
+    },
+    {
+      "id": "cultivar:seed",
+      "required": false
+    },
+    {
+      "id": "cultivar:seed_meal",
+      "required": false
+    },
+    {
+      "id": "cultivar:seed_satchel",
+      "required": false
+    },
+    {
+      "id": "cultivar:seed_satchel_dial",
+      "required": false
+    },
+    {
+      "id": "cultivar:seed_vault",
+      "required": false
+    },
+    {
+      "id": "cultivar:shade_cloche",
+      "required": false
+    },
+    {
+      "id": "cultivar:sprinkler",
+      "required": false
+    },
+    {
+      "id": "cultivar:sulfur_dust",
+      "required": false
+    },
+    {
+      "id": "cultivar:timber_trellis",
+      "required": false
+    },
+    {
+      "id": "cultivar:transplanting_spade",
+      "required": false
+    },
+    {
+      "id": "cultivar:transplanting_spade_holding",
+      "required": false
+    },
+    {
+      "id": "cultivar:trial_bed",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "title": {
+    "text": "Blood",
+    "color": "#c62828",
+    "bold": true
+  },
+  "description": {
+    "text": "The Penitent's way: what the gates took must be paid back. Levels from NeoVitae crafting, bleeding and healing.",
+    "color": "gray",
+    "bold": false
+  },
+  "extra_description": [
+    "",
+    {
+      "text": "49 skills \u2022 63 points to master \u2022 Ledger milestones: 17 points",
+      "color": "dark_aqua"
+    }
+  ],
+  "icon": {
+    "type": "item",
+    "data": {
+      "item": "neovitae:blood_orb_weak"
+    }
+  },
+  "background": {
+    "texture": "minecraft:textures/block/red_nether_bricks.png",
+    "width": 16,
+    "height": 16,
+    "position": "tile"
+  },
+  "colors": {
+    "connections": {
+      "locked": {
+        "fill": "#3a3a3a",
+        "stroke": "#000000"
+      },
+      "available": {
+        "fill": "#9a9a9a",
+        "stroke": "#000000"
+      },
+      "affordable": {
+        "fill": "#ffffff",
+        "stroke": "#000000"
+      },
+      "unlocked": {
+        "fill": "#c62828",
+        "stroke": "#000000"
+      },
+      "excluded": {
+        "fill": "#6b1010",
+        "stroke": "#000000"
+      }
+    },
+    "points": {
+      "fill": "#c62828",
+      "stroke": "#000000"
+    }
+  },
+  "unlocked_by_default": true,
+  "starting_points": 1
+}

@@ -1,0 +1,33 @@
+{
+  "parent": "reality_incursions:ledger/spirits/root",
+  "display": {
+    "icon": {
+      "id": "tarbound:blank_contract"
+    },
+    "title": {
+      "text": "Blank Contract"
+    },
+    "description": {
+      "text": "+1 Spirits point",
+      "color": "#5c6bc0"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "tarbound:blank_contract"
+          }
+        ]
+      }
+    }
+  },
+  "rewards": {
+    "function": "reality_incursions:ledger/spirits/1"
+  }
+}

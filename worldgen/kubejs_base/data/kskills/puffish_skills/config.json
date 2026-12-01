@@ -1,6 +1,12 @@
 {
-	"version": 3,
-	"categories": [
-		"skill_tree"
-	]
+  "version": 3,
+  "categories": [
+    "homestead",
+    "frontier",
+    "workshop",
+    "arcana",
+    "blood",
+    "spirits",
+    "convergence"
+  ]
 }

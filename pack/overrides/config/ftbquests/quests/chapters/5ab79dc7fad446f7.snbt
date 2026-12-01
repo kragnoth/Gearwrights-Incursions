@@ -263,7 +263,7 @@
 			id: "5286E4BAFA2210CD"
 			rewards: [
 				{
-					command: "/puffish_skills points add {p} kskills:skill_tree 2"
+					command: "/puffish_skills points add {p} kskills:frontier 2"
 					id: "6320602ED4FDC1F0"
 					permission_level: 2
 					silent: true

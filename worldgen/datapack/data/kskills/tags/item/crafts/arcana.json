@@ -1,0 +1,3037 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "thaumaturge:activator_rail",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:advanced_alchemical_construct",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:advanced_alchemical_furnace",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:advanced_alchemical_furnace_advanced_construct_placeholder",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:advanced_alchemical_furnace_alembic_placeholder",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:advanced_alchemical_furnace_construct_placeholder",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:advanced_alchemical_furnace_nozzle",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:alchemical_construct",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:alembic",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:alumentum",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:amber",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:amber_block",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:amber_brick",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:amulet_fancy",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:amulet_mundane",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:amulet_vis",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:amulet_vis_crafted",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:arcane_armor_trim_smithing_template",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:arcane_bore",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:arcane_door",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:arcane_ear",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:arcane_ear_toggle",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:arcane_grindstone",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:arcane_key_gold",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:arcane_key_iron",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:arcane_pressure_plate",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:arcane_workbench",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:arcane_workbench_charger",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:banner_black",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:banner_blue",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:banner_brown",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:banner_crimson_cult",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:banner_cultist",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:banner_cyan",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:banner_dyed",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:banner_gray",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:banner_green",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:banner_light_blue",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:banner_light_gray",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:banner_lime",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:banner_magenta",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:banner_orange",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:banner_pink",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:banner_purple",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:banner_red",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:banner_white",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:banner_yellow",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:barrier",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:bath_salts",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:bellows",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:bottle_taint",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:brain",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:brain_box",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:brainy_drowned_spawn_egg",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:brainy_husk_spawn_egg",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:brainy_zombie_spawn_egg",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:button_greatwood",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:button_silverwood",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:candle_black",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:candle_blue",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:candle_brown",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:candle_cyan",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:candle_gray",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:candle_green",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:candle_holder_brass",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:candle_holder_thaumium",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:candle_holder_void",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:candle_light_blue",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:candle_light_gray",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:candle_lime",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:candle_magenta",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:candle_orange",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:candle_pink",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:candle_purple",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:candle_red",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:candle_white",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:candle_yellow",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:causality_collapser",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:celestial_notes",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:celestial_notes_moon_1",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:celestial_notes_moon_2",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:celestial_notes_moon_3",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:celestial_notes_moon_4",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:celestial_notes_moon_5",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:celestial_notes_moon_6",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:celestial_notes_moon_7",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:celestial_notes_moon_8",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:celestial_notes_stars_1",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:celestial_notes_stars_2",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:celestial_notes_stars_3",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:celestial_notes_stars_4",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:celestial_notes_sun",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:centrifuge",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:charm_undying",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:chunk_beef",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:chunk_chicken",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:chunk_fish",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:chunk_mutton",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:chunk_pork",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:chunk_rabbit",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:cinderpearl",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:cloth_boots",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:cloth_boots_amethyst_trim",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:cloth_boots_copper_trim",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:cloth_boots_diamond_trim",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:cloth_boots_emerald_trim",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:cloth_boots_gold_trim",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:cloth_boots_iron_trim",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:cloth_boots_lapis_trim",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:cloth_boots_netherite_trim",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:cloth_boots_quartz_trim",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:cloth_boots_redstone_trim",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:cloth_boots_thaumaturge_brass_trim",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:cloth_boots_thaumaturge_essentia_crystal_trim",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:cloth_boots_thaumaturge_thaumium_trim",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:cloth_boots_thaumaturge_void_metal_trim",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:cloth_chest",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:cloth_chest_amethyst_trim",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:cloth_chest_copper_trim",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:cloth_chest_diamond_trim",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:cloth_chest_emerald_trim",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:cloth_chest_gold_trim",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:cloth_chest_iron_trim",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:cloth_chest_lapis_trim",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:cloth_chest_netherite_trim",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:cloth_chest_quartz_trim",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:cloth_chest_redstone_trim",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:cloth_chest_thaumaturge_brass_trim",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:cloth_chest_thaumaturge_essentia_crystal_trim",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:cloth_chest_thaumaturge_thaumium_trim",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:cloth_chest_thaumaturge_void_metal_trim",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:cloth_legs",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:cloth_legs_amethyst_trim",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:cloth_legs_copper_trim",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:cloth_legs_diamond_trim",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:cloth_legs_emerald_trim",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:cloth_legs_gold_trim",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:cloth_legs_iron_trim",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:cloth_legs_lapis_trim",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:cloth_legs_netherite_trim",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:cloth_legs_quartz_trim",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:cloth_legs_redstone_trim",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:cloth_legs_thaumaturge_brass_trim",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:cloth_legs_thaumaturge_essentia_crystal_trim",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:cloth_legs_thaumaturge_thaumium_trim",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:cloth_legs_thaumaturge_void_metal_trim",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:cloud_ring",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:cluster_cinnabar",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:cluster_copper",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:cluster_gold",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:cluster_iron",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:cluster_lead",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:cluster_quartz",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:cluster_silver",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:cluster_tin",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:condenser",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:condenser_lattice",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:condenser_lattice_dirty",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:creative_flux_sponge",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:creative_node_placer",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:crimson_blade",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:crimson_boots",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:crimson_captain_chest",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:crimson_captain_helm",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:crimson_plate_chest",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:crimson_plate_helm",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:crimson_plate_legs",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:crimson_praetor_chest",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:crimson_praetor_helm",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:crimson_praetor_legs",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:crimson_ranger_chest",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:crimson_ranger_helm",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:crimson_ranger_legs",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:crimson_robe_chest",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:crimson_robe_helm",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:crimson_robe_legs",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:crucible",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:crystal_aer",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:crystal_aqua",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:crystal_ignis",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:crystal_ordo",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:crystal_perditio",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:crystal_terra",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:crystal_vitium",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:cultist_cleric_spawn_egg",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:cultist_knight_spawn_egg",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:cultist_leader_spawn_egg",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:cultist_portal_greater_spawn_egg",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:cultist_portal_lesser_spawn_egg",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:cultist_ranger_captain_spawn_egg",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:cultist_ranger_spawn_egg",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:curio_ancient",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:curio_arcane",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:curio_eldritch",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:curio_knowledge",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:curio_preserved",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:curio_rites",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:curio_twisted",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:curiosity_band",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:deconstruction_table",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:deconstruction_table_base",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:deepslate_ore_amber",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:deepslate_ore_cinnabar",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:deepslate_ore_quartz",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:dioptra",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:door_greatwood",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:door_silverwood",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:effect_glimmer",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:effect_sap",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:effect_shock",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:eldritch_altar",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:eldritch_capstone",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:eldritch_crab_spawn_egg",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:eldritch_crab_spawner",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:eldritch_crust",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:eldritch_crust_glowing",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:eldritch_door",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:eldritch_eye",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:eldritch_golem_spawn_egg",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:eldritch_guardian_spawn_egg",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:eldritch_lock",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:eldritch_nothing",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:eldritch_nothing_dormant",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:eldritch_obelisk",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:eldritch_pedestal",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:eldritch_pillar",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:eldritch_portal",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:eldritch_reliquary",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:eldritch_rock",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:eldritch_stone",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:eldritch_stone_crystal",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:eldritch_stone_inert",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:eldritch_trap",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:eldritch_warden_spawn_egg",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:elemental_axe",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:elemental_hoe",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:elemental_pickaxe",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:elemental_shovel",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:elemental_sword",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:essentia_crystal",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:essentia_crystalizer",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:essentia_input",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:essentia_output",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:essentia_reservoir",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:ethereal_bloom",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:everfull_urn",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:fabric",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:fence_gate_greatwood",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:fence_gate_silverwood",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:fence_greatwood",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:fence_silverwood",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:filter",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:firebat_spawn_egg",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:flesh_block",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:flux_gas",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:flux_goo",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:flux_goo_bucket",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:flux_scrubber",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:focal_manipulator",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:focus_1",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:focus_2",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:focus_3",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:focus_pouch",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:fortress_chest",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:fortress_helm",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:fortress_legs",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:giant_brainy_zombie_spawn_egg",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:girdle_fancy",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:girdle_mundane",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:goggles_revealing",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:golem",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:golem_base",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:golem_bell",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:golem_bowtie",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:golem_builder",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:golem_builder_base",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:golem_fetter",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:golem_fez",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:golem_glasses",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:golem_top_hat",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:golem_visor",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:grapple_gun",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:grapple_gun_1",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:grapple_gun_2",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:grapple_gun_spool",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:grapple_gun_tip",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:grass_ambient",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:greatwood",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:hand_mirror",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:hole",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:hungry_chest",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:infernal_furnace",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:infusion_matrix",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:ingot_brass",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:ingot_thaumium",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:ingot_void",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:inhabited_zombie_spawn_egg",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:inlay",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:item_grate",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:jar_brace",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:jar_brain",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:jar_creative",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:jar_node",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:jar_normal",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:jar_void",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:label",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:label_marked",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:lamp_arcane",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:lamp_fertility",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:lamp_growth",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:leaves_greatwood",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:leaves_silverwood",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:levitator",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:liquid_death",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:liquid_death_bucket",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:log_greatwood",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:log_silverwood",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:loot_bag_common",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:loot_bag_rare",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:loot_bag_uncommon",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:loot_crate_common",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:loot_crate_rare",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:loot_crate_uncommon",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:loot_urn_common",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:loot_urn_rare",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:loot_urn_uncommon",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:mana_bean",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:mana_pod",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:marked_label",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:matrix_cost",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:matrix_speed",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:mechanism_complex",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:mechanism_simple",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:metal_brass",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:metal_thaumium",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:metal_void",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:mind_biothaumic",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:mind_clockwork",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:mind_spider_spawn_egg",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:mirror",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:mirror_essentia",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:mirror_essentia_off",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:mirror_essentia_on",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:mirror_off",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:mirror_on",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:mirror_shield",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:mirror_shield_blocking",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:mirrored_glass",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:module_aggression",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:module_vision",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:morphic_resonator",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:nitor",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:nitor_black",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:nitor_blue",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:nitor_brown",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:nitor_cyan",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:nitor_gray",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:nitor_green",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:nitor_light_blue",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:nitor_light_gray",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:nitor_lime",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:nitor_magenta",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:nitor_orange",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:nitor_pink",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:nitor_purple",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:nitor_red",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:nitor_white",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:nitor_yellow",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:node",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:node_stabilizer",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:node_stabilizer_advanced",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:node_stabilizer_base",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:node_transducer",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:nugget_brass",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:nugget_quartz",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:nugget_quicksilver",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:nugget_thaumium",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:nugget_void",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:obsidian_tile",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:obsidian_totem",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:obsidian_totem_charged",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:occult_armor_trim_smithing_template",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:ore_amber",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:ore_cinnabar",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:ore_quartz",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:pattern_crafter",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:paving_stone_barrier",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:paving_stone_travel",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:pech_spawn_egg",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:pech_wand",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:pedestal_ancient",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:pedestal_arcane",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:pedestal_eldritch",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:phial",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:phial_filled",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:pillar_ancient",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:pillar_arcane",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:pillar_eldritch",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:placeholder_anvil",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:placeholder_cauldron",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:placeholder_iron_bars",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:placeholder_nether_bricks",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:placeholder_obsidian",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:placeholder_table",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:plank_greatwood",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:plank_silverwood",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:plate_brass",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:plate_iron",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:plate_thaumium",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:plate_void",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:potion_sprayer",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:potted_cinderpearl",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:potted_ethereal_bloom",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:potted_sapling_greatwood",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:potted_sapling_silverwood",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:potted_shimmerleaf",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:potted_vishroom",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:pressure_plate_greatwood",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:pressure_plate_silverwood",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:primal_charm",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:primal_crusher",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:primordial_pearl",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:primordial_pearl_mote",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:primordial_pearl_nodule",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:purifying_bucket",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:purifying_fluid",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:quicksilver",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:rare_earth",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:raw_cinnabar",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:recharge_pedestal",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:redstone_relay",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:research_note",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:research_note_complete",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:research_table",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:resonator",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:ring_apprentice",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:ring_fancy",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:ring_mundane",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:runed_tablet",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:salis_mundus",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:sanity_checker",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:sanity_soap",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:sapling_greatwood",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:sapling_silverwood",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:scribing_tools",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:seal_blank",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:seal_breaker",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:seal_breaker_advanced",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:seal_butcher",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:seal_empty",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:seal_empty_advanced",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:seal_fill",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:seal_fill_advanced",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:seal_guard",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:seal_guard_advanced",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:seal_harvest",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:seal_lumber",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:seal_pickup",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:seal_pickup_advanced",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:seal_provider",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:seal_stock",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:seal_use",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:shimmerleaf",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:silverwood",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:silverwood_node_log",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:slab_ancient",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:slab_ancient_rock",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:slab_ancient_tile",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:slab_arcane_brick",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:slab_arcane_stone",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:slab_eldritch",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:slab_eldritch_rock",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:slab_eldritch_stone",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:slab_greatwood",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:slab_silverwood",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:smelter_aux",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:smelter_basic",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:smelter_thaumium",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:smelter_vent",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:smelter_void",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:spa",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:special_block_item_base",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:stabilizer",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:staff_rod_blaze",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:staff_rod_bone",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:staff_rod_greatwood",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:staff_rod_ice",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:staff_rod_obsidian",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:staff_rod_primal",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:staff_rod_quartz",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:staff_rod_reed",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:staff_rod_silverwood",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:stairs_ancient",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:stairs_ancient_rock",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:stairs_ancient_tile",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:stairs_arcane",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:stairs_arcane_brick",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:stairs_eldritch",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:stairs_eldritch_rock",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:stairs_eldritch_tile",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:stairs_greatwood",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:stairs_silverwood",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:stone_ancient",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:stone_ancient_doorway",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:stone_ancient_glyphed",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:stone_ancient_pillar",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:stone_ancient_rock",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:stone_ancient_tile",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:stone_arcane",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:stone_arcane_brick",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:stone_arcane_pillar",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:stone_eldritch_pillar",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:stone_eldritch_tile",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:stone_porous",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:stripped_greatwood",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:stripped_log_greatwood",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:stripped_log_silverwood",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:stripped_silverwood",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:table_stone",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:table_wood",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:taint_crawler_spawn_egg",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:taint_crust",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:taint_feature",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:taint_fibre",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:taint_geyser",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:taint_log",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:taint_rock",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:taint_seed_prime_spawn_egg",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:taint_seed_spawn_egg",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:taint_soil",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:taint_spore_stalk",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:taint_swarm_spawn_egg",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:taint_tendril",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:taintacle_giant_spawn_egg",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:taintacle_spawn_egg",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:tainted_egg",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:tainted_goo",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:tallow",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:tallow_block",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:thaumatorium",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:thaumatorium_top",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:thaumic_slime_spawn_egg",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:thaumium_axe",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:thaumium_boots",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:thaumium_boots_amethyst_trim",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:thaumium_boots_copper_trim",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:thaumium_boots_diamond_trim",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:thaumium_boots_emerald_trim",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:thaumium_boots_gold_trim",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:thaumium_boots_iron_trim",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:thaumium_boots_lapis_trim",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:thaumium_boots_netherite_trim",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:thaumium_boots_quartz_trim",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:thaumium_boots_redstone_trim",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:thaumium_boots_thaumaturge_brass_trim",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:thaumium_boots_thaumaturge_essentia_crystal_trim",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:thaumium_boots_thaumaturge_thaumium_trim",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:thaumium_boots_thaumaturge_void_metal_trim",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:thaumium_chest",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:thaumium_chest_amethyst_trim",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:thaumium_chest_copper_trim",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:thaumium_chest_diamond_trim",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:thaumium_chest_emerald_trim",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:thaumium_chest_gold_trim",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:thaumium_chest_iron_trim",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:thaumium_chest_lapis_trim",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:thaumium_chest_netherite_trim",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:thaumium_chest_quartz_trim",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:thaumium_chest_redstone_trim",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:thaumium_chest_thaumaturge_brass_trim",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:thaumium_chest_thaumaturge_essentia_crystal_trim",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:thaumium_chest_thaumaturge_thaumium_trim",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:thaumium_chest_thaumaturge_void_metal_trim",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:thaumium_helm",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:thaumium_helm_amethyst_trim",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:thaumium_helm_copper_trim",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:thaumium_helm_diamond_trim",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:thaumium_helm_emerald_trim",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:thaumium_helm_gold_trim",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:thaumium_helm_iron_trim",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:thaumium_helm_lapis_trim",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:thaumium_helm_netherite_trim",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:thaumium_helm_quartz_trim",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:thaumium_helm_redstone_trim",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:thaumium_helm_thaumaturge_brass_trim",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:thaumium_helm_thaumaturge_essentia_crystal_trim",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:thaumium_helm_thaumaturge_thaumium_trim",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:thaumium_helm_thaumaturge_void_metal_trim",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:thaumium_hoe",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:thaumium_legs",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:thaumium_legs_amethyst_trim",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:thaumium_legs_copper_trim",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:thaumium_legs_diamond_trim",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:thaumium_legs_emerald_trim",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:thaumium_legs_gold_trim",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:thaumium_legs_iron_trim",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:thaumium_legs_lapis_trim",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:thaumium_legs_netherite_trim",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:thaumium_legs_quartz_trim",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:thaumium_legs_redstone_trim",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:thaumium_legs_thaumaturge_brass_trim",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:thaumium_legs_thaumaturge_essentia_crystal_trim",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:thaumium_legs_thaumaturge_thaumium_trim",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:thaumium_legs_thaumaturge_void_metal_trim",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:thaumium_pickaxe",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:thaumium_shield",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:thaumium_shield_blocking",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:thaumium_shovel",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:thaumium_sword",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:thaumometer",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:thaumonomicon",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:thaumonomicon_cheat",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:thaumonomicon_linking",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:thaumonomicon_sharing",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:thaumostatic_harness",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:trapdoor_greatwood",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:trapdoor_silverwood",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:traveller_boots",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:triple_meat_treat",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:tube",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:tube_buffer",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:tube_filter",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:tube_oneway",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:tube_restrict",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:tube_valve",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:turret_advanced",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:turret_basic",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:verdant_charm",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:verdant_charm_0",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:verdant_charm_1",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:verdant_charm_2",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:vis_battery",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:vis_generator",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:vis_relay",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:vis_resonator",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:vishroom",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:void_axe",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:void_boots",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:void_boots_amethyst_trim",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:void_boots_copper_trim",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:void_boots_diamond_trim",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:void_boots_emerald_trim",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:void_boots_gold_trim",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:void_boots_iron_trim",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:void_boots_lapis_trim",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:void_boots_netherite_trim",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:void_boots_quartz_trim",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:void_boots_redstone_trim",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:void_boots_thaumaturge_brass_trim",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:void_boots_thaumaturge_essentia_crystal_trim",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:void_boots_thaumaturge_thaumium_trim",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:void_boots_thaumaturge_void_metal_trim",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:void_chest",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:void_chest_amethyst_trim",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:void_chest_copper_trim",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:void_chest_diamond_trim",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:void_chest_emerald_trim",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:void_chest_gold_trim",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:void_chest_iron_trim",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:void_chest_lapis_trim",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:void_chest_netherite_trim",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:void_chest_quartz_trim",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:void_chest_redstone_trim",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:void_chest_thaumaturge_brass_trim",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:void_chest_thaumaturge_essentia_crystal_trim",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:void_chest_thaumaturge_thaumium_trim",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:void_chest_thaumaturge_void_metal_trim",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:void_helm",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:void_helm_amethyst_trim",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:void_helm_copper_trim",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:void_helm_diamond_trim",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:void_helm_emerald_trim",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:void_helm_gold_trim",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:void_helm_iron_trim",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:void_helm_lapis_trim",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:void_helm_netherite_trim",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:void_helm_quartz_trim",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:void_helm_redstone_trim",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:void_helm_thaumaturge_brass_trim",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:void_helm_thaumaturge_essentia_crystal_trim",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:void_helm_thaumaturge_thaumium_trim",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:void_helm_thaumaturge_void_metal_trim",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:void_hoe",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:void_legs",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:void_legs_amethyst_trim",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:void_legs_copper_trim",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:void_legs_diamond_trim",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:void_legs_emerald_trim",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:void_legs_gold_trim",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:void_legs_iron_trim",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:void_legs_lapis_trim",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:void_legs_netherite_trim",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:void_legs_quartz_trim",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:void_legs_redstone_trim",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:void_legs_thaumaturge_brass_trim",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:void_legs_thaumaturge_essentia_crystal_trim",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:void_legs_thaumaturge_thaumium_trim",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:void_legs_thaumaturge_void_metal_trim",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:void_pickaxe",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:void_robe_chest",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:void_robe_helm",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:void_robe_legs",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:void_seed",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:void_shield",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:void_shield_blocking",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:void_shovel",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:void_siphon",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:void_sword",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:voidseer_charm",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:wall_ancient",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:wall_ancient_rock",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:wall_ancient_tile",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:wall_arcane_brick",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:wall_arcane_stone",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:wall_banner_black",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:wall_banner_blue",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:wall_banner_brown",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:wall_banner_crimson_cult",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:wall_banner_cyan",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:wall_banner_gray",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:wall_banner_green",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:wall_banner_light_blue",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:wall_banner_light_gray",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:wall_banner_lime",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:wall_banner_magenta",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:wall_banner_orange",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:wall_banner_pink",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:wall_banner_purple",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:wall_banner_red",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:wall_banner_white",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:wall_banner_yellow",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:wall_eldritch_rock",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:wall_eldritch_stone",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:wall_eldritch_tile",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:wand",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:wand_base",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:wand_cap_copper",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:wand_cap_gold",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:wand_cap_iron",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:wand_cap_silver",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:wand_cap_silver_inert",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:wand_cap_thaumium",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:wand_cap_thaumium_inert",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:wand_cap_void",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:wand_cap_void_inert",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:wand_rod_blaze",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:wand_rod_bone",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:wand_rod_greatwood",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:wand_rod_ice",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:wand_rod_obsidian",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:wand_rod_quartz",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:wand_rod_reed",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:wand_rod_silverwood",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:wand_staff",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:wand_staff_base",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:warded_glass",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:warping",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:wisp_spawn_egg",
+      "required": false
+    }
+  ]
+}

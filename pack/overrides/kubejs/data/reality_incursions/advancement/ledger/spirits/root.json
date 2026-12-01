@@ -1,0 +1,23 @@
+{
+  "parent": "reality_incursions:ledger/root",
+  "display": {
+    "icon": {
+      "id": "tarbound:tar_bucket"
+    },
+    "title": {
+      "text": "Spirits",
+      "color": "#5c6bc0"
+    },
+    "description": {
+      "text": "Brandt's way: tar, wax and the machine spirits between worlds. Levels from Tarbound crafting and from trading."
+    },
+    "frame": "task",
+    "show_toast": false,
+    "announce_to_chat": false
+  },
+  "criteria": {
+    "start": {
+      "trigger": "minecraft:tick"
+    }
+  }
+}

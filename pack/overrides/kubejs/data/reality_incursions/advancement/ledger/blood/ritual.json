@@ -1,0 +1,33 @@
+{
+  "parent": "reality_incursions:ledger/blood/root",
+  "display": {
+    "icon": {
+      "id": "neovitae:master_ritual_stone"
+    },
+    "title": {
+      "text": "Master Ritual Stone"
+    },
+    "description": {
+      "text": "+2 Blood points",
+      "color": "#c62828"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "neovitae:master_ritual_stone"
+          }
+        ]
+      }
+    }
+  },
+  "rewards": {
+    "function": "reality_incursions:ledger/blood/2"
+  }
+}

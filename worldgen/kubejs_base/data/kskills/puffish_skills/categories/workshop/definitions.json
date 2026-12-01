@@ -1,0 +1,2522 @@
+{
+  "root": {
+    "title": {
+      "text": "Apprentice Wright",
+      "color": "#c08a4a",
+      "bold": true
+    },
+    "description": [
+      "",
+      {
+        "text": "+0.5 Block Reach",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "create:wrench"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "goal"
+      }
+    },
+    "size": 1.1,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:player.block_interaction_range",
+          "value": 0.5,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Every wright starts with a wrench.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Workshop \u2022 Origin \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "gearwork_0": {
+    "title": {
+      "text": "Steady Hands",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+5% Block Break Speed",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "create:shaft"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:player.block_break_speed",
+          "value": 0.05,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Measure twice.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Workshop \u2022 Gearwork \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "gearwork_1": {
+    "title": {
+      "text": "Overclock",
+      "color": "#d4a25a",
+      "bold": true
+    },
+    "description": [
+      "",
+      {
+        "text": "\u2726 Machines within 6 blocks run 2x speed",
+        "color": "light_purple"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "create:cogwheel"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "goal"
+      }
+    },
+    "size": 1.1,
+    "cost": 2,
+    "rewards": [
+      {
+        "type": "kskills_perks:perk",
+        "data": {
+          "perk": "overclock",
+          "level": 1
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Your machines work harder when you're watching.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Workshop \u2022 Gearwork \u2022 Cost 2",
+        "color": "dark_aqua"
+      }
+    ],
+    "required_mods": [
+      "kskills_perks"
+    ]
+  },
+  "gearwork_2": {
+    "title": {
+      "text": "Torque",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+0.5 Block Reach",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "create:large_cogwheel"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:player.block_interaction_range",
+          "value": 0.5,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Leverage.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Workshop \u2022 Gearwork \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "gearwork_3": {
+    "title": {
+      "text": "Gearing",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+1 Mining Efficiency",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "create:gearbox"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:player.mining_efficiency",
+          "value": 1,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "The right ratio.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Workshop \u2022 Gearwork \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "gearwork_s0": {
+    "title": {
+      "text": "Boilerplate",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+1 Armor",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "creativeengineering:steel_sheet"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.armor",
+          "value": 1,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Steel where it matters.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Workshop \u2022 Gearwork \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "gearwork_4": {
+    "title": {
+      "text": "Overclock II",
+      "color": "#d4a25a",
+      "bold": true
+    },
+    "description": [
+      "",
+      {
+        "text": "\u2726 Machines within 8 blocks run 3x speed",
+        "color": "light_purple"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "create:rotation_speed_controller"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "goal"
+      }
+    },
+    "size": 1.1,
+    "cost": 2,
+    "rewards": [
+      {
+        "type": "kskills_perks:perk",
+        "data": {
+          "perk": "overclock",
+          "level": 2
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Push the governor.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Workshop \u2022 Gearwork \u2022 Cost 2",
+        "color": "dark_aqua"
+      }
+    ],
+    "required_mods": [
+      "kskills_perks"
+    ]
+  },
+  "gearwork_5": {
+    "title": {
+      "text": "Tolerances",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+5% Block Break Speed",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "create:precision_mechanism"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:player.block_break_speed",
+          "value": 0.05,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "A thou is a mile.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Workshop \u2022 Gearwork \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "gearwork_6": {
+    "title": {
+      "text": "Spanner Reach",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+0.5 Block Reach",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "create:mechanical_arm"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:player.block_interaction_range",
+          "value": 0.5,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Get in there.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Workshop \u2022 Gearwork \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "gearwork_s1": {
+    "title": {
+      "text": "Gauge Reader",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+5% Experience Gained",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "create:goggles"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:experience_gained",
+          "value": 0.05,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "You read the machine, the machine reads you.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Workshop \u2022 Gearwork \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "gearwork_7": {
+    "title": {
+      "text": "Shop Discipline",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "-10% Anvil Repair Cost",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "create:brass_ingot"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:repair_cost",
+          "value": -0.1,
+          "operation": "multiply_base"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Clean bench, clean work.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Workshop \u2022 Gearwork \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "gearwork_8": {
+    "title": {
+      "text": "Clockwork Mind",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+1 Mining Efficiency",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "create:clockwork_bearing"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:player.mining_efficiency",
+          "value": 1,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "You think in gears now.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Workshop \u2022 Gearwork \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "gearwork_9": {
+    "title": {
+      "text": "Overclock III",
+      "color": "gold",
+      "bold": true
+    },
+    "description": [
+      "",
+      {
+        "text": "\u2726 Machines within 12 blocks run 5x speed\n",
+        "color": "light_purple"
+      },
+      {
+        "text": "+1 Block Reach",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "create:steam_engine"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "challenge"
+      }
+    },
+    "size": 1.3,
+    "cost": 4,
+    "rewards": [
+      {
+        "type": "kskills_perks:perk",
+        "data": {
+          "perk": "overclock",
+          "level": 3
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:player.block_interaction_range",
+          "value": 1,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Everything near you runs hot.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Workshop \u2022 Gearwork \u2022 Cost 4",
+        "color": "dark_aqua"
+      }
+    ],
+    "required_mods": [
+      "kskills_perks"
+    ]
+  },
+  "foundry_0": {
+    "title": {
+      "text": "Coke Hand",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "-15% Burning Time",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "creativeengineering:coal_coke"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.burning_time",
+          "value": -0.15,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Heat is a tool.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Workshop \u2022 Foundry \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "foundry_1": {
+    "title": {
+      "text": "Auto-Smelt",
+      "color": "#b0602c",
+      "bold": true
+    },
+    "description": [
+      "",
+      {
+        "text": "\u2726 50% chance mined ores drop their smelted result",
+        "color": "light_purple"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "creativeengineering:blast_furnace_bricks"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "goal"
+      }
+    },
+    "size": 1.1,
+    "cost": 2,
+    "rewards": [
+      {
+        "type": "kskills_perks:perk",
+        "data": {
+          "perk": "auto_smelt",
+          "level": 1
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Ore comes out ingots.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Workshop \u2022 Foundry \u2022 Cost 2",
+        "color": "dark_aqua"
+      }
+    ],
+    "required_mods": [
+      "kskills_perks"
+    ]
+  },
+  "foundry_2": {
+    "title": {
+      "text": "Cast Iron",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+1 Armor",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "creativeengineering:cast_iron_ingot"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.armor",
+          "value": 1,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Brittle, but heavy.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Workshop \u2022 Foundry \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "foundry_3": {
+    "title": {
+      "text": "Annealed",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+1 Armor Toughness",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "creativeengineering:blister_steel_ingot"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.armor_toughness",
+          "value": 1,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Slow cooling, hard heart.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Workshop \u2022 Foundry \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "foundry_s0": {
+    "title": {
+      "text": "Fireproof",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "-15% Burning Time",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:magma_cream"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.burning_time",
+          "value": -0.15,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Used to the heat.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Workshop \u2022 Foundry \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "foundry_4": {
+    "title": {
+      "text": "Forge Lungs",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "-15% Burning Time",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:blast_furnace"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.burning_time",
+          "value": -0.15,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Breathing smoke for years.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Workshop \u2022 Foundry \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "foundry_5": {
+    "title": {
+      "text": "Steelwright",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+2% Damage Resistance",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "creativeengineering:steel_ingot"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "hallmarked:damage_resistance",
+          "value": 0.02,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Good steel saves lives.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Workshop \u2022 Foundry \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "foundry_6": {
+    "title": {
+      "text": "Smith's Eye",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "-10% Anvil Repair Cost",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:smithing_table"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:repair_cost",
+          "value": -0.1,
+          "operation": "multiply_base"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Spot the flaw before it fails.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Workshop \u2022 Foundry \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "foundry_s1": {
+    "title": {
+      "text": "Ironmonger",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+10% Knockback Resistance",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:iron_block"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.knockback_resistance",
+          "value": 0.1,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Heavy as your stock.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Workshop \u2022 Foundry \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "foundry_7": {
+    "title": {
+      "text": "Heavy Plate",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+1 Armor",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "creativeengineering:steel_gear"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.armor",
+          "value": 1,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Wear the work.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Workshop \u2022 Foundry \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "foundry_8": {
+    "title": {
+      "text": "Quench",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+1 Armor Toughness",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:water_bucket"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.armor_toughness",
+          "value": 1,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Hiss.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Workshop \u2022 Foundry \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "foundry_9": {
+    "title": {
+      "text": "Master Smith",
+      "color": "gold",
+      "bold": true
+    },
+    "description": [
+      "",
+      {
+        "text": "+4% Damage Resistance\n",
+        "color": "green"
+      },
+      {
+        "text": "-15% Anvil Repair Cost\n",
+        "color": "green"
+      },
+      {
+        "text": "+1 Armor Toughness",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "creativeengineering:steel_ingot"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "challenge"
+      }
+    },
+    "size": 1.3,
+    "cost": 4,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "hallmarked:damage_resistance",
+          "value": 0.04,
+          "operation": "add"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:repair_cost",
+          "value": -0.15,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.armor_toughness",
+          "value": 1,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "The Guild's finest hands.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Workshop \u2022 Foundry \u2022 Cost 4",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "field_works_0": {
+    "title": {
+      "text": "Assayer",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+0.25 Luck",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "cultivar:assaying_engine"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.luck",
+          "value": 0.25,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Read the soil.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Workshop \u2022 Field Works \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "field_works_1": {
+    "title": {
+      "text": "Limed Soil",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+5% Natural Regeneration",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "cultivar:agricultural_lime"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:natural_regeneration",
+          "value": 0.05,
+          "operation": "multiply_base"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Sweeten the ground.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Workshop \u2022 Field Works \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "field_works_2": {
+    "title": {
+      "text": "Cloche Keeper",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+10% Eating Speed",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "cultivar:bell_cloche"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:consuming_speed",
+          "value": 0.1,
+          "operation": "multiply_base"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Glass and patience.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Workshop \u2022 Field Works \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "field_works_3": {
+    "title": {
+      "text": "Mechanised Rows",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+1 Max Health",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "create:mechanical_harvester"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 1,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Let the harvester walk.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Workshop \u2022 Field Works \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "field_works_s0": {
+    "title": {
+      "text": "Plough",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+10% Shovel Speed",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "create:mechanical_plough"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:shovel_speed",
+          "value": 0.1,
+          "operation": "multiply_base"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Break the ground fast.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Workshop \u2022 Field Works \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "field_works_4": {
+    "title": {
+      "text": "Botanist",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+5% Experience Gained",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "cultivar:botanical_ledger"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:experience_gained",
+          "value": 0.05,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Every cross recorded.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Workshop \u2022 Field Works \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "field_works_5": {
+    "title": {
+      "text": "Compost Heap",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+5% Natural Regeneration",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "cultivar:compost"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:natural_regeneration",
+          "value": 0.05,
+          "operation": "multiply_base"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Nothing wasted.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Workshop \u2022 Field Works \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "field_works_6": {
+    "title": {
+      "text": "Seed Bank",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+0.25 Luck",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:wheat_seeds"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.luck",
+          "value": 0.25,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "The good strains.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Workshop \u2022 Field Works \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "field_works_s1": {
+    "title": {
+      "text": "Orchard",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+1 Max Health",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:apple"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 1,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Planted for your grandchildren.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Workshop \u2022 Field Works \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "field_works_7": {
+    "title": {
+      "text": "Irrigation",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+1 Max Health",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "create:fluid_pipe"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 1,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Water where it's wanted.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Workshop \u2022 Field Works \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "field_works_8": {
+    "title": {
+      "text": "Brass Dial",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+5% Experience Gained",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "cultivar:brass_dial"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:experience_gained",
+          "value": 0.05,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Measured growth.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Workshop \u2022 Field Works \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "field_works_9": {
+    "title": {
+      "text": "Green Thumb III",
+      "color": "gold",
+      "bold": true
+    },
+    "description": [
+      "",
+      {
+        "text": "\u2726 Crops within 9 blocks grow ~4x faster\n",
+        "color": "light_purple"
+      },
+      {
+        "text": "+0.5 Luck",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "cultivar:chromatic_assaying_engine"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "challenge"
+      }
+    },
+    "size": 1.3,
+    "cost": 4,
+    "rewards": [
+      {
+        "type": "kskills_perks:perk",
+        "data": {
+          "perk": "crop_growth",
+          "level": 3
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.luck",
+          "value": 0.5,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "The Guild's own farms, at your elbow.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Workshop \u2022 Field Works \u2022 Cost 4",
+        "color": "dark_aqua"
+      }
+    ],
+    "required_mods": [
+      "kskills_perks"
+    ]
+  },
+  "excavation_0": {
+    "title": {
+      "text": "Drill Bit",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+5% Mining Speed",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "create:mechanical_drill"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:mining_speed",
+          "value": 0.05,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Spinning steel.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Workshop \u2022 Excavation \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "excavation_1": {
+    "title": {
+      "text": "Chain Mining",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+8 Ultimine Max Blocks",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:chain"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "ftbultimine:max_blocks_modifier",
+          "value": 8,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "One swing, the whole vein.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Workshop \u2022 Excavation \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "excavation_2": {
+    "title": {
+      "text": "Less Sweat",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "-2 Ultimine Exhaustion",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:bread"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "ftbultimine:exhaustion_modifier",
+          "value": -2,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Machines do the heavy part.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Workshop \u2022 Excavation \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "excavation_3": {
+    "title": {
+      "text": "Bore",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+5% Mining Speed",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "create:andesite_alloy"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:mining_speed",
+          "value": 0.05,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Through, not around.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Workshop \u2022 Excavation \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "excavation_s0": {
+    "title": {
+      "text": "Blast Crew",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+20% Blast Knockback Resistance",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:tnt"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.explosion_knockback_resistance",
+          "value": 0.2,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Stand back.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Workshop \u2022 Excavation \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "excavation_4": {
+    "title": {
+      "text": "Bigger Bites",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+16 Ultimine Max Blocks",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:raw_iron_block"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "ftbultimine:max_blocks_modifier",
+          "value": 16,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Take the whole seam.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Workshop \u2022 Excavation \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "excavation_5": {
+    "title": {
+      "text": "Quick Reset",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "-5 Ultimine Cooldown (ticks)",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:clock"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "ftbultimine:cooldown_modifier",
+          "value": -5,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Again.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Workshop \u2022 Excavation \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "excavation_6": {
+    "title": {
+      "text": "Shaft Sinker",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+1 Mining Efficiency",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:rail"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:player.mining_efficiency",
+          "value": 1,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Straight down, carefully.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Workshop \u2022 Excavation \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "excavation_s1": {
+    "title": {
+      "text": "Tunnel Light",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+0.25 Luck",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:lantern"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.luck",
+          "value": 0.25,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "You see the glint first.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Workshop \u2022 Excavation \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "excavation_7": {
+    "title": {
+      "text": "Pneumatics",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+5% Mining Speed",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "create:encased_fan"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:mining_speed",
+          "value": 0.05,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Blow the dust out.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Workshop \u2022 Excavation \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "excavation_8": {
+    "title": {
+      "text": "Lean Crew",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "-2 Ultimine Exhaustion",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:cooked_beef"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "ftbultimine:exhaustion_modifier",
+          "value": -2,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Fed men dig faster.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Workshop \u2022 Excavation \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "excavation_9": {
+    "title": {
+      "text": "Strip Mine",
+      "color": "gold",
+      "bold": true
+    },
+    "description": [
+      "",
+      {
+        "text": "+32 Ultimine Max Blocks\n",
+        "color": "green"
+      },
+      {
+        "text": "+15% Mining Speed",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "create:mechanical_drill"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "challenge"
+      }
+    },
+    "size": 1.3,
+    "cost": 4,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "ftbultimine:max_blocks_modifier",
+          "value": 32,
+          "operation": "add"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:mining_speed",
+          "value": 0.15,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Take the mountain home.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Workshop \u2022 Excavation \u2022 Cost 4",
+        "color": "dark_aqua"
+      }
+    ]
+  }
+}

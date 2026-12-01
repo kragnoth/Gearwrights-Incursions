@@ -1,0 +1,33 @@
+{
+  "parent": "reality_incursions:ledger/blood/root",
+  "display": {
+    "icon": {
+      "id": "neovitae:blood_orb_master"
+    },
+    "title": {
+      "text": "Master's Orb"
+    },
+    "description": {
+      "text": "+3 Blood points",
+      "color": "#c62828"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "neovitae:blood_orb_master"
+          }
+        ]
+      }
+    }
+  },
+  "rewards": {
+    "function": "reality_incursions:ledger/blood/3"
+  }
+}

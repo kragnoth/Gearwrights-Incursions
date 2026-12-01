@@ -1,0 +1,2528 @@
+{
+  "root": {
+    "title": {
+      "text": "First Drop",
+      "color": "#c62828",
+      "bold": true
+    },
+    "description": [
+      "",
+      {
+        "text": "+5% Self-Sacrifice Yield",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "neovitae:blood_orb_weak"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "goal"
+      }
+    },
+    "size": 1.1,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "neovitae:bonus_self_sacrifice",
+          "value": 5,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Nothing crosses for free.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Blood \u2022 Origin \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "altar_0": {
+    "title": {
+      "text": "Offering",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+5% Altar Sacrifice LP",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "neovitae:ara_vitae"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "neovitae:bonus_sacrifice",
+          "value": 5,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Give.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Blood \u2022 Altar \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "altar_1": {
+    "title": {
+      "text": "Steady Rite",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+1 Max Health",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "neovitae:rune_blank"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 1,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "The rite takes as long as it takes.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Blood \u2022 Altar \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "altar_2": {
+    "title": {
+      "text": "Tithe",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+5% Altar Sacrifice LP",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "neovitae:rune_sacrifice"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "neovitae:bonus_sacrifice",
+          "value": 5,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "A tenth, then more.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Blood \u2022 Altar \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "altar_3": {
+    "title": {
+      "text": "Incense",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+10% Natural Regeneration",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "neovitae:incense_altar"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:natural_regeneration",
+          "value": 0.1,
+          "operation": "multiply_base"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Smoke and patience.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Blood \u2022 Altar \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "altar_s0": {
+    "title": {
+      "text": "Ritual Diviner",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+5% Experience Gained",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "neovitae:ritual_diviner"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:experience_gained",
+          "value": 0.05,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "See the shape before you build it.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Blood \u2022 Altar \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "altar_4": {
+    "title": {
+      "text": "Runecutter",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+10% Altar Sacrifice LP",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "neovitae:rune_capacity"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "neovitae:bonus_sacrifice",
+          "value": 10,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Deeper grooves.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Blood \u2022 Altar \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "altar_5": {
+    "title": {
+      "text": "Kept Vigil",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+1 Max Health",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:candle"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 1,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "The lamp stays lit.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Blood \u2022 Altar \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "altar_6": {
+    "title": {
+      "text": "Bloodstone",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+10% Altar Sacrifice LP",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "neovitae:bloodstone_brick"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "neovitae:bonus_sacrifice",
+          "value": 10,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Stone that drinks.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Blood \u2022 Altar \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "altar_s1": {
+    "title": {
+      "text": "Imperfect Rite",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+0.25 Luck",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "neovitae:imperfect_ritual_stone"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.luck",
+          "value": 0.25,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Close enough, sometimes.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Blood \u2022 Altar \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "altar_7": {
+    "title": {
+      "text": "Activation",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+10% Spiritus Gain",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "neovitae:activation_crystal_weak"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "neovitae:bonus_spiritus",
+          "value": 10,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Wake the circle.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Blood \u2022 Altar \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "altar_8": {
+    "title": {
+      "text": "Master Stone",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+2 Max Health",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "neovitae:master_ritual_stone"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 2,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "The centre holds.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Blood \u2022 Altar \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "altar_9": {
+    "title": {
+      "text": "Penitent's Toll",
+      "color": "gold",
+      "bold": true
+    },
+    "description": [
+      "",
+      {
+        "text": "+20% Altar Sacrifice LP\n",
+        "color": "green"
+      },
+      {
+        "text": "+15% Spiritus Gain",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "neovitae:blood_orb_magician"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "challenge"
+      }
+    },
+    "size": 1.3,
+    "cost": 4,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "neovitae:bonus_sacrifice",
+          "value": 20,
+          "operation": "add"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "neovitae:bonus_spiritus",
+          "value": 15,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Paid in full, and then some.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Blood \u2022 Altar \u2022 Cost 4",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "offering_0": {
+    "title": {
+      "text": "Steel Nerve",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+10% Self-Sacrifice Yield",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "neovitae:throwing_dagger"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "neovitae:bonus_self_sacrifice",
+          "value": 10,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "It only hurts at first.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Blood \u2022 Offering \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "offering_1": {
+    "title": {
+      "text": "Thick Blood",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+2 Max Health",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:red_dye"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 2,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "More to give.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Blood \u2022 Offering \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "offering_2": {
+    "title": {
+      "text": "Penance",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+10% Self-Sacrifice Yield",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:red_candle"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "neovitae:bonus_self_sacrifice",
+          "value": 10,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Each cut a payment.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Blood \u2022 Offering \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "offering_3": {
+    "title": {
+      "text": "Clot",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+10% Healing Received",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:rotten_flesh"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:healing_received",
+          "value": 0.1,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Stop the flow.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Blood \u2022 Offering \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "offering_s0": {
+    "title": {
+      "text": "Regrowth",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+10% Natural Regeneration",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:sweet_berries"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:natural_regeneration",
+          "value": 0.1,
+          "operation": "multiply_base"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "It comes back.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Blood \u2022 Offering \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "offering_4": {
+    "title": {
+      "text": "Martyr's Tally",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+25% Self-Sacrifice Multiplier",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "neovitae:blood_orb_apprentice"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "neovitae:player.self_sacrifice_multiplier",
+          "value": 0.25,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Count every drop.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Blood \u2022 Offering \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "offering_5": {
+    "title": {
+      "text": "Scar Tissue",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+2 Max Health",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:leather"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 2,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Healed over, stronger.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Blood \u2022 Offering \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "offering_6": {
+    "title": {
+      "text": "Soul Siphon",
+      "color": "#ad1457",
+      "bold": true
+    },
+    "description": [
+      "",
+      {
+        "text": "\u2726 Kills heal you and feed your NeoVitae soul network",
+        "color": "light_purple"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:soul_lantern"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "goal"
+      }
+    },
+    "size": 1.1,
+    "cost": 2,
+    "rewards": [
+      {
+        "type": "kskills_perks:perk",
+        "data": {
+          "perk": "soul_siphon",
+          "level": 1
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Their life, your debt paid.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Blood \u2022 Offering \u2022 Cost 2",
+        "color": "dark_aqua"
+      }
+    ],
+    "required_mods": [
+      "kskills_perks"
+    ]
+  },
+  "offering_s1": {
+    "title": {
+      "text": "Stoic",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+10% Knockback Resistance",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:shield"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.knockback_resistance",
+          "value": 0.1,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Bleed standing.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Blood \u2022 Offering \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "offering_7": {
+    "title": {
+      "text": "Bleed Well",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+10% Self-Sacrifice Yield",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:glass_bottle"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "neovitae:bonus_self_sacrifice",
+          "value": 10,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Clean cuts.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Blood \u2022 Offering \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "offering_8": {
+    "title": {
+      "text": "Overflow",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+15% Overheal",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:golden_apple"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:overheal",
+          "value": 0.15,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "More life than fits.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Blood \u2022 Offering \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "offering_9": {
+    "title": {
+      "text": "Martyr",
+      "color": "gold",
+      "bold": true
+    },
+    "description": [
+      "",
+      {
+        "text": "+25% Self-Sacrifice Multiplier\n",
+        "color": "green"
+      },
+      {
+        "text": "+20% Self-Sacrifice Yield\n",
+        "color": "green"
+      },
+      {
+        "text": "+2 Max Health",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "neovitae:blood_orb_master"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "challenge"
+      }
+    },
+    "size": 1.3,
+    "cost": 4,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "neovitae:player.self_sacrifice_multiplier",
+          "value": 0.25,
+          "operation": "add"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "neovitae:bonus_self_sacrifice",
+          "value": 20,
+          "operation": "add"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 2,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "All of it, gladly.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Blood \u2022 Offering \u2022 Cost 4",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "sigils_0": {
+    "title": {
+      "text": "Bound Water",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+5% Sigil Cost Reduction",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "neovitae:sigil_water"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "neovitae:sigil_cost_reduction",
+          "value": 5,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Cheap miracles.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Blood \u2022 Sigils \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "sigils_1": {
+    "title": {
+      "text": "Bound Air",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "-10% Fall Damage Taken",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "neovitae:sigil_air"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.fall_damage_multiplier",
+          "value": -0.1,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Lighter on your feet.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Blood \u2022 Sigils \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "sigils_2": {
+    "title": {
+      "text": "Bound Lava",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+5% Sigil Cost Reduction",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "neovitae:sigil_lava"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "neovitae:sigil_cost_reduction",
+          "value": 5,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Fire on tap.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Blood \u2022 Sigils \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "sigils_3": {
+    "title": {
+      "text": "Scribe",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+5% Experience Gained",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "neovitae:lex_vitae"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:experience_gained",
+          "value": 0.05,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Write the binding small.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Blood \u2022 Sigils \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "sigils_s0": {
+    "title": {
+      "text": "Spiritus Gem",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+10% Spiritus Gain",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "neovitae:spiritus_gem_petty"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "neovitae:bonus_spiritus",
+          "value": 10,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Hold the will.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Blood \u2022 Sigils \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "sigils_4": {
+    "title": {
+      "text": "Bound Void",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+5% Sigil Cost Reduction",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "neovitae:sigil_void"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "neovitae:sigil_cost_reduction",
+          "value": 5,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Swallow it.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Blood \u2022 Sigils \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "sigils_5": {
+    "title": {
+      "text": "Tabula",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+10% Spiritus Gain",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "neovitae:tabula_vitae"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "neovitae:bonus_spiritus",
+          "value": 10,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "A slate for souls.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Blood \u2022 Sigils \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "sigils_6": {
+    "title": {
+      "text": "Efficient Bind",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+5% Sigil Cost Reduction",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "neovitae:sigil_holding"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "neovitae:sigil_cost_reduction",
+          "value": 5,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Less LP per wonder.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Blood \u2022 Sigils \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "sigils_s1": {
+    "title": {
+      "text": "Alchemist",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+5% Cooldown Reduction",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "neovitae:alchemy_array"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:cooldown_reduction",
+          "value": 0.05,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Arrays, not recipes.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Blood \u2022 Sigils \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "sigils_7": {
+    "title": {
+      "text": "Demonite",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+1 Armor Toughness",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "neovitae:demonite_fragment"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.armor_toughness",
+          "value": 1,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Hard-won metal.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Blood \u2022 Sigils \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "sigils_8": {
+    "title": {
+      "text": "Hellfire",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+10% Spiritus Gain",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "neovitae:hellfire_forge"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "neovitae:bonus_spiritus",
+          "value": 10,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Forged in will.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Blood \u2022 Sigils \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "sigils_9": {
+    "title": {
+      "text": "Bound Sigils",
+      "color": "gold",
+      "bold": true
+    },
+    "description": [
+      "",
+      {
+        "text": "+15% Sigil Cost Reduction\n",
+        "color": "green"
+      },
+      {
+        "text": "+15% Spiritus Gain",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "neovitae:sigil_magnetism"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "challenge"
+      }
+    },
+    "size": 1.3,
+    "cost": 4,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "neovitae:sigil_cost_reduction",
+          "value": 15,
+          "operation": "add"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "neovitae:bonus_spiritus",
+          "value": 15,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Every sigil half price.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Blood \u2022 Sigils \u2022 Cost 4",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "sanguine_0": {
+    "title": {
+      "text": "Thirst",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+2% Lifesteal",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:iron_sword"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "caverns_and_chasms:lifesteal",
+          "value": 0.02,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Take a little back.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Blood \u2022 Sanguine \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "sanguine_1": {
+    "title": {
+      "text": "Blood Shield",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+0.25 Blood Shield",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "neovitae:blood_orb_weak"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "neovitae:blood_shield",
+          "value": 0.25,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Wear it.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Blood \u2022 Sanguine \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "sanguine_2": {
+    "title": {
+      "text": "Red Edge",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+0.5 Attack Damage",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:redstone"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.attack_damage",
+          "value": 0.5,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Wet steel.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Blood \u2022 Sanguine \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "sanguine_3": {
+    "title": {
+      "text": "Siphon",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+1 Blood Siphon",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:glass_bottle"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "neovitae:blood_siphon",
+          "value": 1,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Drink deep.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Blood \u2022 Sanguine \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "sanguine_s0": {
+    "title": {
+      "text": "Gore",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+5% Armor Shred",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:rotten_flesh"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:armor_shred",
+          "value": 0.05,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Open them up.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Blood \u2022 Sanguine \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "sanguine_4": {
+    "title": {
+      "text": "Bloodrush",
+      "color": "#b71c1c",
+      "bold": true
+    },
+    "description": [
+      "",
+      {
+        "text": "\u2726 Kills stack +5% attack speed and damage for 8s (max 5)",
+        "color": "light_purple"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:wither_rose"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "goal"
+      }
+    },
+    "size": 1.1,
+    "cost": 2,
+    "rewards": [
+      {
+        "type": "kskills_perks:perk",
+        "data": {
+          "perk": "bloodrush",
+          "level": 1
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Every kill makes you faster.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Blood \u2022 Sanguine \u2022 Cost 2",
+        "color": "dark_aqua"
+      }
+    ],
+    "required_mods": [
+      "kskills_perks"
+    ]
+  },
+  "sanguine_5": {
+    "title": {
+      "text": "Leech",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+2% Life Steal",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:spider_eye"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:life_steal",
+          "value": 0.02,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Heal on the hit.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Blood \u2022 Sanguine \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "sanguine_6": {
+    "title": {
+      "text": "Crimson Ward",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+0.5 Blood Shield",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:red_stained_glass"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "neovitae:blood_shield",
+          "value": 0.5,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Blood hardens.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Blood \u2022 Sanguine \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "sanguine_s1": {
+    "title": {
+      "text": "Hunger",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+10% Eating Speed",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:cooked_beef"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:consuming_speed",
+          "value": 0.1,
+          "operation": "multiply_base"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Always hungry now.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Blood \u2022 Sanguine \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "sanguine_7": {
+    "title": {
+      "text": "Feral",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+10% Crit Damage",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:bone"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:crit_damage",
+          "value": 0.1,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Smell it.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Blood \u2022 Sanguine \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "sanguine_8": {
+    "title": {
+      "text": "Deep Siphon",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+2 Blood Siphon",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:honey_bottle"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "neovitae:blood_siphon",
+          "value": 2,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "More.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Blood \u2022 Sanguine \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "sanguine_9": {
+    "title": {
+      "text": "Sentient",
+      "color": "gold",
+      "bold": true
+    },
+    "description": [
+      "",
+      {
+        "text": "+4% Lifesteal\n",
+        "color": "green"
+      },
+      {
+        "text": "+1 Blood Shield\n",
+        "color": "green"
+      },
+      {
+        "text": "+1 Attack Damage",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "neovitae:sentient_sword"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "challenge"
+      }
+    },
+    "size": 1.3,
+    "cost": 4,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "caverns_and_chasms:lifesteal",
+          "value": 0.04,
+          "operation": "add"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "neovitae:blood_shield",
+          "value": 1,
+          "operation": "add"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.attack_damage",
+          "value": 1,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "The blade remembers who it fed.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Blood \u2022 Sanguine \u2022 Cost 4",
+        "color": "dark_aqua"
+      }
+    ]
+  }
+}

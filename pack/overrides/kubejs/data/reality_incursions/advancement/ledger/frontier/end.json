@@ -1,0 +1,29 @@
+{
+  "parent": "reality_incursions:ledger/frontier/root",
+  "display": {
+    "icon": {
+      "id": "minecraft:end_stone"
+    },
+    "title": {
+      "text": "The Far Gate"
+    },
+    "description": {
+      "text": "+3 Frontier points",
+      "color": "#e57373"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:changed_dimension",
+      "conditions": {
+        "to": "minecraft:the_end"
+      }
+    }
+  },
+  "rewards": {
+    "function": "reality_incursions:ledger/frontier/3"
+  }
+}

@@ -1,0 +1,248 @@
+{
+  "root": {
+    "x": 0,
+    "y": 0,
+    "definition": "root",
+    "root": true
+  },
+  "gearwork_0": {
+    "x": 0,
+    "y": -70,
+    "definition": "gearwork_0"
+  },
+  "gearwork_1": {
+    "x": 0,
+    "y": -122,
+    "definition": "gearwork_1"
+  },
+  "gearwork_2": {
+    "x": 0,
+    "y": -174,
+    "definition": "gearwork_2"
+  },
+  "gearwork_3": {
+    "x": 0,
+    "y": -226,
+    "definition": "gearwork_3"
+  },
+  "gearwork_s0": {
+    "x": 58,
+    "y": -226,
+    "definition": "gearwork_s0"
+  },
+  "gearwork_4": {
+    "x": 0,
+    "y": -278,
+    "definition": "gearwork_4"
+  },
+  "gearwork_5": {
+    "x": 0,
+    "y": -330,
+    "definition": "gearwork_5"
+  },
+  "gearwork_6": {
+    "x": 0,
+    "y": -382,
+    "definition": "gearwork_6"
+  },
+  "gearwork_s1": {
+    "x": -58,
+    "y": -382,
+    "definition": "gearwork_s1"
+  },
+  "gearwork_7": {
+    "x": 0,
+    "y": -434,
+    "definition": "gearwork_7"
+  },
+  "gearwork_8": {
+    "x": 0,
+    "y": -486,
+    "definition": "gearwork_8"
+  },
+  "gearwork_9": {
+    "x": 0,
+    "y": -538,
+    "definition": "gearwork_9"
+  },
+  "foundry_0": {
+    "x": 70,
+    "y": 0,
+    "definition": "foundry_0"
+  },
+  "foundry_1": {
+    "x": 122,
+    "y": 0,
+    "definition": "foundry_1"
+  },
+  "foundry_2": {
+    "x": 174,
+    "y": 0,
+    "definition": "foundry_2"
+  },
+  "foundry_3": {
+    "x": 226,
+    "y": 0,
+    "definition": "foundry_3"
+  },
+  "foundry_s0": {
+    "x": 226,
+    "y": 58,
+    "definition": "foundry_s0"
+  },
+  "foundry_4": {
+    "x": 278,
+    "y": 0,
+    "definition": "foundry_4"
+  },
+  "foundry_5": {
+    "x": 330,
+    "y": 0,
+    "definition": "foundry_5"
+  },
+  "foundry_6": {
+    "x": 382,
+    "y": 0,
+    "definition": "foundry_6"
+  },
+  "foundry_s1": {
+    "x": 382,
+    "y": -58,
+    "definition": "foundry_s1"
+  },
+  "foundry_7": {
+    "x": 434,
+    "y": 0,
+    "definition": "foundry_7"
+  },
+  "foundry_8": {
+    "x": 486,
+    "y": 0,
+    "definition": "foundry_8"
+  },
+  "foundry_9": {
+    "x": 538,
+    "y": 0,
+    "definition": "foundry_9"
+  },
+  "field_works_0": {
+    "x": 0,
+    "y": 70,
+    "definition": "field_works_0"
+  },
+  "field_works_1": {
+    "x": 0,
+    "y": 122,
+    "definition": "field_works_1"
+  },
+  "field_works_2": {
+    "x": 0,
+    "y": 174,
+    "definition": "field_works_2"
+  },
+  "field_works_3": {
+    "x": 0,
+    "y": 226,
+    "definition": "field_works_3"
+  },
+  "field_works_s0": {
+    "x": -58,
+    "y": 226,
+    "definition": "field_works_s0"
+  },
+  "field_works_4": {
+    "x": 0,
+    "y": 278,
+    "definition": "field_works_4"
+  },
+  "field_works_5": {
+    "x": 0,
+    "y": 330,
+    "definition": "field_works_5"
+  },
+  "field_works_6": {
+    "x": 0,
+    "y": 382,
+    "definition": "field_works_6"
+  },
+  "field_works_s1": {
+    "x": 58,
+    "y": 382,
+    "definition": "field_works_s1"
+  },
+  "field_works_7": {
+    "x": 0,
+    "y": 434,
+    "definition": "field_works_7"
+  },
+  "field_works_8": {
+    "x": 0,
+    "y": 486,
+    "definition": "field_works_8"
+  },
+  "field_works_9": {
+    "x": 0,
+    "y": 538,
+    "definition": "field_works_9"
+  },
+  "excavation_0": {
+    "x": -70,
+    "y": 0,
+    "definition": "excavation_0"
+  },
+  "excavation_1": {
+    "x": -122,
+    "y": 0,
+    "definition": "excavation_1"
+  },
+  "excavation_2": {
+    "x": -174,
+    "y": 0,
+    "definition": "excavation_2"
+  },
+  "excavation_3": {
+    "x": -226,
+    "y": 0,
+    "definition": "excavation_3"
+  },
+  "excavation_s0": {
+    "x": -226,
+    "y": -58,
+    "definition": "excavation_s0"
+  },
+  "excavation_4": {
+    "x": -278,
+    "y": 0,
+    "definition": "excavation_4"
+  },
+  "excavation_5": {
+    "x": -330,
+    "y": 0,
+    "definition": "excavation_5"
+  },
+  "excavation_6": {
+    "x": -382,
+    "y": 0,
+    "definition": "excavation_6"
+  },
+  "excavation_s1": {
+    "x": -382,
+    "y": 58,
+    "definition": "excavation_s1"
+  },
+  "excavation_7": {
+    "x": -434,
+    "y": 0,
+    "definition": "excavation_7"
+  },
+  "excavation_8": {
+    "x": -486,
+    "y": 0,
+    "definition": "excavation_8"
+  },
+  "excavation_9": {
+    "x": -538,
+    "y": 0,
+    "definition": "excavation_9"
+  }
+}

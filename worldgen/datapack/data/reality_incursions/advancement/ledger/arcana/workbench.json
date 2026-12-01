@@ -1,0 +1,33 @@
+{
+  "parent": "reality_incursions:ledger/arcana/root",
+  "display": {
+    "icon": {
+      "id": "thaumaturge:arcane_workbench"
+    },
+    "title": {
+      "text": "Arcane Workbench"
+    },
+    "description": {
+      "text": "+1 Arcana point",
+      "color": "#b388ff"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "thaumaturge:arcane_workbench"
+          }
+        ]
+      }
+    }
+  },
+  "rewards": {
+    "function": "reality_incursions:ledger/arcana/1"
+  }
+}

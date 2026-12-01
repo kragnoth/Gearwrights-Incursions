@@ -278,7 +278,7 @@
 			id: "1D2D1B253C070038"
 			rewards: [
 				{
-					command: "/puffish_skills points add {p} kskills:skill_tree 1"
+					command: "/puffish_skills points add {p} kskills:homestead 1"
 					id: "19AE2B1B95938603"
 					permission_level: 2
 					silent: true

@@ -1,0 +1,26 @@
+{
+  "parent": "reality_incursions:ledger/frontier/root",
+  "display": {
+    "icon": {
+      "id": "minecraft:white_banner"
+    },
+    "title": {
+      "text": "Hero of the Village"
+    },
+    "description": {
+      "text": "+3 Frontier points",
+      "color": "#e57373"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:hero_of_the_village"
+    }
+  },
+  "rewards": {
+    "function": "reality_incursions:ledger/frontier/3"
+  }
+}

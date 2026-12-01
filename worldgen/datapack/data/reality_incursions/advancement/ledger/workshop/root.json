@@ -1,0 +1,23 @@
+{
+  "parent": "reality_incursions:ledger/root",
+  "display": {
+    "icon": {
+      "id": "create:cogwheel"
+    },
+    "title": {
+      "text": "Workshop",
+      "color": "#c08a4a"
+    },
+    "description": {
+      "text": "The Guild's way: engines, steel, machinery. Levels from crafting Create, Creative Engineering and Cog & Cultivar parts. Foundation-Master Gale would approve."
+    },
+    "frame": "task",
+    "show_toast": false,
+    "announce_to_chat": false
+  },
+  "criteria": {
+    "start": {
+      "trigger": "minecraft:tick"
+    }
+  }
+}

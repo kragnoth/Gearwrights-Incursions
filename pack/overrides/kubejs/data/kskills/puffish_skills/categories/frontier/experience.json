@@ -1,0 +1,206 @@
+{
+  "level_limit": 60,
+  "experience_per_level": {
+    "type": "expression",
+    "data": {
+      "expression": "30 + level * 1.2"
+    }
+  },
+  "sources": [
+    {
+      "type": "puffish_skills:kill_entity",
+      "data": {
+        "variables": {
+          "hp": {
+            "operations": [
+              {
+                "type": "get_killed_living_entity"
+              },
+              {
+                "type": "get_max_health"
+              }
+            ]
+          },
+          "xp": {
+            "operations": [
+              {
+                "type": "get_dropped_experience"
+              }
+            ]
+          }
+        },
+        "experience": "xp + min(hp, 200) * 0.15",
+        "anti_farming_per_chunk": {
+          "limit_per_chunk": 15,
+          "reset_after_seconds": 300
+        }
+      }
+    },
+    {
+      "type": "puffish_skills:deal_damage",
+      "data": {
+        "variables": {
+          "dmg": {
+            "operations": [
+              {
+                "type": "get_dealt_damage"
+              }
+            ]
+          }
+        },
+        "experience": "min(dmg, 20) * 0.15",
+        "anti_farming_per_entity": {
+          "limit_per_entity": 20,
+          "reset_after_seconds": 300
+        }
+      }
+    },
+    {
+      "type": "puffish_skills:take_damage",
+      "data": {
+        "variables": {
+          "dmg": {
+            "operations": [
+              {
+                "type": "get_taken_damage"
+              }
+            ]
+          }
+        },
+        "experience": "min(dmg, 12) * 0.5"
+      }
+    },
+    {
+      "type": "puffish_skills:increase_stat",
+      "data": {
+        "variables": {
+          "ok": {
+            "operations": [
+              {
+                "type": "get_stat"
+              },
+              {
+                "type": "puffish_skills:test",
+                "data": {
+                  "stat": "minecraft.custom:minecraft.walk_one_cm"
+                }
+              }
+            ]
+          },
+          "amt": {
+            "operations": [
+              {
+                "type": "get_increase_amount"
+              }
+            ]
+          }
+        },
+        "experience": [
+          {
+            "condition": "ok",
+            "expression": "amt * 0.0002"
+          }
+        ]
+      }
+    },
+    {
+      "type": "puffish_skills:increase_stat",
+      "data": {
+        "variables": {
+          "ok": {
+            "operations": [
+              {
+                "type": "get_stat"
+              },
+              {
+                "type": "puffish_skills:test",
+                "data": {
+                  "stat": "minecraft.custom:minecraft.sprint_one_cm"
+                }
+              }
+            ]
+          },
+          "amt": {
+            "operations": [
+              {
+                "type": "get_increase_amount"
+              }
+            ]
+          }
+        },
+        "experience": [
+          {
+            "condition": "ok",
+            "expression": "amt * 0.0003"
+          }
+        ]
+      }
+    },
+    {
+      "type": "puffish_skills:increase_stat",
+      "data": {
+        "variables": {
+          "ok": {
+            "operations": [
+              {
+                "type": "get_stat"
+              },
+              {
+                "type": "puffish_skills:test",
+                "data": {
+                  "stat": "minecraft.custom:minecraft.swim_one_cm"
+                }
+              }
+            ]
+          },
+          "amt": {
+            "operations": [
+              {
+                "type": "get_increase_amount"
+              }
+            ]
+          }
+        },
+        "experience": [
+          {
+            "condition": "ok",
+            "expression": "amt * 0.0005"
+          }
+        ]
+      }
+    },
+    {
+      "type": "puffish_skills:increase_stat",
+      "data": {
+        "variables": {
+          "ok": {
+            "operations": [
+              {
+                "type": "get_stat"
+              },
+              {
+                "type": "puffish_skills:test",
+                "data": {
+                  "stat": "minecraft.custom:minecraft.aviate_one_cm"
+                }
+              }
+            ]
+          },
+          "amt": {
+            "operations": [
+              {
+                "type": "get_increase_amount"
+              }
+            ]
+          }
+        },
+        "experience": [
+          {
+            "condition": "ok",
+            "expression": "amt * 0.0001"
+          }
+        ]
+      }
+    }
+  ]
+}

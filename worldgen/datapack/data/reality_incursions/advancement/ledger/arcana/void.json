@@ -1,0 +1,33 @@
+{
+  "parent": "reality_incursions:ledger/arcana/root",
+  "display": {
+    "icon": {
+      "id": "thaumaturge:ingot_void"
+    },
+    "title": {
+      "text": "Void Metal"
+    },
+    "description": {
+      "text": "+3 Arcana points",
+      "color": "#b388ff"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "thaumaturge:ingot_void"
+          }
+        ]
+      }
+    }
+  },
+  "rewards": {
+    "function": "reality_incursions:ledger/arcana/3"
+  }
+}

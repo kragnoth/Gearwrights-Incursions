@@ -1,0 +1,61 @@
+{
+  "title": {
+    "text": "Spirits",
+    "color": "#5c6bc0",
+    "bold": true
+  },
+  "description": {
+    "text": "Brandt's way: tar, wax and the machine spirits between worlds. Levels from Tarbound crafting and from trading.",
+    "color": "gray",
+    "bold": false
+  },
+  "extra_description": [
+    "",
+    {
+      "text": "49 skills \u2022 62 points to master \u2022 Ledger milestones: 16 points",
+      "color": "dark_aqua"
+    }
+  ],
+  "icon": {
+    "type": "item",
+    "data": {
+      "item": "tarbound:tar_bucket"
+    }
+  },
+  "background": {
+    "texture": "minecraft:textures/block/black_concrete.png",
+    "width": 16,
+    "height": 16,
+    "position": "tile"
+  },
+  "colors": {
+    "connections": {
+      "locked": {
+        "fill": "#3a3a3a",
+        "stroke": "#000000"
+      },
+      "available": {
+        "fill": "#9a9a9a",
+        "stroke": "#000000"
+      },
+      "affordable": {
+        "fill": "#ffffff",
+        "stroke": "#000000"
+      },
+      "unlocked": {
+        "fill": "#5c6bc0",
+        "stroke": "#000000"
+      },
+      "excluded": {
+        "fill": "#6b1010",
+        "stroke": "#000000"
+      }
+    },
+    "points": {
+      "fill": "#5c6bc0",
+      "stroke": "#000000"
+    }
+  },
+  "unlocked_by_default": true,
+  "starting_points": 1
+}

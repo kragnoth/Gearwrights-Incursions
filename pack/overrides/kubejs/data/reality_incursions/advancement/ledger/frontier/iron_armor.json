@@ -1,0 +1,33 @@
+{
+  "parent": "reality_incursions:ledger/frontier/root",
+  "display": {
+    "icon": {
+      "id": "minecraft:iron_chestplate"
+    },
+    "title": {
+      "text": "Suited Up"
+    },
+    "description": {
+      "text": "+1 Frontier point",
+      "color": "#e57373"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:iron_chestplate"
+          }
+        ]
+      }
+    }
+  },
+  "rewards": {
+    "function": "reality_incursions:ledger/frontier/1"
+  }
+}

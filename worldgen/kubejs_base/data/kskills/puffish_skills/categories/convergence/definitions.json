@@ -1,0 +1,2636 @@
+{
+  "root": {
+    "title": {
+      "text": "The Thinning",
+      "color": "#ffd54f",
+      "bold": true
+    },
+    "description": [
+      "",
+      {
+        "text": "+0.25 Luck",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:ender_eye"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "goal"
+      }
+    },
+    "size": 1.1,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:tag",
+        "data": {
+          "tag": "convergence_seen"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.luck",
+          "value": 0.25,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Leaning grass. Warm stone. Voices in the boiler rooms.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Convergence \u2022 Origin \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "gale_0": {
+    "title": {
+      "text": "Foundations",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+1 Armor",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "create:andesite_casing"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.armor",
+          "value": 1,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Forty tons of steel, not a hair out of true.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Convergence \u2022 Gale \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "gale_1": {
+    "title": {
+      "text": "Bracing",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+5% Knockback Resistance",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "creativeengineering:steel_rod"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.knockback_resistance",
+          "value": 0.05,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Order a lot more bracing.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Convergence \u2022 Gale \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "gale_2": {
+    "title": {
+      "text": "Gate One",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+1 Armor Toughness",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:iron_bars"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.armor_toughness",
+          "value": 1,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "The ground under it hums.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Convergence \u2022 Gale \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "gale_3": {
+    "title": {
+      "text": "Riveter",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+1 Armor",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "creativeengineering:steel_sheet"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.armor",
+          "value": 1,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Tobin, riveter. Fell.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Convergence \u2022 Gale \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "gale_s0": {
+    "title": {
+      "text": "Survey Order",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+0.25 Luck",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:map"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.luck",
+          "value": 0.25,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "If you're not sure whether it's rock, it isn't.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Convergence \u2022 Gale \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "gale_4": {
+    "title": {
+      "text": "Circular No. 7",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+2 Max Health",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:paper"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 2,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Morale is a structural material.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Convergence \u2022 Gale \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "gale_5": {
+    "title": {
+      "text": "Frame",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+1 Armor Toughness",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "create:metal_girder"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.armor_toughness",
+          "value": 1,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "A hole is only as safe as its frame.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Convergence \u2022 Gale \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "gale_6": {
+    "title": {
+      "text": "Committee",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+5% Experience Gained",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:writable_book"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:experience_gained",
+          "value": 0.05,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Give me committees, and I'll give you a hole.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Convergence \u2022 Gale \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "gale_s1": {
+    "title": {
+      "text": "Gauge Card",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+5% Experience Gained",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:paper"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:experience_gained",
+          "value": 0.05,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Burn this card.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Convergence \u2022 Gale \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "gale_7": {
+    "title": {
+      "text": "Steel Will",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+5% Knockback Resistance",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "creativeengineering:steel_ingot"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.knockback_resistance",
+          "value": 0.05,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Hold.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Convergence \u2022 Gale \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "gale_8": {
+    "title": {
+      "text": "Headframe",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+2 Armor",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "create:rope_pulley"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.armor",
+          "value": 2,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "The proving grounds.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Convergence \u2022 Gale \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "gale_9": {
+    "title": {
+      "text": "Gale's Bracing",
+      "color": "gold",
+      "bold": true
+    },
+    "description": [
+      "",
+      {
+        "text": "\u2726 Machines within 14 blocks run 7x speed\n",
+        "color": "light_purple"
+      },
+      {
+        "text": "+4 Armor\n",
+        "color": "green"
+      },
+      {
+        "text": "+2 Armor Toughness\n",
+        "color": "green"
+      },
+      {
+        "text": "+20% Knockback Resistance",
+        "color": "green"
+      },
+      {
+        "text": "\n\u2726 Gale's Bank Shovel (arrives Unappraised)",
+        "color": "light_purple"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "create:cogwheel"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "challenge"
+      }
+    },
+    "size": 1.3,
+    "cost": 5,
+    "rewards": [
+      {
+        "type": "kskills_perks:perk",
+        "data": {
+          "perk": "overclock",
+          "level": 4
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.armor",
+          "value": 4,
+          "operation": "add"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.armor_toughness",
+          "value": 2,
+          "operation": "add"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.knockback_resistance",
+          "value": 0.2,
+          "operation": "add"
+        }
+      },
+      {
+        "type": "puffish_skills:tag",
+        "data": {
+          "tag": "faction_guild"
+        }
+      },
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "hallmarked generate for @s 1 unique=gales_bank_shovel"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Brace the gates. Hold the worlds apart.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Convergence \u2022 Gale \u2022 Cost 5 \u2022 You may follow only one researcher",
+        "color": "dark_aqua"
+      }
+    ],
+    "required_mods": [
+      "kskills_perks"
+    ]
+  },
+  "marsh_0": {
+    "title": {
+      "text": "Eastern Stake",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+0.25 Luck",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:stick"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.luck",
+          "value": 0.25,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Readings have doubled since the first test.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Convergence \u2022 Marsh \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "marsh_1": {
+    "title": {
+      "text": "Leaning Grass",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+5% Magic Protection",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:short_grass"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "caverns_and_chasms:magic_protection",
+          "value": 0.05,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "A wind that isn't blowing.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Convergence \u2022 Marsh \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "marsh_2": {
+    "title": {
+      "text": "Boots On",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+2% Movement Speed",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:leather_boots"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.movement_speed",
+          "value": 0.02,
+          "operation": "multiply_base"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "I have taken to sleeping with my boots on.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Convergence \u2022 Marsh \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "marsh_3": {
+    "title": {
+      "text": "Pooling",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+2% Vis Discount",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "thaumaturge:crystal_aer"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "thaumaturge:vis_discount",
+          "value": 0.02,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Not leaking out. Pooling in.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Convergence \u2022 Marsh \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "marsh_s0": {
+    "title": {
+      "text": "Ringing Geode",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+0.25 Luck",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:amethyst_shard"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.luck",
+          "value": 0.25,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "The men hum back.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Convergence \u2022 Marsh \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "marsh_4": {
+    "title": {
+      "text": "Stake 9",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+1 Magic Resistance",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "thaumaturge:salis_mundus"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "lodestone:magic_resistance",
+          "value": 1,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Somebody surveyed this before me.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Convergence \u2022 Marsh \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "marsh_5": {
+    "title": {
+      "text": "Unsent",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+5% Experience Gained",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:writable_book"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:experience_gained",
+          "value": 0.05,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "That frightens me less than it should.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Convergence \u2022 Marsh \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "marsh_6": {
+    "title": {
+      "text": "Soft Ground",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+0.25 Luck",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:mud"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.luck",
+          "value": 0.25,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Places where the world gives.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Convergence \u2022 Marsh \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "marsh_s1": {
+    "title": {
+      "text": "Old Bones",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+5% Experience Gained",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:bone_block"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:experience_gained",
+          "value": 0.05,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Reaching for the same place.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Convergence \u2022 Marsh \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "marsh_7": {
+    "title": {
+      "text": "Index of Thin Places",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+3% Vis Discount",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:book"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "thaumaturge:vis_discount",
+          "value": 0.03,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Every place a compass points wrong.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Convergence \u2022 Marsh \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "marsh_8": {
+    "title": {
+      "text": "Black Shape",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+5% Magic Protection",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:crying_obsidian"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "caverns_and_chasms:magic_protection",
+          "value": 0.05,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Every compass in the camp points at it.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Convergence \u2022 Marsh \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "marsh_9": {
+    "title": {
+      "text": "Marsh's Survey",
+      "color": "gold",
+      "bold": true
+    },
+    "description": [
+      "",
+      {
+        "text": "\u2726 Prospector's Sense key: outline ores within 12 blocks through walls\n",
+        "color": "light_purple"
+      },
+      {
+        "text": "+10% Vis Discount\n",
+        "color": "green"
+      },
+      {
+        "text": "+1 Luck",
+        "color": "green"
+      },
+      {
+        "text": "\n\u2726 Marsh's Field Boots (arrives Unappraised)",
+        "color": "light_purple"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "thaumaturge:salis_mundus"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "challenge"
+      }
+    },
+    "size": 1.3,
+    "cost": 5,
+    "rewards": [
+      {
+        "type": "kskills_perks:perk",
+        "data": {
+          "perk": "prospector",
+          "level": 1
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "thaumaturge:vis_discount",
+          "value": 0.1,
+          "operation": "add"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.luck",
+          "value": 1,
+          "operation": "add"
+        }
+      },
+      {
+        "type": "puffish_skills:tag",
+        "data": {
+          "tag": "faction_thaumic"
+        }
+      },
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "hallmarked generate for @s 1 unique=marshs_field_boots"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Understand the thinning. Then use it.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Convergence \u2022 Marsh \u2022 Cost 5 \u2022 You may follow only one researcher",
+        "color": "dark_aqua"
+      }
+    ],
+    "required_mods": [
+      "kskills_perks"
+    ]
+  },
+  "penitent_0": {
+    "title": {
+      "text": "The Lamp",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+2 Max Health",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:lantern"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 2,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "It has not gone out since the second gate.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Convergence \u2022 Penitent \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "penitent_1": {
+    "title": {
+      "text": "Owed",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+5% Altar Sacrifice LP",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:gold_nugget"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "neovitae:bonus_sacrifice",
+          "value": 5,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Every pound of heat was owed to someone.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Convergence \u2022 Penitent \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "penitent_2": {
+    "title": {
+      "text": "Vigil",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+10% Natural Regeneration",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:red_candle"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:natural_regeneration",
+          "value": 0.1,
+          "operation": "multiply_base"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Keep it lit for the crew.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Convergence \u2022 Penitent \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "penitent_3": {
+    "title": {
+      "text": "West Transept",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+10% Self-Sacrifice Yield",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "neovitae:bloodstone_brick"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "neovitae:bonus_self_sacrifice",
+          "value": 10,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "The blood side.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Convergence \u2022 Penitent \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "penitent_s0": {
+    "title": {
+      "text": "Penance",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+5% Self-Sacrifice Yield",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:red_dye"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "neovitae:bonus_self_sacrifice",
+          "value": 5,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Each cut a payment.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Convergence \u2022 Penitent \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "penitent_4": {
+    "title": {
+      "text": "Payment",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+2 Max Health",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:emerald"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 2,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Better we choose what to give.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Convergence \u2022 Penitent \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "penitent_5": {
+    "title": {
+      "text": "Burial Register",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+5% Healing Received",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:writable_book"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:healing_received",
+          "value": 0.05,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Drowned dry: no water in him at all.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Convergence \u2022 Penitent \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "penitent_6": {
+    "title": {
+      "text": "Ritual Ring",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+10% Altar Sacrifice LP",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "neovitae:ritual_stone"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "neovitae:bonus_sacrifice",
+          "value": 10,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Someone paid here before us.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Convergence \u2022 Penitent \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "penitent_s1": {
+    "title": {
+      "text": "Crypt Air",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+5% Healing Received",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:cobweb"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:healing_received",
+          "value": 0.05,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Cold and still.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Convergence \u2022 Penitent \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "penitent_7": {
+    "title": {
+      "text": "Collector",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+2 Max Health",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:soul_lantern"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 2,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "It will take whatever we have not given.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Convergence \u2022 Penitent \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "penitent_8": {
+    "title": {
+      "text": "Epitaph",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+2 Ghost Health",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:skeleton_skull"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:ghost_health",
+          "value": 2,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Here lies one who opened nothing.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Convergence \u2022 Penitent \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "penitent_9": {
+    "title": {
+      "text": "the Penitent's Vigil",
+      "color": "gold",
+      "bold": true
+    },
+    "description": [
+      "",
+      {
+        "text": "\u2726 Kills stack +5% attack speed and damage for 8s (max 5)\n",
+        "color": "light_purple"
+      },
+      {
+        "text": "\u2726 Survive a lethal hit at 1 HP (5 min cooldown)\n",
+        "color": "light_purple"
+      },
+      {
+        "text": "+4 Max Health",
+        "color": "green"
+      },
+      {
+        "text": "\n\u2726 the Penitent's Lamp (arrives Unappraised)",
+        "color": "light_purple"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "neovitae:blood_orb_weak"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "challenge"
+      }
+    },
+    "size": 1.3,
+    "cost": 5,
+    "rewards": [
+      {
+        "type": "kskills_perks:perk",
+        "data": {
+          "perk": "bloodrush",
+          "level": 1
+        }
+      },
+      {
+        "type": "kskills_perks:perk",
+        "data": {
+          "perk": "last_stand",
+          "level": 1
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 4,
+          "operation": "add"
+        }
+      },
+      {
+        "type": "puffish_skills:tag",
+        "data": {
+          "tag": "faction_blood"
+        }
+      },
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "hallmarked generate for @s 1 unique=penitents_lamp"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "What the gates took must be paid back.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Convergence \u2022 Penitent \u2022 Cost 5 \u2022 You may follow only one researcher",
+        "color": "dark_aqua"
+      }
+    ],
+    "required_mods": [
+      "kskills_perks"
+    ]
+  },
+  "brandt_0": {
+    "title": {
+      "text": "Wax and Tar",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+0.25 Luck",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "tarbound:plant_wax"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.luck",
+          "value": 0.25,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Forty pounds of wax for the seals.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Convergence \u2022 Brandt \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "brandt_1": {
+    "title": {
+      "text": "Candlelight",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+5% Stealth",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:candle"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "caverns_and_chasms:stealth",
+          "value": 0.05,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "They go still in it.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Convergence \u2022 Brandt \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "brandt_2": {
+    "title": {
+      "text": "Listening",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+0.25 Luck",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "tarbound:tar_antenna"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.luck",
+          "value": 0.25,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Listening.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Convergence \u2022 Brandt \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "brandt_3": {
+    "title": {
+      "text": "Torn Page",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+5% Experience Gained",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:paper"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:experience_gained",
+          "value": 0.05,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "I've started answering.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Convergence \u2022 Brandt \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "brandt_s0": {
+    "title": {
+      "text": "Ossuary Register",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+0.25 Luck",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "tarbound:ossuary"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.luck",
+          "value": 0.25,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Answer politely.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Convergence \u2022 Brandt \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "brandt_4": {
+    "title": {
+      "text": "Between",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+2% Dodge Chance",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "tarbound:tar_bucket"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:dodge_chance",
+          "value": 0.02,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "They were always between.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Convergence \u2022 Brandt \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "brandt_5": {
+    "title": {
+      "text": "Last Broadcast",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+0.25 Luck",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "tarbound:transient_antenna"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.luck",
+          "value": 0.25,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "Counting, maybe.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Convergence \u2022 Brandt \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "brandt_6": {
+    "title": {
+      "text": "The Table",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+5% Stealth",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "tarbound:weeping_seep"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "caverns_and_chasms:stealth",
+          "value": 0.05,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "The tar is the table.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Convergence \u2022 Brandt \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "brandt_s1": {
+    "title": {
+      "text": "Wayside Notice",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+5% Experience Gained",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "tarbound:votive_skull"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:experience_gained",
+          "value": 0.05,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "A coin for the box, a candle for the skull.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Convergence \u2022 Brandt \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "brandt_7": {
+    "title": {
+      "text": "Haggling",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+0.5 Luck",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:emerald"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.luck",
+          "value": 0.5,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "They never left the table.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Convergence \u2022 Brandt \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "brandt_8": {
+    "title": {
+      "text": "Fair Trade",
+      "color": "white",
+      "bold": false
+    },
+    "description": [
+      "",
+      {
+        "text": "+2% Dodge Chance",
+        "color": "green"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:candle"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "size": 1.0,
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:dodge_chance",
+          "value": 0.02,
+          "operation": "add"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "I left a candle. It was taken.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Convergence \u2022 Brandt \u2022 Cost 1",
+        "color": "dark_aqua"
+      }
+    ]
+  },
+  "brandt_9": {
+    "title": {
+      "text": "Brandt's Bargain",
+      "color": "gold",
+      "bold": true
+    },
+    "description": [
+      "",
+      {
+        "text": "\u2726 1% chance of bonus loot when mining stone\n",
+        "color": "light_purple"
+      },
+      {
+        "text": "\u2726 Item Magnet reaches 10 blocks\n",
+        "color": "light_purple"
+      },
+      {
+        "text": "+2 Luck",
+        "color": "green"
+      },
+      {
+        "text": "\n\u2726 Brandt's Waxed Hood (arrives Unappraised)",
+        "color": "light_purple"
+      }
+    ],
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "tarbound:tar_bucket"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "challenge"
+      }
+    },
+    "size": 1.3,
+    "cost": 5,
+    "rewards": [
+      {
+        "type": "kskills_perks:perk",
+        "data": {
+          "perk": "treasure_hunter",
+          "level": 1
+        }
+      },
+      {
+        "type": "kskills_perks:perk",
+        "data": {
+          "perk": "magnet",
+          "level": 2
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.luck",
+          "value": 2,
+          "operation": "add"
+        }
+      },
+      {
+        "type": "puffish_skills:tag",
+        "data": {
+          "tag": "faction_spirits"
+        }
+      },
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "hallmarked generate for @s 1 unique=brandts_waxed_hood"
+        }
+      }
+    ],
+    "extra_description": [
+      "",
+      {
+        "text": "The spirits were always between. Answer them.\n",
+        "color": "dark_gray",
+        "italic": true
+      },
+      {
+        "text": "Convergence \u2022 Brandt \u2022 Cost 5 \u2022 You may follow only one researcher",
+        "color": "dark_aqua"
+      }
+    ],
+    "required_mods": [
+      "kskills_perks"
+    ]
+  }
+}

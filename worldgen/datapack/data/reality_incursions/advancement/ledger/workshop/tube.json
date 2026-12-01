@@ -1,0 +1,33 @@
+{
+  "parent": "reality_incursions:ledger/workshop/root",
+  "display": {
+    "icon": {
+      "id": "create:electron_tube"
+    },
+    "title": {
+      "text": "Electron Tube"
+    },
+    "description": {
+      "text": "+1 Workshop point",
+      "color": "#c08a4a"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "create:electron_tube"
+          }
+        ]
+      }
+    }
+  },
+  "rewards": {
+    "function": "reality_incursions:ledger/workshop/1"
+  }
+}
