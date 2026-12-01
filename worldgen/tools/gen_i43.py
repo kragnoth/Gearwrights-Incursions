@@ -22,7 +22,7 @@ CH = lambda n: f"reality_incursions:chests/{n}"
 
 NOTES = {  # id: (title, author, pages, chest tables, chance)
     # chapel
-    "chapel_order_of_service": ("Order of Service, Eve of the Gate", "Sexton Ivo", [
+    "chapel_order_of_service": ("Order of Service, Gate Eve", "Sexton Ivo", [
         "West side: the Penitent's vigil, lamps lit, no bell.\nEast side: Surveyor Marsh asks that the congregation not "
         "touch the brass instruments on the altar rail.",
         "Hymn 40 is struck from the book until further notice. The station men say the organ answers it from the crypt."],
@@ -38,7 +38,7 @@ NOTES = {  # id: (title, author, pages, chest tables, chance)
         "I have stopped asking the Guild what happened. I have started asking the dead, and the Penitent says that is "
         "worse."],
         [CH("chapel_crypt"), CH("chapel_tomb")], .35),
-    "chapel_epitaph": ("Epitaph (copied from the north tomb)", "Sexton Ivo", [
+    "chapel_epitaph": ("Epitaph from the North Tomb", "Sexton Ivo", [
         "HERE LIES ONE WHO OPENED NOTHING.\n\nThe stone was here before the chapel. We built the crypt around it. Nobody "
         "remembers whose it is, and the Guild has asked us not to find out."],
         [CH("chapel_tomb")], .5),

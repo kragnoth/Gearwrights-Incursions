@@ -755,3 +755,17 @@ older abandoned fortress (the Guild avoids it). Spawn-proofing by height (his id
     template always, snout/rib trim 60%, gold/debris/crying obsidian/etc.
 - Open: verify in game (`/place structure reality_incursions:piglin_hold`): wither skeletons spawn on the decks but not
   in the bastion, towers' spawners work, piglins keep their gear, no leaks where pieces cut through netherrack/lava.
+
+## Pass I-46 (2026-12-01) - headless server test of the piglin hold + loot fixes; client 0.1.22 Dev
+Kragnoth asked for a headless server run and a 3/4 picture of the piglin hold.
+- Server (0.1.21 Dev server zip, 232 mods, Xmx5G) booted in 75 s; `/place structure reality_incursions:piglin_hold`
+  in the Nether (area force-loaded first): generated whole - bastion floor y 70, 3 blaze tower spawners, 10 chests,
+  bridges/corridors/wart rooms on pillars. Picture rendered from the real region files (isometric, average block
+  texture colours; /place keeps no structure start, so blocks were picked by the hold's palette).
+- FIXED (found in the server log): three notes never loaded - written-book titles over the 32-character limit
+  (guild_circular_7 -> "Convergence Board Circular 7", chapel_order_of_service -> "Order of Service, Gate Eve",
+  chapel_epitaph -> "Epitaph from the North Tomb"; gen_i39/gen_i43 + generated tables); minehead_store used create:rope
+  (not an item) -> string (gen_i42 + table).
+- Not ours: create_connected / createcasing / sfm block loot tables reference missing items (mod bugs, harmless).
+- Test-dir note: /tmp/srv held files from an older run (Hollow mobrules, Incision refs); unzipping a server over an
+  old install leaves such files behind - clear kubejs/data before updating a server.

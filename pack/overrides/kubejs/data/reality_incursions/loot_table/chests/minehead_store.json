@@ -170,7 +170,7 @@
         },
         {
           "type": "minecraft:item",
-          "name": "create:rope",
+          "name": "minecraft:string",
           "weight": 2,
           "functions": [
             {

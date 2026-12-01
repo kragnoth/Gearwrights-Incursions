@@ -483,7 +483,7 @@ def loot():
     table("store", (3, 6), [it(M("torch"), 8, 4, 16), it(M("rail"), 6, 4, 12), it(M("ladder"), 5, 3, 8), it(M("bread"), 6, 1, 4),
                             it(M("coal"), 6, 2, 8), it(M("iron_ingot"), 4, 1, 4), it(M("stick"), 4, 4, 12), it(M("spruce_planks"), 4, 4, 12),
                             it(M("iron_pickaxe"), 2), it(M("iron_shovel"), 1), it(M("lantern"), 2, 1, 2), it(C("andesite_alloy"), 3, 2, 6),
-                            it(C("rope"), 2, 2, 6)])
+                            it(M("string"), 2, 2, 6)])
     table("cache", (2, 5), [it(M("raw_iron"), 6, 2, 6), it(M("raw_copper"), 6, 2, 8), it(M("coal"), 7, 3, 10), it(C("raw_zinc"), 4, 1, 4),
                             it(M("raw_gold"), 2, 1, 3), it(M("redstone"), 2, 2, 6), it(M("lapis_lazuli"), 1, 1, 4), it(M("flint"), 3, 1, 4),
                             it(M("torch"), 4, 2, 8), it(M("cobblestone"), 3, 8, 24)])

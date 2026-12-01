@@ -108,7 +108,7 @@ NOTES = {  # id: (title, author, pages, chest tables)
         "enough to hear them bargaining.",
         "I've started answering."],
         ["research_sunken_archive", "research_sunken_quarters"]),
-    "guild_circular_7": ("Convergence Board, Circular No. 7", "the Gearwright's Guild", [
+    "guild_circular_7": ("Convergence Board Circular 7", "the Gearwright's Guild", [
         "All stations: progress toward the Convergence is ahead of schedule.\n\nReports of 'thinning', leaning grass, warm "
         "stone and voices in the boiler rooms are to be logged and filed, not discussed.",
         "Morale is a structural material."],
