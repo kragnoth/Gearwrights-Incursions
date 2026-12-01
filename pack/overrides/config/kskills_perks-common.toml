@@ -231,3 +231,28 @@
 	ignore_villagers = true
 	#Babies don't spawn riding chickens
 	no_chicken_jockeys = true
+
+#Corruption visions: Thaumaturge warp/flux and NeoVitae LP lock players into Wasteland Vision visions.
+#Past a level's 'on' threshold the player is locked into its vision; below 'off' the lock lifts and it switches off.
+#Locks set by ops (/wastelandvision lock|release) are never touched. Needs Wasteland Vision 0.24.5+.
+[corruption_visions]
+	#Turn the whole feature on
+	enabled = true
+	#Ticks between checks per player
+	# Default: 60
+	# Range: 20 ~ 1200
+	interval = 60
+	#Vision folder for Thaumaturge corruption ("" = off)
+	thaumic_vision = "thaumic_taint"
+	#Thaumic level that switches the vision on: warp (permanent + normal + temporary) + flux boost
+	thaumic_on = 40.0
+	#Thaumic level below which it switches off again
+	thaumic_off = 25.0
+	#Added to the thaumic level per 1.0 flux saturation (flux / aura base) of the player's chunk, capped at 2.0
+	flux_boost = 30.0
+	#Vision folder for NeoVitae ("" = off)
+	vitae_vision = "sanguine_rot"
+	#Soul network LP that switches the vision on
+	vitae_on = 50000.0
+	#LP below which it switches off again
+	vitae_off = 30000.0

@@ -479,3 +479,25 @@ Kragnoth: code for the remaining zombie/drowned -> marauder changes in kskills_p
 - Marauders.zip lang: Marauder / Desert Marauder / Sea Marauder (+ spawn eggs).
 - Open: zombie villagers still spawn naturally (~5% of zombie spawns); no_surface_hostiles still blocks natural
   zombie/husk spawns at Y>=57.
+
+## Pass I-32 (2026-11-30) - Corruption visions (Thaumaturge / NeoVitae), client 0.1.9 Dev
+Kragnoth: NeoVitae and Thaumaturge progression should change the world - two new visions that switch on and off with
+corruption. Choices: thaumic = warp with local flux boosting; NeoVitae = soul network LP; past the threshold = forced on.
+- kskills_perks 1.5.0 (kskills-perks ca8283c): `[corruption_visions]`, off by default. Every `interval` ticks:
+  thaumic = Thaumaturge warp (permanent+normal+temporary, api.warp.WarpHelper) + flux_boost x chunk flux saturation
+  (api.aura.AuraHelper, capped 2.0); vitae = NeoVitae IAnima.getCurrentEV (LP). >= *_on locks the player into the vision
+  (Wasteland Vision per-player lock), < *_off lifts it (hysteresis); both on -> the one further past its threshold (20%
+  margin to switch). Op locks/releases untouched (attachment kskills_perks:auto_vision remembers our own lock).
+  Reflection only. Incursions: enabled, thaumic 40/25 (+30 per flux saturation), vitae 50000/30000 LP, every 60 ticks.
+- Wasteland Vision 0.24.5 (1c6b205): lifting a lock switches its vision off; VisionServer.getLock/lock API.
+  0.24.6 (5c88691): `"lock_only": true` visions - the H/J keys never pick them. NOTE: CurseForge already has a different
+  0.24.5 build; use 0.24.6.
+- NEW worldgen/tools/gen_i32.py -> config/wastelandvision/visions/thaumic_taint + sanguine_rot (lock_only, no new art):
+  light overlay (stained foliage, taint/blood decals with drips on masonry, bark and woodwork, faint ground stain, tinted
+  grass/foliage/water/sky/fog, particles) + 25% blight patches (scale 16): thaumic = Thaumaturge taint log textures,
+  violet bare canopies, purple soil, taint fibre/growth/spore-stalk plants (Thaumaturge textures as stand-ins);
+  sanguine = black-red bark, crimson bare canopies, crimson soil, crimson roots; crimson spores.
+- Jars bundled in pack/overrides/mods: kskills_perks-1.5.0 (1.4.0 jar DELETED), wastelandvision-0.24.6 (manifest 1799504 +
+  server-mods 0.24.5 line removed). When on CurseForge: drop the jars, re-add via manifest + `build.py add-mod`.
+- Not previewed in game. Note: defaultconfigs/wastelandvision-server.toml still has forceVision = true (occult_foundry);
+  corruption locks override it and hand back to it when they lift.
