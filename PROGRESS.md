@@ -435,3 +435,13 @@ marauder type, avoids on-screen repeats but isn't overdone in volume.
   16/8/8 (the base villagers' own child heads). No dead skins or dead-pack emissives at all.
 - marauders.py (dead-combo conversion) kept as the library for grime/torn/corrupt/diver; its own output is retired.
 - pack/overrides/resourcepacks/Marauders.zip replaced; client 0.1.4 Dev built.
+
+## Pass I-28 (2026-11-30) - Drowned breathing rigs, Marauder voices, client 0.1.5 Dev
+Kragnoth: all drowned should spawn with some way to breathe underwater; do the sound fixes.
+- marauders_kitbash.py rebreather(): every drowned skin (the 20 + their thaumic/NeoVitae duplicates; divers keep their
+  helmets) gets a mouthpiece mask strapped round the head on the adult and baby outer head layers, in rubber or leather
+  with a brass/copper/iron fitting, fed by a back tank, twin back tanks (with harness) or a leather chest air bladder.
+- Marauders.zip sounds.json: zombie/husk/drowned ambient, hurt and death (drowned's _water ones too, muffled and
+  lower) replaced by pillager + vindicator voices via sound-event references (no new audio); husk pitched .92, drowned
+  .85. Steps, door breaking, swim, trident and conversion sounds unchanged. lang/en_us.json renames the subtitles
+  ("Marauder mutters", "Sea marauder gurgles through a mask"...). Entity names themselves are not renamed yet.

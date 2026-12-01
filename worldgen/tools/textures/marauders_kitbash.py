@@ -14,6 +14,9 @@ No base villager repeats within a kind and no outfit combination repeats. Profes
 the 4-wide and 3-wide arm boxes to match the base. Then the marauders.py passes: grime on everything, torn sleeves/legs
 on ~30%, a few thaumic / NeoVitae duplicates, divers. Babies (rule 1) use the first part of each range (the base
 villagers' own child heads). The models (cem) come from the combos zip; its dead skins are not used.
+Every drowned (not only the divers) wears a breathing rig: mouthpiece mask + back tank / chest air bladder / twin tanks.
+sounds.json: zombie, husk and drowned ambient/hurt/death (and drowned's _water ones) play pillager/vindicator voices by
+sound-event reference (no new audio; steps, door-breaking, swim and trident sounds stay); en_us.json renames the subtitles.
 Writes Marauders.zip, marauders_manifest.csv (in the zip) and marauders_sheet.png (every variant, front view).
 """
 import csv, io, random, re, sys, zipfile, zlib
@@ -83,6 +86,81 @@ def fit_arms(lay, to_slim):
     return out
 
 
+RUBBER = [(38, 34, 32), (58, 42, 30)]          # black rubber, brown leather
+FITTING = [(178, 142, 72), (168, 96, 58), (120, 122, 126)]   # brass, copper, iron
+RIGS = ("tank", "bladder", "twin tanks")
+
+
+def rebreather(im, seed):
+    """Every drowned marauder breathes somehow: a mouthpiece mask strapped round the head (adult and baby head outer
+    layers), fed by a hose from a back tank, a leather air bladder on the chest, or twin back tanks. Returns (im, desc)."""
+    r = random.Random(seed); px = im.load()
+    rub, fit, rig = r.choice(RUBBER), r.choice(FITTING), r.choice(RIGS)
+    sh = lambda c, k: tuple(max(0, min(255, round(v * k))) for v in c) + (255,)
+    for hx, hy in ((32, 0), (96, 48)):                       # adult head .525 layer, baby head .525 layer
+        F = M._faces(hx, hy, 8, 8, 8)
+        fx, fy = F["front"][:2]
+        for x in range(1, 7): px[fx + x, fy + 5] = sh(rub, 1)
+        for x in range(2, 6): px[fx + x, fy + 6] = sh(rub, .85)
+        for x in (3, 4): px[fx + x, fy + 6] = sh(fit, 1.1); px[fx + x, fy + 7] = sh(fit, .9)
+        px[fx + 3, fy + 7] = sh(fit, .6)                                         # intake vent
+        for f in ("left", "right", "back"):                                       # head strap
+            x0, y0, w, _ = F[f]
+            for x in range(w): px[x0 + x, y0 + 5] = sh(rub, .9)
+    B = M._faces(16, 32, 8, 12, 4)                                                # body .28 layer
+    (fx, fy), (bx, by) = B["front"][:2], B["back"][:2]
+    leather = (112, 84, 56)
+    if rig == "bladder":
+        for y in range(0, 4): px[fx + 4, fy + y] = sh(rub, 1)                     # hose down to the chest
+        for x in range(2, 7):
+            for y in range(4, 8): px[fx + x, fy + y] = sh(leather, 1.15 if y == 4 else (.8 if x in (2, 6) or y == 7 else 1))
+        for x in (3, 5): px[fx + x, fy + 6] = sh(leather, .65)                    # stitching
+        for x in range(8): px[fx + x, fy + 8] = sh(leather, .7); px[bx + x, by + 8] = sh(leather, .7)
+    else:
+        for y in range(0, 9): px[fx + 1, fy + y] = sh(leather, .8); px[fx + 6, fy + y] = sh(leather, .8)   # harness
+        for y in range(0, 2): px[bx + 5, by + y] = sh(rub, 1)                     # hose over the shoulder
+        cols = [(2, 5)] if rig == "tank" else [(1, 2), (5, 6)]
+        for a, b in cols:
+            for x in range(a, b + 1):
+                for y in range(2, 10):
+                    k = 1.25 if x == a else (.75 if x == b else 1)
+                    px[bx + x, by + y] = sh(fit, k * (1.15 if y == 2 else .8 if y == 9 else 1))
+        for x in range(1, 7): px[bx + x, by + 5] = sh(leather, .7)                # tank strap
+    return im, f"{rig} rebreather, {['rubber', 'leather'][RUBBER.index(rub)]} mask"
+
+
+SOUNDS = {  # marauders talk like people: zombie/husk/drowned voices -> illager voices (vanilla events, no new audio)
+    "zombie": ("pillager", "vindicator", 1.0, 1.0),
+    "husk": ("vindicator", "pillager", .92, 1.0),
+    "drowned": ("pillager", "vindicator", .85, 1.0),
+}
+
+
+def sounds_json():
+    def ev(names, pitch, vol): return [{"name": f"entity.{n}", "type": "event", "pitch": pitch, "volume": vol} for n in names]
+    out = {}
+    for mob, (a, b, pitch, vol) in SOUNDS.items():
+        for s in ("ambient", "hurt", "death"):
+            out[f"entity.{mob}.{s}"] = {"replace": True, "subtitle": f"subtitles.entity.{mob}.{s}",
+                                        "sounds": ev([f"{a}.{s}", f"{b}.{s}"], pitch, vol)}
+    for s in ("ambient", "hurt", "death"):                    # drowned underwater: same voices, muffled and lower
+        out[f"entity.drowned.{s}_water"] = {"replace": True, "subtitle": f"subtitles.entity.drowned.{s}_water",
+                                            "sounds": ev([f"pillager.{s}", f"vindicator.{s}"], .75, .6)}
+    return out
+
+
+SUBTITLES = {
+    "subtitles.entity.zombie.ambient": "Marauder mutters", "subtitles.entity.zombie.hurt": "Marauder hurts",
+    "subtitles.entity.zombie.death": "Marauder dies",
+    "subtitles.entity.husk.ambient": "Desert marauder mutters", "subtitles.entity.husk.hurt": "Desert marauder hurts",
+    "subtitles.entity.husk.death": "Desert marauder dies",
+    "subtitles.entity.drowned.ambient": "Sea marauder mutters", "subtitles.entity.drowned.hurt": "Sea marauder hurts",
+    "subtitles.entity.drowned.death": "Sea marauder dies",
+    "subtitles.entity.drowned.ambient_water": "Sea marauder gurgles through a mask",
+    "subtitles.entity.drowned.hurt_water": "Sea marauder hurts", "subtitles.entity.drowned.death_water": "Sea marauder dies",
+}
+
+
 def pick(r, weights):
     k = list(weights); return r.choices(k, [weights[x] for x in k])[0]
 
@@ -124,6 +202,8 @@ def main():
                      + (f" + {p}{pv if pv > 1 else ''}" if p else "")
             if len(skins) >= K["baby"] and r.random() < .3:
                 im, part = M.torn(im, uv, seed + 1); recipe += f" + torn {part}"
+            if mob == "drowned":
+                im, rig = rebreather(im, seed + 2); recipe += f" + {rig}"
             skins.append((im, None, recipe))
         n_adult = len(skins)
         for kind in ("thaumic", "vitae"):
@@ -147,6 +227,9 @@ def main():
                 or n == "pack.mcmeta":
             files[n] = combo.read(n)
     files["pack.mcmeta"] = b'{"pack":{"pack_format":34,"supported_formats":[15,99],"description":"Marauders - living raiders kitbashed from Human Era villagers"}}'
+    import json
+    files["assets/minecraft/sounds.json"] = json.dumps(sounds_json(), indent=1)
+    files["assets/minecraft/lang/en_us.json"] = json.dumps(SUBTITLES, indent=1)
     files["marauders_manifest.csv"] = "\n".join(rows) + "\n"
     with zipfile.ZipFile(out / "Marauders.zip", "w", zipfile.ZIP_DEFLATED) as z:
         for n, d in sorted(files.items()):
