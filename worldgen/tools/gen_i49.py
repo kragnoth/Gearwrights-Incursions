@@ -401,7 +401,7 @@ TREES["blood"] = dict(title="Blood", colour="#c62828", icon=NV + "blood_orb_weak
         ("Hellfire", NV + "hellfire_forge", [A(NV + "bonus_spiritus", 10)], "Forged in will."),
         ("Bound Sigils", NV + "sigil_magnetism", [A(NV + "sigil_cost_reduction", 15), A(NV + "bonus_spiritus", 15)], "Every sigil half price.")],
      [("Spiritus Gem", NV + "spiritus_gem_petty", [A(NV + "bonus_spiritus", 10)], "Hold the will."),
-      ("Alchemist", NV + "alchemy_array", [A("puffish_attributes:natural_regeneration", 0.1, "multiply_base")], "Arrays, not recipes.")]),
+      ("Alchemist", NV + "arcane_scribe_tool", [A("puffish_attributes:natural_regeneration", 0.1, "multiply_base")], "Arrays, not recipes.")]),
     ("Sanguine", "#b71c1c", [
         ("Thirst", H + "iron_sword", [A("caverns_and_chasms:lifesteal", 0.02)], "Take a little back."),
         ("Blood Shield", NV + "blood_orb_weak", [A(NV + "blood_shield", 0.25)], "Wear it."),
@@ -445,7 +445,7 @@ TREES["spirits"] = dict(title="Spirits", colour="#5c6bc0", icon=TB + "tar_bucket
         ("Scrying", TB + "scrying_font", [A(H + "generic.luck", 0.25)], "Look into the black."),
         ("Grasp", H + "slime_ball", [A(H + "player.block_interaction_range", 0.5)], "Sticky fingers."),
         ("Bottomless", TB + "bottomless_seep", [A("apothic_attributes:experience_gained", 0.1)], "It never runs out."),
-        ("Brandt's Pull", TB + "essence_of_the_void", [Pk("magnet", 2), A(H + "player.block_interaction_range", 1)], "Everything drifts your way.")],
+        ("Brandt's Pull", TB + "essence_of_the_void_bucket", [Pk("magnet", 2), A(H + "player.block_interaction_range", 1)], "Everything drifts your way.")],
      [("Collector", H + "bundle", [A(H + "generic.luck", 0.25)], "Pockets everywhere."),
       ("Long Fingers", H + "stick", [A(H + "player.entity_interaction_range", 0.5)], "Just out of reach, until now.")]),
     ("Shade", "#424242", [
@@ -543,22 +543,27 @@ TREES["convergence"] = dict(title="Convergence", colour="#ffd54f", icon=H + "end
 CONV_KEYS = ["guild", "thaumic", "blood", "spirits"]
 
 # ---------------------------------------------------------------- experience (activity)
+def num(x):
+    """Plain decimal for Puffish expressions: never 5e-05."""
+    return f"{x:.10f}".rstrip("0").rstrip(".")
+
+
 def stat_src(stat, rate):
     return {"type": "puffish_skills:increase_stat", "data": {"variables": {
         "ok": {"operations": [{"type": "get_stat"}, {"type": "puffish_skills:test", "data": {"stat": stat}}]},
-        "amt": {"operations": [{"type": "get_increase_amount"}]}}, "experience": [{"condition": "ok", "expression": f"amt * {rate}"}]}}
+        "amt": {"operations": [{"type": "get_increase_amount"}]}}, "experience": [{"condition": "ok", "expression": f"amt * {num(rate)}"}]}}
 def craft_src(tag, rate):
     return {"type": "puffish_skills:craft_item", "data": {"variables": {
         "ok": {"operations": [{"type": "get_crafted_item_stack"}, {"type": "get_item"}, {"type": "puffish_skills:test", "data": {"item": f"#{tag}"}}], "fallback": 0},
         "n": {"operations": [{"type": "get_crafted_item_stack"}, {"type": "get_count"}]}},
-        "experience": [{"condition": "ok", "expression": f"min(n, 16) * {rate}"}]}}
+        "experience": [{"condition": "ok", "expression": f"min(n, 16) * {num(rate)}"}]}}
 KILL = {"type": "puffish_skills:kill_entity", "data": {"variables": {"hp": {"operations": [{"type": "get_killed_living_entity"}, {"type": "get_max_health"}]},
         "xp": {"operations": [{"type": "get_dropped_experience"}]}}, "experience": "xp + min(hp, 200) * 0.15",
         "anti_farming_per_chunk": {"limit_per_chunk": 15, "reset_after_seconds": 300}}}
 DEAL = {"type": "puffish_skills:deal_damage", "data": {"variables": {"dmg": {"operations": [{"type": "get_dealt_damage"}]}},
         "experience": "min(dmg, 20) * 0.15", "anti_farming_per_entity": {"limit_per_entity": 20, "reset_after_seconds": 300}}}
-def take(rate): return {"type": "puffish_skills:take_damage", "data": {"variables": {"dmg": {"operations": [{"type": "get_taken_damage"}]}}, "experience": f"min(dmg, 12) * {rate}"}}
-def heal(rate): return {"type": "puffish_skills:heal", "data": {"variables": {"amt": {"operations": [{"type": "get_heal_amount"}]}}, "experience": f"min(amt, 6) * {rate}"}}
+def take(rate): return {"type": "puffish_skills:take_damage", "data": {"variables": {"dmg": {"operations": [{"type": "get_taken_damage"}]}}, "experience": f"min(dmg, 12) * {num(rate)}"}}
+def heal(rate): return {"type": "puffish_skills:heal", "data": {"variables": {"amt": {"operations": [{"type": "get_heal_amount"}]}}, "experience": f"min(amt, 6) * {num(rate)}"}}
 MINE = {"type": "puffish_skills:mine_block", "data": {"variables": {
         "hard": {"operations": [{"type": "get_mined_block_state"}, {"type": "get_block"}, {"type": "get_hardness"}], "fallback": 0},
         "ore": {"operations": [{"type": "get_mined_block_state"}, {"type": "get_block"}, {"type": "puffish_skills:test", "data": {"block": "#c:ores"}}], "fallback": 0},
@@ -662,7 +667,7 @@ MILESTONES = {
                 ("font", "Scrying Font", TB + "scrying_font", *inv(TB + "scrying_font"), "goal"),
                 ("seep", "Weeping Seep", TB + "weeping_seep", *inv(TB + "weeping_seep"), "goal"),
                 ("trade", "Brandt's Rate", H + "emerald", "minecraft:villager_trade", {}, "task"),
-                ("void", "Essence of the Void", TB + "essence_of_the_void", *inv(TB + "essence_of_the_void"), "challenge")],
+                ("void", "Essence of the Void", TB + "essence_of_the_void_bucket", *inv(TB + "essence_of_the_void_bucket"), "challenge")],
     "convergence": [("chapel", "The Chapel", H + "bell", *loc("reality_incursions:chapel"), "goal"),
                     ("minehead", "The Minehead", H + "iron_pickaxe", *loc("reality_incursions:minehead"), "task"),
                     ("piglin_hold", "The Piglin Hold", H + "gilded_blackstone", *loc("reality_incursions:piglin_hold"), "goal"),

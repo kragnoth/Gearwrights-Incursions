@@ -269,7 +269,11 @@ def build_chapter(cname, group, order, icon, qs):
     return cid, ids, ch
 
 
-def esc(s): return s.replace("\\", "\\\\").replace('"', '\\"')
+def esc(s):
+    """SNBT string escape; a lone % becomes %% (FTB Quests formats lang text: a bare % is a 'Format error')."""
+    import re as _re
+    s = _re.sub(r"%(?!%)", "%%", s.replace("%%", "\0")).replace("\0", "%%")
+    return s.replace("\\", "\\\\").replace('"', '\\"')
 
 
 def main():

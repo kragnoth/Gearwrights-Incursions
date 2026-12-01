@@ -42,7 +42,7 @@
         "experience": [
           {
             "condition": "ok",
-            "expression": "min(n, 16) * 1.0"
+            "expression": "min(n, 16) * 1"
           }
         ]
       }

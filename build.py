@@ -159,13 +159,109 @@ def check_server_mods(errs):
     return len(srv)
 
 
+def check_text(errs):
+    """Text that only fails in game: a lone '%' in FTB Quests lang (it goes through String.format -> 'Format error'),
+    and exponent notation (5e-05) in Pufferfish's Skills expressions (it reads '5e' as a variable)."""
+    lang = OVERRIDES / "config/ftbquests/quests/lang/en_us.snbt"
+    if lang.exists():
+        for i, line in enumerate(lang.read_text(encoding="utf-8").split("\n"), 1):
+            if re.search(r"%(?!%|\d*\$?[sd])", line.replace("%%", "")):
+                errs.append(f"ftbquests lang line {i}: lone '%' (write %%)")
+    for f in sorted((OVERRIDES / "kubejs/data").glob("*/puffish_skills/categories/*/experience.json")):
+        for m in re.finditer(r'"(?:expression|experience)":\s*"([^"]*)"', f.read_text(encoding="utf-8")):
+            if re.search(r"\d[eE][-+]?\d", m.group(1)):
+                errs.append(f"{f.relative_to(OVERRIDES)}: exponent in expression '{m.group(1)}'")
+
+
+def known_items():
+    """Item ids the mods really have, from the instance reference (worldgen/reference/datapack_workbench.zip):
+    item models, item.* lang keys and ids named in recipes/loot/advancements. None if the reference is missing."""
+    ref = ROOT / "worldgen/reference/datapack_workbench.zip"
+    if not ref.exists():
+        return None
+    known = set()
+    idre = re.compile(r'"(?:item|id|result)"\s*:\s*"([a-z0-9_.-]+:[a-z0-9_/.-]+)"')
+    with zipfile.ZipFile(ref) as z:
+        for n in z.namelist():
+            m = re.search(r"/assets/([^/]+)/models/item/(.+)\.json$", n)
+            if m:
+                known.add(f"{m[1]}:{m[2]}"); continue
+            if re.search(r"/assets/[^/]+/lang/en_us\.json$", n):
+                try:
+                    for k in json.loads(z.read(n)):
+                        m = re.match(r"item\.([a-z0-9_]+)\.([a-z0-9_.]+)$", k)
+                        if m: known.add(f"{m[1]}:{m[2]}")
+                except Exception:
+                    pass
+            elif re.search(r"/data/[^/]+/(recipe|loot_table|advancement)s?/.*\.json$", n):
+                known.update(idre.findall(z.read(n).decode("utf-8", "ignore")))
+    mods = os.environ.get("GI_MODS_DIR")         # optional: a current mods folder, for mods updated since the reference
+    if mods:
+        import io
+        def scan(z):
+            for n in z.namelist():
+                if n.startswith("META-INF/jarjar/") and n.endswith(".jar"):
+                    try: scan(zipfile.ZipFile(io.BytesIO(z.read(n))))
+                    except Exception: pass
+                    continue
+                m = re.match(r"assets/([^/]+)/models/item/(.+)\.json$", n)
+                if m:
+                    known.add(f"{m[1]}:{m[2]}")
+                elif re.match(r"assets/[^/]+/lang/en_us\.json$", n):
+                    try:
+                        for k in json.loads(z.read(n)):
+                            m = re.match(r"item\.([a-z0-9_]+)\.([a-z0-9_.]+)$", k)
+                            if m: known.add(f"{m[1]}:{m[2]}")
+                    except Exception:
+                        pass
+                elif re.match(r"data/[^/]+/(recipe|loot_table|advancement)s?/.*\.json$", n):
+                    known.update(idre.findall(z.read(n).decode("utf-8", "ignore")))
+        for j in sorted(Path(mods).glob("*.jar")):
+            try: scan(zipfile.ZipFile(j))
+            except Exception: pass
+    return known
+
+
+def check_items(errs):
+    """Items named by the skill trees, our advancements and the quest book exist (an unknown item stops Pufferfish's
+    Skills loading the whole kskills pack)."""
+    known = known_items()
+    if known is None:
+        return False
+    # Without GI_MODS_DIR the reference may predate a mod update, so unknowns are warnings, not failures.
+    strict = bool(os.environ.get("GI_MODS_DIR"))
+    data = OVERRIDES / "kubejs/data"
+    warned = set()
+    def chk(i, where):
+        if i and ":" in i and i not in known and not i.startswith("#"):
+            if strict:
+                errs.append(f"{where}: unknown item {i}")
+            elif (where, i) not in warned:
+                warned.add((where, i)); print(f"warning: {where}: item {i} not in the reference (stale reference, or a typo?)")
+    for f in sorted(data.glob("*/puffish_skills/**/*.json")):
+        for m in re.findall(r'"item":\s*"([a-z0-9_]+:[a-z0-9_/]+)"', f.read_text(encoding="utf-8")):
+            chk(m, f.relative_to(data))
+    for o in OWN_NS + ("kskills",):
+        for f in sorted((data / o).glob("advancement/**/*.json")):
+            for m in re.findall(r'"(?:id|items)":\s*"([a-z0-9_]+:[a-z0-9_/]+)"', f.read_text(encoding="utf-8")):
+                chk(m, f.relative_to(data))
+    for f in sorted((OVERRIDES / "config/ftbquests/quests/chapters").glob("*.snbt")):
+        for m in re.findall(r'\bid: "([a-z0-9_]+:[a-z0-9_/]+)"', f.read_text(encoding="utf-8")):
+            chk(m, f"quests/{f.name}")
+    return True
+
+
 def check():
     errs = []
     nj = check_json(errs)
     check_structures(errs)
     check_kubejs(errs)
     ns = check_server_mods(errs)
-    print(f"checked {nj} JSON files, KubeJS scripts, structure sets, {ns} server mods")
+    check_text(errs)
+    items = check_items(errs)
+    print(f"checked {nj} JSON files, KubeJS scripts, structure sets, {ns} server mods, quest/skill text"
+          + ((", item ids" + (" (GI_MODS_DIR)" if os.environ.get("GI_MODS_DIR") else " (reference only: warnings)"))
+             if items else " (no reference zip: item ids not checked)"))
     if errs:
         print("\n".join(errs))
         sys.exit(f"{len(errs)} problem(s) found")

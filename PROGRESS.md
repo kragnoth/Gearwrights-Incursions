@@ -921,3 +921,18 @@ smoothly. (He playtests the Thaumaturge chain before any trim.)
 - Facts from the NeoVitae 1.1.53 jar (recipes, modonomicon guide, advancements).
 - Open: verify in game - reward potions are regeneration, ampoules crush into the altar, the first-ritual advancement
   ticks; balance after a playthrough (ampoule count, deepslate).
+
+## Pass I-54 (2026-12-01) - fixes from Kragnoth's first 0.1.29 run: skill trees load, quest % format; client 0.1.30 Dev
+His log: Pufferfish's Skills refused the whole kskills pack (so no trees showed): `neovitae:alchemy_array` and
+`tarbound:essence_of_the_void` are blocks/fluids with no item, and `amt * 5e-05` (Python wrote 0.0001 * 0.5 in exponent
+form; Puffish reads `5e` as a variable). Quest text with a bare `%` showed format errors.
+- gen_i49: Alchemist icon -> neovitae:arcane_scribe_tool; Brandt's Pull icon and the 'Essence of the Void' Ledger
+  milestone -> tarbound:essence_of_the_void_bucket; every rate goes through num() (plain decimals, never 5e-05).
+- gen_i51 esc(): a lone % in quest lang becomes %% (gen_i52/gen_i53 use it); fixed the two NeoVitae rune lines and the
+  hand-written Diamond Briar line (Seed and Sprocket) in lang.
+- build.py check, new checks: (1) lone % in the FTB Quests lang, (2) exponent notation in Puffish expressions, (3) every
+  item id in the skill trees, our advancements and the quest chapters exists - against the instance reference zip, and
+  with `GI_MODS_DIR=<mods folder>` also against current jars (strict; without it unknowns are warnings, since the
+  reference predates e.g. the newer Creative Engineering). Also checked by hand: all 72 attribute ids in the trees exist
+  in the jars, all 26 perk ids exist in kskills_perks, overclock level 4 is configured.
+- Open: verify in game - the seven trees show (puffish log has no 'could not be loaded'), quest text with % reads right.

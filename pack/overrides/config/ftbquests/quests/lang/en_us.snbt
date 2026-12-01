@@ -129,7 +129,7 @@
 	quest.1E87B61D56F45826.quest_subtitle: "Planter and Trial Beds"
 	quest.1E87B61D56F45826.quest_desc: ["&6Planter Beds&r (andesite) are pipe-fed growing stations. Touching beds form one plot. Feed soil, seeds, fertilizer, trellises and water, and they plant, water, harvest and swap in better seeds. Under a grafting frame a bed becomes a &ebreeder&r that banks every newborn.", "&6Trial Beds&r (brass) are research plots: fed seeds and a Ledger, they cross-test with every limiter removed and record every mutation they find. A full 9×9 also turns up bonus discoveries."]
 	quest.1A1744C38956C9AA.title: "Diamonds in the Rough"
-	quest.1A1744C38956C9AA.quest_desc: ["&bDiamond Briar&r: Emerald Fern × Quartz Lily, on heat-dried ground. Nine crosses from vanilla, with a 3% diamond per roll.", "A maxed plot pays it back slowly. That's the point."]
+	quest.1A1744C38956C9AA.quest_desc: ["&bDiamond Briar&r: Emerald Fern × Quartz Lily, on heat-dried ground. Nine crosses from vanilla, with a 3%% diamond per roll.", "A maxed plot pays it back slowly. That's the point."]
 	quest.254FBCAD082090D6.title: "Complete Herbarium"
 	quest.254FBCAD082090D6.quest_subtitle: "Every plant known"
 	quest.254FBCAD082090D6.quest_desc: ["Learn every species in the pack, crops, blooms and all. A Trial Bed plot fills a Ledger faster than you can by hand."]
@@ -811,9 +811,9 @@
 	quest.A3A878735E70C251.title: "Tabula Robur"
 	quest.A3A878735E70C251.quest_desc: ["A Tabula Rasa on a Tier One altar for another 2,000 EV. Runes of purpose and ritual stones are built on these."]
 	quest.1410D4315C0F09F4.title: "Rune of Self-Sacrifice"
-	quest.1410D4315C0F09F4.quest_desc: ["Deepslate, a Tabula Robur, glowstone and a blank rune, with the Discipulus Orb. Each one in the ring adds +10% EV from your own blood. Swap them in for blank runes on the four cardinal spots.", "The &4Blood&r skill tree's Offering branch stacks with these."]
+	quest.1410D4315C0F09F4.quest_desc: ["Deepslate, a Tabula Robur, glowstone and a blank rune, with the Discipulus Orb. Each one in the ring adds +10%% EV from your own blood. Swap them in for blank runes on the four cardinal spots.", "The &4Blood&r skill tree's Offering branch stacks with these."]
 	quest.DE39311A73D2BFBD.title: "Rune of Sacrifice"
-	quest.DE39311A73D2BFBD.quest_desc: ["The same, with gold instead of glowstone: +10% EV from creatures killed near the altar. Worth it if you farm mobs beside it."]
+	quest.DE39311A73D2BFBD.quest_desc: ["The same, with gold instead of glowstone: +10%% EV from creatures killed near the altar. Worth it if you farm mobs beside it."]
 	quest.3A06E626C7DE5C04.title: "Blood-Stained Glass"
 	quest.3A06E626C7DE5C04.quest_desc: ["Soul sand on the altar (250 EV) becomes Sands of Vitae; smelt it into Blood-Stained Glass. Tier Two caps its four corner pillars with it.", "A stack of deepslate toward the sixteen more runes Tier Two needs."]
 	quest.355113DDC889A9FF.title: "Tier Two"

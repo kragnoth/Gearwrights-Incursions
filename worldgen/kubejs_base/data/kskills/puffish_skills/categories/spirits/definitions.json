@@ -1233,7 +1233,7 @@
     "icon": {
       "type": "item",
       "data": {
-        "item": "tarbound:essence_of_the_void"
+        "item": "tarbound:essence_of_the_void_bucket"
       }
     },
     "frame": {

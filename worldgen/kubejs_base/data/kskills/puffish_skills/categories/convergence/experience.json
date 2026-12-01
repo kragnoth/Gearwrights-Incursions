@@ -134,7 +134,7 @@
         "experience": [
           {
             "condition": "ok",
-            "expression": "amt * 5e-05"
+            "expression": "amt * 0.00005"
           }
         ]
       }

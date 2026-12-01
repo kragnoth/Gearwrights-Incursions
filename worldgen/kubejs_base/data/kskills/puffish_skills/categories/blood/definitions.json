@@ -1703,7 +1703,7 @@
     "icon": {
       "type": "item",
       "data": {
-        "item": "neovitae:alchemy_array"
+        "item": "neovitae:arcane_scribe_tool"
       }
     },
     "frame": {

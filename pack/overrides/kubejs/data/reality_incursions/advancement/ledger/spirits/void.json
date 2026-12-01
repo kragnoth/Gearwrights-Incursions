@@ -2,7 +2,7 @@
   "parent": "reality_incursions:ledger/spirits/root",
   "display": {
     "icon": {
-      "id": "tarbound:essence_of_the_void"
+      "id": "tarbound:essence_of_the_void_bucket"
     },
     "title": {
       "text": "Essence of the Void"
@@ -21,7 +21,7 @@
       "conditions": {
         "items": [
           {
-            "items": "tarbound:essence_of_the_void"
+            "items": "tarbound:essence_of_the_void_bucket"
           }
         ]
       }
