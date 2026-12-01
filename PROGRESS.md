@@ -603,3 +603,10 @@ replacements (minehead's worn set too worn to use); abandoned smithies and cabin
 - Ids still say abandoned_* / plague_house (internal only). The minehead's "core sample for the oil quest" loot
   note is stale: no quest needs a core sample since IE left (I-17); other Tier B landmarks still roll survey gear.
 - Open: build the active chapel and minehead; lore pass (nether foundry, plague house name).
+
+## Pass I-38 (2026-12-01) - lore direction set (no pack changes)
+Kragnoth's answers: weird-frontier tone; the player is an independent tinkerer; the Gearwright's Guild's research gates
+thin the world, toward what the Guild calls the Convergence; the four gate researchers lead four sides (Gale = Guild,
+Marsh = Thaumic, the Penitent = Blood, Brandt = Spirits/Tarbound); the late-game choice is a skill tree keystone and
+decides who the Hollow's history blames; lore arrives through quest text, named characters and found notes.
+- NEW `worldgen/docs/lore_incursions.md` = the lore bible (decisions + drafts + open questions). Write against it.
