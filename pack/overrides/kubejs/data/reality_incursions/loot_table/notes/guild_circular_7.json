@@ -1,0 +1,38 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:written_book",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "minecraft:written_book_content": {
+                  "title": {
+                    "raw": "Convergence Board, Circular No. 7"
+                  },
+                  "author": "the Gearwright's Guild",
+                  "resolved": true,
+                  "pages": [
+                    "{\"text\": \"All stations: progress toward the Convergence is ahead of schedule.\\n\\nReports of 'thinning', leaning grass, warm stone and voices in the boiler rooms are to be logged and filed, not discussed.\"}",
+                    "{\"text\": \"Morale is a structural material.\"}"
+                  ]
+                }
+              }
+            }
+          ]
+        }
+      ],
+      "conditions": [
+        {
+          "condition": "minecraft:random_chance",
+          "chance": 0.35
+        }
+      ]
+    }
+  ]
+}

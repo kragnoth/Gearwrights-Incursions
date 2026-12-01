@@ -1,0 +1,19 @@
+{
+  "type": "neoforge:add_table",
+  "conditions": [
+    {
+      "condition": "minecraft:any_of",
+      "terms": [
+        {
+          "condition": "neoforge:loot_table_id",
+          "loot_table_id": "dying_world:chests/research_proving_archive"
+        },
+        {
+          "condition": "neoforge:loot_table_id",
+          "loot_table_id": "dying_world:chests/research_proving_lab"
+        }
+      ]
+    }
+  ],
+  "table": "reality_incursions:notes/gale_bracing_memo"
+}

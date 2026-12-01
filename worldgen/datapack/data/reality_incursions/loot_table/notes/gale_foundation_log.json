@@ -1,0 +1,38 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:written_book",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "minecraft:written_book_content": {
+                  "title": {
+                    "raw": "Foundation Log, Gate Three"
+                  },
+                  "author": "Gale",
+                  "resolved": true,
+                  "pages": [
+                    "{\"text\": \"Poured the last ring of footings today. Forty tons of steel and not a hair out of true. The masters walked the rim and called it the finest work since the old aqueducts.\\n\\nThe ground under it hums. The surveyors say that's normal.\"}",
+                    "{\"text\": \"Note to self: ask Marsh what 'normal' means to a surveyor.\\n\\nOrder more bracing. Order a lot more bracing.\"}"
+                  ]
+                }
+              }
+            }
+          ]
+        }
+      ],
+      "conditions": [
+        {
+          "condition": "minecraft:random_chance",
+          "chance": 0.35
+        }
+      ]
+    }
+  ]
+}

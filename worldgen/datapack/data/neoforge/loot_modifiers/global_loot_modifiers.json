@@ -3,6 +3,15 @@
   "entries": [
     "dying_world:piglin_extra",
     "dying_world:piglin_brute_extra",
-    "dying_world:drowned_extra"
+    "dying_world:drowned_extra",
+    "reality_incursions:note_gale_foundation_log",
+    "reality_incursions:note_gale_bracing_memo",
+    "reality_incursions:note_marsh_vis_survey",
+    "reality_incursions:note_marsh_unsent_letter",
+    "reality_incursions:note_penitent_vigil",
+    "reality_incursions:note_penitent_payment",
+    "reality_incursions:note_brandt_ledger",
+    "reality_incursions:note_brandt_torn_page",
+    "reality_incursions:note_guild_circular_7"
   ]
 }

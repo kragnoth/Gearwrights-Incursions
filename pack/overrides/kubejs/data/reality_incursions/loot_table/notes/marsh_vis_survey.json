@@ -1,0 +1,38 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:written_book",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "minecraft:written_book_content": {
+                  "title": {
+                    "raw": "Field Survey: Vis Counts"
+                  },
+                  "author": "Marsh",
+                  "resolved": true,
+                  "pages": [
+                    "{\"text\": \"Readings at the eastern stake have doubled since the gate's first test. The grass has started leaning toward it, all of it, like a field in a wind that isn't blowing.\\n\\nI have taken to sleeping with my boots on.\"}",
+                    "{\"text\": \"The salts tell the truth even when the instruments argue. Something is pooling here. Not leaking out. Pooling in.\"}"
+                  ]
+                }
+              }
+            }
+          ]
+        }
+      ],
+      "conditions": [
+        {
+          "condition": "minecraft:random_chance",
+          "chance": 0.35
+        }
+      ]
+    }
+  ]
+}

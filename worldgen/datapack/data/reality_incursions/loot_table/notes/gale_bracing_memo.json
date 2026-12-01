@@ -1,0 +1,38 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:written_book",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "minecraft:written_book_content": {
+                  "title": {
+                    "raw": "Memorandum on Bracing"
+                  },
+                  "author": "Gale",
+                  "resolved": true,
+                  "pages": [
+                    "{\"text\": \"To the Convergence Board.\\n\\nA gate is a hole, and a hole is only as safe as its frame. Give me steel, coke and a decent foundry and I will hold the worlds apart while we look through them.\"}",
+                    "{\"text\": \"Give me committees and I will give you a hole.\"}"
+                  ]
+                }
+              }
+            }
+          ]
+        }
+      ],
+      "conditions": [
+        {
+          "condition": "minecraft:random_chance",
+          "chance": 0.35
+        }
+      ]
+    }
+  ]
+}

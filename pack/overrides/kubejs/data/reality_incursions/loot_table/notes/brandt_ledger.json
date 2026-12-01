@@ -1,0 +1,38 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:written_book",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "minecraft:written_book_content": {
+                  "title": {
+                    "raw": "Chandler's Ledger"
+                  },
+                  "author": "Brandt",
+                  "resolved": true,
+                  "pages": [
+                    "{\"text\": \"Wax for the seals: 40 lb.\\nTar for the hull joins: 6 barrels.\\nCandles for the specimen room: as many as they'll burn, which is more every week.\"}",
+                    "{\"text\": \"The things in the tanks prefer candlelight. They go still in it.\\n\\nListening.\"}"
+                  ]
+                }
+              }
+            }
+          ]
+        }
+      ],
+      "conditions": [
+        {
+          "condition": "minecraft:random_chance",
+          "chance": 0.35
+        }
+      ]
+    }
+  ]
+}

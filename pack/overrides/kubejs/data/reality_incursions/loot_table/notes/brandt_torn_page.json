@@ -1,0 +1,38 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:written_book",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "minecraft:written_book_content": {
+                  "title": {
+                    "raw": "Torn Page"
+                  },
+                  "author": "Brandt",
+                  "resolved": true,
+                  "pages": [
+                    "{\"text\": \"The machine spirits aren't coming through the gates. They were always between. The gates only made the walls thin enough to hear them bargaining.\"}",
+                    "{\"text\": \"I've started answering.\"}"
+                  ]
+                }
+              }
+            }
+          ]
+        }
+      ],
+      "conditions": [
+        {
+          "condition": "minecraft:random_chance",
+          "chance": 0.35
+        }
+      ]
+    }
+  ]
+}

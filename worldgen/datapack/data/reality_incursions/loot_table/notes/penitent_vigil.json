@@ -1,0 +1,38 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:written_book",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "minecraft:written_book_content": {
+                  "title": {
+                    "raw": "Vigil Notes"
+                  },
+                  "author": "the Penitent",
+                  "resolved": true,
+                  "pages": [
+                    "{\"text\": \"We took the heat of this place to warm our engines. Every pound of it was owed to someone.\"}",
+                    "{\"text\": \"I keep the lamp lit for the crew. The Guild calls it superstition. The lamp has not gone out since the second gate opened, and I have not refilled it.\"}"
+                  ]
+                }
+              }
+            }
+          ]
+        }
+      ],
+      "conditions": [
+        {
+          "condition": "minecraft:random_chance",
+          "chance": 0.35
+        }
+      ]
+    }
+  ]
+}

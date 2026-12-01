@@ -63,8 +63,13 @@ side of the late-game choice. Their Hallmarked uniques (kept, currently unobtain
 - Nether foundry: the Guild's industry in the Nether (lore pass later).
 - Stubs waiting for active builds: a lively chapel, a working minehead.
 
+## Built so far
+- I-39: Foundation-Master Gale (proving grounds), Surveyor Marsh (sculk research site), the Penitent (Nether station),
+  Chandler Brandt (sunken lab) as named master traders; 9 found notes in station chests (2 each + Guild Circular No. 7).
+  Their voices in the notes: Gale blunt and practical, Marsh uneasy and curious, the Penitent grave, Brandt cryptic.
+
 ## Open
-- Each researcher's backstory, voice and where they live (a station? their own landmark?).
+- Each researcher's fuller backstory (homes decided: one per station, I-39).
 - The four faction keystones: placement on the wheel, costs, effects, and the "one per player" rule (kskills_perks or
   Pufferfish exclusivity).
 - Whether the Guild uniques come from the keystones, from each side's quest capstone, or both.

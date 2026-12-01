@@ -1,0 +1,38 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:written_book",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "minecraft:written_book_content": {
+                  "title": {
+                    "raw": "Letter, Unsent"
+                  },
+                  "author": "Marsh",
+                  "resolved": true,
+                  "pages": [
+                    "{\"text\": \"Gale thinks it can be bolted shut. The Penitent thinks it must be paid for. Brandt won't say what he thinks, only who he's been talking to.\"}",
+                    "{\"text\": \"I think it can be learned, and anything learned can be used. That frightens me less than it should.\"}"
+                  ]
+                }
+              }
+            }
+          ]
+        }
+      ],
+      "conditions": [
+        {
+          "condition": "minecraft:random_chance",
+          "chance": 0.35
+        }
+      ]
+    }
+  ]
+}

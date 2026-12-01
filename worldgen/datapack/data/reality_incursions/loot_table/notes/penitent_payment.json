@@ -1,0 +1,38 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:written_book",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "minecraft:written_book_content": {
+                  "title": {
+                    "raw": "On Payment"
+                  },
+                  "author": "the Penitent",
+                  "resolved": true,
+                  "pages": [
+                    "{\"text\": \"Nothing crosses for free. Not heat, not ore, not knowledge.\\n\\nIf the Convergence comes, it will come to collect, and it will take whatever we have not already given.\"}",
+                    "{\"text\": \"Better we choose what to give.\"}"
+                  ]
+                }
+              }
+            }
+          ]
+        }
+      ],
+      "conditions": [
+        {
+          "condition": "minecraft:random_chance",
+          "chance": 0.35
+        }
+      ]
+    }
+  ]
+}

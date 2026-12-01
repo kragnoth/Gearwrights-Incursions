@@ -63,7 +63,7 @@ PROGRESS_hollow.md for superseded scripts and the independent ones):
 9_14, 9_20, 9_19, 9_22, 9_16, 9_33, 9_76, 9_78, 9_82, 9_83, 9_91, 9_92, 9_93, 9_95, 8_9
 ```
 (`N` = `tools/gen_passN.py`; 9_96 retired in I-5), then the Incursions generators: `gen_i2` (needs the cog-and-cultivar
-repo's data dir), `gen_i3` (needs the Windswept jar), `gen_i5` (Incision scrub), `gen_i10` (pre-corruption settlements), `gen_i13` (living hamlets), `gen_i14` (active stations, no lore), `gen_i36` (Hollow system out), `gen_i37` (pre-Incursion landmarks), then `python3 build.py data` from the root.
+repo's data dir), `gen_i3` (needs the Windswept jar), `gen_i5` (Incision scrub), `gen_i10` (pre-corruption settlements), `gen_i13` (living hamlets), `gen_i14` (active stations, no lore), `gen_i36` (Hollow system out), `gen_i37` (pre-Incursion landmarks), `gen_i39` (researchers + notes), then `python3 build.py data` from the root.
 
 ## Open items
 **Verify in game**
@@ -610,3 +610,18 @@ thin the world, toward what the Guild calls the Convergence; the four gate resea
 Marsh = Thaumic, the Penitent = Blood, Brandt = Spirits/Tarbound); the late-game choice is a skill tree keystone and
 decides who the Hollow's history blames; lore arrives through quest text, named characters and found notes.
 - NEW `worldgen/docs/lore_incursions.md` = the lore bible (decisions + drafts + open questions). Write against it.
+
+## Pass I-39 (2026-12-01) - the four gate researchers + found notes; client 0.1.15 Dev
+Kragnoth: researchers one per station; faction keystones = mutually exclusive skill tree nodes with mod-themed power
+(next pass); found notes as chest loot.
+- NEW `worldgen/tools/gen_i39.py` (regen order: after gen_i37):
+  - researchers = named master villagers (Xp 250, level 5, persistent) with fixed side-themed trades, on a covered floor
+    cell of each station's start piece: Foundation-Master Gale (toolsmith, proving grounds headframe; precision
+    mechanism, electron tubes, CE steel ingots, schematic and quill, goggles), Surveyor Marsh (cartographer, sculk site
+    pit; salis mundus, amber, quicksilver, scribing tools, primordial pearl), the Penitent (cleric, Nether station hall;
+    weak blood orb, weak activation crystal, petty spiritus gem, NeoVitae guide, candles), Chandler Brandt
+    (leatherworker, sunken lab hub; blank contracts, plant wax, tallow, tar bucket, candles). Ids checked against the mods.
+  - 9 found notes (written books, 35% per chest) via reality_incursions:note_* global loot modifiers: two per researcher
+    in their station's archive/quarters/lab/store chests, plus the Guild's 'Convergence Board, Circular No. 7' in both
+    gate archives. Pre-event vocabulary only (the Convergence, the thinning).
+- Open: faction keystones (I-40); unverified in game: researchers spawn inside, trades load, notes roll.
