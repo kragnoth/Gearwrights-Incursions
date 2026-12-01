@@ -1696,7 +1696,7 @@
     "description": [
       "",
       {
-        "text": "+5% Cooldown Reduction",
+        "text": "+10% Natural Regeneration",
         "color": "green"
       }
     ],
@@ -1718,9 +1718,9 @@
       {
         "type": "puffish_skills:attribute",
         "data": {
-          "attribute": "apothic_attributes:cooldown_reduction",
-          "value": 0.05,
-          "operation": "add"
+          "attribute": "puffish_attributes:natural_regeneration",
+          "value": 0.1,
+          "operation": "multiply_base"
         }
       }
     ],

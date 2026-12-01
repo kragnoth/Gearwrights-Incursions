@@ -48,3 +48,17 @@ PlayerEvents.loggedIn(event => {
 
         player.tell(Text.green('Welcome! You have received a starter kit.'))
 })
+
+// Welcome popup (I-50): the first time each player joins, open the quest book on the Awaken quest
+// (welcome + Tinkerer's Ledger explainer). Delayed so the client has finished loading the world.
+// `ftbquests open_book <quest>` opens the book for the command's source player.
+PlayerEvents.loggedIn(event => {
+    let player = event.player
+    let pData = player.persistentData
+    if (pData.getBoolean('welcome_book_shown')) return
+    pData.putBoolean('welcome_book_shown', true)
+    let name = player.username
+    event.server.scheduleInTicks(60, () => {
+        event.server.runCommandSilent(`execute as ${name} run ftbquests open_book 09B0A9A33A74B374`)
+    })
+})

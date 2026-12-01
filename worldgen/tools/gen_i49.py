@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """gen_i49.py - Incursions pass I-49: the Tinkerer's Ledger - the skill tree rebuilt as seven trees.
-Run after gen_i45, before `build.py data`. Safe to re-run. (The old PoE wheel is in backups/kskills_tree_backup_2026-12-01.zip.)
+Run after gen_i45, before `build.py data`. Safe to re-run.
+No magic_proficiency (stacks multiplicatively with Lodestone magic damage) or cooldown_reduction (nothing reads it) - I-50. (The old PoE wheel is in backups/kskills_tree_backup_2026-12-01.zip.)
 
 Kragnoth: separate trees; base building + bonuses every player wants in their own easily-levelled tree (the ultimate
 version of each lives in its ledger tree); ~50 skills per tree, each one mattering; milestones = free full points,
@@ -305,17 +306,17 @@ TREES["arcana"] = dict(title="Arcana", colour="#b388ff", icon=T + "salis_mundus"
     branches=[
     ("Vis Craft", "#ce93d8", [
         ("Thrift", T + "wand", [A("thaumaturge:vis_discount", 0.02)], "A little vis goes a long way."),
-        ("Proficient", T + "wand_cap_iron", [A("lodestone:magic_proficiency", 1)], "Practice."),
+        ("Proficient", T + "wand_cap_iron", [A("apothic_attributes:experience_gained", 0.05)], "Practice."),
         ("Thin Hands", T + "amber", [A("thaumaturge:vis_discount", 0.02)], "Don't spill."),
-        ("Gold Caps", T + "wand_cap_gold", [A("lodestone:magic_proficiency", 1)], "Better conductors."),
+        ("Gold Caps", T + "wand_cap_gold", [A("thaumaturge:vis_discount", 0.02)], "Better conductors."),
         ("Resonance", T + "vis_resonator", [A("thaumaturge:vis_discount", 0.02)], "Tune it."),
-        ("Thaumium", T + "ingot_thaumium", [A("lodestone:magic_proficiency", 1)], "Metal that remembers."),
-        ("Quicksilver Wits", T + "quicksilver", [A("apothic_attributes:cooldown_reduction", 0.05)], "Fast and slippery."),
+        ("Thaumium", T + "ingot_thaumium", [A(H + "generic.armor", 1)], "Metal that remembers."),
+        ("Quicksilver Wits", T + "quicksilver", [A(H + "generic.movement_speed", 0.02, "multiply_base")], "Fast and slippery."),
         ("Matrix", T + "infusion_matrix", [A("thaumaturge:vis_discount", 0.03)], "Hold it all in balance."),
         ("Scholar", T + "thaumonomicon", [A("apothic_attributes:experience_gained", 0.1)], "Read the margins too."),
-        ("Thrifty Focus", T + "wand_cap_thaumium", [A("thaumaturge:vis_discount", 0.05), A("lodestone:magic_proficiency", 2)], "Marsh's own trick.")],
+        ("Thrifty Focus", T + "wand_cap_thaumium", [A("thaumaturge:vis_discount", 0.05), A("apothic_attributes:experience_gained", 0.1)], "Marsh's own trick.")],
      [("Crucible Hands", T + "crucible", [A(H + "generic.burning_time", -0.15)], "Used to the boil."),
-      ("Alembic", T + "alembic", [A("apothic_attributes:cooldown_reduction", 0.05)], "Distil it down.")]),
+      ("Alembic", T + "alembic", [A("apothic_attributes:healing_received", 0.1)], "Distil it down.")]),
     ("Warding", "#80deea", [
         ("Warded", T + "warded_glass", [A("caverns_and_chasms:magic_protection", 0.05)], "Glass that says no."),
         ("Resist", T + "amber_block", [A("lodestone:magic_resistance", 1)], "Bend, don't break."),
@@ -400,7 +401,7 @@ TREES["blood"] = dict(title="Blood", colour="#c62828", icon=NV + "blood_orb_weak
         ("Hellfire", NV + "hellfire_forge", [A(NV + "bonus_spiritus", 10)], "Forged in will."),
         ("Bound Sigils", NV + "sigil_magnetism", [A(NV + "sigil_cost_reduction", 15), A(NV + "bonus_spiritus", 15)], "Every sigil half price.")],
      [("Spiritus Gem", NV + "spiritus_gem_petty", [A(NV + "bonus_spiritus", 10)], "Hold the will."),
-      ("Alchemist", NV + "alchemy_array", [A("apothic_attributes:cooldown_reduction", 0.05)], "Arrays, not recipes.")]),
+      ("Alchemist", NV + "alchemy_array", [A("puffish_attributes:natural_regeneration", 0.1, "multiply_base")], "Arrays, not recipes.")]),
     ("Sanguine", "#b71c1c", [
         ("Thirst", H + "iron_sword", [A("caverns_and_chasms:lifesteal", 0.02)], "Take a little back."),
         ("Blood Shield", NV + "blood_orb_weak", [A(NV + "blood_shield", 0.25)], "Wear it."),

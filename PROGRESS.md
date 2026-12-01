@@ -99,7 +99,7 @@ repo's data dir), `gen_i3` (needs the Windswept jar), `gen_i5` (Incision scrub),
   Hallmarked Thaumaturge set; a Thaumaturge quest chapter.
 - Gearwright's Incursions branding: CurseForge page, logo (`worldgen/tools/logo/logo.py` still draws the Hollow title),
   in-game texts that name Gearwright's Hollow (final quest "Thank you for playing Gearwright's Hollow.").
-- Magic side of the skill tree: magic_proficiency stacking is multiplicative with Lodestone's on-hit magic damage
+- DONE (I-50, new trees have neither): magic side of the skill tree: magic_proficiency stacking is multiplicative with Lodestone's on-hit magic damage
   (overpowered); 13 cooldown_reduction nodes do nothing (no mod reads Apothic's ability cooldowns).
 - I-10 follow-ups: the stronghold keep still looks ruined/patched (corrugated metal) and its ids/loot tables are still
   named scavenger_*; the keep's lore journal (lore_scavenger) and the dying_world:chests/scavenger_* tables' names still
@@ -461,7 +461,7 @@ Kragnoth: all drowned should use the diving suit; the diving suit never spawned 
 Kragnoth: remove Just Enough Immersive Multiblocks (sguest, CF 634571) - it halts game load (IE is gone, I-17).
 - Out of manifest.json, modlist.html and server/server-mods.txt (jeimultiblocks-1.21.1-1.0.6.jar). No configs/scripts
   referenced it. Existing instances: delete mods/jeimultiblocks-1.21.1-1.0.6.jar by hand if an update leaves it.
-- Open: lag spike on first zombie/husk spawn (8.9 s server stall in the 0.1.2 log) - waiting on a spark profile.
+- RESOLVED (I-50): the lag spike on first zombie/husk spawn was Kragnoth's PC (a runaway local search), not the pack.
 
 ## Pass I-31 (2026-11-30) - Marauder behaviour (kskills_perks 1.4.0), loot, names, not undead; client 0.1.8 Dev
 Kragnoth: code for the remaining zombie/drowned -> marauder changes in kskills_perks without breaking packs that use it.
@@ -824,3 +824,19 @@ Backup of the old wheel: backups/kskills_tree_backup_2026-12-01.zip (kskills sou
 - DELETED: kubejs/data/kskills/puffish_skills/categories/skill_tree/ (5 files: the old wheel).
 - Open: verify in game - trees load (Puffish logs), ledger tab shows, a milestone adds a point, quest point rewards land in
   the right tree, perks fire from the new nodes; balance after play (XP rates, costs).
+
+## Pass I-50 (2026-12-01) - skill tree attribute fixes, welcome popup + Ledger explainer; client 0.1.26 Dev
+Kragnoth: fix the I-49 nodes that reused known-bad attributes; lag spikes were his PC; new players get a welcome quest
+popup explaining the Ledger (they already get the starter kit).
+- gen_i49.py: no lodestone:magic_proficiency (multiplies with Lodestone on-hit magic damage) or
+  apothic_attributes:cooldown_reduction (nothing in the pack reads it). Arcana: Proficient -> +5% XP gained, Gold Caps ->
+  +2% vis discount, Thaumium -> +1 armor, Quicksilver Wits -> +2% move speed, Thrifty Focus -> +10% XP gained (with its 5%
+  vis discount), Alembic -> +10% healing received. Blood: Alchemist -> +10% natural regeneration.
+- Quests (lang en_us): Awaken (first quest) is now a 3-page welcome: starter kit, the seven trees, how points are earned
+  (tree XP, Ledger milestones 1/2/3, quests; points stay in their tree). Wake the Wheel text updated for the new trees.
+- kubejs/server_scripts/starter_kit/starter_kit.js: second loggedIn handler, once per player (persistentData
+  welcome_book_shown), 60 ticks after login runs `execute as <player> run ftbquests open_book 09B0A9A33A74B374`
+  (FTB Quests 2101.1.39: open_book takes a quest id and opens for the source player).
+- Lag-spike open item closed (Kragnoth's PC).
+- Open: verify in game - the book pops open on a new player's first login (not again after), on the Awaken quest;
+  {@pagebreak} pages render.

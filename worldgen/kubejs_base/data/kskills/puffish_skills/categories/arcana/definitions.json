@@ -108,7 +108,7 @@
     "description": [
       "",
       {
-        "text": "+1 Magic Proficiency",
+        "text": "+5% Experience Gained",
         "color": "green"
       }
     ],
@@ -130,8 +130,8 @@
       {
         "type": "puffish_skills:attribute",
         "data": {
-          "attribute": "lodestone:magic_proficiency",
-          "value": 1,
+          "attribute": "apothic_attributes:experience_gained",
+          "value": 0.05,
           "operation": "add"
         }
       }
@@ -208,7 +208,7 @@
     "description": [
       "",
       {
-        "text": "+1 Magic Proficiency",
+        "text": "+2% Vis Discount",
         "color": "green"
       }
     ],
@@ -230,8 +230,8 @@
       {
         "type": "puffish_skills:attribute",
         "data": {
-          "attribute": "lodestone:magic_proficiency",
-          "value": 1,
+          "attribute": "thaumaturge:vis_discount",
+          "value": 0.02,
           "operation": "add"
         }
       }
@@ -358,7 +358,7 @@
     "description": [
       "",
       {
-        "text": "+1 Magic Proficiency",
+        "text": "+1 Armor",
         "color": "green"
       }
     ],
@@ -380,7 +380,7 @@
       {
         "type": "puffish_skills:attribute",
         "data": {
-          "attribute": "lodestone:magic_proficiency",
+          "attribute": "minecraft:generic.armor",
           "value": 1,
           "operation": "add"
         }
@@ -408,7 +408,7 @@
     "description": [
       "",
       {
-        "text": "+5% Cooldown Reduction",
+        "text": "+2% Movement Speed",
         "color": "green"
       }
     ],
@@ -430,9 +430,9 @@
       {
         "type": "puffish_skills:attribute",
         "data": {
-          "attribute": "apothic_attributes:cooldown_reduction",
-          "value": 0.05,
-          "operation": "add"
+          "attribute": "minecraft:generic.movement_speed",
+          "value": 0.02,
+          "operation": "multiply_base"
         }
       }
     ],
@@ -458,7 +458,7 @@
     "description": [
       "",
       {
-        "text": "+5% Cooldown Reduction",
+        "text": "+10% Healing Received",
         "color": "green"
       }
     ],
@@ -480,8 +480,8 @@
       {
         "type": "puffish_skills:attribute",
         "data": {
-          "attribute": "apothic_attributes:cooldown_reduction",
-          "value": 0.05,
+          "attribute": "apothic_attributes:healing_received",
+          "value": 0.1,
           "operation": "add"
         }
       }
@@ -612,7 +612,7 @@
         "color": "green"
       },
       {
-        "text": "+2 Magic Proficiency",
+        "text": "+10% Experience Gained",
         "color": "green"
       }
     ],
@@ -642,8 +642,8 @@
       {
         "type": "puffish_skills:attribute",
         "data": {
-          "attribute": "lodestone:magic_proficiency",
-          "value": 2,
+          "attribute": "apothic_attributes:experience_gained",
+          "value": 0.1,
           "operation": "add"
         }
       }
