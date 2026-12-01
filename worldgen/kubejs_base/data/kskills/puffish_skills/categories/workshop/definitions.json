@@ -58,7 +58,7 @@
     "description": [
       "",
       {
-        "text": "+5% Block Break Speed",
+        "text": "+15% Block Break Speed",
         "color": "green"
       }
     ],
@@ -81,7 +81,7 @@
         "type": "puffish_skills:attribute",
         "data": {
           "attribute": "minecraft:player.block_break_speed",
-          "value": 0.05,
+          "value": 0.15,
           "operation": "add"
         }
       }
@@ -210,7 +210,7 @@
     "description": [
       "",
       {
-        "text": "+1 Mining Efficiency",
+        "text": "+15% Block Break Speed",
         "color": "green"
       }
     ],
@@ -232,8 +232,8 @@
       {
         "type": "puffish_skills:attribute",
         "data": {
-          "attribute": "minecraft:player.mining_efficiency",
-          "value": 1,
+          "attribute": "minecraft:player.block_break_speed",
+          "value": 0.15,
           "operation": "add"
         }
       }
@@ -362,7 +362,7 @@
     "description": [
       "",
       {
-        "text": "+5% Block Break Speed",
+        "text": "+15% Block Break Speed",
         "color": "green"
       }
     ],
@@ -385,7 +385,7 @@
         "type": "puffish_skills:attribute",
         "data": {
           "attribute": "minecraft:player.block_break_speed",
-          "value": 0.05,
+          "value": 0.15,
           "operation": "add"
         }
       }
@@ -516,7 +516,7 @@
         "color": "green"
       },
       {
-        "text": "+5% Block Break Speed",
+        "text": "+15% Block Break Speed",
         "color": "green"
       }
     ],
@@ -547,7 +547,7 @@
         "type": "puffish_skills:attribute",
         "data": {
           "attribute": "minecraft:player.block_break_speed",
-          "value": 0.05,
+          "value": 0.15,
           "operation": "add"
         }
       }
@@ -574,7 +574,7 @@
     "description": [
       "",
       {
-        "text": "+1 Mining Efficiency",
+        "text": "+15% Block Break Speed",
         "color": "green"
       }
     ],
@@ -596,8 +596,8 @@
       {
         "type": "puffish_skills:attribute",
         "data": {
-          "attribute": "minecraft:player.mining_efficiency",
-          "value": 1,
+          "attribute": "minecraft:player.block_break_speed",
+          "value": 0.15,
           "operation": "add"
         }
       }
@@ -1526,7 +1526,7 @@
     "description": [
       "",
       {
-        "text": "+10% Shovel Speed",
+        "text": "+20% Block Break Speed",
         "color": "green"
       }
     ],
@@ -1548,9 +1548,9 @@
       {
         "type": "puffish_skills:attribute",
         "data": {
-          "attribute": "puffish_attributes:shovel_speed",
-          "value": 0.1,
-          "operation": "multiply_base"
+          "attribute": "minecraft:player.block_break_speed",
+          "value": 0.2,
+          "operation": "add"
         }
       }
     ],
@@ -1940,7 +1940,7 @@
     "description": [
       "",
       {
-        "text": "+5% Mining Speed",
+        "text": "+20% Mining Speed",
         "color": "green"
       }
     ],
@@ -1963,7 +1963,7 @@
         "type": "puffish_skills:attribute",
         "data": {
           "attribute": "apothic_attributes:mining_speed",
-          "value": 0.05,
+          "value": 0.2,
           "operation": "add"
         }
       }
@@ -2090,7 +2090,7 @@
     "description": [
       "",
       {
-        "text": "+5% Mining Speed",
+        "text": "+20% Mining Speed",
         "color": "green"
       }
     ],
@@ -2113,7 +2113,7 @@
         "type": "puffish_skills:attribute",
         "data": {
           "attribute": "apothic_attributes:mining_speed",
-          "value": 0.05,
+          "value": 0.2,
           "operation": "add"
         }
       }
@@ -2290,7 +2290,7 @@
     "description": [
       "",
       {
-        "text": "+1 Mining Efficiency",
+        "text": "+20% Mining Speed",
         "color": "green"
       }
     ],
@@ -2312,8 +2312,8 @@
       {
         "type": "puffish_skills:attribute",
         "data": {
-          "attribute": "minecraft:player.mining_efficiency",
-          "value": 1,
+          "attribute": "apothic_attributes:mining_speed",
+          "value": 0.2,
           "operation": "add"
         }
       }
@@ -2390,7 +2390,7 @@
     "description": [
       "",
       {
-        "text": "+5% Mining Speed",
+        "text": "+20% Mining Speed",
         "color": "green"
       }
     ],
@@ -2413,7 +2413,7 @@
         "type": "puffish_skills:attribute",
         "data": {
           "attribute": "apothic_attributes:mining_speed",
-          "value": 0.05,
+          "value": 0.2,
           "operation": "add"
         }
       }
@@ -2494,7 +2494,7 @@
         "color": "green"
       },
       {
-        "text": "+15% Mining Speed",
+        "text": "+35% Mining Speed",
         "color": "green"
       }
     ],
@@ -2525,7 +2525,7 @@
         "type": "puffish_skills:attribute",
         "data": {
           "attribute": "apothic_attributes:mining_speed",
-          "value": 0.15,
+          "value": 0.35,
           "operation": "add"
         }
       }

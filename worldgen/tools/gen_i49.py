@@ -1,6 +1,9 @@
 #!/usr/bin/env python3
 """gen_i49.py - Incursions pass I-49: the Tinkerer's Ledger - the skill tree rebuilt as seven trees.
 Run after gen_i45, before `build.py data`. Safe to re-run.
+Mining nodes (I-58): only Apothic mining_speed and vanilla block_break_speed (both multiply any tool, bare hand too), in
++15-35% steps so each point crosses a tick step; no Puffish tool-type speeds (vanilla PickaxeItem/AxeItem/ShovelItem only)
+or mining_efficiency (flat +1, correct tool only). Puffish fortune = fortune levels (0.5 = 50% chance of +1).
 Durability/anvil-cost nodes also carry an equal second reward: the pack runs a zero-durability mod (I-57).
 No magic_proficiency (stacks multiplicatively with Lodestone magic damage) or cooldown_reduction (nothing reads it) - I-50. (The old PoE wheel is in backups/kskills_tree_backup_2026-12-01.zip.)
 
@@ -73,7 +76,7 @@ LABEL = {
     "ftbultimine:exhaustion_modifier": "Ultimine Exhaustion", "puffish_attributes:axe_speed": "Axe Speed",
     "puffish_attributes:pickaxe_speed": "Pickaxe Speed", "puffish_attributes:shovel_speed": "Shovel Speed",
     "puffish_attributes:consuming_speed": "Eating Speed", "puffish_attributes:natural_regeneration": "Natural Regeneration",
-    "puffish_attributes:repair_cost": "Anvil Repair Cost", "puffish_attributes:fortune": "Fortune", "puffish_attributes:stamina": "Stamina",
+    "puffish_attributes:repair_cost": "Anvil Repair Cost", "puffish_attributes:fortune": "Fortune Level", "puffish_attributes:stamina": "Stamina",
     "neovitae:bonus_sacrifice": "Altar Sacrifice LP", "neovitae:bonus_self_sacrifice": "Self-Sacrifice Yield", "neovitae:bonus_spiritus": "Spiritus Gain",
     "neovitae:sigil_cost_reduction": "Sigil Cost Reduction", "neovitae:blood_shield": "Blood Shield", "neovitae:blood_siphon": "Blood Siphon",
     "neovitae:player.self_sacrifice_multiplier": "Self-Sacrifice Multiplier", "thaumaturge:vis_discount": "Vis Discount"}
@@ -143,16 +146,16 @@ TREES["homestead"] = dict(title="Homestead", colour="#8fbf5a", icon=H + "oak_doo
      [("Almanac", H + "book", [A(H + "generic.luck", 0.25)], "You know when to plant."),
       ("Hearth", H + "lantern", [Pk("hearth")], "There's no place like home.")]),
     ("Pit", "#bcaaa4", [
-        ("Sharp Pick", H + "stone_pickaxe", [A("apothic_attributes:mining_speed", 0.05)], "Sharpen it twice a day."),
-        ("Pick Work", H + "iron_pickaxe", [A("puffish_attributes:pickaxe_speed", 0.1, "multiply_base")], "Rock gives way."),
-        ("Steady Swing", H + "cobblestone", [A("apothic_attributes:mining_speed", 0.05)], "Rhythm beats strength."),
-        ("Spadework", H + "iron_shovel", [A("puffish_attributes:shovel_speed", 0.1, "multiply_base")], "Dirt is just impatient rock."),
+        ("Sharp Pick", H + "stone_pickaxe", [A("apothic_attributes:mining_speed", 0.2)], "Sharpen it twice a day."),
+        ("Pick Work", H + "iron_pickaxe", [A("apothic_attributes:mining_speed", 0.2)], "Rock gives way."),
+        ("Steady Swing", H + "cobblestone", [A("apothic_attributes:mining_speed", 0.2)], "Rhythm beats strength."),
+        ("Spadework", H + "iron_shovel", [A(H + "player.block_break_speed", 0.2)], "Dirt is just impatient rock."),
         ("Vein Sense", H + "raw_iron", [A("ftbultimine:max_blocks_modifier", 8)], "Follow the seam."),
-        ("Hard Rock", H + "deepslate", [A("apothic_attributes:mining_speed", 0.05)], "The deep stuff fights back."),
-        ("Careful Hands", H + "iron_ingot", [Pk("careful_hands"), A("apothic_attributes:mining_speed", 0.1)], "Tools last when you're kind to them."),
-        ("Timber", H + "iron_axe", [A("puffish_attributes:axe_speed", 0.1, "multiply_base")], "Fell it, split it, stack it."),
-        ("Know Your Rock", H + "stone", [A(H + "player.mining_efficiency", 1)], "Every stone has a grain."),
-        ("Pitman", H + "diamond_pickaxe", [A("apothic_attributes:mining_speed", 0.1), A("ftbultimine:max_blocks_modifier", 8)], "Twenty years underground, and still curious.")],
+        ("Hard Rock", H + "deepslate", [A("apothic_attributes:mining_speed", 0.25)], "The deep stuff fights back."),
+        ("Careful Hands", H + "iron_ingot", [Pk("careful_hands"), A("apothic_attributes:mining_speed", 0.2)], "Tools last when you're kind to them."),
+        ("Timber", H + "iron_axe", [A("ftbultimine:max_blocks_modifier", 16), A(H + "player.block_break_speed", 0.15)], "Fell it, split it, stack it."),
+        ("Know Your Rock", H + "stone", [A(H + "player.block_break_speed", 0.2)], "Every stone has a grain."),
+        ("Pitman", H + "diamond_pickaxe", [A("apothic_attributes:mining_speed", 0.35), A("ftbultimine:max_blocks_modifier", 8)], "Twenty years underground, and still curious.")],
      [("Lucky Strike", H + "emerald", [A(H + "generic.luck", 0.25)], "Sometimes the rock pays out."),
       ("Wet Work", H + "prismarine_shard", [A(H + "player.submerged_mining_speed", 0.6)], "Flooded drifts are still drifts.")]),
     ("Hall", "#ffcc80", [
@@ -247,15 +250,15 @@ TREES["workshop"] = dict(title="Workshop", colour="#c08a4a", icon=C + "cogwheel"
     root=("Apprentice Wright", C + "wrench", [A(H + "player.block_interaction_range", 0.5)], "Every wright starts with a wrench."),
     branches=[
     ("Gearwork", "#d4a25a", [
-        ("Steady Hands", C + "shaft", [A(H + "player.block_break_speed", 0.05)], "Measure twice."),
+        ("Steady Hands", C + "shaft", [A(H + "player.block_break_speed", 0.15)], "Measure twice."),
         ("Overclock", C + "cogwheel", [Pk("overclock", 1)], "Your machines work harder when you're watching."),
         ("Torque", C + "large_cogwheel", [A(H + "player.block_interaction_range", 0.5)], "Leverage."),
-        ("Gearing", C + "gearbox", [A(H + "player.mining_efficiency", 1)], "The right ratio."),
+        ("Gearing", C + "gearbox", [A(H + "player.block_break_speed", 0.15)], "The right ratio."),
         ("Overclock II", C + "rotation_speed_controller", [Pk("overclock", 2)], "Push the governor."),
-        ("Tolerances", C + "precision_mechanism", [A(H + "player.block_break_speed", 0.05)], "A thou is a mile."),
+        ("Tolerances", C + "precision_mechanism", [A(H + "player.block_break_speed", 0.15)], "A thou is a mile."),
         ("Spanner Reach", C + "mechanical_arm", [A(H + "player.block_interaction_range", 0.5)], "Get in there."),
-        ("Shop Discipline", C + "brass_ingot", [A("puffish_attributes:repair_cost", -0.1, "multiply_base"), A(H + "player.block_break_speed", 0.05)], "Clean bench, clean work."),
-        ("Clockwork Mind", C + "clockwork_bearing", [A(H + "player.mining_efficiency", 1)], "You think in gears now."),
+        ("Shop Discipline", C + "brass_ingot", [A("puffish_attributes:repair_cost", -0.1, "multiply_base"), A(H + "player.block_break_speed", 0.15)], "Clean bench, clean work."),
+        ("Clockwork Mind", C + "clockwork_bearing", [A(H + "player.block_break_speed", 0.15)], "You think in gears now."),
         ("Overclock III", C + "steam_engine", [Pk("overclock", 3), A(H + "player.block_interaction_range", 1)], "Everything near you runs hot.")],
      [("Boilerplate", CE + "steel_sheet", [A(H + "generic.armor", 1)], "Steel where it matters."),
       ("Gauge Reader", C + "goggles", [A("apothic_attributes:experience_gained", 0.05)], "You read the machine, the machine reads you.")]),
@@ -283,19 +286,19 @@ TREES["workshop"] = dict(title="Workshop", colour="#c08a4a", icon=C + "cogwheel"
         ("Irrigation", C + "fluid_pipe", [A(H + "generic.max_health", 1)], "Water where it's wanted."),
         ("Brass Dial", "cultivar:brass_dial", [A("apothic_attributes:experience_gained", 0.05)], "Measured growth."),
         ("Green Thumb III", "cultivar:chromatic_assaying_engine", [Pk("crop_growth", 3), A(H + "generic.luck", 0.5)], "The Guild's own farms, at your elbow.")],
-     [("Plough", C + "mechanical_plough", [A("puffish_attributes:shovel_speed", 0.1, "multiply_base")], "Break the ground fast."),
+     [("Plough", C + "mechanical_plough", [A(H + "player.block_break_speed", 0.2)], "Break the ground fast."),
       ("Orchard", H + "apple", [A(H + "generic.max_health", 1)], "Planted for your grandchildren.")]),
     ("Excavation", "#9e9e9e", [
-        ("Drill Bit", C + "mechanical_drill", [A("apothic_attributes:mining_speed", 0.05)], "Spinning steel."),
+        ("Drill Bit", C + "mechanical_drill", [A("apothic_attributes:mining_speed", 0.2)], "Spinning steel."),
         ("Chain Mining", H + "chain", [A("ftbultimine:max_blocks_modifier", 8)], "One swing, the whole vein."),
         ("Less Sweat", H + "bread", [A("ftbultimine:exhaustion_modifier", -2)], "Machines do the heavy part."),
-        ("Bore", C + "andesite_alloy", [A("apothic_attributes:mining_speed", 0.05)], "Through, not around."),
+        ("Bore", C + "andesite_alloy", [A("apothic_attributes:mining_speed", 0.2)], "Through, not around."),
         ("Bigger Bites", H + "raw_iron_block", [A("ftbultimine:max_blocks_modifier", 16)], "Take the whole seam."),
         ("Quick Reset", H + "clock", [A("ftbultimine:cooldown_modifier", -5)], "Again."),
-        ("Shaft Sinker", H + "rail", [A(H + "player.mining_efficiency", 1)], "Straight down, carefully."),
-        ("Pneumatics", C + "encased_fan", [A("apothic_attributes:mining_speed", 0.05)], "Blow the dust out."),
+        ("Shaft Sinker", H + "rail", [A("apothic_attributes:mining_speed", 0.2)], "Straight down, carefully."),
+        ("Pneumatics", C + "encased_fan", [A("apothic_attributes:mining_speed", 0.2)], "Blow the dust out."),
         ("Lean Crew", H + "cooked_beef", [A("ftbultimine:exhaustion_modifier", -2)], "Fed men dig faster."),
-        ("Strip Mine", C + "mechanical_drill", [A("ftbultimine:max_blocks_modifier", 32), A("apothic_attributes:mining_speed", 0.15)], "Take the mountain home.")],
+        ("Strip Mine", C + "mechanical_drill", [A("ftbultimine:max_blocks_modifier", 32), A("apothic_attributes:mining_speed", 0.35)], "Take the mountain home.")],
      [("Blast Crew", H + "tnt", [A(H + "generic.explosion_knockback_resistance", 0.2)], "Stand back."),
       ("Tunnel Light", H + "lantern", [A(H + "generic.luck", 0.25)], "You see the glint first.")]),
     ])
@@ -348,13 +351,13 @@ TREES["arcana"] = dict(title="Arcana", colour="#b388ff", icon=T + "salis_mundus"
         ("Field Stakes", H + "stick", [A(H + "generic.luck", 0.25)], "Mark it."),
         ("Counts", T + "research_note", [A("apothic_attributes:experience_gained", 0.05)], "Write every number."),
         ("Divining", T + "salis_mundus", [A(H + "generic.luck", 0.25)], "The salts point."),
-        ("Ore Sense", T + "ore_cinnabar", [A("apothic_attributes:mining_speed", 0.05)], "Cinnabar sings."),
+        ("Ore Sense", T + "ore_cinnabar", [A("apothic_attributes:mining_speed", 0.2)], "Cinnabar sings."),
         ("Prospector", H + "spyglass", [Pk("prospector")], "See the ore through the walls."),
         ("Footwork", H + "leather_boots", [A(H + "generic.movement_speed", 0.02, "multiply_base")], "Walk every stake."),
         ("Sleep in Boots", H + "white_bed", [A(H + "generic.max_health", 2)], "Ready to move."),
         ("Mapper", H + "map", [A("apothic_attributes:experience_gained", 0.05)], "Every soft spot logged."),
         ("Lucky Find", H + "emerald", [A(H + "generic.luck", 0.25)], "Somebody dropped this."),
-        ("Marsh's Eye", T + "goggles_revealing", [A(H + "generic.luck", 0.5), A("apothic_attributes:experience_gained", 0.15), A("apothic_attributes:mining_speed", 0.1)], "Nothing in the field escapes you.")],
+        ("Marsh's Eye", T + "goggles_revealing", [A(H + "generic.luck", 0.5), A("apothic_attributes:experience_gained", 0.15), A("apothic_attributes:mining_speed", 0.25)], "Nothing in the field escapes you.")],
      [("Pathfinding", H + "compass", [A(H + "generic.movement_efficiency", 0.1)], "Any ground."),
       ("Collector", H + "chest", [A(H + "generic.luck", 0.25)], "Specimens everywhere.")]),
     ])
@@ -432,8 +435,8 @@ TREES["spirits"] = dict(title="Spirits", colour="#5c6bc0", icon=TB + "tar_bucket
         ("Reliquary", TB + "reliquary", [A("apothic_attributes:experience_gained", 0.05)], "They work while you sleep."),
         ("Treasure Hunter", H + "gold_ingot", [Pk("treasure_hunter")], "The rock gives up its secrets."),
         ("Ledger", TB + "spirit_contract", [A(H + "generic.luck", 0.5)], "Paid on time."),
-        ("Dealer", H + "emerald_block", [A("puffish_attributes:fortune", 0.05)], "Always a little extra."),
-        ("Brandt's Bargain", TB + "spirit_board", [A(H + "generic.luck", 1), A("puffish_attributes:fortune", 0.1)], "You've started answering.")],
+        ("Dealer", H + "emerald_block", [A("puffish_attributes:fortune", 0.5)], "Always a little extra."),
+        ("Brandt's Bargain", TB + "spirit_board", [A(H + "generic.luck", 1), A("puffish_attributes:fortune", 1)], "You've started answering.")],
      [("Tithe Box", H + "chest", [A(H + "generic.luck", 0.25)], "They count it."),
       ("Wax Seal", TB + "plant_wax", [A("puffish_attributes:repair_cost", -0.05, "multiply_base"), A("apothic_attributes:experience_gained", 0.05)], "Sealed and binding.")]),
     ("Pull", "#9fa8da", [

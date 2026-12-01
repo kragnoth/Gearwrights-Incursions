@@ -973,3 +973,19 @@ FTB Library 2101.1.40's TextComponentParser only honours a backslash before &).
   the House and Master Smith already had two other rewards.)
 - gen_i51 esc(): a literal & (not followed by a format code 0-9 a-f k-o r or #) becomes \& in the lang; fixed "Cog &
   Cultivar" on the welcome quest. build.py check fails on an unescaped literal & in the FTB Quests lang.
+
+## Pass I-58 (2026-12-01) - mining skills you can feel; client 0.1.34 Dev
+Kragnoth: mining-speed skills "don't really add up". From the jars: Puffish pickaxe/axe/shovel_speed only apply to vanilla
+PickaxeItem/AxeItem/ShovelItem on their correct blocks (not paxels, hammers, modded tools); player.mining_efficiency is a
+flat +1 for the correct tool only; block_break_speed (vanilla) and Apothic mining_speed (BreakSpeed event, base 1)
+multiply any tool. Break time is a whole number of ticks, so +5-10% steps rarely changed anything. He: drop the Puffish
+tool-type nodes for real effects, and use bigger steps - "I'd like to feel it every time I take a skill point".
+- gen_i49: mining nodes now use only Apothic mining_speed / block_break_speed in +15-35% steps.
+  Homestead Pit: Sharp Pick, Pick Work, Steady Swing +20% mining speed; Spadework, Know Your Rock +20% break speed;
+  Hard Rock +25%; Careful Hands +20%; Timber (side) +16 Ultimine blocks + 15% break speed; Pitman +35% (+8 Ultimine).
+  Workshop: Steady Hands, Gearing, Tolerances, Shop Discipline, Clockwork Mind +15% break speed; Plough +20% break speed;
+  Drill Bit, Bore, Shaft Sinker, Pneumatics +20% mining speed; Strip Mine +35% (+32 Ultimine).
+  Arcana: Ore Sense +20%, Marsh's Eye +25% mining speed.
+  Spirits: Puffish fortune is fortune LEVELS (a fraction = chance of +1): Dealer 0.05 -> 0.5, Brandt's Bargain 0.1 -> 1.
+- Stacking: Homestead's Pit alone x2.4 mining speed x1.55 break speed (about x3.7); every tree maxed about x9.4, which is
+  near instant-mining stone with an iron pickaxe - fine as endgame across three trees, tune down if it's too much.

@@ -584,7 +584,7 @@
     "description": [
       "",
       {
-        "text": "+0.05 Fortune",
+        "text": "+0.5 Fortune Level",
         "color": "green"
       }
     ],
@@ -607,7 +607,7 @@
         "type": "puffish_skills:attribute",
         "data": {
           "attribute": "puffish_attributes:fortune",
-          "value": 0.05,
+          "value": 0.5,
           "operation": "add"
         }
       }
@@ -638,7 +638,7 @@
         "color": "green"
       },
       {
-        "text": "+0.1 Fortune",
+        "text": "+1 Fortune Level",
         "color": "green"
       }
     ],
@@ -669,7 +669,7 @@
         "type": "puffish_skills:attribute",
         "data": {
           "attribute": "puffish_attributes:fortune",
-          "value": 0.1,
+          "value": 1,
           "operation": "add"
         }
       }
