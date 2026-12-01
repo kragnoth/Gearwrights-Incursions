@@ -97,6 +97,8 @@ Years count back from the pack's start ("year 0"); the player arrives in year 0.
 - Plague house: the Reclusive Scholar's house (E. Hesketh, ex-Guild archivist; see Place lore).
 - Hermit cottage, tinker workshop, smithies, trapper/hunter cabins: frontier locals.
 - Nether foundry: the Guild's research foundry in the Nether, staffed (I-44); keeps a blaze spawner as a contained specimen.
+- The piglin hold (I-45): a native piglin hold built into an older, abandoned nether fortress - older than the Guild;
+  the Guild avoids it (the pack's fortress/bastion replacement: wither skeletons, blaze towers, piglin vault).
 - Scouting sites (I-44): small Guild survey camps. Mineshafts (industrial): active Guild mining communities.
 - The chapel is built (I-41, reality_incursions:chapel; blood and thaumic transepts, crypt); lore under Place lore.
 - The minehead is built (I-42, reality_incursions:minehead): mostly plain ore mines; an excavation variant digs to a

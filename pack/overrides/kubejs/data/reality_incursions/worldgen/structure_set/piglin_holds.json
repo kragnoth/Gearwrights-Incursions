@@ -1,0 +1,14 @@
+{
+  "structures": [
+    {
+      "structure": "reality_incursions:piglin_hold",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "spacing": 27,
+    "separation": 6,
+    "salt": 1452089877
+  }
+}

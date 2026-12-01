@@ -63,7 +63,7 @@ PROGRESS_hollow.md for superseded scripts and the independent ones):
 9_14, 9_20, 9_19, 9_22, 9_16, 9_33, 9_76, 9_78, 9_82, 9_83, 9_91, 9_92, 9_93, 9_95, 8_9
 ```
 (`N` = `tools/gen_passN.py`; 9_96 retired in I-5), then the Incursions generators: `gen_i2` (needs the cog-and-cultivar
-repo's data dir), `gen_i3` (needs the Windswept jar), `gen_i5` (Incision scrub), `gen_i10` (pre-corruption settlements), `gen_i13` (living hamlets), `gen_i14` (active stations, no lore), `gen_i36` (Hollow system out), `gen_i37` (pre-Incursion landmarks), `gen_i39` (researchers + notes), `gen_i41` (chapel), `gen_i42` (minehead), `gen_i43` (place notes), `gen_i44` (living leftovers + id renames; must run LAST), then `python3 build.py data` from the root.
+repo's data dir), `gen_i3` (needs the Windswept jar), `gen_i5` (Incision scrub), `gen_i10` (pre-corruption settlements), `gen_i13` (living hamlets), `gen_i14` (active stations, no lore), `gen_i36` (Hollow system out), `gen_i37` (pre-Incursion landmarks), `gen_i39` (researchers + notes), `gen_i41` (chapel), `gen_i42` (minehead), `gen_i43` (place notes), `gen_i44` (living leftovers + id renames; generators after it must use the new ids), `gen_i45` (piglin hold), then `python3 build.py data` from the root.
 
 ## Open items
 **Verify in game**
@@ -731,6 +731,27 @@ scouting sites; conservatory active; fortified holds less worn; internal ids ren
     jigsaw target resolves.
 - DELETED: 601 files under pack/overrides/kubejs/data (old-name copies of the renamed files, the 4 flooded/tarred
   mineshaft templates, reality_incursions processor_list/derelict_decay.json).
-- GAP: wither skeletons have no spawn now (vanilla fortresses are off; the foundry no longer spawns them) - Dragonslayer
-  needs 3 wither skeleton skulls. NEXT: a fortress replacement with wither skeletons + blaze spawners.
+- (wither skeleton gap closed by I-45's piglin hold.)
 - Open: verify in game (spawner rooms still spawn; villagers stay inside; renamed /locate ids).
+
+## Pass I-45 (2026-12-01) - the piglin hold: fortress + bastion replacement; client 0.1.21 Dev
+Kragnoth: a barricaded piglin fort, bastion-meets-fortress: central bastion (piglins, brutes, smithing templates) inside
+an old-fortress ring (wither skeletons), blaze spawner towers; dependable set pieces, >= 2 blaze spawners, >= 1 template
+chest. Answers: placed garrison only; vanilla-fortress size; netherite upgrade + trims; lore = native piglin hold in an
+older abandoned fortress (the Guild avoids it). Spawn-proofing by height (his idea): wither skeletons need 3 clear blocks.
+- NEW `worldgen/tools/gen_i45.py` (regen order: after gen_i44). `reality_incursions:piglin_hold`, 11 pieces, size 7,
+  radius 112, Nether (all biomes), start y 40-56, deck level 18 above the template base on tall pillars, own set
+  reality_incursions:piglin_holds (random_spread 27/6).
+  - bastion (start, 37x37): full-block floors; courtyard = 2-high arcades (crimson/blackstone slab roof on basalt posts,
+    lantern posts) with four open lava light wells; keep with a 2-high ground storey, slab-floored upper storeys, ladder;
+    gates and doors 2 high (wither skeletons can't fit through); vault chest on a gold dais (gold plates) + 3
+    bastion_other chests; garrison 8 piglins + 3 brutes (placed, finalized -> gear). check_bastion(): 0 leftover
+    3-high spots.
+  - 3 blaze towers on dedicated connectors (placement/selection priority 10; pool = towers only): ladder shaft to a top
+    chamber with a blaze spawner behind fence windows. Sim: 2-3 per hold even without priority.
+  - fortress pool: long/short bridges, crossings, tees, corridors, chest corridors (minecraft:chests/nether_bridge),
+    turns, nether wart rooms; caps fallback. Sim: 35-65 pieces.
+  - natural spawns (piece boxes): wither skeleton 10, skeleton 2, blaze 3, magma cube 3. Vault: netherite upgrade
+    template always, snout/rib trim 60%, gold/debris/crying obsidian/etc.
+- Open: verify in game (`/place structure reality_incursions:piglin_hold`): wither skeletons spawn on the decks but not
+  in the bastion, towers' spawners work, piglins keep their gear, no leaks where pieces cut through netherrack/lava.
