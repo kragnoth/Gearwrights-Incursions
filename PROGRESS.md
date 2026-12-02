@@ -63,7 +63,7 @@ PROGRESS_hollow.md for superseded scripts and the independent ones):
 9_14, 9_20, 9_19, 9_22, 9_16, 9_33, 9_76, 9_78, 9_82, 9_83, 9_91, 9_92, 9_93, 9_95, 8_9
 ```
 (`N` = `tools/gen_passN.py`; 9_96 retired in I-5), then the Incursions generators: `gen_i2` (needs the cog-and-cultivar
-repo's data dir), `gen_i3` (needs the Windswept jar), `gen_i5` (Incision scrub), `gen_i10` (pre-corruption settlements), `gen_i13` (living hamlets), `gen_i14` (active stations, no lore), `gen_i36` (Hollow system out), `gen_i37` (pre-Incursion landmarks), `gen_i39` (researchers + notes), `gen_i41` (chapel), `gen_i42` (minehead), `gen_i43` (place notes), `gen_i44` (living leftovers + id renames; generators after it must use the new ids), `gen_i45` (piglin hold), `gen_i49` (skill trees + ledger; gen_i40 retired - it edited the old skill_tree category), `gen_i51` (Thin Places + Salt and Vis quest chapters, faction advancements, structure tags), `gen_i52` (Relearning the Old Ways: Thaumaturgy chapter), `gen_i53` (Relearning the Old Ways: Vitaemancy chapter), `gen_i56` (placed villagers get their Offers), `gen_i61` (foundry raised to the ground + caged kiln; once - it skips raised pieces), `gen_i66` (Blight Residue loot modifier entry), `gen_i70` (Thaumaturge obelisks/mounds off, reality_incursions:mound), `gen_i59` (LAST: chest loot quality for Luck), then `python3 build.py data` from the root.
+repo's data dir), `gen_i3` (needs the Windswept jar), `gen_i5` (Incision scrub), `gen_i10` (pre-corruption settlements), `gen_i13` (living hamlets), `gen_i14` (active stations, no lore), `gen_i36` (Hollow system out), `gen_i37` (pre-Incursion landmarks), `gen_i39` (researchers + notes), `gen_i41` (chapel), `gen_i42` (minehead), `gen_i43` (place notes), `gen_i44` (living leftovers + id renames; generators after it must use the new ids), `gen_i45` (piglin hold), `gen_i49` (skill trees + ledger; gen_i40 retired - it edited the old skill_tree category), `gen_i51` (Thin Places + Salt and Vis quest chapters, faction advancements, structure tags), `gen_i52` (Relearning the Old Ways: Thaumaturgy chapter), `gen_i53` (Relearning the Old Ways: Vitaemancy chapter), `gen_i56` (placed villagers get their Offers), `gen_i61` (foundry raised to the ground + caged kiln; once - it skips raised pieces), `gen_i66` (Blight Residue loot modifier entry), `gen_i70` (Thaumaturge obelisks/mounds off, reality_incursions:mound), `gen_i71` (Thaumaturge crates/urns roll our tables; reads worldgen/reference/thaumaturge_loot), `gen_i59` (LAST: chest loot quality for Luck), then `python3 build.py data` from the root.
 
 ## Roadmap (pencilled in 2026-12-01, Kragnoth away from his PC; passes that need no in-game testing)
 1. DONE (I-51): quests for new content - Thin Places (sites, researchers, the Convergence choice) and Salt and Vis
@@ -1169,4 +1169,21 @@ were already emptied (ours replace them); Creative Engineering, Blightworks, Neo
 - Loot stays Thaumaturge's own (crates/urns pick their tables in code), outside our Luck quality and tiering.
 - Open: verify in game - /locate structure reality_incursions:mound finds one and it builds whole; /locate
   thaumaturge:eldritch_obelisk and thaumaturge:mound find nothing in new chunks. Cultist portals: tie into roadmap item 4.
+
+## Pass I-71 (2026-12-02) - Thaumaturge crates and urns roll our tables, join the tiers, feel Luck; client 0.2.7 Dev
+Kragnoth: pull the mound crates/urns into our namespace with our loot modifiers, pools unchanged; both Luck quality and
+the LootJS tier lists.
+- NEW worldgen/reference/thaumaturge_loot/ (committed): Thaumaturge 1.1.1's six block tables loot_<crate|urn>_<common|
+  uncommon|rare> (the workbench skips block loot as noise). NEW worldgen/tools/gen_i71.py: their item pools copied
+  unchanged to reality_incursions:chests/thaumaturge/<crate|urn>_<tier> (rolls 1; gen_i59 gives them quality, 214
+  entries); thaumaturge:blocks/loot_* overridden = the same silk-touch pool + the item pool's rolls/condition rolling our
+  table (same distribution). Applies wherever Thaumaturge places them (our mounds, its labyrinth / Outer Lands).
+- Found: block breaks never carry luck (vanilla Block.getDrops sets no luck), so quality can't act on crate/urn loot, and
+  LootJS modifiers only fire on top-level tables. So in lootjs/structure_tiers.js (Tier A/B pools moved into shared
+  functions tierARemnants/tierBLandmarks, unchanged): per block table, a tier pool (common -> Tier A remnants,
+  uncommon/rare -> Tier B landmarks) and Luck bonus rolls of the crate's own table (one at Luck >= 1, one more at >= 3,
+  read from the breaking player). All three pools skip silk touch (a silk-touched crate drops itself and could be
+  re-placed and broken again).
+- Open: verify in game - breaking a mound crate/urn drops Thaumaturge loot + a tier pool; with Luck >= 1 more; silk touch
+  gives only the block; no LootJS errors in the log (matchCustomCondition / matchPlayerCustom).
 
