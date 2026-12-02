@@ -1109,3 +1109,24 @@ Kragnoth picked suggestion #10 with my recommendation: a new item, blighted mobs
 - Open: verify in game - a Grave Loam mob ground up drops residue into the Grinder Head (and an ordinary or hand-killed
   mob doesn't); the three recipes show in JEI; the Spiritus Essence carries its 5 will (gauge/gem fill).
 
+
+## Pass I-67 (2026-12-02) - coke feeds vis, industry makes flux, sanguine steel; client 0.2.3 Dev
+Kragnoth picked suggestions #5, #6, #7.
+- Why CE items had no aspects: Thaumaturge's aspect index (config/thaumaturge/aspect_index.json, a cache keyed by a
+  fingerprint and per-namespace recipe hashes; rebuilds itself when they change) derives aspects only from crafting,
+  cooking, smithing, crucible and infusion recipes - coking, the blast furnace and Create machines aren't read, so coke,
+  slag, steels, creosote and everything crafted from them had none.
+- #5 cokeVis: NEW worldgen/kubejs_base/data/thaumaturge/data_maps/item/base_aspects.json (replace false, merges with the
+  mod's): coal coke ignis/potentia 15, slag, carbon-packed iron, blister/cast/plain steel, sulfur, niter, paraffin wax,
+  rubber sheet, creosote/plant oil/ethanol/crude/kerosene/gasoline/diesel buckets, plus gearwrights:blight_residue and
+  sanguine_steel_ingot. Crucible: coal coke catalyst -> 2 Alumentum (same aspects as the coal recipe).
+- #6 fluxWaste: crushing thaumic clusters adds 10% thaumaturge:tainted_goo (60_thaumaturge_create.js); chromatic compound
+  mixing also yields 100 mB thaumaturge:flux_goo (50_incursion_alloys.js); mixing Tainted Goo -> 250 mB Flux Goo.
+- #7 sanguineSteel: NEW item gearwrights:sanguine_steel_ingot (tags c:ingots, c:ingots/sanguine_steel; texture = the
+  pack's Neo Vitae hellforged ingot recoloured blued steel with a red quench, placeholder until an Excalibur pass; tooltip).
+  Create filling #c:ingots/steel + 250 mB neovitae:essentia_vitae, or Ara Vitae tier 1 500 LP. Hellfire Forge: the iron
+  block becomes one sanguine steel ingot (61_neovitae_create.js).
+- NEW server_scripts/progression/63_industry_crossovers.js; switches cokeVis, fluxWaste, sanguineSteel (true).
+- Open: verify in game - coke/steel/slag show aspects with a thaumometer and dissolve in the crucible (if not, delete
+  config/thaumaturge/aspect_index.json once to force a rebuild); goo/flux recipes in JEI; spout fills steel with
+  Essentia Vitae; Hellfire Forge recipe shows the ingot.

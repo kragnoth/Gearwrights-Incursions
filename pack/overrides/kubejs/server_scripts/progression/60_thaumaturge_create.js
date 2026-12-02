@@ -78,7 +78,11 @@ ServerEvents.recipes(function (event) {
                 type: 'create:crushing',
                 ingredients: [{ item: cluster }],
                 processing_time: 400,
-                results: [
+                results: (C.fluxWaste && Item.exists('thaumaturge:tainted_goo')) ? [
+                    { count: 2, id: crushed },
+                    { chance: 0.75, id: 'create:experience_nugget' },
+                    { chance: 0.1, id: 'thaumaturge:tainted_goo' }      // fluxWaste: grinding thaumic ore leaves taint
+                ] : [
                     { count: 2, id: crushed },
                     { chance: 0.75, id: 'create:experience_nugget' }
                 ]

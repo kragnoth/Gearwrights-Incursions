@@ -37,7 +37,7 @@ ServerEvents.recipes(function (event) {
         ], {
             i: 'create:precision_mechanism',
             S: 'neovitae:tabula_rasa',
-            o: '#c:storage_blocks/iron',
+            o: (C.sanguineSteel && Item.exists('gearwrights:sanguine_steel_ingot')) ? 'gearwrights:sanguine_steel_ingot' : '#c:storage_blocks/iron',
             s: '#neovitae:vitae_stone'
         }).id('gearwrights:progression/hellfire_forge')
     }
