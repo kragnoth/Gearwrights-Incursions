@@ -35,4 +35,8 @@ global.GH_PROGRESSION = {
     neoVitaeCasingNeedsBrass:    true,   // Sanguine Casing: 3 brass plates instead of 3 iron ingots
     neoVitaeForgeNeedsPrecision: true,   // Hellfire Forge: 2 Create precision mechanisms instead of 2 iron ingots
 
+    // --- Cross-mod processing (additive: no recipe removed) -----------------------------------------------------
+    cropFuels:                   true,   // carrots/rice/melon ferment to fuel, Cultivar seed meal -> plant oil, Neo Vitae plant oil, FD compost
+    tinSilverUses:               true,   // tin solder electron tubes, tin circuit boards, silver contact connectors
+
 }

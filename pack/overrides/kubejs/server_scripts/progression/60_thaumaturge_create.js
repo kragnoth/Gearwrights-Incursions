@@ -10,7 +10,8 @@
 //                            Create's precision tier.
 //  3. thaumClustersCrushable   Ore clusters (previously smelting-only) can be crushed into Create's crushed raw ore, so they
 //                            feed washing and its results. 2 crushed per cluster, matching the 2 ingots a cluster smelts to.
-//                            Quartz and cinnabar clusters are left alone (no Create crushed form to wash).
+//                            Quartz and cinnabar clusters are left alone (no Create crushed form to wash); lead too (no lead
+//                            ingot in the pack). Tin/silver crushed ore smelts and washes via unification/tin_silver.js.
 ServerEvents.recipes(function (event) {
     var C = global.GH_PROGRESSION
     if (!C) return
@@ -68,7 +69,7 @@ ServerEvents.recipes(function (event) {
 
     // ---- 3. clusters -> Create crushed raw ore ----------------------------------------------------------------------
     if (C.thaumClustersCrushable) {
-        var metals = ['iron', 'copper', 'gold', 'lead', 'silver', 'tin']
+        var metals = ['iron', 'copper', 'gold', 'silver', 'tin']   // no lead: no mod in the pack makes a lead ingot
         metals.forEach(function (m) {
             var cluster = 'thaumaturge:cluster_' + m
             var crushed = 'create:crushed_raw_' + m

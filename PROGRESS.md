@@ -1072,3 +1072,20 @@ Kragnoth picked cleanup items 1-4, 6, 7 (logo and CurseForge page later).
 - CHANGELOG.md: player-facing "0.2.0 Alpha (unreleased)" section for I-19 to I-64; the stale Incision line (Hollow summons
   / foundry haunting) fixed.
 
+
+## Pass I-65 (2026-12-02) - cross-mod freebies: crops to fuel, tin and silver get jobs (+ dead-end crushed ore fixed); client 0.2.1 Dev
+Kragnoth picked suggestions #9 and #11 (additive, can't hurt). All ids checked against worldgen/reference/workbench.
+- NEW kubejs/server_scripts/unification/crop_fuels.js (switch cropFuels): CE fermenter 4 carrots / 4 #c:crops/rice ->
+  250 mB ethanol, 8 melon slices -> 250 mB wine; compacting 4 cultivar:seed_meal -> 250 mB CE plant oil; mixing 250 mB
+  plant oil + bone meal -> neovitae:plant_oil; mixing dirt + 2 cultivar:compost + 2 FD straw -> FD organic compost.
+  Deliberately NOT done: cultivar:sulfur_dust into #c:dusts/sulfur (Cultivar mills 1 gunpowder -> 2 sulfur dust, CE mixes
+  sulfur -> 3 gunpowder: tagging it would multiply gunpowder).
+- NEW kubejs/server_scripts/unification/tin_silver.js. FIX (always on): create:crushed_raw_tin/silver had no smelting or
+  washing recipe in this pack (Create's compat recipes need Thermal/Mekanism/IC2/Galosphere...) and Thaumaturge's
+  cluster_tin/silver had no smelting recipe - now crushed -> 1 C&C ingot (smelt/blast), washing -> 9 nuggets; cluster ->
+  2 ingots. USES (switch tinSilverUses): rose quartz + tin nugget + iron sheet -> 2 electron tubes; superheated compacting
+  with a tin ingot -> 4 New Age blank circuits; andesite alloy + silver nuggets -> 4 New Age electrical connectors.
+- 60_thaumaturge_create.js: lead dropped from the cluster crushing list (no lead ingot in the pack; it made a dead end).
+- gh_progression_config.js: cropFuels, tinSilverUses (true).
+- Open: verify in JEI (CE fermenter carrots/rice/melon; compacting seed meal; washing crushed tin/silver; the three
+  tin/silver crafts).
