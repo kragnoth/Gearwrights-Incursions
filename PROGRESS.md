@@ -77,6 +77,14 @@ repo's data dir), `gen_i3` (needs the Windswept jar), `gen_i5` (Incision scrub),
    title + icon re-render (drop the Occult Foundry haze), CurseForge page draft.
 4. Loose mechanics: Thaumaturge cultists replace the wither-skeleton stand-in, a Sanguine Rot trigger, uniques
    re-granted after a respec.
+**Possible todo (2026-12-02, scoped, not started): corruption-scaled loot and spawns.** No Hallmarked / Mob Rules code.
+   Signals via Java.loadClass: player warp (WarpHelper.getActualWarp) and chunk flux saturation (AuraHelper.getFlux-
+   Saturation; Thaumaturge trouble starts at 0.75). Loot: LootJS pools gated by when(c => c.matchPlayerCustom(...)) on
+   chests / mob drops / crates (vis crystals, salis, brains -> tainted goo, thaumium nuggets...). Mobs: KubeJS
+   EntityEvents.checkSpawn, NATURAL spawns only, nearest player (loop level.players() - getNearestPlayer has two 5-arg
+   overloads Rhino can't pick): past thresholds cancel + spawn a Thaumaturge counterpart (zombie/husk/drowned -> brainy,
+   spider -> mind spider; inhabited zombie, Nether firebats; high flux: taint crawler/swarm, rare eldritch crab).
+   Reuse the corruption-vision thresholds; cultists stay with mound portals / item 4. Open choice: warp, flux or both.
 5. Endgame (Kragnoth, 2026-12-01): an Incursion event. Late game the gates break open: an incursion site or boss per
    faction path, ending in the chosen researcher's ending. Design pass first, then build.
 
