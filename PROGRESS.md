@@ -1195,3 +1195,22 @@ the LootJS tier lists.
 - Open: verify in game - breaking a mound crate/urn drops Thaumaturge loot + a tier pool; with Luck >= 1 more; silk touch
   gives only the block; no LootJS errors in the log (matchCustomCondition / matchPlayerCustom).
 
+
+## Pass I-72 (2026-12-02) - Thaumaturge and Variants & Ventures zombies wear the pack's zombies; client 0.2.8 Dev
+Kragnoth: Thaumaturge's zombie mobs should look like our zombies (HollowDead) with the most organic exposed brain /
+taint, curated subsets; Variants & Ventures zombies too where valid.
+- NEW worldgen/tools/textures/thaumic_zombies.py <HollowDead.zip> <out.zip> (reuses marauders.py: uv_map, noise,
+  corrupt). Thaumaturge draws its zombie-types with the vanilla zombie/husk/drowned model layers, which HollowDead's CEM
+  makes 128x128, so HollowDead skins fit as they are. Curated by farthest-point colour sampling from HollowDead's curated
+  1-40: brainy_zombie 12, brainy_husk 6, brainy_drowned 6; czombie (Inhabited Zombie) 6 from 41-200. Each: an irregular
+  torn wound over the crown (raw rim, bruised ring), a brain with meandering sulci (noise-contour folds, wet glints;
+  dried for husks, pale/waterlogged for drowned) spilling down the back/sides (front at most 1 row), a lumpy bulge
+  through the hat and hood layers, violet taint veins from the wound, marauders.corrupt('thaumic') (taint blotches,
+  glowing violet eyes). Inhabited: split crown of eldritch chitin with a glowing eye, black void veins. Variant 1 =
+  base texture, rest ETF random skins in assets/thaumaturge/optifine/random/entity/; emissives (_e) merge the source's.
+- Variants & Ventures: own 64x64 model layers, so Gelid/Thicket get 6 of our zombies each, cropped to the vanilla 64x64
+  region and tinted cold / mossy; V&V's frost/vine overlays stay. Murk/Verdant (skeletons) untouched (no skeleton style).
+- NEW pack/overrides/resourcepacks/Gearwrights_Thaumic_Zombies.zip (42 skins), options.txt resourcePacks: added last
+  (highest; it only touches thaumaturge: and variantsandventures: textures). Marauders_Thaumaturge.zip stays below it.
+- Open: verify in game (ETF/EMF): brainy zombies/husks/drowned and inhabited zombies show our skins with brains, UVs
+  right on the 128 models; Gelid/Thicket look right with their overlays; baby brainy zombies.
