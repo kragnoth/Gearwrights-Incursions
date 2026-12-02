@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "down": "thaumaturge:block/eldritch_stone_1",
+    "east": "thaumaturge:block/eldritch_stone_2",
+    "north": "thaumaturge:block/eldritch_stone_3",
+    "particle": "thaumaturge:block/eldritch_stone_1",
+    "south": "thaumaturge:block/eldritch_stone_3",
+    "up": "thaumaturge:block/eldritch_stone_1",
+    "west": "thaumaturge:block/eldritch_stone_2"
+  }
+}

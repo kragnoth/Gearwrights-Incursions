@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "tag": "c:ingots/void_metal"
+    }
+  ],
+  "result": {
+    "count": 9,
+    "id": "thaumaturge:nugget_void"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "base": {
+    "parent": "thaumaturge:item/nitor"
+  },
+  "gui_light": "front",
+  "loader": "neoforge:separate_transforms",
+  "perspectives": {
+    "firstperson_lefthand": {
+      "parent": "minecraft:builtin/entity"
+    },
+    "firstperson_righthand": {
+      "parent": "minecraft:builtin/entity"
+    },
+    "thirdperson_lefthand": {
+      "parent": "minecraft:builtin/entity"
+    },
+    "thirdperson_righthand": {
+      "parent": "minecraft:builtin/entity"
+    }
+  }
+}

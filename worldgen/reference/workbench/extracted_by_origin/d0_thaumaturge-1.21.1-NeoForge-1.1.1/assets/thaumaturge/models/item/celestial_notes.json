@@ -1,0 +1,77 @@
+{
+  "parent": "thaumaturge:item/celestial_notes_sun",
+  "overrides": [
+    {
+      "model": "thaumaturge:item/celestial_notes_stars_1",
+      "predicate": {
+        "thaumaturge:celestial_body": 1.0
+      }
+    },
+    {
+      "model": "thaumaturge:item/celestial_notes_stars_2",
+      "predicate": {
+        "thaumaturge:celestial_body": 2.0
+      }
+    },
+    {
+      "model": "thaumaturge:item/celestial_notes_stars_3",
+      "predicate": {
+        "thaumaturge:celestial_body": 3.0
+      }
+    },
+    {
+      "model": "thaumaturge:item/celestial_notes_stars_4",
+      "predicate": {
+        "thaumaturge:celestial_body": 4.0
+      }
+    },
+    {
+      "model": "thaumaturge:item/celestial_notes_moon_1",
+      "predicate": {
+        "thaumaturge:celestial_body": 5.0
+      }
+    },
+    {
+      "model": "thaumaturge:item/celestial_notes_moon_2",
+      "predicate": {
+        "thaumaturge:celestial_body": 6.0
+      }
+    },
+    {
+      "model": "thaumaturge:item/celestial_notes_moon_3",
+      "predicate": {
+        "thaumaturge:celestial_body": 7.0
+      }
+    },
+    {
+      "model": "thaumaturge:item/celestial_notes_moon_4",
+      "predicate": {
+        "thaumaturge:celestial_body": 8.0
+      }
+    },
+    {
+      "model": "thaumaturge:item/celestial_notes_moon_5",
+      "predicate": {
+        "thaumaturge:celestial_body": 9.0
+      }
+    },
+    {
+      "model": "thaumaturge:item/celestial_notes_moon_6",
+      "predicate": {
+        "thaumaturge:celestial_body": 10.0
+      }
+    },
+    {
+      "model": "thaumaturge:item/celestial_notes_moon_7",
+      "predicate": {
+        "thaumaturge:celestial_body": 11.0
+      }
+    },
+    {
+      "model": "thaumaturge:item/celestial_notes_moon_8",
+      "predicate": {
+        "thaumaturge:celestial_body": 12.0
+      }
+    }
+  ]
+}

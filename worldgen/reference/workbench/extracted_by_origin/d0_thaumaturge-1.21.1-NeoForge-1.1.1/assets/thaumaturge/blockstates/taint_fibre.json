@@ -1,0 +1,89 @@
+{
+  "multipart": [
+    {
+      "apply": {
+        "model": "thaumaturge:block/taint_fibre"
+      },
+      "when": {
+        "north": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "thaumaturge:block/taint_fibre",
+        "y": 90
+      },
+      "when": {
+        "east": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "thaumaturge:block/taint_fibre",
+        "y": 180
+      },
+      "when": {
+        "south": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "thaumaturge:block/taint_fibre",
+        "y": 270
+      },
+      "when": {
+        "west": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "thaumaturge:block/taint_fibre",
+        "x": 270
+      },
+      "when": {
+        "up": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "thaumaturge:block/taint_fibre",
+        "x": 90
+      },
+      "when": {
+        "down": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "thaumaturge:block/taint_growth_1"
+      },
+      "when": {
+        "growth1": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "thaumaturge:block/taint_growth_2"
+      },
+      "when": {
+        "growth2": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "thaumaturge:block/taint_growth_3"
+      },
+      "when": {
+        "growth3": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "thaumaturge:block/taint_growth_4"
+      },
+      "when": {
+        "growth4": "true"
+      }
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "type": "thaumaturge:crucible",
+  "aspects": [
+    {
+      "amount": 40,
+      "aspect": "thaumaturge:herba"
+    },
+    {
+      "amount": 20,
+      "aspect": "thaumaturge:sensus"
+    }
+  ],
+  "catalyst": {
+    "item": "thaumaturge:seal_breaker"
+  },
+  "research": {
+    "entry": "thaumaturge:seal_lumber"
+  },
+  "result": {
+    "count": 1,
+    "id": "thaumaturge:seal_lumber"
+  }
+}

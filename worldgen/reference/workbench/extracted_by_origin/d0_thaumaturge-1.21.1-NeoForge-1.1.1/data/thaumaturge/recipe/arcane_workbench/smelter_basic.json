@@ -1,0 +1,36 @@
+{
+  "type": "thaumaturge:arcane_workbench_shaped",
+  "crystals": [
+    {
+      "aspect": "thaumaturge:ignis"
+    }
+  ],
+  "key": {
+    "C": {
+      "tag": "minecraft:stone_tool_materials"
+    },
+    "F": {
+      "tag": "c:player_workstations/furnaces"
+    },
+    "P": {
+      "tag": "c:plates/brass"
+    },
+    "R": {
+      "item": "thaumaturge:crucible"
+    }
+  },
+  "pattern": [
+    "PRP",
+    "CFC",
+    "CCC"
+  ],
+  "research": {
+    "entry": "thaumaturge:essentia_smelter",
+    "stage": 1
+  },
+  "result": {
+    "count": 1,
+    "id": "thaumaturge:smelter_basic"
+  },
+  "vis": 50
+}

@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "undergarden:regalium_crystal",
+      "required": false
+    },
+    {
+      "id": "undergarden:utherium_crystal",
+      "required": false
+    }
+  ]
+}

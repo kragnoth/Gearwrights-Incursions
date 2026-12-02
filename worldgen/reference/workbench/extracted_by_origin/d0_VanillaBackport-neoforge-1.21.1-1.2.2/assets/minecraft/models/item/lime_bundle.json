@@ -1,0 +1,14 @@
+{
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "item/lime_bundle_open"
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "filled": 1e-07
+      },
+      "model": "item/lime_bundle_filled"
+    }
+  ]
+}

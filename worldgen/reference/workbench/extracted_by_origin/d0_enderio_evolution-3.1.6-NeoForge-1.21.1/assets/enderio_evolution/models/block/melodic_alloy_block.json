@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "enderio_evolution:block/melodic_alloy_block"
+  }
+}

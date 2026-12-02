@@ -1,0 +1,903 @@
+{
+  "parent": "minecraft:husbandry/tame_an_animal",
+  "criteria": {
+    "environmental:badlands": {
+      "conditions": {
+        "entity": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "type": "environmental:slabfish",
+              "nbt": "{SlabfishVariant:\"environmental:badlands\"}"
+            }
+          }
+        ]
+      },
+      "trigger": "minecraft:tame_animal"
+    },
+    "environmental:bamboo": {
+      "conditions": {
+        "entity": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "type": "environmental:slabfish",
+              "nbt": "{SlabfishVariant:\"environmental:bamboo\"}"
+            }
+          }
+        ]
+      },
+      "trigger": "minecraft:tame_animal"
+    },
+    "environmental:basalt_deltas": {
+      "conditions": {
+        "entity": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "type": "environmental:slabfish",
+              "nbt": "{SlabfishVariant:\"environmental:basalt_deltas\"}"
+            }
+          }
+        ]
+      },
+      "trigger": "minecraft:tame_animal"
+    },
+    "environmental:beach": {
+      "conditions": {
+        "entity": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "type": "environmental:slabfish",
+              "nbt": "{SlabfishVariant:\"environmental:beach\"}"
+            }
+          }
+        ]
+      },
+      "trigger": "minecraft:tame_animal"
+    },
+    "environmental:blossom": {
+      "conditions": {
+        "entity": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "type": "environmental:slabfish",
+              "nbt": "{SlabfishVariant:\"environmental:blossom\"}"
+            }
+          }
+        ]
+      },
+      "trigger": "minecraft:tame_animal"
+    },
+    "environmental:brown_mushroom": {
+      "conditions": {
+        "entity": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "type": "environmental:slabfish",
+              "nbt": "{SlabfishVariant:\"environmental:brown_mushroom\"}"
+            }
+          }
+        ]
+      },
+      "trigger": "minecraft:tame_animal"
+    },
+    "environmental:cave": {
+      "conditions": {
+        "entity": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "type": "environmental:slabfish",
+              "nbt": "{SlabfishVariant:\"environmental:cave\"}"
+            }
+          }
+        ]
+      },
+      "trigger": "minecraft:tame_animal"
+    },
+    "environmental:cherry_grove": {
+      "conditions": {
+        "entity": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "type": "environmental:slabfish",
+              "nbt": "{SlabfishVariant:\"environmental:cherry_grove\"}"
+            }
+          }
+        ]
+      },
+      "trigger": "minecraft:tame_animal"
+    },
+    "environmental:chorus": {
+      "conditions": {
+        "entity": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "type": "environmental:slabfish",
+              "nbt": "{SlabfishVariant:\"environmental:chorus\"}"
+            }
+          }
+        ]
+      },
+      "trigger": "minecraft:tame_animal"
+    },
+    "environmental:crimson": {
+      "conditions": {
+        "entity": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "type": "environmental:slabfish",
+              "nbt": "{SlabfishVariant:\"environmental:crimson\"}"
+            }
+          }
+        ]
+      },
+      "trigger": "minecraft:tame_animal"
+    },
+    "environmental:dark_forest": {
+      "conditions": {
+        "entity": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "type": "environmental:slabfish",
+              "nbt": "{SlabfishVariant:\"environmental:dark_forest\"}"
+            }
+          }
+        ]
+      },
+      "trigger": "minecraft:tame_animal"
+    },
+    "environmental:deep_dark": {
+      "conditions": {
+        "entity": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "type": "environmental:slabfish",
+              "nbt": "{SlabfishVariant:\"environmental:deep_dark\"}"
+            }
+          }
+        ]
+      },
+      "trigger": "minecraft:tame_animal"
+    },
+    "environmental:deepslate": {
+      "conditions": {
+        "entity": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "type": "environmental:slabfish",
+              "nbt": "{SlabfishVariant:\"environmental:deepslate\"}"
+            }
+          }
+        ]
+      },
+      "trigger": "minecraft:tame_animal"
+    },
+    "environmental:desert": {
+      "conditions": {
+        "entity": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "type": "environmental:slabfish",
+              "nbt": "{SlabfishVariant:\"environmental:desert\"}"
+            }
+          }
+        ]
+      },
+      "trigger": "minecraft:tame_animal"
+    },
+    "environmental:dripstone_caves": {
+      "conditions": {
+        "entity": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "type": "environmental:slabfish",
+              "nbt": "{SlabfishVariant:\"environmental:dripstone_caves\"}"
+            }
+          }
+        ]
+      },
+      "trigger": "minecraft:tame_animal"
+    },
+    "environmental:drowned": {
+      "conditions": {
+        "entity": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "type": "environmental:slabfish",
+              "nbt": "{SlabfishVariant:\"environmental:drowned\"}"
+            }
+          }
+        ]
+      },
+      "trigger": "minecraft:tame_animal"
+    },
+    "environmental:end": {
+      "conditions": {
+        "entity": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "type": "environmental:slabfish",
+              "nbt": "{SlabfishVariant:\"environmental:end\"}"
+            }
+          }
+        ]
+      },
+      "trigger": "minecraft:tame_animal"
+    },
+    "environmental:flower_forest": {
+      "conditions": {
+        "entity": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "type": "environmental:slabfish",
+              "nbt": "{SlabfishVariant:\"environmental:flower_forest\"}"
+            }
+          }
+        ]
+      },
+      "trigger": "minecraft:tame_animal"
+    },
+    "environmental:forest": {
+      "conditions": {
+        "entity": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "type": "environmental:slabfish",
+              "nbt": "{SlabfishVariant:\"environmental:forest\"}"
+            }
+          }
+        ]
+      },
+      "trigger": "minecraft:tame_animal"
+    },
+    "environmental:frozen_ocean": {
+      "conditions": {
+        "entity": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "type": "environmental:slabfish",
+              "nbt": "{SlabfishVariant:\"environmental:frozen_ocean\"}"
+            }
+          }
+        ]
+      },
+      "trigger": "minecraft:tame_animal"
+    },
+    "environmental:ghost": {
+      "conditions": {
+        "entity": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "type": "environmental:slabfish",
+              "nbt": "{SlabfishVariant:\"environmental:ghost\"}"
+            }
+          }
+        ]
+      },
+      "trigger": "minecraft:tame_animal"
+    },
+    "environmental:golem": {
+      "conditions": {
+        "entity": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "type": "environmental:slabfish",
+              "nbt": "{SlabfishVariant:\"environmental:golem\"}"
+            }
+          }
+        ]
+      },
+      "trigger": "minecraft:tame_animal"
+    },
+    "environmental:hill": {
+      "conditions": {
+        "entity": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "type": "environmental:slabfish",
+              "nbt": "{SlabfishVariant:\"environmental:hill\"}"
+            }
+          }
+        ]
+      },
+      "trigger": "minecraft:tame_animal"
+    },
+    "environmental:ice_spikes": {
+      "conditions": {
+        "entity": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "type": "environmental:slabfish",
+              "nbt": "{SlabfishVariant:\"environmental:ice_spikes\"}"
+            }
+          }
+        ]
+      },
+      "trigger": "minecraft:tame_animal"
+    },
+    "environmental:jungle": {
+      "conditions": {
+        "entity": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "type": "environmental:slabfish",
+              "nbt": "{SlabfishVariant:\"environmental:jungle\"}"
+            }
+          }
+        ]
+      },
+      "trigger": "minecraft:tame_animal"
+    },
+    "environmental:lush_caves": {
+      "conditions": {
+        "entity": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "type": "environmental:slabfish",
+              "nbt": "{SlabfishVariant:\"environmental:lush_caves\"}"
+            }
+          }
+        ]
+      },
+      "trigger": "minecraft:tame_animal"
+    },
+    "environmental:mangrove": {
+      "conditions": {
+        "entity": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "type": "environmental:slabfish",
+              "nbt": "{SlabfishVariant:\"environmental:mangrove\"}"
+            }
+          }
+        ]
+      },
+      "trigger": "minecraft:tame_animal"
+    },
+    "environmental:marsh": {
+      "conditions": {
+        "entity": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "type": "environmental:slabfish",
+              "nbt": "{SlabfishVariant:\"environmental:marsh\"}"
+            }
+          }
+        ]
+      },
+      "trigger": "minecraft:tame_animal"
+    },
+    "environmental:mountain": {
+      "conditions": {
+        "entity": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "type": "environmental:slabfish",
+              "nbt": "{SlabfishVariant:\"environmental:mountain\"}"
+            }
+          }
+        ]
+      },
+      "trigger": "minecraft:tame_animal"
+    },
+    "environmental:mushroom": {
+      "conditions": {
+        "entity": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "type": "environmental:slabfish",
+              "nbt": "{SlabfishVariant:\"environmental:mushroom\"}"
+            }
+          }
+        ]
+      },
+      "trigger": "minecraft:tame_animal"
+    },
+    "environmental:nether": {
+      "conditions": {
+        "entity": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "type": "environmental:slabfish",
+              "nbt": "{SlabfishVariant:\"environmental:nether\"}"
+            }
+          }
+        ]
+      },
+      "trigger": "minecraft:tame_animal"
+    },
+    "environmental:nightmare": {
+      "conditions": {
+        "entity": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "type": "environmental:slabfish",
+              "nbt": "{SlabfishVariant:\"environmental:nightmare\"}"
+            }
+          }
+        ]
+      },
+      "trigger": "minecraft:tame_animal"
+    },
+    "environmental:ocean": {
+      "conditions": {
+        "entity": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "type": "environmental:slabfish",
+              "nbt": "{SlabfishVariant:\"environmental:ocean\"}"
+            }
+          }
+        ]
+      },
+      "trigger": "minecraft:tame_animal"
+    },
+    "environmental:pine": {
+      "conditions": {
+        "entity": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "type": "environmental:slabfish",
+              "nbt": "{SlabfishVariant:\"environmental:pine\"}"
+            }
+          }
+        ]
+      },
+      "trigger": "minecraft:tame_animal"
+    },
+    "environmental:plains": {
+      "conditions": {
+        "entity": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "type": "environmental:slabfish",
+              "nbt": "{SlabfishVariant:\"environmental:plains\"}"
+            }
+          }
+        ]
+      },
+      "trigger": "minecraft:tame_animal"
+    },
+    "environmental:river": {
+      "conditions": {
+        "entity": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "type": "environmental:slabfish",
+              "nbt": "{SlabfishVariant:\"environmental:river\"}"
+            }
+          }
+        ]
+      },
+      "trigger": "minecraft:tame_animal"
+    },
+    "environmental:savanna": {
+      "conditions": {
+        "entity": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "type": "environmental:slabfish",
+              "nbt": "{SlabfishVariant:\"environmental:savanna\"}"
+            }
+          }
+        ]
+      },
+      "trigger": "minecraft:tame_animal"
+    },
+    "environmental:skeleton": {
+      "conditions": {
+        "entity": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "type": "environmental:slabfish",
+              "nbt": "{SlabfishVariant:\"environmental:skeleton\"}"
+            }
+          }
+        ]
+      },
+      "trigger": "minecraft:tame_animal"
+    },
+    "environmental:sky": {
+      "conditions": {
+        "entity": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "type": "environmental:slabfish",
+              "nbt": "{SlabfishVariant:\"environmental:sky\"}"
+            }
+          }
+        ]
+      },
+      "trigger": "minecraft:tame_animal"
+    },
+    "environmental:snake_block": {
+      "conditions": {
+        "entity": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "type": "environmental:slabfish",
+              "nbt": "{SlabfishVariant:\"environmental:snake_block\"}"
+            }
+          }
+        ]
+      },
+      "trigger": "minecraft:tame_animal"
+    },
+    "environmental:snowy": {
+      "conditions": {
+        "entity": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "type": "environmental:slabfish",
+              "nbt": "{SlabfishVariant:\"environmental:snowy\"}"
+            }
+          }
+        ]
+      },
+      "trigger": "minecraft:tame_animal"
+    },
+    "environmental:soul_sand_valley": {
+      "conditions": {
+        "entity": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "type": "environmental:slabfish",
+              "nbt": "{SlabfishVariant:\"environmental:soul_sand_valley\"}"
+            }
+          }
+        ]
+      },
+      "trigger": "minecraft:tame_animal"
+    },
+    "environmental:stray": {
+      "conditions": {
+        "entity": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "type": "environmental:slabfish",
+              "nbt": "{SlabfishVariant:\"environmental:stray\"}"
+            }
+          }
+        ]
+      },
+      "trigger": "minecraft:tame_animal"
+    },
+    "environmental:swamp": {
+      "conditions": {
+        "entity": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "type": "environmental:slabfish",
+              "nbt": "{SlabfishVariant:\"environmental:swamp\"}"
+            }
+          }
+        ]
+      },
+      "trigger": "minecraft:tame_animal"
+    },
+    "environmental:taiga": {
+      "conditions": {
+        "entity": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "type": "environmental:slabfish",
+              "nbt": "{SlabfishVariant:\"environmental:taiga\"}"
+            }
+          }
+        ]
+      },
+      "trigger": "minecraft:tame_animal"
+    },
+    "environmental:totem": {
+      "conditions": {
+        "entity": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "type": "environmental:slabfish",
+              "nbt": "{SlabfishVariant:\"environmental:totem\"}"
+            }
+          }
+        ]
+      },
+      "trigger": "minecraft:tame_animal"
+    },
+    "environmental:warm_ocean": {
+      "conditions": {
+        "entity": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "type": "environmental:slabfish",
+              "nbt": "{SlabfishVariant:\"environmental:warm_ocean\"}"
+            }
+          }
+        ]
+      },
+      "trigger": "minecraft:tame_animal"
+    },
+    "environmental:warped": {
+      "conditions": {
+        "entity": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "type": "environmental:slabfish",
+              "nbt": "{SlabfishVariant:\"environmental:warped\"}"
+            }
+          }
+        ]
+      },
+      "trigger": "minecraft:tame_animal"
+    },
+    "environmental:wither": {
+      "conditions": {
+        "entity": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "type": "environmental:slabfish",
+              "nbt": "{SlabfishVariant:\"environmental:wither\"}"
+            }
+          }
+        ]
+      },
+      "trigger": "minecraft:tame_animal"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.environmental.husbandry.tame_all_slabfish.description"
+    },
+    "frame": "challenge",
+    "icon": {
+      "count": 1,
+      "id": "minecraft:tropical_fish"
+    },
+    "title": {
+      "translate": "advancements.environmental.husbandry.tame_all_slabfish.title"
+    }
+  },
+  "requirements": [
+    [
+      "environmental:badlands"
+    ],
+    [
+      "environmental:bamboo"
+    ],
+    [
+      "environmental:basalt_deltas"
+    ],
+    [
+      "environmental:beach"
+    ],
+    [
+      "environmental:blossom"
+    ],
+    [
+      "environmental:brown_mushroom"
+    ],
+    [
+      "environmental:cave"
+    ],
+    [
+      "environmental:cherry_grove"
+    ],
+    [
+      "environmental:chorus"
+    ],
+    [
+      "environmental:crimson"
+    ],
+    [
+      "environmental:dark_forest"
+    ],
+    [
+      "environmental:deep_dark"
+    ],
+    [
+      "environmental:deepslate"
+    ],
+    [
+      "environmental:desert"
+    ],
+    [
+      "environmental:dripstone_caves"
+    ],
+    [
+      "environmental:drowned"
+    ],
+    [
+      "environmental:end"
+    ],
+    [
+      "environmental:flower_forest"
+    ],
+    [
+      "environmental:forest"
+    ],
+    [
+      "environmental:frozen_ocean"
+    ],
+    [
+      "environmental:ghost"
+    ],
+    [
+      "environmental:golem"
+    ],
+    [
+      "environmental:hill"
+    ],
+    [
+      "environmental:ice_spikes"
+    ],
+    [
+      "environmental:jungle"
+    ],
+    [
+      "environmental:lush_caves"
+    ],
+    [
+      "environmental:mangrove"
+    ],
+    [
+      "environmental:marsh"
+    ],
+    [
+      "environmental:mountain"
+    ],
+    [
+      "environmental:mushroom"
+    ],
+    [
+      "environmental:nether"
+    ],
+    [
+      "environmental:nightmare"
+    ],
+    [
+      "environmental:ocean"
+    ],
+    [
+      "environmental:pine"
+    ],
+    [
+      "environmental:plains"
+    ],
+    [
+      "environmental:river"
+    ],
+    [
+      "environmental:savanna"
+    ],
+    [
+      "environmental:skeleton"
+    ],
+    [
+      "environmental:sky"
+    ],
+    [
+      "environmental:snake_block"
+    ],
+    [
+      "environmental:snowy"
+    ],
+    [
+      "environmental:soul_sand_valley"
+    ],
+    [
+      "environmental:stray"
+    ],
+    [
+      "environmental:swamp"
+    ],
+    [
+      "environmental:taiga"
+    ],
+    [
+      "environmental:totem"
+    ],
+    [
+      "environmental:warm_ocean"
+    ],
+    [
+      "environmental:warped"
+    ],
+    [
+      "environmental:wither"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

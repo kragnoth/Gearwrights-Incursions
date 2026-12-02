@@ -1,0 +1,188 @@
+{
+  "values": [
+    {
+      "id": "carved_wood:oak_barrel",
+      "required": false
+    },
+    {
+      "id": "carved_wood:spruce_barrel",
+      "required": false
+    },
+    {
+      "id": "carved_wood:birch_barrel",
+      "required": false
+    },
+    {
+      "id": "carved_wood:jungle_barrel",
+      "required": false
+    },
+    {
+      "id": "carved_wood:acacia_barrel",
+      "required": false
+    },
+    {
+      "id": "carved_wood:dark_oak_barrel",
+      "required": false
+    },
+    {
+      "id": "carved_wood:crimson_barrel",
+      "required": false
+    },
+    {
+      "id": "carved_wood:warped_barrel",
+      "required": false
+    },
+    {
+      "id": "carved_wood:mangrove_barrel",
+      "required": false
+    },
+    {
+      "id": "carved_wood:bamboo_barrel",
+      "required": false
+    },
+    {
+      "id": "carved_wood:cherry_barrel",
+      "required": false
+    },
+    {
+      "id": "#create_compatible_storage:silent_mounted_storage",
+      "required": false
+    },
+    {
+      "id": "#create_compatible_storage:barrel_sound",
+      "required": false
+    },
+    {
+      "id": "#create_compatible_storage:sd/cabinet_sound",
+      "required": false
+    },
+    {
+      "id": "#create_compatible_storage:sd/cabinet_variants",
+      "required": false
+    },
+    {
+      "id": "#create_compatible_storage:sd/glass_cabinets",
+      "required": false
+    },
+    {
+      "id": "#create_compatible_storage:sd/bookshelves_with_door",
+      "required": false
+    },
+    {
+      "id": "#create_compatible_storage:sd/drawers_with_door",
+      "required": false
+    },
+    {
+      "id": "#create_compatible_storage:sd/cabinets_with_countertops",
+      "required": false
+    },
+    {
+      "id": "#create_compatible_storage:fr/storage_cabinets",
+      "required": false
+    },
+    {
+      "id": "#create_compatible_storage:fr/coolers",
+      "required": false
+    },
+    {
+      "id": "#create_compatible_storage:fr/drawers",
+      "required": false
+    },
+    {
+      "id": "#create_compatible_storage:fr/kitchen_drawers",
+      "required": false
+    },
+    {
+      "id": "#create_compatible_storage:fr/crates",
+      "required": false
+    },
+    {
+      "id": "#create_compatible_storage:ic/iron_chest_mounted_storage",
+      "required": false
+    },
+    {
+      "id": "#create_compatible_storage:ic/crystal_chest",
+      "required": false
+    },
+    {
+      "id": "#create_compatible_storage:isb/iron_shulker_box_mounted_storage",
+      "required": false
+    },
+    {
+      "id": "#create_compatible_storage:ldv/cabinet",
+      "required": false
+    },
+    {
+      "id": "#create_compatible_storage:ldv/drawer",
+      "required": false
+    },
+    {
+      "id": "#create_compatible_storage:ldv/storage_pot",
+      "required": false
+    },
+    {
+      "id": "#create_compatible_storage:ldv/barrels",
+      "required": false
+    },
+    {
+      "id": "#create_compatible_storage:ldbp/palm_cabinet",
+      "required": false
+    },
+    {
+      "id": "#create_compatible_storage:ldm/shelf",
+      "required": false
+    },
+    {
+      "id": "#create_compatible_storage:ldcl/cabinets",
+      "required": false
+    },
+    {
+      "id": "#create_compatible_storage:ldcl/drawers",
+      "required": false
+    },
+    {
+      "id": "#create_compatible_storage:ldf/cabinets",
+      "required": false
+    },
+    {
+      "id": "#create_compatible_storage:ldf/coffer",
+      "required": false
+    },
+    {
+      "id": "#create_compatible_storage:ie/crates",
+      "required": false
+    },
+    {
+      "id": "ars_nouveau:repository",
+      "required": false
+    },
+    {
+      "id": "alexscaves:metal_barrel",
+      "required": false
+    },
+    {
+      "id": "alexscaves:rusty_barrel",
+      "required": false
+    },
+    {
+      "id": "alexscaves:gingerbarrel",
+      "required": false
+    },
+    {
+      "id": "candlelight:sideboard",
+      "required": false
+    },
+    {
+      "id": "meadow:pine_cabinet",
+      "required": false
+    },
+    {
+      "id": "meadow:pine_dresser",
+      "required": false
+    },
+    {
+      "id": "#chipped:barrel",
+      "required": false
+    }
+  ]
+}

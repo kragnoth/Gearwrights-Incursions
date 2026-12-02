@@ -1,0 +1,25 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "betternether:soul_sandstone",
+      "required": false
+    },
+    {
+      "id": "betternether:soul_sandstone_cut",
+      "required": false
+    },
+    {
+      "id": "betternether:soul_sandstone_chiseled",
+      "required": false
+    },
+    {
+      "id": "betternether:soul_sandstone_smooth",
+      "required": false
+    },
+    {
+      "id": "betternether:soul_sandstone_wall",
+      "required": false
+    }
+  ]
+}

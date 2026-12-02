@@ -1,0 +1,31 @@
+{
+  "type": "thaumaturge:crucible",
+  "aspects": [
+    {
+      "amount": 8,
+      "aspect": "thaumaturge:lux"
+    },
+    {
+      "amount": 16,
+      "aspect": "thaumaturge:herba"
+    },
+    {
+      "amount": 16,
+      "aspect": "thaumaturge:victus"
+    },
+    {
+      "amount": 16,
+      "aspect": "thaumaturge:vitium"
+    }
+  ],
+  "catalyst": {
+    "item": "thaumaturge:shimmerleaf"
+  },
+  "research": {
+    "entry": "thaumaturge:ethereal_bloom"
+  },
+  "result": {
+    "count": 1,
+    "id": "thaumaturge:ethereal_bloom"
+  }
+}

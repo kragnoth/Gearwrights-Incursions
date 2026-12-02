@@ -1,0 +1,362 @@
+{
+  "elements": [
+    {
+      "faces": {
+        "down": {
+          "texture": "#bottom"
+        },
+        "east": {
+          "texture": "#side"
+        },
+        "north": {
+          "texture": "#front"
+        },
+        "south": {
+          "texture": "#back"
+        },
+        "up": {
+          "texture": "#top"
+        },
+        "west": {
+          "texture": "#side"
+        }
+      },
+      "from": [
+        0,
+        0,
+        0
+      ],
+      "to": [
+        16,
+        16,
+        16
+      ]
+    },
+    {
+      "faces": {
+        "down": {
+          "texture": "#bottom"
+        },
+        "east": {
+          "texture": "#pillar",
+          "uv": [
+            0.0,
+            5.0,
+            16.0,
+            12.0
+          ]
+        },
+        "north": {
+          "texture": "#front_top",
+          "uv": [
+            0.0,
+            5.0,
+            16.0,
+            12.0
+          ]
+        },
+        "south": {
+          "texture": "#pillar",
+          "uv": [
+            0.0,
+            5.0,
+            16.0,
+            12.0
+          ]
+        },
+        "up": {
+          "texture": "#top"
+        },
+        "west": {
+          "texture": "#pillar",
+          "uv": [
+            0.0,
+            5.0,
+            16.0,
+            12.0
+          ]
+        }
+      },
+      "from": [
+        0,
+        20,
+        0
+      ],
+      "to": [
+        16,
+        27,
+        16
+      ]
+    },
+    {
+      "faces": {
+        "down": {
+          "texture": "#pillar"
+        },
+        "east": {
+          "texture": "#pillar",
+          "uv": [
+            10.0,
+            12.0,
+            14.0,
+            16.0
+          ]
+        },
+        "north": {
+          "texture": "#pillar",
+          "uv": [
+            2.0,
+            12.0,
+            4.0,
+            16.0
+          ]
+        },
+        "south": {
+          "texture": "#pillar",
+          "uv": [
+            12.0,
+            12.0,
+            14.0,
+            16.0
+          ]
+        },
+        "up": {
+          "texture": "#pillar"
+        },
+        "west": {
+          "texture": "#pillar",
+          "uv": [
+            2.0,
+            12.0,
+            6.0,
+            16.0
+          ]
+        }
+      },
+      "from": [
+        12,
+        16,
+        2
+      ],
+      "to": [
+        14,
+        20,
+        6
+      ]
+    },
+    {
+      "faces": {
+        "down": {
+          "texture": "#pillar",
+          "uv": [
+            12.0,
+            10.0,
+            14.0,
+            14.0
+          ]
+        },
+        "east": {
+          "texture": "#pillar",
+          "uv": [
+            10.0,
+            12.0,
+            14.0,
+            16.0
+          ]
+        },
+        "north": {
+          "texture": "#pillar",
+          "uv": [
+            12.0,
+            12.0,
+            14.0,
+            16.0
+          ]
+        },
+        "south": {
+          "texture": "#pillar",
+          "uv": [
+            2.0,
+            12.0,
+            4.0,
+            16.0
+          ]
+        },
+        "up": {
+          "texture": "#pillar",
+          "uv": [
+            12.0,
+            2.0,
+            14.0,
+            6.0
+          ]
+        },
+        "west": {
+          "texture": "#pillar",
+          "uv": [
+            2.0,
+            12.0,
+            6.0,
+            16.0
+          ]
+        }
+      },
+      "from": [
+        2,
+        16,
+        2
+      ],
+      "to": [
+        4,
+        20,
+        6
+      ]
+    },
+    {
+      "faces": {
+        "down": {
+          "texture": "#pillar",
+          "uv": [
+            12.0,
+            10.0,
+            14.0,
+            14.0
+          ]
+        },
+        "east": {
+          "texture": "#pillar",
+          "uv": [
+            10.0,
+            12.0,
+            14.0,
+            16.0
+          ]
+        },
+        "north": {
+          "texture": "#pillar",
+          "uv": [
+            12.0,
+            12.0,
+            14.0,
+            16.0
+          ]
+        },
+        "south": {
+          "texture": "#pillar",
+          "uv": [
+            2.0,
+            12.0,
+            4.0,
+            16.0
+          ]
+        },
+        "up": {
+          "texture": "#pillar",
+          "uv": [
+            12.0,
+            2.0,
+            14.0,
+            6.0
+          ]
+        },
+        "west": {
+          "texture": "#pillar",
+          "uv": [
+            2.0,
+            12.0,
+            6.0,
+            16.0
+          ]
+        }
+      },
+      "from": [
+        2,
+        16,
+        10
+      ],
+      "to": [
+        4,
+        20,
+        14
+      ]
+    },
+    {
+      "faces": {
+        "down": {
+          "texture": "#pillar",
+          "uv": [
+            12.0,
+            10.0,
+            14.0,
+            14.0
+          ]
+        },
+        "east": {
+          "texture": "#pillar",
+          "uv": [
+            10.0,
+            12.0,
+            14.0,
+            16.0
+          ]
+        },
+        "north": {
+          "texture": "#pillar",
+          "uv": [
+            2.0,
+            12.0,
+            4.0,
+            16.0
+          ]
+        },
+        "south": {
+          "texture": "#pillar",
+          "uv": [
+            12.0,
+            12.0,
+            14.0,
+            16.0
+          ]
+        },
+        "up": {
+          "texture": "#pillar",
+          "uv": [
+            12.0,
+            2.0,
+            14.0,
+            6.0
+          ]
+        },
+        "west": {
+          "texture": "#pillar",
+          "uv": [
+            2.0,
+            12.0,
+            6.0,
+            16.0
+          ]
+        }
+      },
+      "from": [
+        12,
+        16,
+        10
+      ],
+      "to": [
+        14,
+        20,
+        14
+      ]
+    }
+  ],
+  "textures": {
+    "back": "enderio_evolution:block/standard_machine/machine_back",
+    "bottom": "enderio_evolution:block/standard_machine/machine_bottom",
+    "front": "enderio_evolution:block/alloy_smelter/stellar_alloy_smelter_front",
+    "front_top": "enderio_evolution:block/alloy_smelter/stellar_alloy_smelter_front_top",
+    "particle": "enderio_evolution:block/alloy_smelter/stellar_alloy_smelter_front",
+    "pillar": "enderio_evolution:block/standard_machine/machine_pillar",
+    "side": "enderio_evolution:block/standard_machine/machine_side",
+    "top": "enderio_evolution:block/standard_machine/machine_top"
+  }
+}

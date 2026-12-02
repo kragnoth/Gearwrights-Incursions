@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "A": {
+      "item": "enderio_evolution:stellar_alloy_block"
+    },
+    "B": {
+      "item": "enderio:creative_power"
+    }
+  },
+  "pattern": [
+    "AAA",
+    "ABA",
+    "AAA"
+  ],
+  "result": {
+    "count": 1,
+    "id": "enderio_evolution:eternal_creative_power"
+  }
+}

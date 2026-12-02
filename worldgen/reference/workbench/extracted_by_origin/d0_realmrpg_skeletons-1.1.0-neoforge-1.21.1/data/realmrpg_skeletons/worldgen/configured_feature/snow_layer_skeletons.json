@@ -1,0 +1,68 @@
+{
+  "type": "realmrpg_skeletons:snow_layer_skeletons",
+  "config": {
+    "tries": 1,
+    "feature": {
+      "feature": {
+        "type": "minecraft:simple_block",
+        "config": {
+          "to_place": {
+            "type": "minecraft:weighted_state_provider",
+            "entries": [
+              {
+                "data": {
+                  "Name": "realmrpg_skeletons:snow_skeleton"
+                },
+                "weight": 3
+              },
+              {
+                "data": {
+                  "Name": "realmrpg_skeletons:powder_snow_skeleton"
+                },
+                "weight": 3
+              },
+              {
+                "data": {
+                  "Name": "realmrpg_skeletons:winter_skeleton"
+                },
+                "weight": 3
+              },
+              {
+                "data": {
+                  "Name": "realmrpg_skeletons:frozen_waterdrop_skeleton"
+                },
+                "weight": 1
+              }
+            ]
+          }
+        }
+      },
+      "placement": [
+        {
+          "type": "minecraft:block_predicate_filter",
+          "predicate": {
+            "type": "minecraft:all_of",
+            "predicates": [
+              {
+                "type": "minecraft:matching_blocks",
+                "blocks": "#realmrpg_skeletons:snow_skeletons_can_replace"
+              },
+              {
+                "type": "minecraft:not",
+                "predicate": {
+                  "type": "minecraft:matching_blocks",
+                  "blocks": "#realmrpg_skeletons:skeletons_cannot_generate_on",
+                  "offset": [
+                    0,
+                    -1,
+                    0
+                  ]
+                }
+              }
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

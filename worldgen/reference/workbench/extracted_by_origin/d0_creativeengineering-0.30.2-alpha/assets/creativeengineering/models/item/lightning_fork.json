@@ -1,0 +1,94 @@
+{
+  "credit": "Kitbashed from Scorched Guns 2 parts by Ribs498 (GPL-3.0-or-later), modified by Kragnoth 2026-11",
+  "parent": "builtin/entity",
+  "gui_light": "side",
+  "textures": {
+    "particle": "creativeengineering:item/gun/lightning_fork"
+  },
+  "display": {
+    "thirdperson_righthand": {
+      "translation": [
+        0,
+        6.75,
+        -6.75
+      ],
+      "scale": [
+        1.4560073427893476,
+        1.4560073427893476,
+        1.4560073427893476
+      ]
+    },
+    "thirdperson_lefthand": {
+      "translation": [
+        0,
+        6.75,
+        -6.75
+      ],
+      "scale": [
+        1.4560073427893476,
+        1.4560073427893476,
+        1.4560073427893476
+      ]
+    },
+    "firstperson_righthand": {
+      "translation": [
+        -6.25,
+        9,
+        0.25
+      ]
+    },
+    "firstperson_lefthand": {
+      "translation": [
+        -6.25,
+        9,
+        0.25
+      ]
+    },
+    "ground": {
+      "translation": [
+        0,
+        9.5,
+        -3.75
+      ],
+      "scale": [
+        1.4560073427893476,
+        1.4560073427893476,
+        1.4560073427893476
+      ]
+    },
+    "gui": {
+      "rotation": [
+        74.02,
+        -53.34,
+        70.48
+      ],
+      "translation": [
+        -2.75,
+        2.75,
+        0
+      ],
+      "scale": [
+        0.8960045186395986,
+        0.8960045186395986,
+        0.8960045186395986
+      ]
+    },
+    "fixed": {
+      "rotation": [
+        -90,
+        90,
+        90
+      ],
+      "translation": [
+        1.5,
+        8.25,
+        0
+      ],
+      "scale": [
+        2.2400112965989964,
+        2.2400112965989964,
+        2.2400112965989964
+      ]
+    }
+  }
+}

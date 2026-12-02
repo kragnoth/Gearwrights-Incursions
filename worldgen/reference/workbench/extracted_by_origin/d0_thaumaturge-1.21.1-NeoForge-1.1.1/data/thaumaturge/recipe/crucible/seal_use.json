@@ -1,0 +1,27 @@
+{
+  "type": "thaumaturge:crucible",
+  "aspects": [
+    {
+      "amount": 20,
+      "aspect": "thaumaturge:cognitio"
+    },
+    {
+      "amount": 20,
+      "aspect": "thaumaturge:fabrico"
+    },
+    {
+      "amount": 10,
+      "aspect": "thaumaturge:sensus"
+    }
+  ],
+  "catalyst": {
+    "item": "thaumaturge:seal_blank"
+  },
+  "research": {
+    "entry": "thaumaturge:seal_use"
+  },
+  "result": {
+    "count": 1,
+    "id": "thaumaturge:seal_use"
+  }
+}

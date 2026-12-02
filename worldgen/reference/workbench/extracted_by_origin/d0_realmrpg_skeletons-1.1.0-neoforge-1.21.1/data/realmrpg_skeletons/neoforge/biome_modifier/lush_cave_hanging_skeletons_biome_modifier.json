@@ -1,0 +1,8 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": {
+    "type": "neoforge:any"
+  },
+  "features": "realmrpg_skeletons:lush_cave_hanging_skeletons",
+  "step": "top_layer_modification"
+}

@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "L L",
+    "SLS",
+    "SSS"
+  ],
+  "key": {
+    "S": {
+      "tag": "c:plates/iron"
+    },
+    "L": {
+      "tag": "c:leathers"
+    }
+  },
+  "result": {
+    "id": "creativeengineering:scrapwright_rig_chestplate",
+    "count": 1
+  }
+}

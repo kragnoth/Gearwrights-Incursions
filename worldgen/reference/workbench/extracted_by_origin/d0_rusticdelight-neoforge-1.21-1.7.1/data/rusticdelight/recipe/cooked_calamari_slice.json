@@ -1,0 +1,19 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "rusticdelight:config_boolean",
+      "settingId": "squids_drop_calamari"
+    }
+  ],
+  "type": "minecraft:smelting",
+  "category": "food",
+  "cookingtime": 200,
+  "experience": 0.35,
+  "ingredient": {
+    "item": "rusticdelight:calamari_slice"
+  },
+  "result": {
+    "count": 1,
+    "id": "rusticdelight:cooked_calamari_slice"
+  }
+}

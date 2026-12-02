@@ -1,0 +1,40 @@
+{
+  "values": {
+    "neovitae:blood_orb_apprentice": {
+      "animaCapacity": 25000,
+      "fillRate": 5,
+      "fluidCapacity": 6000,
+      "tier": 1
+    },
+    "neovitae:blood_orb_archmage": {
+      "animaCapacity": 5000000,
+      "fillRate": 50,
+      "fluidCapacity": 12000,
+      "tier": 4
+    },
+    "neovitae:blood_orb_magician": {
+      "animaCapacity": 150000,
+      "fillRate": 15,
+      "fluidCapacity": 8000,
+      "tier": 2
+    },
+    "neovitae:blood_orb_master": {
+      "animaCapacity": 1000000,
+      "fillRate": 25,
+      "fluidCapacity": 10000,
+      "tier": 3
+    },
+    "neovitae:blood_orb_transcendent": {
+      "animaCapacity": 10000000,
+      "fillRate": 160,
+      "fluidCapacity": 14000,
+      "tier": 5
+    },
+    "neovitae:blood_orb_weak": {
+      "animaCapacity": 5000,
+      "fillRate": 2,
+      "fluidCapacity": 4000,
+      "tier": 0
+    }
+  }
+}

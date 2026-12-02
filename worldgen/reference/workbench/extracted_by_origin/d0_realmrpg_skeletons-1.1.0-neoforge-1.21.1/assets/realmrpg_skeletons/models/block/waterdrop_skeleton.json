@@ -1,0 +1,10 @@
+{
+  "parent": "realmrpg_skeletons:custom/landed_skeleton",
+  "textures": {
+    "all": "realmrpg_skeletons:block/adventurer_skeleton_base",
+    "particle": "realmrpg_skeletons:block/adventurer_skeleton_base",
+    "1": "realmrpg_skeletons:block/waterdrop_skeleton_water",
+    "2": "realmrpg_skeletons:block/bag_skeleton"
+  },
+  "render_type": "translucent"
+}

@@ -1,0 +1,35 @@
+{
+  "type": "thaumaturge:arcane_workbench_shaped",
+  "crystals": [
+    {
+      "aspect": "thaumaturge:aer"
+    },
+    {
+      "aspect": "thaumaturge:ordo"
+    }
+  ],
+  "key": {
+    "G": {
+      "tag": "c:storage_blocks/diamond"
+    },
+    "N": {
+      "tag": "thaumaturge:nitors"
+    },
+    "S": {
+      "item": "thaumaturge:stone_arcane"
+    }
+  },
+  "pattern": [
+    "SNS",
+    "NGN",
+    "SNS"
+  ],
+  "research": {
+    "entry": "thaumaturge:infusion_boost"
+  },
+  "result": {
+    "count": 1,
+    "id": "thaumaturge:matrix_speed"
+  },
+  "vis": 500
+}

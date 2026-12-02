@@ -1,0 +1,33 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "creativeengineering:plant_oil",
+      "required": false
+    },
+    {
+      "id": "#c:plantoil",
+      "required": false
+    },
+    {
+      "id": "#c:plant_oil",
+      "required": false
+    },
+    {
+      "id": "#c:seed_oil",
+      "required": false
+    },
+    {
+      "id": "createaddition:seed_oil",
+      "required": false
+    },
+    {
+      "id": "createdieselgenerators:plant_oil",
+      "required": false
+    },
+    {
+      "id": "immersiveengineering:plantoil",
+      "required": false
+    }
+  ]
+}

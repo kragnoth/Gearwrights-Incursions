@@ -1,0 +1,28 @@
+{
+  "multipart": [
+    {
+      "when": {
+        "port": "bricks"
+      },
+      "apply": {
+        "model": "creativeengineering:block/coke_oven_bricks"
+      }
+    },
+    {
+      "when": {
+        "port": "input"
+      },
+      "apply": {
+        "model": "creativeengineering:block/coke_oven_bricks_input"
+      }
+    },
+    {
+      "when": {
+        "port": "output"
+      },
+      "apply": {
+        "model": "creativeengineering:block/coke_oven_bricks_output"
+      }
+    }
+  ]
+}

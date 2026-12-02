@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "BBM",
+    "  S"
+  ],
+  "key": {
+    "B": {
+      "item": "creativeengineering:iron_barrel"
+    },
+    "M": {
+      "item": "minecraft:flint_and_steel"
+    },
+    "S": {
+      "item": "creativeengineering:gun_stock"
+    }
+  },
+  "result": {
+    "id": "creativeengineering:musket",
+    "count": 1
+  }
+}

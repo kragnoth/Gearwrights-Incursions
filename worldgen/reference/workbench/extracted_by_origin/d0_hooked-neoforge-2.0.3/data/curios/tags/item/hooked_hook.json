@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "values": [
+    "hooked:wood_hook",
+    "hooked:iron_hook",
+    "hooked:diamond_hook",
+    "hooked:ender_hook",
+    "hooked:redstone_hook",
+    "hooked:custom_hook"
+  ]
+}

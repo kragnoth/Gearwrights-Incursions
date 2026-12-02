@@ -1,0 +1,58 @@
+{
+  "loader": "thaumaturge:mesh",
+  "model": "thaumaturge:models/mesh/grapple_gun_2.ttmesh",
+  "corner_space": true,
+  "textures": {
+    "gun": "thaumaturge:item/grapple_gun",
+    "particle": "#gun"
+  },
+  "display": {
+    "gui": {
+      "scale": [
+        1.25,
+        1.25,
+        1.25
+      ],
+      "rotation": [
+        45,
+        45,
+        0
+      ]
+    },
+    "fixed": {
+      "translation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1.25,
+        1.25,
+        1.25
+      ],
+      "rotation": [
+        0,
+        90,
+        0
+      ]
+    },
+    "thirdperson_righthand": {
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "translation": [
+        0,
+        1.5,
+        -2
+      ],
+      "scale": [
+        0.75,
+        0.75,
+        0.75
+      ]
+    }
+  },
+  "ambientocclusion": false
+}

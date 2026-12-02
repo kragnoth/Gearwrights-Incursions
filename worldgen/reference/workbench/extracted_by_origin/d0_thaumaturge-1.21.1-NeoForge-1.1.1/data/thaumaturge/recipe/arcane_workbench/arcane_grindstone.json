@@ -1,0 +1,34 @@
+{
+  "type": "thaumaturge:arcane_workbench_shaped",
+  "crystals": [
+    {
+      "amount": 2,
+      "aspect": "thaumaturge:ordo"
+    },
+    {
+      "amount": 2,
+      "aspect": "thaumaturge:perditio"
+    }
+  ],
+  "key": {
+    "G": {
+      "item": "minecraft:grindstone"
+    },
+    "T": {
+      "tag": "c:ingots/thaumium"
+    }
+  },
+  "pattern": [
+    " T ",
+    "TGT",
+    " T "
+  ],
+  "research": {
+    "entry": "thaumaturge:infusion_enchantment"
+  },
+  "result": {
+    "count": 1,
+    "id": "thaumaturge:arcane_grindstone"
+  },
+  "vis": 50
+}

@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "down": "thaumaturge:block/ancient_stone_1",
+    "east": "thaumaturge:block/ancient_stone_2",
+    "north": "thaumaturge:block/ancient_stone_4",
+    "particle": "thaumaturge:block/ancient_stone_0",
+    "south": "thaumaturge:block/ancient_stone_5",
+    "up": "thaumaturge:block/ancient_stone_0",
+    "west": "thaumaturge:block/ancient_stone_3"
+  }
+}

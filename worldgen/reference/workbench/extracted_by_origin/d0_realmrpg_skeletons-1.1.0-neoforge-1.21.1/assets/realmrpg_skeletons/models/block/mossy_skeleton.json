@@ -1,0 +1,9 @@
+{
+  "parent": "realmrpg_skeletons:custom/mossy_skeleton",
+  "textures": {
+    "all": "realmrpg_skeletons:block/adventurer_skeleton_base",
+    "particle": "realmrpg_skeletons:block/adventurer_skeleton_base",
+    "0": "realmrpg_skeletons:block/mossy_skeleton"
+  },
+  "render_type": "cutout_mipped"
+}

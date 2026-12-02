@@ -1,0 +1,30 @@
+{
+  "parent": "minecraft:block/block",
+  "faces": {
+    "down": {
+      "sheet": "thaumaturge:block/ancient_tile_ctm",
+      "texture": "thaumaturge:block/ancient_tile"
+    },
+    "east": {
+      "sheet": "thaumaturge:block/ancient_tile_ctm",
+      "texture": "thaumaturge:block/ancient_tile"
+    },
+    "north": {
+      "sheet": "thaumaturge:block/ancient_tile_ctm",
+      "texture": "thaumaturge:block/ancient_tile"
+    },
+    "south": {
+      "sheet": "thaumaturge:block/ancient_tile_ctm",
+      "texture": "thaumaturge:block/ancient_tile"
+    },
+    "up": {
+      "sheet": "thaumaturge:block/ancient_tile_ctm",
+      "texture": "thaumaturge:block/ancient_tile"
+    },
+    "west": {
+      "sheet": "thaumaturge:block/ancient_tile_ctm",
+      "texture": "thaumaturge:block/ancient_tile"
+    }
+  },
+  "loader": "thaumaturge:connected"
+}

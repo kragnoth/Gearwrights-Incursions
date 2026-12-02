@@ -1,0 +1,10 @@
+{
+  "parent": "realmrpg_skeletons:custom/landed_skeleton",
+  "textures": {
+    "all": "realmrpg_skeletons:block/stray_skeleton_base",
+    "particle": "realmrpg_skeletons:block/stray_skeleton_base",
+    "1": "realmrpg_skeletons:block/waterdrop_skeleton_ice",
+    "2": "realmrpg_skeletons:block/waterdrop_skeleton_frozen"
+  },
+  "render_type": "translucent"
+}

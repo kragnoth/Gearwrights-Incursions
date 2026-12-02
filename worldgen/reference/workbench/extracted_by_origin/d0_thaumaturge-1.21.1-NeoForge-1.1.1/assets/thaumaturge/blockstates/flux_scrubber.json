@@ -1,0 +1,27 @@
+{
+  "variants": {
+    "facing=down": {
+      "model": "thaumaturge:block/flux_scrubber",
+      "x": 90
+    },
+    "facing=east": {
+      "model": "thaumaturge:block/flux_scrubber",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "thaumaturge:block/flux_scrubber"
+    },
+    "facing=south": {
+      "model": "thaumaturge:block/flux_scrubber",
+      "y": 180
+    },
+    "facing=up": {
+      "model": "thaumaturge:block/flux_scrubber",
+      "x": 270
+    },
+    "facing=west": {
+      "model": "thaumaturge:block/flux_scrubber",
+      "y": 270
+    }
+  }
+}

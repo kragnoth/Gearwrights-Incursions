@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/template_farmland",
+  "textures": {
+    "dirt": "thaumaturge:block/arcane_brick_stone",
+    "top": "thaumaturge:block/paving_stone_travel"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "parent": "minecraft:block/block",
+  "bottom": {
+    "texture": "thaumaturge:block/eldritch_stone_kit"
+  },
+  "connects_with": "#thaumaturge:connected/eldritch_stone",
+  "loader": "thaumaturge:connected_stairs",
+  "particle": "thaumaturge:block/eldritch_stone",
+  "side": {
+    "texture": "thaumaturge:block/eldritch_stone_kit"
+  },
+  "top": {
+    "texture": "thaumaturge:block/eldritch_stone_kit"
+  }
+}

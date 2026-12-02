@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "thaumaturge:stone_ancient_rock"
+  },
+  "result": {
+    "count": 1,
+    "id": "thaumaturge:wall_ancient_rock"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "type": "thaumaturge:arcane_workbench_shaped",
+  "crystals": [],
+  "key": {
+    "B": {
+      "item": "thaumaturge:stone_arcane"
+    },
+    "S": {
+      "item": "thaumaturge:slab_arcane_stone"
+    }
+  },
+  "pattern": [
+    "SSS",
+    " B ",
+    "SSS"
+  ],
+  "research": {
+    "entry": "thaumaturge:infusion"
+  },
+  "result": {
+    "count": 1,
+    "id": "thaumaturge:pedestal_arcane"
+  },
+  "vis": 10
+}

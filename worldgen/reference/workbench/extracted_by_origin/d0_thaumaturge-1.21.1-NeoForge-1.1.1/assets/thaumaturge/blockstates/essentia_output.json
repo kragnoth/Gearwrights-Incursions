@@ -1,0 +1,30 @@
+{
+  "variants": {
+    "facing=down": {
+      "model": "thaumaturge:block/essentia_output",
+      "x": 180
+    },
+    "facing=east": {
+      "model": "thaumaturge:block/essentia_output",
+      "x": 90,
+      "y": 90
+    },
+    "facing=north": {
+      "model": "thaumaturge:block/essentia_output",
+      "x": 90
+    },
+    "facing=south": {
+      "model": "thaumaturge:block/essentia_output",
+      "x": 90,
+      "y": 180
+    },
+    "facing=up": {
+      "model": "thaumaturge:block/essentia_output"
+    },
+    "facing=west": {
+      "model": "thaumaturge:block/essentia_output",
+      "x": 90,
+      "y": 270
+    }
+  }
+}

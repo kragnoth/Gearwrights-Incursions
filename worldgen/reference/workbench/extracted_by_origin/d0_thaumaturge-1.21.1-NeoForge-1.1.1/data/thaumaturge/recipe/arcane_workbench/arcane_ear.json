@@ -1,0 +1,35 @@
+{
+  "type": "thaumaturge:arcane_workbench_shaped",
+  "crystals": [
+    {
+      "aspect": "thaumaturge:aer"
+    }
+  ],
+  "key": {
+    "G": {
+      "item": "thaumaturge:mechanism_simple"
+    },
+    "P": {
+      "tag": "c:plates/brass"
+    },
+    "R": {
+      "tag": "c:dusts/redstone"
+    },
+    "W": {
+      "tag": "minecraft:wooden_slabs"
+    }
+  },
+  "pattern": [
+    "P P",
+    " G ",
+    "WRW"
+  ],
+  "research": {
+    "entry": "thaumaturge:arcane_ear"
+  },
+  "result": {
+    "count": 1,
+    "id": "thaumaturge:arcane_ear"
+  },
+  "vis": 15
+}

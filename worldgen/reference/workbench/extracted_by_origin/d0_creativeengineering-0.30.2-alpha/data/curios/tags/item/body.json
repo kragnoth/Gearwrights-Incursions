@@ -1,0 +1,14 @@
+{
+  "replace": false,
+  "values": [
+    "creativeengineering:leather_undersuit",
+    "creativeengineering:canvas_undersuit",
+    "creativeengineering:olive_undersuit",
+    "creativeengineering:oilskin_undersuit",
+    "creativeengineering:quilted_undersuit",
+    "creativeengineering:rubber_undersuit",
+    "creativeengineering:dark_undersuit",
+    "creativeengineering:sackcloth_undersuit",
+    "creativeengineering:shroud_undersuit"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "createpropulsion:raw_platinum_block"
+    }
+  ],
+  "result": {
+    "id": "createpropulsion:raw_platinum",
+    "count": 9
+  }
+}

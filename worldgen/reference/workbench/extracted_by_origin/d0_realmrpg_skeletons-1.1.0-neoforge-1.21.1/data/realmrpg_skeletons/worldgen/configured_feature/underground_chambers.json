@@ -1,0 +1,9 @@
+{
+  "type": "realmrpg_skeletons:underground_chambers",
+  "config": {
+    "structure": "realmrpg_skeletons:underground_chamber",
+    "random_rotation": true,
+    "random_mirror": true,
+    "ignored_blocks": "minecraft:structure_block"
+  }
+}

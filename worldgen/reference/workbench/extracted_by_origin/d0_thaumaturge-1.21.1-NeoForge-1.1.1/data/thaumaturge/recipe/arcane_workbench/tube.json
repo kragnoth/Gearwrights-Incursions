@@ -1,0 +1,31 @@
+{
+  "type": "thaumaturge:arcane_workbench_shaped",
+  "crystals": [],
+  "key": {
+    "B": {
+      "tag": "c:nuggets/brass"
+    },
+    "G": {
+      "tag": "c:glass_blocks"
+    },
+    "P": {
+      "tag": "c:plates/iron"
+    },
+    "Q": {
+      "tag": "c:nuggets/quicksilver"
+    }
+  },
+  "pattern": [
+    " Q ",
+    "PGP",
+    " B "
+  ],
+  "research": {
+    "entry": "thaumaturge:tubes"
+  },
+  "result": {
+    "count": 8,
+    "id": "thaumaturge:tube"
+  },
+  "vis": 10
+}

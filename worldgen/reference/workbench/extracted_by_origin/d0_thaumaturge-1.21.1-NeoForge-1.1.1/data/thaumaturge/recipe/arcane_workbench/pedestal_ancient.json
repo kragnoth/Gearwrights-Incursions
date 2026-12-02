@@ -1,0 +1,25 @@
+{
+  "type": "thaumaturge:arcane_workbench_shaped",
+  "crystals": [],
+  "key": {
+    "B": {
+      "item": "thaumaturge:stone_ancient"
+    },
+    "S": {
+      "item": "thaumaturge:slab_ancient"
+    }
+  },
+  "pattern": [
+    "SSS",
+    " B ",
+    "SSS"
+  ],
+  "research": {
+    "entry": "thaumaturge:infusion_ancient"
+  },
+  "result": {
+    "count": 1,
+    "id": "thaumaturge:pedestal_ancient"
+  },
+  "vis": 150
+}

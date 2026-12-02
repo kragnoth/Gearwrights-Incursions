@@ -1,0 +1,17 @@
+{
+  "parent": "thaumaturge:item/verdant_charm_0",
+  "overrides": [
+    {
+      "model": "thaumaturge:item/verdant_charm_1",
+      "predicate": {
+        "thaumaturge:verdant_type": 1.0
+      }
+    },
+    {
+      "model": "thaumaturge:item/verdant_charm_2",
+      "predicate": {
+        "thaumaturge:verdant_type": 2.0
+      }
+    }
+  ]
+}

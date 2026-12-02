@@ -1,0 +1,38 @@
+{
+  "parent": "minecraft:item/handheld",
+  "overrides": [
+    {
+      "model": "neovitae:item/variant/raw_spiritus_raw",
+      "predicate": {
+        "neovitae:spiritus_type": 0.0
+      }
+    },
+    {
+      "model": "neovitae:item/variant/raw_spiritus_ruina",
+      "predicate": {
+        "neovitae:spiritus_type": 1.0
+      }
+    },
+    {
+      "model": "neovitae:item/variant/raw_spiritus_nihilum",
+      "predicate": {
+        "neovitae:spiritus_type": 2.0
+      }
+    },
+    {
+      "model": "neovitae:item/variant/raw_spiritus_invictus",
+      "predicate": {
+        "neovitae:spiritus_type": 3.0
+      }
+    },
+    {
+      "model": "neovitae:item/variant/raw_spiritus_vindicta",
+      "predicate": {
+        "neovitae:spiritus_type": 4.0
+      }
+    }
+  ],
+  "textures": {
+    "layer0": "neovitae:item/base_spiritus_soul_raw"
+  }
+}

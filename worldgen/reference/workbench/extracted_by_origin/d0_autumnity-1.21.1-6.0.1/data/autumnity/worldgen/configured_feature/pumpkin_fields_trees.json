@@ -1,0 +1,18 @@
+{
+  "type": "autumnity:noise_selector",
+  "config": {
+    "blending": 0.3,
+    "default": "autumnity:late_pumpkin_fields_trees",
+    "features": [
+      {
+        "feature": "autumnity:early_pumpkin_fields_trees",
+        "threshold": -0.4
+      },
+      {
+        "feature": "autumnity:middle_pumpkin_fields_trees",
+        "threshold": 0.4
+      }
+    ],
+    "noise": "autumnity:autumn_progress"
+  }
+}

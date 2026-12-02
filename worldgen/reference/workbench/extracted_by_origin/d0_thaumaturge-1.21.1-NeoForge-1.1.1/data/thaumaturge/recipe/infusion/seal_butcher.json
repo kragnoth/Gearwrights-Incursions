@@ -1,0 +1,47 @@
+{
+  "type": "thaumaturge:infusion",
+  "aspects": [
+    {
+      "amount": 10,
+      "aspect": "thaumaturge:bestia"
+    },
+    {
+      "amount": 10,
+      "aspect": "thaumaturge:sensus"
+    },
+    {
+      "amount": 10,
+      "aspect": "thaumaturge:humanus"
+    }
+  ],
+  "catalyst": {
+    "item": "thaumaturge:seal_guard"
+  },
+  "components": [
+    {
+      "tag": "c:leathers"
+    },
+    {
+      "tag": "minecraft:wool"
+    },
+    {
+      "item": "minecraft:rabbit_hide"
+    },
+    {
+      "item": "minecraft:porkchop"
+    },
+    {
+      "item": "minecraft:mutton"
+    },
+    {
+      "item": "minecraft:beef"
+    }
+  ],
+  "research": {
+    "entry": "thaumaturge:seal_butcher"
+  },
+  "result": {
+    "count": 1,
+    "id": "thaumaturge:seal_butcher"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "industrialforegoing"
+    }
+  ],
+  "type": "enderio:alloy_smelting",
+  "energy": 10000,
+  "experience": 1.2,
+  "inputs": [
+    {
+      "count": 1,
+      "item": "industrialforegoing:pink_slime"
+    },
+    {
+      "count": 1,
+      "item": "enderio_evolution:crystalline_alloy_ingot"
+    }
+  ],
+  "output": {
+    "count": 1,
+    "id": "enderio_evolution:crystalline_pink_slime_ingot"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "type": "minecraft:random_selector",
+  "config": {
+    "default": {
+      "feature": "minecraft:patch_grass",
+      "placement": []
+    },
+    "features": [
+      {
+        "chance": 0.03,
+        "feature": {
+          "feature": "minecraft:patch_brown_mushroom",
+          "placement": []
+        }
+      },
+      {
+        "chance": 0.025,
+        "feature": {
+          "feature": "minecraft:patch_red_mushroom",
+          "placement": []
+        }
+      },
+      {
+        "chance": 0.12,
+        "feature": {
+          "feature": "minecraft:flower_default",
+          "placement": []
+        }
+      }
+    ]
+  }
+}

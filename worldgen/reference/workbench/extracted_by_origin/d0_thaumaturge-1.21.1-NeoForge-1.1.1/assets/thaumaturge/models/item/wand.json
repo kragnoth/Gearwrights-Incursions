@@ -1,0 +1,11 @@
+{
+  "parent": "thaumaturge:item/wand_base",
+  "overrides": [
+    {
+      "model": "thaumaturge:item/wand_staff",
+      "predicate": {
+        "thaumaturge:wand_is_staff": 1.0
+      }
+    }
+  ]
+}

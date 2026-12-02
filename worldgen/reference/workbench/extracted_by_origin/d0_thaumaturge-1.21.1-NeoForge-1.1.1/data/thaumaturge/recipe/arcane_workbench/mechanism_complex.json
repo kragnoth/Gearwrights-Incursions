@@ -1,0 +1,35 @@
+{
+  "type": "thaumaturge:arcane_workbench_shaped",
+  "crystals": [
+    {
+      "aspect": "thaumaturge:ignis"
+    },
+    {
+      "aspect": "thaumaturge:aqua"
+    }
+  ],
+  "key": {
+    "M": {
+      "item": "thaumaturge:mechanism_simple"
+    },
+    "Q": {
+      "item": "minecraft:piston"
+    },
+    "T": {
+      "tag": "c:plates/thaumium"
+    }
+  },
+  "pattern": [
+    " M ",
+    "TQT",
+    " M "
+  ],
+  "research": {
+    "entry": "thaumaturge:base_artifice"
+  },
+  "result": {
+    "count": 1,
+    "id": "thaumaturge:mechanism_complex"
+  },
+  "vis": 50
+}

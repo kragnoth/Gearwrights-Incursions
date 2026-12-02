@@ -1,0 +1,26 @@
+{
+  "parent": "littlejoys:littlejoys/root",
+  "criteria": {
+    "trigger": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.littlejoys.gold_rush.description"
+    },
+    "icon": {
+      "count": 1,
+      "id": "minecraft:raw_gold"
+    },
+    "title": {
+      "translate": "advancements.littlejoys.gold_rush.title"
+    }
+  },
+  "requirements": [
+    [
+      "trigger"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

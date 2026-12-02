@@ -1,0 +1,41 @@
+{
+  "type": "thaumaturge:arcane_workbench_shaped",
+  "crystals": [
+    {
+      "aspect": "thaumaturge:aer"
+    }
+  ],
+  "key": {
+    "B": {
+      "tag": "c:tools/bow"
+    },
+    "G": {
+      "item": "thaumaturge:mechanism_simple"
+    },
+    "I": {
+      "tag": "c:plates/iron"
+    },
+    "M": {
+      "item": "thaumaturge:mind_clockwork"
+    },
+    "S": {
+      "tag": "c:rods/wooden"
+    },
+    "W": {
+      "tag": "c:planks/greatwood"
+    }
+  },
+  "pattern": [
+    "BGI",
+    "WMW",
+    "S S"
+  ],
+  "research": {
+    "entry": "thaumaturge:basic_turret"
+  },
+  "result": {
+    "count": 1,
+    "id": "thaumaturge:turret_basic"
+  },
+  "vis": 100
+}

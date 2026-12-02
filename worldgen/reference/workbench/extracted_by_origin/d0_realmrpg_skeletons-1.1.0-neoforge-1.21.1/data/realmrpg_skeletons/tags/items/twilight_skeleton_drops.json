@@ -1,0 +1,21 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "twilightforest:raven_feather",
+      "required": false
+    },
+    {
+      "id": "twilightforest:torchberries",
+      "required": false
+    },
+    {
+      "id": "twilightforest:liveroot",
+      "required": false
+    },
+    {
+      "id": "twilightforest:firefly",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:suspicious_sand",
+    "minecraft:suspicious_gravel",
+    {
+      "id": "supplementaries:suspicious_gravel_bricks",
+      "fabric:load_conditions": [
+        {
+          "condition": "supplementaries:flag",
+          "flag": "gravel_bricks"
+        }
+      ],
+      "neoforge:conditions": [
+        {
+          "type": "supplementaries:flag",
+          "flag": "gravel_bricks"
+        }
+      ]
+    }
+  ]
+}

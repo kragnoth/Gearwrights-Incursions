@@ -1,0 +1,25 @@
+{
+  "feature": "regions_unexplored:patch/cattail",
+  "placement": [
+    {
+      "type": "lithostitched:noise_slope",
+      "noise": "regions_unexplored:flower_density",
+      "offset": 2,
+      "slope": -3,
+      "xz_scale": 3.0,
+      "y_scale": 0.0
+    },
+    {
+      "type": "minecraft:in_square"
+    },
+    {
+      "type": "minecraft:height_range",
+      "height": {
+        "absolute": 62
+      }
+    },
+    {
+      "type": "minecraft:biome"
+    }
+  ]
+}

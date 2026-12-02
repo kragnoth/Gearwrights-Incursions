@@ -1,0 +1,53 @@
+{
+  "replace": false,
+  "values": {
+    "enderio_evolution:alloy_ball_construction_alloy": {
+      "BonusMultiplier": 0.33,
+      "Durability": 12000,
+      "OutputMultiplier": 1.0,
+      "PowerUse": 0.25
+    },
+    "enderio_evolution:alloy_ball_crystalline_alloy": {
+      "BonusMultiplier": 1.4,
+      "Durability": 80000,
+      "OutputMultiplier": 1.8,
+      "PowerUse": 1.45
+    },
+    "enderio_evolution:alloy_ball_crystalline_pink_slime": {
+      "BonusMultiplier": 1.55,
+      "Durability": 88000,
+      "OutputMultiplier": 1.75,
+      "PowerUse": 1.55
+    },
+    "enderio_evolution:alloy_ball_energetic_silver": {
+      "BonusMultiplier": 1.6,
+      "Durability": 80000,
+      "OutputMultiplier": 1.6,
+      "PowerUse": 1.1
+    },
+    "enderio_evolution:alloy_ball_melodic_alloy": {
+      "BonusMultiplier": 1.45,
+      "Durability": 88000,
+      "OutputMultiplier": 2.0,
+      "PowerUse": 1.55
+    },
+    "enderio_evolution:alloy_ball_stellar_alloy": {
+      "BonusMultiplier": 2.25,
+      "Durability": 176000,
+      "OutputMultiplier": 2.3,
+      "PowerUse": 2.2
+    },
+    "enderio_evolution:alloy_ball_vivid_alloy": {
+      "BonusMultiplier": 1.35,
+      "Durability": 80000,
+      "OutputMultiplier": 1.75,
+      "PowerUse": 1.35
+    },
+    "enderio_evolution:crude_steel_ball": {
+      "BonusMultiplier": 1.2,
+      "Durability": 24000,
+      "OutputMultiplier": 1.2,
+      "PowerUse": 0.85
+    }
+  }
+}

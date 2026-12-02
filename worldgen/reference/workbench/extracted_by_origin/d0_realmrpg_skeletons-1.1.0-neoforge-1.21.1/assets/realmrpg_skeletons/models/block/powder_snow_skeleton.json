@@ -1,0 +1,9 @@
+{
+  "parent": "realmrpg_skeletons:custom/quicksand_skeleton",
+  "textures": {
+    "all": "realmrpg_skeletons:block/stray_skeleton_base",
+    "particle": "realmrpg_skeletons:block/stray_skeleton_base",
+    "0": "realmrpg_skeletons:block/powder_snow_skeleton"
+  },
+  "render_type": "cutout_mipped"
+}

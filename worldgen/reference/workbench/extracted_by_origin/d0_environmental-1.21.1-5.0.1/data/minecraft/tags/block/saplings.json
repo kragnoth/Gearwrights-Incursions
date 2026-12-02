@@ -1,0 +1,13 @@
+{
+  "values": [
+    "environmental:willow_sapling",
+    "environmental:pine_sapling",
+    "environmental:pink_wisteria_sapling",
+    "environmental:blue_wisteria_sapling",
+    "environmental:purple_wisteria_sapling",
+    "environmental:white_wisteria_sapling",
+    "environmental:plum_sapling",
+    "environmental:cheerful_plum_sapling",
+    "environmental:moody_plum_sapling"
+  ]
+}

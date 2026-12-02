@@ -1,0 +1,22 @@
+{
+  "values": [
+    "environmental:mushroom",
+    "environmental:deep_dark",
+    "environmental:ice_spikes",
+    "environmental:bamboo",
+    "environmental:kousa",
+    "environmental:spiny_thicket",
+    "environmental:skeleton",
+    "environmental:drowned",
+    "environmental:nightmare",
+    "environmental:totem",
+    "environmental:golem",
+    "environmental:crimson",
+    "environmental:warped",
+    "environmental:soul_sand_valley",
+    "environmental:basalt_deltas",
+    "environmental:end",
+    "environmental:chorus",
+    "environmental:poise"
+  ]
+}

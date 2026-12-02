@@ -1,0 +1,32 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:not",
+      "value": {
+        "type": "neoforge:tag_empty",
+        "tag": "c:raw_materials/iron"
+      }
+    }
+  ],
+  "type": "thaumaturge:crucible",
+  "aspects": [
+    {
+      "amount": 5,
+      "aspect": "thaumaturge:metallum"
+    },
+    {
+      "amount": 5,
+      "aspect": "thaumaturge:ordo"
+    }
+  ],
+  "catalyst": {
+    "tag": "c:raw_materials/iron"
+  },
+  "research": {
+    "entry": "thaumaturge:metal_purification"
+  },
+  "result": {
+    "count": 1,
+    "id": "thaumaturge:cluster_iron"
+  }
+}

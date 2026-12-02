@@ -1,0 +1,32 @@
+{
+  "type": "thaumaturge:arcane_workbench_shaped",
+  "crystals": [
+    {
+      "aspect": "thaumaturge:aqua"
+    },
+    {
+      "aspect": "thaumaturge:terra"
+    }
+  ],
+  "key": {
+    "C": {
+      "item": "minecraft:red_wool"
+    },
+    "S": {
+      "tag": "c:strings"
+    }
+  },
+  "pattern": [
+    "CCS",
+    "CCS",
+    "  S"
+  ],
+  "research": {
+    "entry": "thaumaturge:golem_accessories"
+  },
+  "result": {
+    "count": 1,
+    "id": "thaumaturge:golem_fez"
+  },
+  "vis": 8
+}

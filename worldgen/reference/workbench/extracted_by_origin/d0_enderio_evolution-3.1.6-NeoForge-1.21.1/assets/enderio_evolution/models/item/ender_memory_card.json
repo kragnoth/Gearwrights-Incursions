@@ -1,0 +1,14 @@
+{
+  "parent": "minecraft:item/generated",
+  "overrides": [
+    {
+      "model": "enderio_evolution:item/ender_memory_card_active",
+      "predicate": {
+        "enderio_evolution:has_config": 1.0
+      }
+    }
+  ],
+  "textures": {
+    "layer0": "enderio_evolution:item/ender_memory_card"
+  }
+}

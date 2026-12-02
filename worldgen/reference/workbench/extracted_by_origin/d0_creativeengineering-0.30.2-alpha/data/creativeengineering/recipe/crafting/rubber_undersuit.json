@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "CSC",
+    "CCC",
+    "C C"
+  ],
+  "key": {
+    "C": {
+      "item": "creativeengineering:rubber_sheet"
+    },
+    "S": {
+      "item": "minecraft:string"
+    }
+  },
+  "result": {
+    "id": "creativeengineering:rubber_undersuit",
+    "count": 1
+  }
+}

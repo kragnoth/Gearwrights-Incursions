@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "thaumaturge:block/inlay_connect_under",
+    "layer1": "thaumaturge:block/inlay_connect1"
+  }
+}

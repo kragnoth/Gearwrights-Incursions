@@ -1,0 +1,10 @@
+{
+  "values": {
+    "thaumaturge:pedestal_ancient": {
+      "cost": -0.01
+    },
+    "thaumaturge:pedestal_eldritch": {
+      "cost": 0.0025
+    }
+  }
+}

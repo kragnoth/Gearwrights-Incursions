@@ -1,0 +1,24 @@
+{
+  "values": [
+    "environmental:dark_forest",
+    "environmental:flower_forest",
+    "environmental:jungle",
+    "environmental:badlands",
+    "environmental:mountain",
+    "environmental:cherry_grove",
+    "environmental:blossom",
+    "environmental:pine",
+    "environmental:maple",
+    "environmental:rainforest",
+    "environmental:aspen",
+    "environmental:laurel",
+    "environmental:dunes",
+    "environmental:scrubland",
+    "environmental:warm_ocean",
+    "environmental:frozen_ocean",
+    "environmental:deepslate",
+    "environmental:lush_caves",
+    "environmental:dripstone_caves",
+    "environmental:nether"
+  ]
+}

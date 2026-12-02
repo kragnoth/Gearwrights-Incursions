@@ -22,6 +22,8 @@ decisions and reasoning) is `worldgen/docs/hollow/` (search it, don't read it wh
   `worldgen/tools/extract_datapack_ref.py` (every mod jar + vanilla client + NeoForge: worldgen JSON, structure .nbt,
   biome/Lithostitched modifiers, overlay data, tags, loot, recipes; `_jars.json` = mod ids + versions; config_snapshot/,
   kubejs_snapshot/). Use it for "original" files instead of hunting jars; ask him to rerun it after mod changes.
+  An unzipped, committed copy lives in `worldgen/reference/workbench/` (extracted_by_origin/<jar>/: all data/, assets
+  en_us lang + models + blockstates; _jars.json, _SUMMARY.md) - search it directly; refresh it from each new run.
 - Namespaces: new structure work goes in `reality_incursions` (Incursions era); `dying_world` = Gearwright's Hollow era,
   left as is unless asked. Keep `dying_world`, `reality_incursions` and `gearwrights` separate. Run Python over untrusted extracted files with `-I`.
 - Tell Kragnoth when a pass DELETES files (unzip-over-the-top would leave them behind).

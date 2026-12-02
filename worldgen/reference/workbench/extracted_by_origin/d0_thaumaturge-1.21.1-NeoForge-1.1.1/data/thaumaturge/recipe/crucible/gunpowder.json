@@ -1,0 +1,28 @@
+{
+  "type": "thaumaturge:crucible",
+  "aspects": [
+    {
+      "amount": 10,
+      "aspect": "thaumaturge:ignis"
+    },
+    {
+      "amount": 10,
+      "aspect": "thaumaturge:perditio"
+    },
+    {
+      "amount": 5,
+      "aspect": "thaumaturge:alkimia"
+    }
+  ],
+  "catalyst": {
+    "tag": "c:gunpowders"
+  },
+  "research": {
+    "entry": "thaumaturge:hedge_alchemy",
+    "stage": 1
+  },
+  "result": {
+    "count": 2,
+    "id": "minecraft:gunpowder"
+  }
+}

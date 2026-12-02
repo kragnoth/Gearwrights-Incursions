@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "mature=false": {
+      "model": "thaumaturge:block/taint_spore_stalk_immature"
+    },
+    "mature=true": {
+      "model": "thaumaturge:block/taint_spore_stalk_mature"
+    }
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "bonus_rolls": 0,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "creativeengineering:workshop_blueprint",
+          "weight": 4
+        },
+        {
+          "type": "minecraft:item",
+          "name": "creativeengineering:foundry_blueprint",
+          "weight": 4
+        },
+        {
+          "type": "minecraft:item",
+          "name": "creativeengineering:refinery_blueprint",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "creativeengineering:the_penitent_blueprint",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "creativeengineering:choir_rifle_blueprint",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "creativeengineering:the_censer_blueprint",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "creativeengineering:ossuary_repeater_blueprint",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "creativeengineering:the_flayed_god_blueprint",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "creativeengineering:shard_culler_blueprint",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "creativeengineering:lightning_fork_blueprint",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "creativeengineering:blasphemy_blueprint",
+          "weight": 1
+        }
+      ]
+    }
+  ],
+  "random_sequence": "creativeengineering:chests/blueprints_deep"
+}

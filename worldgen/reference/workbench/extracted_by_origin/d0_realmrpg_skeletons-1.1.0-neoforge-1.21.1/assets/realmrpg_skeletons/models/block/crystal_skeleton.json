@@ -1,0 +1,9 @@
+{
+  "parent": "realmrpg_skeletons:custom/crystal_skeleton",
+  "textures": {
+    "all": "realmrpg_skeletons:block/adventurer_skeleton_base",
+    "particle": "realmrpg_skeletons:block/adventurer_skeleton_base",
+    "0": "realmrpg_skeletons:block/crystal_skeleton"
+  },
+  "render_type": "cutout_mipped"
+}

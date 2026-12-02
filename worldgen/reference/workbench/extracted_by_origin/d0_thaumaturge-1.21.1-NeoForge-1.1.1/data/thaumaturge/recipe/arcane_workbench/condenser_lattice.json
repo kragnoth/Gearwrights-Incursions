@@ -1,0 +1,37 @@
+{
+  "type": "thaumaturge:arcane_workbench_shaped",
+  "crystals": [
+    {
+      "amount": 3,
+      "aspect": "thaumaturge:terra"
+    },
+    {
+      "amount": 3,
+      "aspect": "thaumaturge:aer"
+    }
+  ],
+  "key": {
+    "F": {
+      "item": "thaumaturge:filter"
+    },
+    "Q": {
+      "tag": "c:gems/quartz"
+    },
+    "T": {
+      "tag": "c:plates/thaumium"
+    }
+  },
+  "pattern": [
+    "QTQ",
+    "QFQ",
+    "QTQ"
+  ],
+  "research": {
+    "entry": "thaumaturge:flux_cleanup"
+  },
+  "result": {
+    "count": 1,
+    "id": "thaumaturge:condenser_lattice"
+  },
+  "vis": 100
+}

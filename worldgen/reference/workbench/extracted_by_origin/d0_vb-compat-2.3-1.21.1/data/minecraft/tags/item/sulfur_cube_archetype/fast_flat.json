@@ -1,0 +1,249 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "biomesoplenty:flesh",
+      "required": false
+    },
+    {
+      "id": "biomesoplenty:porous_flesh",
+      "required": false
+    },
+    {
+      "id": "biomesoplenty:glowing_moss_block",
+      "required": false
+    },
+    {
+      "id": "biomeswevegone:pumpkin_burrow",
+      "required": false
+    },
+    {
+      "id": "biomeswevegone:pale_pumpkin",
+      "required": false
+    },
+    {
+      "id": "biomeswevegone:carved_pale_pumpkin",
+      "required": false
+    },
+    {
+      "id": "biomeswevegone:pale_jack_o_lantern",
+      "required": false
+    },
+    {
+      "id": "biomeswevegone:cattail_thatch",
+      "required": false
+    },
+    {
+      "id": "upgrade_aquatic:dead_acan_coral_block",
+      "required": false
+    },
+    {
+      "id": "upgrade_aquatic:dead_finger_coral_block",
+      "required": false
+    },
+    {
+      "id": "upgrade_aquatic:dead_star_coral_block",
+      "required": false
+    },
+    {
+      "id": "upgrade_aquatic:dead_moss_coral_block",
+      "required": false
+    },
+    {
+      "id": "upgrade_aquatic:dead_petal_coral_block",
+      "required": false
+    },
+    {
+      "id": "upgrade_aquatic:dead_branch_coral_block",
+      "required": false
+    },
+    {
+      "id": "upgrade_aquatic:dead_rock_coral_block",
+      "required": false
+    },
+    {
+      "id": "upgrade_aquatic:dead_pillow_coral_block",
+      "required": false
+    },
+    {
+      "id": "upgrade_aquatic:dead_silk_coral_block",
+      "required": false
+    },
+    {
+      "id": "upgrade_aquatic:dead_chrome_coral_block",
+      "required": false
+    },
+    {
+      "id": "upgrade_aquatic:acan_coral_block",
+      "required": false
+    },
+    {
+      "id": "upgrade_aquatic:finger_coral_block",
+      "required": false
+    },
+    {
+      "id": "upgrade_aquatic:star_coral_block",
+      "required": false
+    },
+    {
+      "id": "upgrade_aquatic:moss_coral_block",
+      "required": false
+    },
+    {
+      "id": "upgrade_aquatic:petal_coral_block",
+      "required": false
+    },
+    {
+      "id": "upgrade_aquatic:branch_coral_block",
+      "required": false
+    },
+    {
+      "id": "upgrade_aquatic:rock_coral_block",
+      "required": false
+    },
+    {
+      "id": "upgrade_aquatic:pillow_coral_block",
+      "required": false
+    },
+    {
+      "id": "upgrade_aquatic:silk_coral_block",
+      "required": false
+    },
+    {
+      "id": "upgrade_aquatic:chrome_coral_block",
+      "required": false
+    },
+    {
+      "id": "upgrade_aquatic:prismarine_coral_block",
+      "required": false
+    },
+    {
+      "id": "upgrade_aquatic:elder_prismarine_coral_block",
+      "required": false
+    },
+    {
+      "id": "upgrade_aquatic:pickerelweed_block",
+      "required": false
+    },
+    {
+      "id": "upgrade_aquatic:boiled_pickerelweed_coralstone",
+      "required": false
+    },
+    {
+      "id": "upgrade_aquatic:kelp_block",
+      "required": false
+    },
+    {
+      "id": "environmental:cattail_fluff_block",
+      "required": false
+    },
+    {
+      "id": "neapolitan:vanilla_ice_cream_block",
+      "required": false
+    },
+    {
+      "id": "neapolitan:chocolate_ice_cream_block",
+      "required": false
+    },
+    {
+      "id": "neapolitan:strawberry_ice_cream_block",
+      "required": false
+    },
+    {
+      "id": "neapolitan:banana_ice_cream_block",
+      "required": false
+    },
+    {
+      "id": "neapolitan:mint_ice_cream_block",
+      "required": false
+    },
+    {
+      "id": "neapolitan:adzuki_ice_cream_block",
+      "required": false
+    },
+    {
+      "id": "neapolitan:strawberry_basket",
+      "required": false
+    },
+    {
+      "id": "neapolitan:banana_bundle",
+      "required": false
+    },
+    {
+      "id": "neapolitan:white_strawberry_basket",
+      "required": false
+    },
+    {
+      "id": "neapolitan:mint_basket",
+      "required": false
+    },
+    {
+      "id": "neapolitan:banana_crate",
+      "required": false
+    },
+    {
+      "id": "neapolitan:adzuki_crate",
+      "required": false
+    },
+    {
+      "id": "neapolitan:roasted_adzuki_crate",
+      "required": false
+    },
+    {
+      "id": "neapolitan:vanilla_pod_block",
+      "required": false
+    },
+    {
+      "id": "neapolitan:dried_vanilla_pod_block",
+      "required": false
+    },
+    {
+      "id": "neapolitan:chocolate_block",
+      "required": false
+    },
+    {
+      "id": "neapolitan:chocolate_bricks",
+      "required": false
+    },
+    {
+      "id": "neapolitan:chiseled_chocolate_bricks",
+      "required": false
+    },
+    {
+      "id": "neapolitan:chocolate_tiles",
+      "required": false
+    },
+    {
+      "id": "atmospheric:passion_vine_bundle",
+      "required": false
+    },
+    {
+      "id": "atmospheric:yucca_bundle",
+      "required": false
+    },
+    {
+      "id": "atmospheric:roasted_yucca_bundle",
+      "required": false
+    },
+    {
+      "id": "atmospheric:aloe_bundle",
+      "required": false
+    },
+    {
+      "id": "autumnity:cupric_jack_o_lantern",
+      "required": false
+    },
+    {
+      "id": "autumnity:soul_jack_o_lantern",
+      "required": false
+    },
+    {
+      "id": "autumnity:redstone_jack_o_lantern",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:rotten_flesh_block",
+      "required": false
+    }
+  ]
+}

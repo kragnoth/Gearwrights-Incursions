@@ -1,0 +1,56 @@
+{
+  "type": "thaumaturge:infusion",
+  "aspects": [
+    {
+      "amount": 30,
+      "aspect": "thaumaturge:metallum"
+    },
+    {
+      "amount": 30,
+      "aspect": "thaumaturge:praemunio"
+    },
+    {
+      "amount": 25,
+      "aspect": "thaumaturge:potentia"
+    },
+    {
+      "amount": 25,
+      "aspect": "thaumaturge:alienis"
+    },
+    {
+      "amount": 30,
+      "aspect": "thaumaturge:vacuos"
+    }
+  ],
+  "catalyst": {
+    "item": "thaumaturge:void_legs"
+  },
+  "components": [
+    {
+      "item": "thaumaturge:cloth_legs"
+    },
+    {
+      "tag": "c:plates/void_metal"
+    },
+    {
+      "tag": "c:plates/void_metal"
+    },
+    {
+      "item": "thaumaturge:salis_mundus"
+    },
+    {
+      "item": "thaumaturge:fabric"
+    },
+    {
+      "tag": "c:leathers"
+    }
+  ],
+  "instability": 6,
+  "research": {
+    "entry": "thaumaturge:void_robe_armor"
+  },
+  "result": {
+    "count": 1,
+    "id": "thaumaturge:void_robe_legs"
+  }
+}

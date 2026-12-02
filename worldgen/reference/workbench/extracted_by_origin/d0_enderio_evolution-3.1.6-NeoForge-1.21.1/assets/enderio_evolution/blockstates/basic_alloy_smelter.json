@@ -1,0 +1,58 @@
+{
+  "variants": {
+    "facing=east,is_dummy=false,powered=false": {
+      "model": "enderio_evolution:block/basic_alloy_smelter_combined",
+      "y": 90
+    },
+    "facing=east,is_dummy=false,powered=true": {
+      "model": "enderio_evolution:block/basic_alloy_smelter_active_combined",
+      "y": 90
+    },
+    "facing=east,is_dummy=true,powered=false": {
+      "model": "enderio_evolution:block/basic_alloy_smelter_dummy_combined"
+    },
+    "facing=east,is_dummy=true,powered=true": {
+      "model": "enderio_evolution:block/basic_alloy_smelter_dummy_combined"
+    },
+    "facing=north,is_dummy=false,powered=false": {
+      "model": "enderio_evolution:block/basic_alloy_smelter_combined"
+    },
+    "facing=north,is_dummy=false,powered=true": {
+      "model": "enderio_evolution:block/basic_alloy_smelter_active_combined"
+    },
+    "facing=north,is_dummy=true,powered=false": {
+      "model": "enderio_evolution:block/basic_alloy_smelter_dummy_combined"
+    },
+    "facing=north,is_dummy=true,powered=true": {
+      "model": "enderio_evolution:block/basic_alloy_smelter_dummy_combined"
+    },
+    "facing=south,is_dummy=false,powered=false": {
+      "model": "enderio_evolution:block/basic_alloy_smelter_combined",
+      "y": 180
+    },
+    "facing=south,is_dummy=false,powered=true": {
+      "model": "enderio_evolution:block/basic_alloy_smelter_active_combined",
+      "y": 180
+    },
+    "facing=south,is_dummy=true,powered=false": {
+      "model": "enderio_evolution:block/basic_alloy_smelter_dummy_combined"
+    },
+    "facing=south,is_dummy=true,powered=true": {
+      "model": "enderio_evolution:block/basic_alloy_smelter_dummy_combined"
+    },
+    "facing=west,is_dummy=false,powered=false": {
+      "model": "enderio_evolution:block/basic_alloy_smelter_combined",
+      "y": 270
+    },
+    "facing=west,is_dummy=false,powered=true": {
+      "model": "enderio_evolution:block/basic_alloy_smelter_active_combined",
+      "y": 270
+    },
+    "facing=west,is_dummy=true,powered=false": {
+      "model": "enderio_evolution:block/basic_alloy_smelter_dummy_combined"
+    },
+    "facing=west,is_dummy=true,powered=true": {
+      "model": "enderio_evolution:block/basic_alloy_smelter_dummy_combined"
+    }
+  }
+}

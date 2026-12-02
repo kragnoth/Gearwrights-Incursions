@@ -1,0 +1,35 @@
+{
+  "type": "thaumaturge:infusion",
+  "aspects": [
+    {
+      "amount": 40,
+      "aspect": "thaumaturge:sensus"
+    },
+    {
+      "amount": 20,
+      "aspect": "thaumaturge:auram"
+    },
+    {
+      "amount": 20,
+      "aspect": "thaumaturge:praemunio"
+    }
+  ],
+  "catalyst": {
+    "item": "thaumaturge:fortress_helm"
+  },
+  "catalyst_patch": {
+    "thaumaturge:goggles_upgrade": {}
+  },
+  "components": [
+    {
+      "tag": "c:slime_balls"
+    },
+    {
+      "item": "thaumaturge:goggles_revealing"
+    }
+  ],
+  "instability": 5,
+  "research": {
+    "entry": "thaumaturge:fortress_mask"
+  }
+}

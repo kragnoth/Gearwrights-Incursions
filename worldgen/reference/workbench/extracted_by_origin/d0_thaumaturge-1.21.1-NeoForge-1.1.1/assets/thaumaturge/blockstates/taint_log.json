@@ -1,0 +1,106 @@
+{
+  "variants": {
+    "axis=x": [
+      {
+        "model": "thaumaturge:block/taint_log_north1",
+        "x": 90,
+        "y": 90
+      },
+      {
+        "model": "thaumaturge:block/taint_log_south1",
+        "x": 90,
+        "y": 90
+      },
+      {
+        "model": "thaumaturge:block/taint_log_east1",
+        "x": 90,
+        "y": 90
+      },
+      {
+        "model": "thaumaturge:block/taint_log_west1",
+        "x": 90,
+        "y": 90
+      },
+      {
+        "model": "thaumaturge:block/taint_log_north2",
+        "x": 90,
+        "y": 90
+      },
+      {
+        "model": "thaumaturge:block/taint_log_south2",
+        "x": 90,
+        "y": 90
+      },
+      {
+        "model": "thaumaturge:block/taint_log_east2",
+        "x": 90,
+        "y": 90
+      },
+      {
+        "model": "thaumaturge:block/taint_log_west2",
+        "x": 90,
+        "y": 90
+      }
+    ],
+    "axis=y": [
+      {
+        "model": "thaumaturge:block/taint_log_north1"
+      },
+      {
+        "model": "thaumaturge:block/taint_log_south1"
+      },
+      {
+        "model": "thaumaturge:block/taint_log_east1"
+      },
+      {
+        "model": "thaumaturge:block/taint_log_west1"
+      },
+      {
+        "model": "thaumaturge:block/taint_log_north2"
+      },
+      {
+        "model": "thaumaturge:block/taint_log_south2"
+      },
+      {
+        "model": "thaumaturge:block/taint_log_east2"
+      },
+      {
+        "model": "thaumaturge:block/taint_log_west2"
+      }
+    ],
+    "axis=z": [
+      {
+        "model": "thaumaturge:block/taint_log_north1",
+        "x": 90
+      },
+      {
+        "model": "thaumaturge:block/taint_log_south1",
+        "x": 90
+      },
+      {
+        "model": "thaumaturge:block/taint_log_east1",
+        "x": 90
+      },
+      {
+        "model": "thaumaturge:block/taint_log_west1",
+        "x": 90
+      },
+      {
+        "model": "thaumaturge:block/taint_log_north2",
+        "x": 90
+      },
+      {
+        "model": "thaumaturge:block/taint_log_south2",
+        "x": 90
+      },
+      {
+        "model": "thaumaturge:block/taint_log_east2",
+        "x": 90
+      },
+      {
+        "model": "thaumaturge:block/taint_log_west2",
+        "x": 90
+      }
+    ]
+  }
+}

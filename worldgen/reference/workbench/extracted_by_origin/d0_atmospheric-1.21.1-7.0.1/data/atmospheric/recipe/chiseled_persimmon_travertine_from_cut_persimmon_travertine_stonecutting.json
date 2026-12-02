@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "atmospheric:cut_persimmon_travertine"
+  },
+  "result": {
+    "count": 1,
+    "id": "atmospheric:chiseled_persimmon_travertine"
+  }
+}

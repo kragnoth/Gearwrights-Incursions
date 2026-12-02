@@ -1,0 +1,28 @@
+{
+  "type": "thaumaturge:arcane_workbench_shapeless",
+  "crystals": [
+    {
+      "aspect": "thaumaturge:aer"
+    },
+    {
+      "aspect": "thaumaturge:aqua"
+    }
+  ],
+  "ingredients": [
+    {
+      "tag": "c:plates/iron"
+    },
+    {
+      "tag": "c:gems/quartz"
+    }
+  ],
+  "research": {
+    "entry": "thaumaturge:unlock_auromancy",
+    "stage": 1
+  },
+  "result": {
+    "count": 1,
+    "id": "thaumaturge:vis_resonator"
+  },
+  "vis": 50
+}

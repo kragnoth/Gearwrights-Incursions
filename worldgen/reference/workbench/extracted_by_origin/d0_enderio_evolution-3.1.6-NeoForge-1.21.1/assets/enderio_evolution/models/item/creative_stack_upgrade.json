@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "enderio_evolution:item/upgrade/creative_stack_upgrade"
+  }
+}

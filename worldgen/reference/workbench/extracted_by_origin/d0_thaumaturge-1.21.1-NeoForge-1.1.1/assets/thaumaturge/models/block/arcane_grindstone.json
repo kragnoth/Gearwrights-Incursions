@@ -1,0 +1,10 @@
+{
+  "parent": "minecraft:block/grindstone",
+  "textures": {
+    "leg": "thaumaturge:block/metal_thaumium",
+    "particle": "thaumaturge:block/arcane_stone_1",
+    "pivot": "thaumaturge:block/metal_thaumium",
+    "round": "thaumaturge:block/arcane_stone_1",
+    "side": "thaumaturge:block/arcane_stone_1"
+  }
+}

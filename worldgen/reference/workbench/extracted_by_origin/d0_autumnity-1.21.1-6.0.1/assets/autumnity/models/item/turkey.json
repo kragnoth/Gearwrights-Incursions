@@ -1,0 +1,18 @@
+{
+  "parent": "item/generated",
+  "loader": "neoforge:separate_transforms",
+  "base": {
+    "parent": "item/generated",
+    "textures": {
+      "layer0": "autumnity:item/turkey"
+    }
+  },
+  "perspectives": {
+    "head": {
+      "parent": "autumnity:block/turkey"
+    }
+  },
+  "textures": {
+    "particle": "autumnity:item/turkey"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "asset_name": "thaumaturge_brass",
+  "description": {
+    "color": "#E8C24C",
+    "translate": "trim_material.thaumaturge.brass"
+  },
+  "ingredient": "thaumaturge:ingot_brass",
+  "item_model_index": 0.031
+}

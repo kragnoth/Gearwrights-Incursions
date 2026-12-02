@@ -1,0 +1,7 @@
+{
+  "parent": "thaumaturge:block/loot_urn_common",
+  "textures": {
+    "particle": "thaumaturge:block/loot_urn_side_1",
+    "side": "thaumaturge:block/loot_urn_side_1"
+  }
+}

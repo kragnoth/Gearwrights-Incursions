@@ -1,0 +1,15 @@
+{
+  "parent": "minecraft:item/generated",
+  "overrides": [
+    {
+      "model": "thaumaturge:item/research_note_complete",
+      "predicate": {
+        "thaumaturge:note_complete": 1.0
+      }
+    }
+  ],
+  "textures": {
+    "layer0": "thaumaturge:item/research_note",
+    "layer1": "thaumaturge:item/research_note_overlay"
+  }
+}

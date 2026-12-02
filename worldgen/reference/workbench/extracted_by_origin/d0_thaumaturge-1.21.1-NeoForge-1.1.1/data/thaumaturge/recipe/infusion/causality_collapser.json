@@ -1,0 +1,50 @@
+{
+  "type": "thaumaturge:infusion",
+  "aspects": [
+    {
+      "amount": 50,
+      "aspect": "thaumaturge:alienis"
+    },
+    {
+      "amount": 50,
+      "aspect": "thaumaturge:vitium"
+    }
+  ],
+  "catalyst": {
+    "item": "minecraft:tnt"
+  },
+  "components": [
+    {
+      "item": "thaumaturge:morphic_resonator"
+    },
+    {
+      "tag": "c:storage_blocks/redstone"
+    },
+    {
+      "item": "thaumaturge:alumentum"
+    },
+    {
+      "tag": "thaumaturge:nitors"
+    },
+    {
+      "item": "thaumaturge:vis_resonator"
+    },
+    {
+      "tag": "c:storage_blocks/redstone"
+    },
+    {
+      "item": "thaumaturge:alumentum"
+    },
+    {
+      "tag": "thaumaturge:nitors"
+    }
+  ],
+  "instability": 8,
+  "research": {
+    "entry": "thaumaturge:rift_closer"
+  },
+  "result": {
+    "count": 1,
+    "id": "thaumaturge:causality_collapser"
+  }
+}

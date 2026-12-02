@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:item/generated",
+  "overrides": [],
+  "textures": {
+    "layer0": "thaumaturge:item/void_legs",
+    "layer1": "minecraft:trims/items/leggings_trim_redstone"
+  }
+}

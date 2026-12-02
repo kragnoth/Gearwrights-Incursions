@@ -1,0 +1,23 @@
+{
+  "type": "thaumaturge:crucible",
+  "aspects": [
+    {
+      "amount": 10,
+      "aspect": "thaumaturge:cognitio"
+    },
+    {
+      "amount": 10,
+      "aspect": "thaumaturge:sensus"
+    }
+  ],
+  "catalyst": {
+    "item": "thaumaturge:seal_empty"
+  },
+  "research": {
+    "entry": "thaumaturge:seal_empty"
+  },
+  "result": {
+    "count": 1,
+    "id": "thaumaturge:seal_empty_advanced"
+  }
+}

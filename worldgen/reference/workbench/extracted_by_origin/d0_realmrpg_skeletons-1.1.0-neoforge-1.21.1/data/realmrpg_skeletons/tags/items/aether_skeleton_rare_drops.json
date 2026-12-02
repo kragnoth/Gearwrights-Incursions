@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "aether:golden_amber",
+      "required": false
+    },
+    {
+      "id": "aether:zanite_gemstone",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "type": "thaumaturge:infusion",
+  "aspects": [
+    {
+      "amount": 80,
+      "aspect": "thaumaturge:desiderium"
+    },
+    {
+      "amount": 80,
+      "aspect": "thaumaturge:aer"
+    }
+  ],
+  "catalyst": {
+    "item": "thaumaturge:verdant_charm"
+  },
+  "catalyst_patch": {
+    "thaumaturge:verdant_type": 2
+  },
+  "components": [
+    {
+      "item": "thaumaturge:triple_meat_treat"
+    },
+    {
+      "type": "neoforge:components",
+      "components": {
+        "thaumaturge:crystal_aspect": {
+          "aspect": "thaumaturge:desiderium"
+        }
+      },
+      "items": "thaumaturge:essentia_crystal"
+    },
+    {
+      "type": "neoforge:components",
+      "components": {
+        "minecraft:potion_contents": {
+          "potion": "minecraft:strong_regeneration"
+        }
+      },
+      "items": "minecraft:potion"
+    },
+    {
+      "type": "neoforge:components",
+      "components": {
+        "thaumaturge:crystal_aspect": {
+          "aspect": "thaumaturge:aer"
+        }
+      },
+      "items": "thaumaturge:essentia_crystal"
+    }
+  ],
+  "instability": 5,
+  "research": {
+    "entry": "thaumaturge:verdant_charms"
+  }
+}

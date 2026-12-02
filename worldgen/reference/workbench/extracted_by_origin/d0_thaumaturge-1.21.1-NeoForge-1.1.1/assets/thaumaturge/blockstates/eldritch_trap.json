@@ -1,0 +1,18 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "thaumaturge:block/eldritch_trap_0"
+      },
+      {
+        "model": "thaumaturge:block/eldritch_trap_1"
+      },
+      {
+        "model": "thaumaturge:block/eldritch_trap_2"
+      },
+      {
+        "model": "thaumaturge:block/eldritch_trap_3"
+      }
+    ]
+  }
+}

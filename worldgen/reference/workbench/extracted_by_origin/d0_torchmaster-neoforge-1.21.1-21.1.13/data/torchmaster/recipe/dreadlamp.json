@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "OOO",
+    "PGP",
+    "OBO"
+  ],
+  "key": {
+    "O": {
+      "item": "minecraft:obsidian"
+    },
+    "P": {
+      "tag": "c:glass_panes"
+    },
+    "G": {
+      "item": "minecraft:glowstone"
+    },
+    "B": {
+      "tag": "c:dyes/black"
+    }
+  },
+  "result": {
+    "id": "torchmaster:dreadlamp"
+  }
+}

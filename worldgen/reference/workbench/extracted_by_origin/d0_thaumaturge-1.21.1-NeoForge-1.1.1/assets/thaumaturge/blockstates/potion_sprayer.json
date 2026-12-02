@@ -1,0 +1,30 @@
+{
+  "variants": {
+    "facing=down": {
+      "model": "thaumaturge:block/potion_sprayer",
+      "x": 180
+    },
+    "facing=east": {
+      "model": "thaumaturge:block/potion_sprayer",
+      "x": 90,
+      "y": 90
+    },
+    "facing=north": {
+      "model": "thaumaturge:block/potion_sprayer",
+      "x": 90
+    },
+    "facing=south": {
+      "model": "thaumaturge:block/potion_sprayer",
+      "x": 90,
+      "y": 180
+    },
+    "facing=up": {
+      "model": "thaumaturge:block/potion_sprayer"
+    },
+    "facing=west": {
+      "model": "thaumaturge:block/potion_sprayer",
+      "x": 90,
+      "y": 270
+    }
+  }
+}

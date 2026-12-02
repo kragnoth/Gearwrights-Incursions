@@ -1,0 +1,30 @@
+{
+  "type": "thaumaturge:arcane_workbench_shaped",
+  "crystals": [
+    {
+      "aspect": "thaumaturge:terra"
+    },
+    {
+      "aspect": "thaumaturge:aqua"
+    }
+  ],
+  "key": {
+    "H": {
+      "item": "minecraft:iron_helmet"
+    },
+    "I": {
+      "tag": "c:ingots/iron"
+    }
+  },
+  "pattern": [
+    "IHI"
+  ],
+  "research": {
+    "entry": "thaumaturge:golem_accessories"
+  },
+  "result": {
+    "count": 1,
+    "id": "thaumaturge:golem_visor"
+  },
+  "vis": 8
+}

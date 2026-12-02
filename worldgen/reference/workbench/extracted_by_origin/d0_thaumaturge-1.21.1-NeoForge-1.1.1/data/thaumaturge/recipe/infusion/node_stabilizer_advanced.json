@@ -1,0 +1,58 @@
+{
+  "type": "thaumaturge:infusion",
+  "aspects": [
+    {
+      "amount": 32,
+      "aspect": "thaumaturge:auram"
+    },
+    {
+      "amount": 16,
+      "aspect": "thaumaturge:praecantatio"
+    },
+    {
+      "amount": 16,
+      "aspect": "thaumaturge:ordo"
+    },
+    {
+      "amount": 16,
+      "aspect": "thaumaturge:potentia"
+    }
+  ],
+  "catalyst": {
+    "item": "thaumaturge:node_stabilizer"
+  },
+  "components": [
+    {
+      "tag": "thaumaturge:nitors"
+    },
+    {
+      "tag": "c:storage_blocks/redstone"
+    },
+    {
+      "item": "thaumaturge:alumentum"
+    },
+    {
+      "tag": "c:storage_blocks/redstone"
+    },
+    {
+      "tag": "thaumaturge:nitors"
+    },
+    {
+      "tag": "c:storage_blocks/redstone"
+    },
+    {
+      "item": "thaumaturge:alumentum"
+    },
+    {
+      "tag": "c:storage_blocks/redstone"
+    }
+  ],
+  "instability": 10,
+  "research": {
+    "entry": "thaumaturge:node_stabilizer_advanced"
+  },
+  "result": {
+    "count": 1,
+    "id": "thaumaturge:node_stabilizer_advanced"
+  }
+}

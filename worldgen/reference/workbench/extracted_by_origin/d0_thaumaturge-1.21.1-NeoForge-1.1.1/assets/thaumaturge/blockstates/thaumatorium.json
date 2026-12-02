@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "thaumaturge:block/thaumatorium",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "thaumaturge:block/thaumatorium"
+    },
+    "facing=south": {
+      "model": "thaumaturge:block/thaumatorium",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "thaumaturge:block/thaumatorium",
+      "y": 270
+    }
+  }
+}

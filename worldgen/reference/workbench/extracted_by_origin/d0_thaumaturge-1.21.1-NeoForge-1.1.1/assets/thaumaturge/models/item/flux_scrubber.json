@@ -1,0 +1,20 @@
+{
+  "parent": "minecraft:block/block",
+  "flip_v": true,
+  "gui_light": "side",
+  "loader": "thaumaturge:mesh",
+  "model": "thaumaturge:models/mesh/flux_scrubber.ttmesh",
+  "render_type": "minecraft:cutout",
+  "textures": {
+    "particle": "thaumaturge:block/al_furnace_side",
+    "texture0": "thaumaturge:block/flux_scrubber"
+  },
+  "transform": {
+    "origin": "corner",
+    "translation": [
+      0.0,
+      0.0,
+      -0.5
+    ]
+  }
+}

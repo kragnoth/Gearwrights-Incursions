@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "blightworks:low_belt",
+    "blightworks:low_shaft",
+    "blightworks:low_gear"
+  ]
+}

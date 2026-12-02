@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "moonlight:powder_snow",
+      "required": false
+    },
+    {
+      "id": "moonlight:water",
+      "required": false
+    }
+  ]
+}

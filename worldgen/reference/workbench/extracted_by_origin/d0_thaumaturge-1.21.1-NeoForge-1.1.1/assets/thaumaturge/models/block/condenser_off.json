@@ -1,0 +1,7 @@
+{
+  "parent": "thaumaturge:block/condenser",
+  "textures": {
+    "particle": "thaumaturge:block/condenser_off",
+    "side": "thaumaturge:block/condenser_off"
+  }
+}

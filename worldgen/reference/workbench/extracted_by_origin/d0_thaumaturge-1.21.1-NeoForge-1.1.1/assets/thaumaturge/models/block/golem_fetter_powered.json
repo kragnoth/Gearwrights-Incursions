@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "bottom": "thaumaturge:block/golem_fetter_side",
+    "side": "thaumaturge:block/golem_fetter_side",
+    "top": "thaumaturge:block/golem_fetter_active"
+  }
+}

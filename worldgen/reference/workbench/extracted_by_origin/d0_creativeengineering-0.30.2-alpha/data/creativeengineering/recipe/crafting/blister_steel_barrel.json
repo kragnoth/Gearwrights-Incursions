@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "SSS"
+  ],
+  "key": {
+    "S": {
+      "tag": "c:plates/blister_steel"
+    }
+  },
+  "result": {
+    "id": "creativeengineering:blister_steel_barrel",
+    "count": 1
+  }
+}

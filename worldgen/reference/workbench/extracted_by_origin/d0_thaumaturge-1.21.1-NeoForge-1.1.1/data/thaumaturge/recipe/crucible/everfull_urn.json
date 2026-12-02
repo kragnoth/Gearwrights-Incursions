@@ -1,0 +1,27 @@
+{
+  "type": "thaumaturge:crucible",
+  "aspects": [
+    {
+      "amount": 30,
+      "aspect": "thaumaturge:aqua"
+    },
+    {
+      "amount": 10,
+      "aspect": "thaumaturge:fabrico"
+    },
+    {
+      "amount": 10,
+      "aspect": "thaumaturge:terra"
+    }
+  ],
+  "catalyst": {
+    "item": "minecraft:decorated_pot"
+  },
+  "research": {
+    "entry": "thaumaturge:everfull_urn"
+  },
+  "result": {
+    "count": 1,
+    "id": "thaumaturge:everfull_urn"
+  }
+}

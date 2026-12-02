@@ -1,0 +1,27 @@
+{
+  "variants": {
+    "facing=down": {
+      "model": "thaumaturge:block/bellows",
+      "x": 90
+    },
+    "facing=east": {
+      "model": "thaumaturge:block/bellows",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "thaumaturge:block/bellows"
+    },
+    "facing=south": {
+      "model": "thaumaturge:block/bellows",
+      "y": 180
+    },
+    "facing=up": {
+      "model": "thaumaturge:block/bellows",
+      "x": 270
+    },
+    "facing=west": {
+      "model": "thaumaturge:block/bellows",
+      "y": 270
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "type": "thaumaturge:infusion",
+  "aspects": [
+    {
+      "amount": 8,
+      "aspect": "thaumaturge:potentia"
+    },
+    {
+      "amount": 4,
+      "aspect": "thaumaturge:auram"
+    }
+  ],
+  "catalyst": {
+    "item": "thaumaturge:wand_cap_silver_inert"
+  },
+  "components": [
+    {
+      "item": "thaumaturge:salis_mundus"
+    },
+    {
+      "item": "thaumaturge:salis_mundus"
+    }
+  ],
+  "instability": 4,
+  "research": {
+    "entry": "thaumaturge:cap_silver"
+  },
+  "result": {
+    "count": 1,
+    "id": "thaumaturge:wand_cap_silver"
+  }
+}

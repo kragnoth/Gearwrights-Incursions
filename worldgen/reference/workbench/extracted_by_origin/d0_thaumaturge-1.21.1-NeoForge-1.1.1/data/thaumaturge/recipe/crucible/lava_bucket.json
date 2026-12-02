@@ -1,0 +1,24 @@
+{
+  "type": "thaumaturge:crucible",
+  "aspects": [
+    {
+      "amount": 15,
+      "aspect": "thaumaturge:ignis"
+    },
+    {
+      "amount": 5,
+      "aspect": "thaumaturge:terra"
+    }
+  ],
+  "catalyst": {
+    "item": "minecraft:bucket"
+  },
+  "research": {
+    "entry": "thaumaturge:hedge_alchemy",
+    "stage": 2
+  },
+  "result": {
+    "count": 1,
+    "id": "minecraft:lava_bucket"
+  }
+}

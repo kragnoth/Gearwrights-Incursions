@@ -1,0 +1,42 @@
+{
+  "type": "thaumaturge:infusion",
+  "aspects": [
+    {
+      "amount": 150,
+      "aspect": "thaumaturge:cognitio"
+    },
+    {
+      "amount": 150,
+      "aspect": "thaumaturge:vacuos"
+    },
+    {
+      "amount": 100,
+      "aspect": "thaumaturge:praecantatio"
+    }
+  ],
+  "catalyst": {
+    "item": "thaumaturge:amulet_fancy"
+  },
+  "components": [
+    {
+      "item": "thaumaturge:brain"
+    },
+    {
+      "item": "thaumaturge:void_seed"
+    },
+    {
+      "item": "thaumaturge:brain"
+    },
+    {
+      "item": "thaumaturge:primordial_pearl"
+    }
+  ],
+  "instability": 8,
+  "research": {
+    "entry": "thaumaturge:voidseer_pearl"
+  },
+  "result": {
+    "count": 1,
+    "id": "thaumaturge:voidseer_charm"
+  }
+}

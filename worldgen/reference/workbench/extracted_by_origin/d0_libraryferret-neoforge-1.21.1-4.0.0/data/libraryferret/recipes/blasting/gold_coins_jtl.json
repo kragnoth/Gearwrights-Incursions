@@ -1,0 +1,11 @@
+{
+  "result": {
+    "id": "minecraft:gold_ingot"
+  },
+  "ingredient": {
+    "item": "libraryferret:gold_coins_jtl"
+  },
+  "type": "minecraft:blasting",
+  "experience": 1,
+  "cookingtime": 100
+}

@@ -1,0 +1,24 @@
+{
+  "type": "thaumaturge:crucible",
+  "aspects": [
+    {
+      "amount": 5,
+      "aspect": "thaumaturge:sensus"
+    },
+    {
+      "amount": 10,
+      "aspect": "thaumaturge:lux"
+    }
+  ],
+  "catalyst": {
+    "tag": "c:dusts/glowstone"
+  },
+  "research": {
+    "entry": "thaumaturge:hedge_alchemy",
+    "stage": 1
+  },
+  "result": {
+    "count": 2,
+    "id": "minecraft:glowstone_dust"
+  }
+}

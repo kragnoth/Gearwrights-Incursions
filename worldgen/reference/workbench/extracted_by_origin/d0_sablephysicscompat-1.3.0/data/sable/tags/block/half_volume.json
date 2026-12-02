@@ -1,0 +1,365 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "#quark:stools",
+      "required": false
+    },
+    {
+      "id": "#occultism:storage_stabilizer",
+      "required": false
+    },
+    {
+      "id": "#occultism:center_sacrificial_bowl",
+      "required": false
+    },
+    {
+      "id": "#botanypots:botany_pots",
+      "required": false
+    },
+    {
+      "id": "#deeperdarker:bloom_stems",
+      "required": false
+    },
+    {
+      "id": "#decorative_blocks:palisades",
+      "required": false
+    },
+    {
+      "id": "#decorative_blocks:supports",
+      "required": false
+    },
+    {
+      "id": "#quark:vertical_slab",
+      "required": false
+    },
+    {
+      "id": "#adorn:platforms",
+      "required": false
+    },
+    {
+      "id": "#adorn:table_lamps",
+      "required": false
+    },
+    {
+      "id": "#adorn:chimneys",
+      "required": false
+    },
+    {
+      "id": "#another_furniture:seats",
+      "required": false
+    },
+    {
+      "id": "#another_furniture:tables",
+      "required": false
+    },
+    {
+      "id": "#another_furniture:lamps",
+      "required": false
+    },
+    {
+      "id": "#storagedrawers:half_drawers",
+      "required": false
+    },
+    {
+      "id": "#mcwfurnitures:coffee_table",
+      "required": false
+    },
+    {
+      "id": "#mcwfurnitures:stool_chair",
+      "required": false
+    },
+    {
+      "id": "#mcwfurnitures:chaise",
+      "required": false
+    },
+    {
+      "id": "#mcwbridges:log_bridges",
+      "required": false
+    },
+    {
+      "id": "#mcwbridges:log_stairs",
+      "required": false
+    },
+    {
+      "id": "#mcwbridges:rope_bridges",
+      "required": false
+    },
+    {
+      "id": "#mcwbridges:rope_stairs",
+      "required": false
+    },
+    {
+      "id": "#mcwbridges:stone_bridges",
+      "required": false
+    },
+    {
+      "id": "#mcwbridges:rail_bridges",
+      "required": false
+    },
+    {
+      "id": "#mcwbridges:wooden_piers",
+      "required": false
+    },
+    {
+      "id": "#mcwbridges:stone_piers",
+      "required": false
+    },
+    {
+      "id": "#mcwlights:lamps",
+      "required": false
+    },
+    {
+      "id": "#mcwlights:ceiling_lights",
+      "required": false
+    },
+    {
+      "id": "#mcwlights:wall_lamps",
+      "required": false
+    },
+    {
+      "id": "#mcwlights:slab_lights",
+      "required": false
+    },
+    {
+      "id": "#mcwstairs:terrace_stairs",
+      "required": false
+    },
+    {
+      "id": "#mcwstairs:skyline_stairs",
+      "required": false
+    },
+    {
+      "id": "#mcwstairs:compact_stairs",
+      "required": false
+    },
+    {
+      "id": "#mcwstairs:bulk_stairs",
+      "required": false
+    },
+    {
+      "id": "#mcwwindows:arrow_slit",
+      "required": false
+    },
+    {
+      "id": "#mcwpaths:slab_paths",
+      "required": false
+    },
+    {
+      "id": "#mcwpaths:path_stairs",
+      "required": false
+    },
+    {
+      "id": "quark:paper_lantern",
+      "required": false
+    },
+    {
+      "id": "quark:paper_lantern_sakura",
+      "required": false
+    },
+    {
+      "id": "quark:thatch_stairs",
+      "required": false
+    },
+    {
+      "id": "quark:thatch_slab",
+      "required": false
+    },
+    {
+      "id": "supplementaries:fine_wood_stairs",
+      "required": false
+    },
+    {
+      "id": "supplementaries:fine_wood_slab",
+      "required": false
+    },
+    {
+      "id": "supplementaries:statue",
+      "required": false
+    },
+    {
+      "id": "natures_spirit:joshua_log",
+      "required": false
+    },
+    {
+      "id": "natures_spirit:xeric_thatch_slab",
+      "required": false
+    },
+    {
+      "id": "natures_spirit:xeric_thatch_stairs",
+      "required": false
+    },
+    {
+      "id": "natures_spirit:coconut_thatch_slab",
+      "required": false
+    },
+    {
+      "id": "natures_spirit:coconut_thatch_stairs",
+      "required": false
+    },
+    {
+      "id": "natures_spirit:evergreen_thatch_slab",
+      "required": false
+    },
+    {
+      "id": "natures_spirit:evergreen_thatch_stairs",
+      "required": false
+    },
+    {
+      "id": "natures_spirit:pizza_block",
+      "required": false
+    },
+    {
+      "id": "netherexp:cut_netherite_stairs",
+      "required": false
+    },
+    {
+      "id": "netherexp:cut_netherite_slab",
+      "required": false
+    },
+    {
+      "id": "netherexp:rusty_cut_netherite_stairs",
+      "required": false
+    },
+    {
+      "id": "netherexp:rusty_cut_netherite_slab",
+      "required": false
+    },
+    {
+      "id": "snowyspirit:snow_globe",
+      "required": false
+    },
+    {
+      "id": "upgrade_aquatic:beachgrass_thatch_stairs",
+      "required": false
+    },
+    {
+      "id": "upgrade_aquatic:beachgrass_thatch_slab",
+      "required": false
+    },
+    {
+      "id": "atmospheric:currant_stalk",
+      "required": false
+    },
+    {
+      "id": "environmental:slabfish_effigy",
+      "required": false
+    },
+    {
+      "id": "alexscaves:siren_light",
+      "required": false
+    },
+    {
+      "id": "alexscaves:nuclear_siren",
+      "required": false
+    },
+    {
+      "id": "decorative_blocks:chain",
+      "required": false
+    },
+    {
+      "id": "wan_ancient_beasts:straw_stairs",
+      "required": false
+    },
+    {
+      "id": "wan_ancient_beasts:straw_slab",
+      "required": false
+    },
+    {
+      "id": "wan_ancient_beasts:nest",
+      "required": false
+    },
+    {
+      "id": "phantasm:polished_obsidian_bricks_stairs",
+      "required": false
+    },
+    {
+      "id": "phantasm:polished_obsidian_bricks_slab",
+      "required": false
+    },
+    {
+      "id": "adorn:barricade",
+      "required": false
+    },
+    {
+      "id": "beachparty:radio",
+      "required": false
+    },
+    {
+      "id": "beachparty:thatch_stairs",
+      "required": false
+    },
+    {
+      "id": "beachparty:thatch_slab",
+      "required": false
+    },
+    {
+      "id": "vinery:stackable_log",
+      "required": false
+    },
+    {
+      "id": "alpinewhispers:fireplace_cornice",
+      "required": false
+    },
+    {
+      "id": "paradise_lost:thatch_slab",
+      "required": false
+    },
+    {
+      "id": "paradise_lost:thatch_stairs",
+      "required": false
+    },
+    {
+      "id": "paradise_lost:levita_brick_stairs",
+      "required": false
+    },
+    {
+      "id": "paradise_lost:levita_brick_slab",
+      "required": false
+    },
+    {
+      "id": "paradise_lost:flaxweave_cushion_slab",
+      "required": false
+    },
+    {
+      "id": "paradise_lost:food_bowl",
+      "required": false
+    },
+    {
+      "id": "paradise_lost:incubator",
+      "required": false
+    },
+    {
+      "id": "burnt:smoke_detector",
+      "required": false
+    },
+    {
+      "id": "supplementaries:blackboard",
+      "required": false
+    },
+    {
+      "id": "supplementaries:crystal_display",
+      "required": false
+    },
+    {
+      "id": "immersiveengineering:steel_wallmount",
+      "required": false
+    },
+    {
+      "id": "immersiveengineering:alu_wallmount",
+      "required": false
+    },
+    {
+      "id": "immersiveengineering:treated_wallmount",
+      "required": false
+    },
+    {
+      "id": "immersiveengineering:alu_slope",
+      "required": false
+    },
+    {
+      "id": "immersiveengineering:steel_slope",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "multipart": [
+    {
+      "apply": {
+        "model": "thaumaturge:block/essentia_reservoir_frame"
+      }
+    },
+    {
+      "apply": {
+        "model": "thaumaturge:block/essentia_reservoir_port"
+      },
+      "when": {
+        "facing": "down"
+      }
+    },
+    {
+      "apply": {
+        "model": "thaumaturge:block/essentia_reservoir_port",
+        "x": 180
+      },
+      "when": {
+        "facing": "up"
+      }
+    },
+    {
+      "apply": {
+        "model": "thaumaturge:block/essentia_reservoir_port",
+        "x": 270
+      },
+      "when": {
+        "facing": "north"
+      }
+    },
+    {
+      "apply": {
+        "model": "thaumaturge:block/essentia_reservoir_port",
+        "x": 90
+      },
+      "when": {
+        "facing": "south"
+      }
+    },
+    {
+      "apply": {
+        "model": "thaumaturge:block/essentia_reservoir_port",
+        "x": 270,
+        "y": 270
+      },
+      "when": {
+        "facing": "west"
+      }
+    },
+    {
+      "apply": {
+        "model": "thaumaturge:block/essentia_reservoir_port",
+        "x": 270,
+        "y": 90
+      },
+      "when": {
+        "facing": "east"
+      }
+    }
+  ]
+}

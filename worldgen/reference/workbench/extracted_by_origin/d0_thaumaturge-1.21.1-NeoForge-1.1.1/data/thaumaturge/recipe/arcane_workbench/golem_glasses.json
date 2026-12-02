@@ -1,0 +1,30 @@
+{
+  "type": "thaumaturge:arcane_workbench_shaped",
+  "crystals": [
+    {
+      "aspect": "thaumaturge:aer"
+    },
+    {
+      "aspect": "thaumaturge:aqua"
+    }
+  ],
+  "key": {
+    "G": {
+      "tag": "c:glass_blocks"
+    },
+    "I": {
+      "tag": "c:ingots/iron"
+    }
+  },
+  "pattern": [
+    "GIG"
+  ],
+  "research": {
+    "entry": "thaumaturge:golem_accessories"
+  },
+  "result": {
+    "count": 1,
+    "id": "thaumaturge:golem_glasses"
+  },
+  "vis": 8
+}

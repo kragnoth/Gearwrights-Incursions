@@ -1,0 +1,85 @@
+{
+  "ambientocclusion": false,
+  "render_type": "minecraft:translucent",
+  "textures": {
+    "under": "thaumaturge:block/inlay_connect_under",
+    "under2": "thaumaturge:block/inlay_connect_under2",
+    "over": "thaumaturge:block/inlay_connect0",
+    "particle": "thaumaturge:block/inlay_connect_under"
+  },
+  "elements": [
+    {
+      "from": [
+        0,
+        0.7,
+        0
+      ],
+      "to": [
+        16,
+        0.7,
+        16
+      ],
+      "shade": false,
+      "faces": {
+        "up": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#over",
+          "tintindex": 0
+        }
+      }
+    },
+    {
+      "from": [
+        0,
+        0.6,
+        0
+      ],
+      "to": [
+        16,
+        0.6,
+        16
+      ],
+      "shade": false,
+      "faces": {
+        "up": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#under"
+        }
+      }
+    },
+    {
+      "from": [
+        0,
+        0.2,
+        0
+      ],
+      "to": [
+        16,
+        0.2,
+        16
+      ],
+      "shade": false,
+      "faces": {
+        "up": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#under2"
+        }
+      }
+    }
+  ]
+}

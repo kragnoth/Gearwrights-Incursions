@@ -1,0 +1,25 @@
+{
+  "type": "thaumaturge:arcane_workbench_shaped",
+  "crystals": [],
+  "key": {
+    "B": {
+      "item": "thaumaturge:stone_eldritch_tile"
+    },
+    "S": {
+      "item": "thaumaturge:slab_eldritch"
+    }
+  },
+  "pattern": [
+    "SSS",
+    " B ",
+    "SSS"
+  ],
+  "research": {
+    "entry": "thaumaturge:infusion_eldritch"
+  },
+  "result": {
+    "count": 1,
+    "id": "thaumaturge:pedestal_eldritch"
+  },
+  "vis": 150
+}

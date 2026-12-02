@@ -1,0 +1,27 @@
+{
+  "type": "thaumaturge:crucible",
+  "aspects": [
+    {
+      "amount": 10,
+      "aspect": "thaumaturge:cognitio"
+    },
+    {
+      "amount": 10,
+      "aspect": "thaumaturge:sensus"
+    },
+    {
+      "amount": 20,
+      "aspect": "thaumaturge:instrumentum"
+    }
+  ],
+  "catalyst": {
+    "item": "thaumaturge:seal_breaker"
+  },
+  "research": {
+    "entry": "thaumaturge:seal_break"
+  },
+  "result": {
+    "count": 1,
+    "id": "thaumaturge:seal_breaker_advanced"
+  }
+}

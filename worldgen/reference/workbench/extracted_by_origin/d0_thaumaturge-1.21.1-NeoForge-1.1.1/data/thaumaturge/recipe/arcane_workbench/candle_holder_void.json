@@ -1,0 +1,32 @@
+{
+  "type": "thaumaturge:arcane_workbench_shaped",
+  "crystals": [
+    {
+      "aspect": "thaumaturge:ignis"
+    },
+    {
+      "aspect": "thaumaturge:perditio"
+    }
+  ],
+  "key": {
+    "N": {
+      "tag": "c:nuggets/void_metal"
+    },
+    "P": {
+      "tag": "c:plates/void_metal"
+    }
+  },
+  "pattern": [
+    " N ",
+    "NPN"
+  ],
+  "research": {
+    "entry": "thaumaturge:candle_holders",
+    "stage": 3
+  },
+  "result": {
+    "count": 1,
+    "id": "thaumaturge:candle_holder_void"
+  },
+  "vis": 50
+}

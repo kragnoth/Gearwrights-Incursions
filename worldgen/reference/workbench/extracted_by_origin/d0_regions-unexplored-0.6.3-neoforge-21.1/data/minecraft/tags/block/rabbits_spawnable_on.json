@@ -1,0 +1,9 @@
+{
+  "values": [
+    "#regions_unexplored:peat/substrate",
+    "#regions_unexplored:silt/substrate",
+    "minecraft:podzol",
+    "minecraft:coarse_dirt",
+    "regions_unexplored:alpha_grass_block"
+  ]
+}

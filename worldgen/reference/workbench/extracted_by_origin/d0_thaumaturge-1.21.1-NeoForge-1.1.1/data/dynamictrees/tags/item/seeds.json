@@ -1,0 +1,12 @@
+{
+  "values": [
+    {
+      "id": "dynamictrees:silverwood_seed",
+      "required": false
+    },
+    {
+      "id": "dynamictrees:greatwood_seed",
+      "required": false
+    }
+  ]
+}

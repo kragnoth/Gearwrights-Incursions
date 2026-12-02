@@ -1,0 +1,32 @@
+{
+  "type": "thaumaturge:infusion",
+  "aspects": [
+    {
+      "amount": 50,
+      "aspect": "thaumaturge:cognitio"
+    },
+    {
+      "amount": 25,
+      "aspect": "thaumaturge:machina"
+    }
+  ],
+  "catalyst": {
+    "item": "thaumaturge:mind_clockwork"
+  },
+  "components": [
+    {
+      "item": "thaumaturge:brain"
+    },
+    {
+      "item": "thaumaturge:mechanism_complex"
+    }
+  ],
+  "instability": 4,
+  "research": {
+    "entry": "thaumaturge:mind_biothaumic"
+  },
+  "result": {
+    "count": 1,
+    "id": "thaumaturge:mind_biothaumic"
+  }
+}

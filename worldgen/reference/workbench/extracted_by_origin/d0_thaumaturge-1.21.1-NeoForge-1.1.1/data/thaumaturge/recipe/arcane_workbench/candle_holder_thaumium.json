@@ -1,0 +1,32 @@
+{
+  "type": "thaumaturge:arcane_workbench_shaped",
+  "crystals": [
+    {
+      "aspect": "thaumaturge:ignis"
+    },
+    {
+      "aspect": "thaumaturge:ordo"
+    }
+  ],
+  "key": {
+    "N": {
+      "tag": "c:nuggets/thaumium"
+    },
+    "P": {
+      "tag": "c:plates/thaumium"
+    }
+  },
+  "pattern": [
+    " N ",
+    "NPN"
+  ],
+  "research": {
+    "entry": "thaumaturge:candle_holders",
+    "stage": 2
+  },
+  "result": {
+    "count": 1,
+    "id": "thaumaturge:candle_holder_thaumium"
+  },
+  "vis": 25
+}

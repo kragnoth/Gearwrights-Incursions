@@ -1,0 +1,44 @@
+{
+  "type": "thaumaturge:arcane_workbench_shaped",
+  "crystals": [
+    {
+      "aspect": "thaumaturge:aer"
+    },
+    {
+      "aspect": "thaumaturge:terra"
+    }
+  ],
+  "key": {
+    "B": {
+      "tag": "c:plates/brass"
+    },
+    "C": {
+      "item": "thaumaturge:alchemical_construct"
+    },
+    "I": {
+      "tag": "c:plates/iron"
+    },
+    "L": {
+      "item": "thaumaturge:bellows"
+    },
+    "P": {
+      "tag": "c:planks/greatwood"
+    },
+    "V": {
+      "item": "thaumaturge:tube_filter"
+    }
+  },
+  "pattern": [
+    "PVP",
+    "BCB",
+    "ILI"
+  ],
+  "research": {
+    "entry": "thaumaturge:improved_smelting"
+  },
+  "result": {
+    "count": 1,
+    "id": "thaumaturge:smelter_aux"
+  },
+  "vis": 100
+}

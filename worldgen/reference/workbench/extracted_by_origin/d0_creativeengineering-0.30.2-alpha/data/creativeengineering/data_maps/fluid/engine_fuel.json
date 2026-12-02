@@ -1,0 +1,36 @@
+{
+  "values": {
+    "#creativeengineering:engine_fuels/creosote": {
+      "stress": 12288,
+      "burn": 2
+    },
+    "#creativeengineering:engine_fuels/plant_oil": {
+      "stress": 15360,
+      "burn": 2
+    },
+    "#creativeengineering:engine_fuels/ethanol": {
+      "stress": 18432,
+      "burn": 2
+    },
+    "#creativeengineering:engine_fuels/biodiesel": {
+      "stress": 24576,
+      "burn": 1.5
+    },
+    "#creativeengineering:engine_fuels/crude_oil": {
+      "stress": 12288,
+      "burn": 2.5
+    },
+    "#creativeengineering:engine_fuels/kerosene": {
+      "stress": 27648,
+      "burn": 1.25
+    },
+    "#creativeengineering:engine_fuels/diesel": {
+      "stress": 30720,
+      "burn": 1
+    },
+    "#creativeengineering:engine_fuels/gasoline": {
+      "stress": 24576,
+      "burn": 2
+    }
+  }
+}

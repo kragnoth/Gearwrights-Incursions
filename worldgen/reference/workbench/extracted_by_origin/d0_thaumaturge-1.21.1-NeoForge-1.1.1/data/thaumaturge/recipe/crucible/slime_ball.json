@@ -1,0 +1,27 @@
+{
+  "type": "thaumaturge:crucible",
+  "aspects": [
+    {
+      "amount": 5,
+      "aspect": "thaumaturge:aqua"
+    },
+    {
+      "amount": 5,
+      "aspect": "thaumaturge:victus"
+    },
+    {
+      "aspect": "thaumaturge:alkimia"
+    }
+  ],
+  "catalyst": {
+    "tag": "c:slime_balls"
+  },
+  "research": {
+    "entry": "thaumaturge:hedge_alchemy",
+    "stage": 1
+  },
+  "result": {
+    "count": 2,
+    "id": "minecraft:slime_ball"
+  }
+}

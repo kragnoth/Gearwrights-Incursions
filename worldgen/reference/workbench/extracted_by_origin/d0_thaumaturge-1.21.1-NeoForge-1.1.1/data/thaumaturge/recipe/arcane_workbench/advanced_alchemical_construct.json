@@ -1,0 +1,42 @@
+{
+  "type": "thaumaturge:arcane_workbench_shaped",
+  "crystals": [
+    {
+      "amount": 10,
+      "aspect": "thaumaturge:aqua"
+    },
+    {
+      "amount": 30,
+      "aspect": "thaumaturge:ordo"
+    },
+    {
+      "amount": 10,
+      "aspect": "thaumaturge:terra"
+    }
+  ],
+  "key": {
+    "A": {
+      "item": "thaumaturge:alchemical_construct"
+    },
+    "P": {
+      "item": "thaumaturge:primordial_pearl"
+    },
+    "V": {
+      "item": "thaumaturge:ingot_void"
+    }
+  },
+  "pattern": [
+    "VAV",
+    "APA",
+    "VAV"
+  ],
+  "research": {
+    "entry": "thaumaturge:essentia_smelter_void",
+    "stage": 0
+  },
+  "result": {
+    "count": 4,
+    "id": "thaumaturge:advanced_alchemical_construct"
+  },
+  "vis": 50
+}

@@ -1,0 +1,18 @@
+{
+  "type": "create:filling",
+  "ingredients": [
+    {
+      "item": "creativeengineering:empty_canister"
+    },
+    {
+      "type": "neoforge:tag",
+      "tag": "c:kerosene",
+      "amount": 250
+    }
+  ],
+  "results": [
+    {
+      "id": "creativeengineering:kerosene_canister"
+    }
+  ]
+}

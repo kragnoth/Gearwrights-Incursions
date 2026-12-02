@@ -1,0 +1,44 @@
+{
+  "type": "thaumaturge:arcane_workbench_shaped",
+  "crystals": [
+    {
+      "aspect": "thaumaturge:terra"
+    },
+    {
+      "aspect": "thaumaturge:aqua"
+    },
+    {
+      "aspect": "thaumaturge:ordo"
+    }
+  ],
+  "key": {
+    "C": {
+      "tag": "c:player_workstations/crafting_tables"
+    },
+    "G": {
+      "item": "thaumaturge:mechanism_simple"
+    },
+    "H": {
+      "item": "minecraft:hopper"
+    },
+    "V": {
+      "item": "thaumaturge:vis_resonator"
+    },
+    "W": {
+      "tag": "c:planks/greatwood"
+    }
+  },
+  "pattern": [
+    "VH ",
+    "GCG",
+    " W "
+  ],
+  "research": {
+    "entry": "thaumaturge:arcane_pattern_crafter"
+  },
+  "result": {
+    "count": 1,
+    "id": "thaumaturge:pattern_crafter"
+  },
+  "vis": 50
+}

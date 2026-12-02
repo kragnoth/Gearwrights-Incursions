@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " G ",
+    "SNS"
+  ],
+  "key": {
+    "G": {
+      "tag": "c:gears/steel"
+    },
+    "S": {
+      "tag": "c:plates/steel"
+    },
+    "N": {
+      "tag": "c:nuggets/steel"
+    }
+  },
+  "result": {
+    "id": "creativeengineering:steel_mechanism",
+    "count": 1
+  }
+}

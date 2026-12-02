@@ -1,0 +1,25 @@
+{
+  "type": "thaumaturge:arcane_workbench_shaped",
+  "crystals": [],
+  "key": {
+    "B": {
+      "tag": "minecraft:wooden_slabs"
+    },
+    "S": {
+      "tag": "c:rods/wooden"
+    },
+    "W": {
+      "item": "minecraft:yellow_wool"
+    }
+  },
+  "pattern": [
+    "WS",
+    "WS",
+    "WB"
+  ],
+  "result": {
+    "count": 1,
+    "id": "thaumaturge:banner_yellow"
+  },
+  "vis": 10
+}

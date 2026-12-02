@@ -1,0 +1,18 @@
+{
+  "type": "lithostitched:weighted_selector",
+  "config": {
+    "features": [
+      {
+        "data": {
+          "feature": "regions_unexplored:nether/tree/yellow_bioshroom_large",
+          "placement": []
+        },
+        "weight": 3
+      },
+      {
+        "feature": "regions_unexplored:nether/tree/yellow_bioshroom_small",
+        "placement": []
+      }
+    ]
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "type": "thaumaturge:infusion",
+  "aspects": [
+    {
+      "amount": 10,
+      "aspect": "thaumaturge:instrumentum"
+    },
+    {
+      "amount": 10,
+      "aspect": "thaumaturge:perditio"
+    },
+    {
+      "amount": 10,
+      "aspect": "thaumaturge:humanus"
+    }
+  ],
+  "catalyst": {
+    "item": "thaumaturge:seal_blank"
+  },
+  "components": [
+    {
+      "item": "minecraft:golden_axe"
+    },
+    {
+      "item": "minecraft:golden_pickaxe"
+    },
+    {
+      "item": "minecraft:golden_shovel"
+    }
+  ],
+  "instability": 1,
+  "research": {
+    "entry": "thaumaturge:seal_break"
+  },
+  "result": {
+    "count": 1,
+    "id": "thaumaturge:seal_breaker"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "result": {
+    "id": "minecraft:iron_ingot"
+  },
+  "ingredient": {
+    "item": "libraryferret:iron_coins_jtl"
+  },
+  "type": "minecraft:blasting",
+  "experience": 1,
+  "cookingtime": 100
+}

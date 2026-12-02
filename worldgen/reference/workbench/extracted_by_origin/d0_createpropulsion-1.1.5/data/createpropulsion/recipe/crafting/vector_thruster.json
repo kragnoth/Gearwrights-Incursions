@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "PIP",
+    "NGN"
+  ],
+  "key": {
+    "P": {
+      "item": "createpropulsion:platinum_sheet"
+    },
+    "I": {
+      "item": "createpropulsion:ion_thruster"
+    },
+    "N": {
+      "item": "createpropulsion:platinum_nugget"
+    },
+    "G": {
+      "item": "simulated:gimbal_sensor"
+    }
+  },
+  "result": {
+    "id": "createpropulsion:vector_thruster",
+    "count": 1
+  }
+}

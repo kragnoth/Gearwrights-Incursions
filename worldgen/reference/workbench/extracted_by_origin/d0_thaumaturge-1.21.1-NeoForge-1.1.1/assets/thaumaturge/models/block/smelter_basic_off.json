@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "down": "minecraft:block/furnace_top",
+    "east": "thaumaturge:block/smelter_basic_side",
+    "north": "thaumaturge:block/smelter_basic_front_off",
+    "particle": "thaumaturge:block/smelter_basic_side",
+    "south": "thaumaturge:block/smelter_basic_side",
+    "up": "thaumaturge:block/smelter_top",
+    "west": "thaumaturge:block/smelter_basic_side"
+  }
+}

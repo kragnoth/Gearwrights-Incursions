@@ -1,0 +1,23 @@
+{
+  "type": "thaumaturge:crucible",
+  "aspects": [
+    {
+      "amount": 10,
+      "aspect": "thaumaturge:metallum"
+    },
+    {
+      "amount": 5,
+      "aspect": "thaumaturge:vitium"
+    }
+  ],
+  "catalyst": {
+    "item": "thaumaturge:void_seed"
+  },
+  "research": {
+    "entry": "thaumaturge:base_eldritch"
+  },
+  "result": {
+    "count": 1,
+    "id": "thaumaturge:ingot_void"
+  }
+}

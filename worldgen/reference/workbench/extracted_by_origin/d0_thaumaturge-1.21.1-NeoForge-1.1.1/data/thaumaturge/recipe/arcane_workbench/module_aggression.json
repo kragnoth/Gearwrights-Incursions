@@ -1,0 +1,35 @@
+{
+  "type": "thaumaturge:arcane_workbench_shaped",
+  "crystals": [
+    {
+      "aspect": "thaumaturge:ignis"
+    }
+  ],
+  "key": {
+    "G": {
+      "item": "thaumaturge:mechanism_simple"
+    },
+    "P": {
+      "tag": "c:plates/brass"
+    },
+    "R": {
+      "tag": "c:glass_panes"
+    },
+    "T": {
+      "item": "minecraft:blaze_powder"
+    }
+  },
+  "pattern": [
+    " R ",
+    "RTR",
+    "PGP"
+  ],
+  "research": {
+    "entry": "thaumaturge:seal_guard"
+  },
+  "result": {
+    "count": 1,
+    "id": "thaumaturge:module_aggression"
+  },
+  "vis": 50
+}

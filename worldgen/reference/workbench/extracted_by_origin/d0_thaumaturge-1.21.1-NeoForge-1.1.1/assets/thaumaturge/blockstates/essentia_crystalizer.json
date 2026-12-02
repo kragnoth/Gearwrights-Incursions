@@ -1,0 +1,30 @@
+{
+  "variants": {
+    "facing=down": {
+      "model": "thaumaturge:block/essentia_crystalizer"
+    },
+    "facing=east": {
+      "model": "thaumaturge:block/essentia_crystalizer",
+      "x": 90,
+      "y": 270
+    },
+    "facing=north": {
+      "model": "thaumaturge:block/essentia_crystalizer",
+      "x": 90,
+      "y": 180
+    },
+    "facing=south": {
+      "model": "thaumaturge:block/essentia_crystalizer",
+      "x": 90
+    },
+    "facing=up": {
+      "model": "thaumaturge:block/essentia_crystalizer",
+      "x": 180
+    },
+    "facing=west": {
+      "model": "thaumaturge:block/essentia_crystalizer",
+      "x": 90,
+      "y": 90
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "thaumaturge:obsidian_tile"
+  },
+  "result": {
+    "count": 1,
+    "id": "thaumaturge:obsidian_totem"
+  }
+}

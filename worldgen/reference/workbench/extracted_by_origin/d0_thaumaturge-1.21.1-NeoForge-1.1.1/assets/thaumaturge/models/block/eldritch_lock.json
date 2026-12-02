@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/orientable",
+  "textures": {
+    "front": "thaumaturge:block/eldritch_lock_face",
+    "side": "thaumaturge:block/eldritch_door",
+    "top": "thaumaturge:block/eldritch_door"
+  }
+}

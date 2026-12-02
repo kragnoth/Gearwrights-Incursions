@@ -1,0 +1,26 @@
+{
+  "parent": "minecraft:block/block",
+  "bottom": {
+    "bottom": 3,
+    "left": 3,
+    "right": 3,
+    "texture": "thaumaturge:block/eldritch_tile_top_kit",
+    "top": 3
+  },
+  "loader": "thaumaturge:connected_stairs",
+  "particle": "thaumaturge:block/eldritch_stone_1",
+  "side": {
+    "bottom": 3,
+    "left": 3,
+    "right": 3,
+    "texture": "thaumaturge:block/eldritch_tile_side_kit",
+    "top": 3
+  },
+  "top": {
+    "bottom": 3,
+    "left": 3,
+    "right": 3,
+    "texture": "thaumaturge:block/eldritch_tile_top_kit",
+    "top": 3
+  }
+}

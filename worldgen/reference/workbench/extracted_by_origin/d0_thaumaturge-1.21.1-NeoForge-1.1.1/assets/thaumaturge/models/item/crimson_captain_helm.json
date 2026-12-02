@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "thaumaturge:item/crimson_captain_helm",
+    "layer1": "thaumaturge:item/crimson_captain_helm_cloth"
+  }
+}

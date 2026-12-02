@@ -1,0 +1,16 @@
+{
+  "values": [
+    "environmental:plains",
+    "environmental:savanna",
+    "environmental:desert",
+    "environmental:forest",
+    "environmental:hill",
+    "environmental:taiga",
+    "environmental:snowy",
+    "environmental:river",
+    "environmental:beach",
+    "environmental:ocean",
+    "environmental:cave",
+    "environmental:snake_block"
+  ]
+}

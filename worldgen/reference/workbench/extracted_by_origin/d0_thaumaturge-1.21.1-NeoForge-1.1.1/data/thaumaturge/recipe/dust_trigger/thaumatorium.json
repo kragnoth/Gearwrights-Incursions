@@ -1,0 +1,11 @@
+{
+  "type": "thaumaturge:dust_trigger_multiblock",
+  "blueprint": "thaumaturge:thaumatorium",
+  "research": {
+    "entry": "thaumaturge:thaumatorium"
+  },
+  "result": {
+    "count": 1,
+    "id": "thaumaturge:thaumatorium"
+  }
+}

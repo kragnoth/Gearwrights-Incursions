@@ -1,0 +1,56 @@
+{
+  "values": [
+    {
+      "id": "biomeswevegone:allium_petal_block",
+      "required": false
+    },
+    {
+      "id": "biomeswevegone:pink_allium_petal_block",
+      "required": false
+    },
+    {
+      "id": "biomeswevegone:white_allium_petal_block",
+      "required": false
+    },
+    {
+      "id": "biomeswevegone:rose_petal_block",
+      "required": false
+    },
+    {
+      "id": "aether:aerogel",
+      "required": false
+    },
+    {
+      "id": "aether:golden_aercloud",
+      "required": false
+    },
+    {
+      "id": "aether:cold_aercloud",
+      "required": false
+    },
+    {
+      "id": "aether:blue_aercloud",
+      "required": false
+    },
+    {
+      "id": "twilightforest:wispy_cloud",
+      "required": false
+    },
+    {
+      "id": "twilightforest:fluffy_cloud",
+      "required": false
+    },
+    {
+      "id": "twilightforest:rainy_cloud",
+      "required": false
+    },
+    {
+      "id": "twilightforest:snowy_cloud",
+      "required": false
+    },
+    {
+      "id": "twilightforest:arctic_fur_block",
+      "required": false
+    }
+  ]
+}

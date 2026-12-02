@@ -1,0 +1,9 @@
+{
+  "parent": "realmrpg_skeletons:custom/webbed_skeleton",
+  "textures": {
+    "all": "realmrpg_skeletons:block/adventurer_skeleton_base",
+    "particle": "realmrpg_skeletons:block/adventurer_skeleton_base",
+    "0": "realmrpg_skeletons:block/webbed_skeleton"
+  },
+  "render_type": "cutout_mipped"
+}

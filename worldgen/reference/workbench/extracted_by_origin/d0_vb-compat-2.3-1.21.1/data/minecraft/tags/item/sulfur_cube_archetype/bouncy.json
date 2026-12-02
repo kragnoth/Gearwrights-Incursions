@@ -1,0 +1,300 @@
+{
+  "values": [
+    {
+      "id": "regions_unexplored:brimwood_log_magma",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:brimwood_wood",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:stripped_brimwood_log",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:stripped_brimwood_wood",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:ashen_wood",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:baobab_wood",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:stripped_baobab_log",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:stripped_baobab_wood",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:blackwood_wood",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:stripped_blackwood_log",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:stripped_blackwood_wood",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:cobalt_wood",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:stripped_cobalt_log",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:stripped_cobalt_wood",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:cypress_wood",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:stripped_cypress_log",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:stripped_cypress_wood",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:dead_wood",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:stripped_dead_log",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:stripped_dead_wood",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:blackwood_wood",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:eucalyptus_wood",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:stripped_eucalyptus_log",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:stripped_eucalyptus_wood",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:joshua_wood",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:stripped_joshua_log",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:stripped_joshua_wood",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:kapok_wood",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:stripped_kapok_log",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:stripped_kapok_wood",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:larch_wood",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:stripped_larch_log",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:stripped_larch_wood",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:magnolia_wood",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:stripped_magnolia_log",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:stripped_magnolia_wood",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:maple_wood",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:stripped_maple_log",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:stripped_maple_wood",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:palm_wood",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:stripped_palm_log",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:stripped_palm_wood",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:pine_wood",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:stripped_pine_log",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:stripped_pine_wood",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:redwood_wood",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:stripped_redwood_log",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:stripped_redwood_wood",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:socotra_wood",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:stripped_socotra_log",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:stripped_socotra_wood",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:willow_wood",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:stripped_willow_log",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:stripped_willow_wood",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:wisteria_wood",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:stripped_wisteria_log",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:stripped_wisteria_wood",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:pink_bioshroom_hyphae",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:stripped_pink_bioshroom_stem",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:stripped_pink_bioshroom_hyphae",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:yellow_bioshroom_hyphae",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:stripped_yellow_bioshroom_stem",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:stripped_yellow_bioshroom_hyphae",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:blue_bioshroom_hyphae",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:stripped_blue_bioshroom_stem",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:stripped_blue_bioshroom_hyphae",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:green_bioshroom_hyphae",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:stripped_green_bioshroom_stem",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:stripped_green_bioshroom_hyphae",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:silver_birch_wood",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:bouncer",
+      "required": false
+    },
+    {
+      "id": "twilightforest:ironwood_block",
+      "required": false
+    },
+    {
+      "id": "twilightforest:root",
+      "required": false
+    },
+    {
+      "id": "twilightforest:liveroot_block",
+      "required": false
+    }
+  ]
+}

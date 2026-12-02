@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "amendments:dye_bottle",
+      "required": false
+    }
+  ]
+}

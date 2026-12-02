@@ -1,0 +1,299 @@
+{
+  "parent": "minecraft:block/block",
+  "elements": [
+    {
+      "faces": {
+        "north": {
+          "texture": "#stem",
+          "uv": [
+            0.0,
+            8.0,
+            8.0,
+            12.0
+          ]
+        },
+        "south": {
+          "texture": "#stem",
+          "uv": [
+            0.0,
+            8.0,
+            8.0,
+            12.0
+          ]
+        }
+      },
+      "from": [
+        0.0,
+        14.0,
+        8.0
+      ],
+      "shade": false,
+      "to": [
+        16.0,
+        20.0,
+        8.0
+      ]
+    },
+    {
+      "faces": {
+        "east": {
+          "texture": "#stem",
+          "uv": [
+            0.0,
+            8.0,
+            8.0,
+            12.0
+          ]
+        },
+        "west": {
+          "texture": "#stem",
+          "uv": [
+            0.0,
+            8.0,
+            8.0,
+            12.0
+          ]
+        }
+      },
+      "from": [
+        8.0,
+        14.0,
+        0.0
+      ],
+      "shade": false,
+      "to": [
+        8.0,
+        20.0,
+        16.0
+      ]
+    },
+    {
+      "faces": {
+        "down": {
+          "texture": "#bean",
+          "tintindex": 0,
+          "uv": [
+            0.0,
+            0.0,
+            4.0,
+            4.0
+          ]
+        },
+        "east": {
+          "texture": "#bean",
+          "tintindex": 0,
+          "uv": [
+            0.0,
+            4.0,
+            4.0,
+            8.0
+          ]
+        },
+        "north": {
+          "texture": "#bean",
+          "tintindex": 0,
+          "uv": [
+            0.0,
+            4.0,
+            4.0,
+            8.0
+          ]
+        },
+        "south": {
+          "texture": "#bean",
+          "tintindex": 0,
+          "uv": [
+            0.0,
+            4.0,
+            4.0,
+            8.0
+          ]
+        },
+        "up": {
+          "texture": "#bean",
+          "tintindex": 0,
+          "uv": [
+            0.0,
+            0.0,
+            4.0,
+            4.0
+          ]
+        },
+        "west": {
+          "texture": "#bean",
+          "tintindex": 0,
+          "uv": [
+            0.0,
+            4.0,
+            4.0,
+            8.0
+          ]
+        }
+      },
+      "from": [
+        4.0,
+        7.2,
+        4.0
+      ],
+      "to": [
+        12.0,
+        15.2,
+        12.0
+      ]
+    },
+    {
+      "faces": {
+        "down": {
+          "texture": "#bean",
+          "tintindex": 0,
+          "uv": [
+            0.5,
+            0.5,
+            3.5,
+            3.5
+          ]
+        },
+        "east": {
+          "texture": "#bean",
+          "tintindex": 0,
+          "uv": [
+            0.0,
+            7.0,
+            4.0,
+            8.0
+          ]
+        },
+        "north": {
+          "texture": "#bean",
+          "tintindex": 0,
+          "uv": [
+            0.0,
+            7.0,
+            4.0,
+            8.0
+          ]
+        },
+        "south": {
+          "texture": "#bean",
+          "tintindex": 0,
+          "uv": [
+            0.0,
+            7.0,
+            4.0,
+            8.0
+          ]
+        },
+        "up": {
+          "texture": "#bean",
+          "tintindex": 0,
+          "uv": [
+            0.5,
+            0.5,
+            3.5,
+            3.5
+          ]
+        },
+        "west": {
+          "texture": "#bean",
+          "tintindex": 0,
+          "uv": [
+            0.0,
+            7.0,
+            4.0,
+            8.0
+          ]
+        }
+      },
+      "from": [
+        5.0,
+        6.2,
+        5.0
+      ],
+      "to": [
+        11.0,
+        8.2,
+        11.0
+      ]
+    },
+    {
+      "faces": {
+        "down": {
+          "texture": "#bean",
+          "tintindex": 0,
+          "uv": [
+            0.5,
+            0.5,
+            3.5,
+            3.5
+          ]
+        },
+        "east": {
+          "texture": "#bean",
+          "tintindex": 0,
+          "uv": [
+            0.0,
+            4.0,
+            4.0,
+            5.0
+          ]
+        },
+        "north": {
+          "texture": "#bean",
+          "tintindex": 0,
+          "uv": [
+            0.0,
+            4.0,
+            4.0,
+            5.0
+          ]
+        },
+        "south": {
+          "texture": "#bean",
+          "tintindex": 0,
+          "uv": [
+            0.0,
+            4.0,
+            4.0,
+            5.0
+          ]
+        },
+        "up": {
+          "texture": "#bean",
+          "tintindex": 0,
+          "uv": [
+            0.5,
+            0.5,
+            3.5,
+            3.5
+          ]
+        },
+        "west": {
+          "texture": "#bean",
+          "tintindex": 0,
+          "uv": [
+            0.0,
+            4.0,
+            4.0,
+            5.0
+          ]
+        }
+      },
+      "from": [
+        5.0,
+        14.2,
+        5.0
+      ],
+      "to": [
+        11.0,
+        16.2,
+        11.0
+      ]
+    }
+  ],
+  "render_type": "minecraft:cutout",
+  "textures": {
+    "bean": "thaumaturge:block/mana_pod_bean",
+    "particle": "thaumaturge:block/mana_pod_stem",
+    "stem": "thaumaturge:block/mana_pod_stem"
+  }
+}

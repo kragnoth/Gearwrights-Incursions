@@ -1,0 +1,18 @@
+{
+  "type": "lithostitched:weighted_selector",
+  "config": {
+    "features": [
+      {
+        "data": {
+          "feature": "regions_unexplored:tree/silver_birch",
+          "placement": []
+        },
+        "weight": 3
+      },
+      {
+        "feature": "regions_unexplored:tree/silver_birch_tall",
+        "placement": []
+      }
+    ]
+  }
+}

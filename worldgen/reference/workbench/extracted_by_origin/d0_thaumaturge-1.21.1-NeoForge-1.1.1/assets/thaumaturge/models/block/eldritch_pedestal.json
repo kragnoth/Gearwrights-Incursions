@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "thaumaturge:block/eldritch_stone",
+    "side": "thaumaturge:block/eldritch_pedestal_side"
+  }
+}

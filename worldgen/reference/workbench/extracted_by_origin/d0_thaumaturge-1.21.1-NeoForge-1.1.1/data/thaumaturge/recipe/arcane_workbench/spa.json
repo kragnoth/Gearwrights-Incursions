@@ -1,0 +1,38 @@
+{
+  "type": "thaumaturge:arcane_workbench_shaped",
+  "crystals": [
+    {
+      "aspect": "thaumaturge:aqua"
+    }
+  ],
+  "key": {
+    "I": {
+      "item": "minecraft:iron_bars"
+    },
+    "J": {
+      "item": "thaumaturge:jar_normal"
+    },
+    "P": {
+      "item": "thaumaturge:mechanism_simple"
+    },
+    "Q": {
+      "item": "minecraft:quartz_block"
+    },
+    "S": {
+      "item": "thaumaturge:stone_arcane"
+    }
+  },
+  "pattern": [
+    "QIQ",
+    "SJS",
+    "SPS"
+  ],
+  "research": {
+    "entry": "thaumaturge:arcane_spa"
+  },
+  "result": {
+    "count": 1,
+    "id": "thaumaturge:spa"
+  },
+  "vis": 50
+}

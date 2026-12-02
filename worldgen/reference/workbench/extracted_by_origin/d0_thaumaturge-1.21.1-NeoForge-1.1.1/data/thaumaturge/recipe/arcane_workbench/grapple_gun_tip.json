@@ -1,0 +1,32 @@
+{
+  "type": "thaumaturge:arcane_workbench_shaped",
+  "crystals": [
+    {
+      "aspect": "thaumaturge:terra"
+    }
+  ],
+  "key": {
+    "B": {
+      "tag": "c:plates/brass"
+    },
+    "H": {
+      "item": "minecraft:tripwire_hook"
+    },
+    "R": {
+      "item": "thaumaturge:rare_earth"
+    }
+  },
+  "pattern": [
+    "BRB",
+    "RHR",
+    "BRB"
+  ],
+  "research": {
+    "entry": "thaumaturge:grapple_gun"
+  },
+  "result": {
+    "count": 1,
+    "id": "thaumaturge:grapple_gun_tip"
+  },
+  "vis": 25
+}

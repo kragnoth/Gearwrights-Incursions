@@ -1,0 +1,19 @@
+{
+  "type": "thaumaturge:crucible",
+  "aspects": [
+    {
+      "amount": 10,
+      "aspect": "thaumaturge:vacuos"
+    }
+  ],
+  "catalyst": {
+    "item": "thaumaturge:seal_blank"
+  },
+  "research": {
+    "entry": "thaumaturge:seal_empty"
+  },
+  "result": {
+    "count": 1,
+    "id": "thaumaturge:seal_empty"
+  }
+}

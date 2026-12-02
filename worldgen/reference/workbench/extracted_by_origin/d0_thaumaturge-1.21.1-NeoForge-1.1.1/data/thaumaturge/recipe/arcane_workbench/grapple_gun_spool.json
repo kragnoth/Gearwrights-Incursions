@@ -1,0 +1,32 @@
+{
+  "type": "thaumaturge:arcane_workbench_shaped",
+  "crystals": [
+    {
+      "aspect": "thaumaturge:aqua"
+    }
+  ],
+  "key": {
+    "G": {
+      "item": "thaumaturge:mechanism_simple"
+    },
+    "H": {
+      "item": "minecraft:tripwire_hook"
+    },
+    "S": {
+      "tag": "c:strings"
+    }
+  },
+  "pattern": [
+    "SHS",
+    "SGS",
+    "SSS"
+  ],
+  "research": {
+    "entry": "thaumaturge:grapple_gun"
+  },
+  "result": {
+    "count": 1,
+    "id": "thaumaturge:grapple_gun_spool"
+  },
+  "vis": 25
+}

@@ -1,0 +1,12 @@
+{
+  "values": [
+    {
+      "id": "dynamictrees:stripped_silverwood_branch",
+      "required": false
+    },
+    {
+      "id": "dynamictrees:stripped_greatwood_branch",
+      "required": false
+    }
+  ]
+}

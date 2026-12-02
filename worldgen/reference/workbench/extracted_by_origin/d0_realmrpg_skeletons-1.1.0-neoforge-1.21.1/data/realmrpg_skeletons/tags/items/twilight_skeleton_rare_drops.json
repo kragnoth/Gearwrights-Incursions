@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "twilightforest:charm_of_keeping_1",
+      "required": false
+    },
+    {
+      "id": "twilightforest:charm_of_life_1",
+      "required": false
+    }
+  ]
+}

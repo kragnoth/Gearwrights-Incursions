@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "atmospheric:cut_ivory_travertine"
+  },
+  "result": {
+    "count": 1,
+    "id": "atmospheric:ivory_travertine_wall"
+  }
+}

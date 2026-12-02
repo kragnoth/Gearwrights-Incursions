@@ -1,0 +1,31 @@
+{
+  "type": "thaumaturge:arcane_workbench_shaped",
+  "crystals": [
+    {
+      "aspect": "thaumaturge:ordo"
+    }
+  ],
+  "key": {
+    "G": {
+      "item": "thaumaturge:mechanism_simple"
+    },
+    "S": {
+      "item": "minecraft:stone_slab"
+    },
+    "T": {
+      "item": "minecraft:redstone_torch"
+    }
+  },
+  "pattern": [
+    "TGT",
+    "SSS"
+  ],
+  "research": {
+    "entry": "thaumaturge:redstone_relay"
+  },
+  "result": {
+    "count": 1,
+    "id": "thaumaturge:redstone_relay"
+  },
+  "vis": 10
+}

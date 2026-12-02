@@ -1,0 +1,32 @@
+{
+  "values": [
+    {
+      "id": "biomeswevegone:black_ice",
+      "required": false
+    },
+    {
+      "id": "biomeswevegone:packed_black_ice",
+      "required": false
+    },
+    {
+      "id": "biomeswevegone:borealis_ice",
+      "required": false
+    },
+    {
+      "id": "biomeswevegone:packed_borealis_ice",
+      "required": false
+    },
+    {
+      "id": "ecologics:thin_ice",
+      "required": false
+    },
+    {
+      "id": "ecologics:ice_bricks",
+      "required": false
+    },
+    {
+      "id": "ecologics:snow_bricks",
+      "required": false
+    }
+  ]
+}

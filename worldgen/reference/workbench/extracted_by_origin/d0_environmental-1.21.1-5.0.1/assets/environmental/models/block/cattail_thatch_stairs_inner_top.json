@@ -1,0 +1,7 @@
+{
+  "parent": "blueprint:block/template_thatch_stairs_inner_top",
+  "textures": {
+    "thatch": "environmental:block/cattail_thatch",
+    "extrudes": "environmental:block/cattail_thatch_extrudes"
+  }
+}

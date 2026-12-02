@@ -1,0 +1,25 @@
+{
+  "type": "thaumaturge:arcane_workbench_shaped",
+  "crystals": [],
+  "key": {
+    "G": {
+      "item": "thaumaturge:wand_rod_blaze"
+    },
+    "S": {
+      "item": "thaumaturge:primal_charm"
+    }
+  },
+  "pattern": [
+    "  S",
+    " G ",
+    "G  "
+  ],
+  "research": {
+    "entry": "thaumaturge:staves"
+  },
+  "result": {
+    "count": 1,
+    "id": "thaumaturge:staff_rod_blaze"
+  },
+  "vis": 14
+}

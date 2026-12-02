@@ -1,0 +1,23 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "trailandtales_delight:lantern_fruit_seeds"
+    }
+  ],
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:registry_contains",
+      "registry": "minecraft:item",
+      "values": [
+        "trailandtales_delight:lantern_fruit_seeds"
+      ]
+    }
+  ],
+  "type": "farmingforblockheads:market",
+  "category": "farmingforblockheads:seeds",
+  "preset": "trailandtales_delight:seeds",
+  "result": {
+    "item": "trailandtales_delight:lantern_fruit_seeds"
+  }
+}

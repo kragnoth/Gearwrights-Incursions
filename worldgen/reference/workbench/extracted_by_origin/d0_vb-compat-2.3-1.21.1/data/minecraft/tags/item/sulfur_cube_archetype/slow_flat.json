@@ -1,0 +1,29 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "regions_unexplored:raw_redstone_block",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:raw_tin_block",
+      "required": false
+    },
+    {
+      "id": "aether:ambrosium_block",
+      "required": false
+    },
+    {
+      "id": "aether:zanite_block",
+      "required": false
+    },
+    {
+      "id": "aether:enchanted_gravitite",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:raw_silver_block",
+      "required": false
+    }
+  ]
+}

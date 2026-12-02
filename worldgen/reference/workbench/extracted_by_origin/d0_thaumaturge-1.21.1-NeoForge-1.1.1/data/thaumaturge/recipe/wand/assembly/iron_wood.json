@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "I": {
+      "item": "thaumaturge:wand_cap_iron"
+    },
+    "S": {
+      "tag": "c:rods/wooden"
+    }
+  },
+  "pattern": [
+    "  I",
+    " S ",
+    "I  "
+  ],
+  "result": {
+    "components": {
+      "thaumaturge:wand_parts": {
+        "cap": "thaumaturge:iron",
+        "rod": "thaumaturge:wood"
+      }
+    },
+    "count": 1,
+    "id": "thaumaturge:wand"
+  }
+}

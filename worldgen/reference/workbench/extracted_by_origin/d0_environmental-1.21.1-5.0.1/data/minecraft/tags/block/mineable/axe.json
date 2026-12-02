@@ -1,0 +1,26 @@
+{
+  "values": [
+    "environmental:cattail_sprout",
+    "environmental:cattail",
+    "environmental:giant_tall_grass",
+    "environmental:mycelium_sprouts",
+    "environmental:cup_lichen",
+    "environmental:dwarf_spruce",
+    "environmental:dwarf_spruce_plant",
+    "environmental:dwarf_spruce_torch",
+    "environmental:dwarf_spruce_plant_torch",
+    "environmental:dwarf_spruce_soul_torch",
+    "environmental:dwarf_spruce_plant_soul_torch",
+    "environmental:dwarf_spruce_redstone_torch",
+    "environmental:dwarf_spruce_plant_redstone_torch",
+    "environmental:dwarf_spruce_ender_torch",
+    "environmental:dwarf_spruce_plant_ender_torch",
+    "environmental:dwarf_spruce_cupric_torch",
+    "environmental:dwarf_spruce_plant_cupric_torch",
+    "environmental:duck_egg_crate",
+    "environmental:yak_hair_block",
+    "environmental:yak_hair_rug",
+    "environmental:cherry_crate",
+    "environmental:plum_crate"
+  ]
+}

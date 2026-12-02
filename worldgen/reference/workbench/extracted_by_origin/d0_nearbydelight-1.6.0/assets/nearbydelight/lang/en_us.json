@@ -1,0 +1,22 @@
+{
+  "nearbydelight.configuration.title": "Nearby Delight Configs",
+  "nearbydelight.configuration.nearbyCookingEnabled": "Enable Nearby Cooking",
+  "nearbydelight.configuration.nearbyCookingEnabled.tooltip": "Use items from nearby containers when you click a recipe. Turning this off only affects you.",
+  "nearbydelight.configuration.searchRadius": "Search Radius",
+  "nearbydelight.configuration.searchRadius.tooltip": "How many blocks around the station to search for containers. The server can set a lower limit.",
+  "nearbydelight.configuration.smokerEnabled": "Enable for Smoker",
+  "nearbydelight.configuration.smokerEnabled.tooltip": "Use nearby containers in the vanilla Smoker. Turning this off only affects you.",
+  "nearbydelight.configuration.dungeonsDelightEnabled": "Enable for Monster Pot (Dungeons Delight)",
+  "nearbydelight.configuration.dungeonsDelightEnabled.tooltip": "Use nearby containers in the Monster Pot. Turning this off only affects you.",
+  "nearbydelight.configuration.server.nearbyCookingEnabled": "Enable Nearby Cooking",
+  "nearbydelight.configuration.server.nearbyCookingEnabled.tooltip": "If off, nobody on this server can use nearby containers.",
+  "nearbydelight.configuration.server.smokerEnabled": "Enable for Smoker",
+  "nearbydelight.configuration.server.smokerEnabled.tooltip": "If off, nobody on this server can use nearby containers in the Smoker.",
+  "nearbydelight.configuration.server.dungeonsDelightEnabled": "Enable for Monster Pot (Dungeons Delight)",
+  "nearbydelight.configuration.server.dungeonsDelightEnabled.tooltip": "If off, nobody on this server can use nearby containers in the Monster Pot.",
+  "nearbydelight.configuration.server.maxSearchRadius": "Max Search Radius",
+  "nearbydelight.configuration.server.maxSearchRadius.tooltip": "The biggest search radius players can use. Players can pick a smaller one for themselves.",
+  "nearbydelight.configuration.disabledByServer": "Disabled by the server. You can't turn this on while playing here.",
+  "nearbydelight.configuration.limitedByServer": "Limited to %s by the server.",
+  "nearbydelight.configuration.serverMax": "This server allows up to %s."
+}

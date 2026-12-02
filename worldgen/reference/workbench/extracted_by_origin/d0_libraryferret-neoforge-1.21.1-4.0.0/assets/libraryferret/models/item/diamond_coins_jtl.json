@@ -1,0 +1,6 @@
+{
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "libraryferret:item/diamond_coins_jtl"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "values": {
+    "thaumaturge:smelter_basic": {
+      "efficiency": 0.8,
+      "smelt_interval": 15
+    },
+    "thaumaturge:smelter_thaumium": {
+      "efficiency": 0.9,
+      "smelt_interval": 10
+    },
+    "thaumaturge:smelter_void": {
+      "efficiency": 0.95,
+      "smelt_interval": 15
+    }
+  }
+}

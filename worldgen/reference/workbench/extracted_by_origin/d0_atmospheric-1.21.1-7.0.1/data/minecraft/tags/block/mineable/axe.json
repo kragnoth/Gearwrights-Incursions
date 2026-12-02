@@ -1,0 +1,24 @@
+{
+  "values": [
+    "atmospheric:passion_fruit_crate",
+    "atmospheric:shimmering_passion_fruit_crate",
+    "atmospheric:yucca_cask",
+    "atmospheric:roasted_yucca_cask",
+    "atmospheric:barrel_cactus_batch",
+    "atmospheric:arid_sprouts",
+    "atmospheric:yucca_branch",
+    "atmospheric:aloe_vera",
+    "atmospheric:tall_aloe_vera",
+    "atmospheric:agave",
+    "atmospheric:golden_growths",
+    "atmospheric:snowy_bamboo",
+    "atmospheric:hanging_currant",
+    "atmospheric:currant_stalk",
+    "atmospheric:currant_stalk_bundle",
+    "atmospheric:currant_crate",
+    "atmospheric:dragon_fruit_crate",
+    "atmospheric:golden_dragon_fruit_crate",
+    "atmospheric:orange_crate",
+    "atmospheric:blood_orange_crate"
+  ]
+}

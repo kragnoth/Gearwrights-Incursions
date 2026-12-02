@@ -1,0 +1,10 @@
+{
+  "parent": "thaumaturge:block/smelter_basic_off",
+  "textures": {
+    "east": "thaumaturge:block/smelter_thaumium_side",
+    "north": "thaumaturge:block/smelter_thaumium_front_off",
+    "particle": "thaumaturge:block/smelter_thaumium_side",
+    "south": "thaumaturge:block/smelter_thaumium_side",
+    "west": "thaumaturge:block/smelter_thaumium_side"
+  }
+}

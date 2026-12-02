@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "CSC",
+    "CCC",
+    "C C"
+  ],
+  "key": {
+    "C": {
+      "item": "creativeengineering:canvas"
+    },
+    "S": {
+      "item": "minecraft:string"
+    }
+  },
+  "result": {
+    "id": "creativeengineering:canvas_undersuit",
+    "count": 1
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "type": "create:mixing",
+  "heat_requirement": "heated",
+  "ingredients": [
+    {
+      "item": "creativeengineering:empty_canister"
+    },
+    {
+      "type": "neoforge:tag",
+      "tag": "c:heavy_oil",
+      "amount": 125
+    },
+    {
+      "type": "neoforge:tag",
+      "tag": "c:gasoline",
+      "amount": 125
+    }
+  ],
+  "results": [
+    {
+      "id": "creativeengineering:napalm_canister"
+    }
+  ]
+}

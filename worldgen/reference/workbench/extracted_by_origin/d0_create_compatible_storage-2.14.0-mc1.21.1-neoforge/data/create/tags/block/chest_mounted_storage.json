@@ -1,0 +1,916 @@
+{
+  "values": [
+    {
+      "id": "quark:oak_chest",
+      "required": false
+    },
+    {
+      "id": "quark:oak_trapped_chest",
+      "required": false
+    },
+    {
+      "id": "woodworks:oak_chest",
+      "required": false
+    },
+    {
+      "id": "woodworks:trapped_oak_chest",
+      "required": false
+    },
+    {
+      "id": "lolmcv:oak_chest",
+      "required": false
+    },
+    {
+      "id": "lolmcv:oak_trapped_chest",
+      "required": false
+    },
+    {
+      "id": "carved_wood:oak_chest",
+      "required": false
+    },
+    {
+      "id": "carved_wood:trapped_oak_chest",
+      "required": false
+    },
+    {
+      "id": "quark:spruce_chest",
+      "required": false
+    },
+    {
+      "id": "quark:spruce_trapped_chest",
+      "required": false
+    },
+    {
+      "id": "woodworks:spruce_chest",
+      "required": false
+    },
+    {
+      "id": "woodworks:trapped_spruce_chest",
+      "required": false
+    },
+    {
+      "id": "lolmcv:spruce_chest",
+      "required": false
+    },
+    {
+      "id": "lolmcv:spruce_trapped_chest",
+      "required": false
+    },
+    {
+      "id": "carved_wood:spruce_chest",
+      "required": false
+    },
+    {
+      "id": "carved_wood:trapped_spruce_chest",
+      "required": false
+    },
+    {
+      "id": "quark:birch_chest",
+      "required": false
+    },
+    {
+      "id": "quark:birch_trapped_chest",
+      "required": false
+    },
+    {
+      "id": "woodworks:birch_chest",
+      "required": false
+    },
+    {
+      "id": "woodworks:trapped_birch_chest",
+      "required": false
+    },
+    {
+      "id": "lolmcv:birch_chest",
+      "required": false
+    },
+    {
+      "id": "lolmcv:birch_trapped_chest",
+      "required": false
+    },
+    {
+      "id": "carved_wood:birch_chest",
+      "required": false
+    },
+    {
+      "id": "carved_wood:trapped_birch_chest",
+      "required": false
+    },
+    {
+      "id": "quark:jungle_chest",
+      "required": false
+    },
+    {
+      "id": "quark:jungle_trapped_chest",
+      "required": false
+    },
+    {
+      "id": "woodworks:jungle_chest",
+      "required": false
+    },
+    {
+      "id": "woodworks:trapped_jungle_chest",
+      "required": false
+    },
+    {
+      "id": "lolmcv:jungle_chest",
+      "required": false
+    },
+    {
+      "id": "lolmcv:jungle_trapped_chest",
+      "required": false
+    },
+    {
+      "id": "carved_wood:jungle_chest",
+      "required": false
+    },
+    {
+      "id": "carved_wood:trapped_jungle_chest",
+      "required": false
+    },
+    {
+      "id": "quark:acacia_chest",
+      "required": false
+    },
+    {
+      "id": "quark:acacia_trapped_chest",
+      "required": false
+    },
+    {
+      "id": "woodworks:acacia_chest",
+      "required": false
+    },
+    {
+      "id": "woodworks:trapped_acacia_chest",
+      "required": false
+    },
+    {
+      "id": "lolmcv:acacia_chest",
+      "required": false
+    },
+    {
+      "id": "lolmcv:acacia_trapped_chest",
+      "required": false
+    },
+    {
+      "id": "carved_wood:acacia_chest",
+      "required": false
+    },
+    {
+      "id": "carved_wood:trapped_acacia_chest",
+      "required": false
+    },
+    {
+      "id": "quark:dark_oak_chest",
+      "required": false
+    },
+    {
+      "id": "quark:dark_oak_trapped_chest",
+      "required": false
+    },
+    {
+      "id": "woodworks:dark_oak_chest",
+      "required": false
+    },
+    {
+      "id": "woodworks:trapped_dark_oak_chest",
+      "required": false
+    },
+    {
+      "id": "lolmcv:dark_oak_chest",
+      "required": false
+    },
+    {
+      "id": "lolmcv:dark_oak_trapped_chest",
+      "required": false
+    },
+    {
+      "id": "carved_wood:dark_oak_chest",
+      "required": false
+    },
+    {
+      "id": "carved_wood:trapped_dark_oak_chest",
+      "required": false
+    },
+    {
+      "id": "quark:crimson_chest",
+      "required": false
+    },
+    {
+      "id": "quark:crimson_trapped_chest",
+      "required": false
+    },
+    {
+      "id": "woodworks:crimson_chest",
+      "required": false
+    },
+    {
+      "id": "woodworks:trapped_crimson_chest",
+      "required": false
+    },
+    {
+      "id": "lolmcv:crimson_chest",
+      "required": false
+    },
+    {
+      "id": "lolmcv:crimson_trapped_chest",
+      "required": false
+    },
+    {
+      "id": "carved_wood:crimson_chest",
+      "required": false
+    },
+    {
+      "id": "carved_wood:trapped_crimson_chest",
+      "required": false
+    },
+    {
+      "id": "quark:warped_chest",
+      "required": false
+    },
+    {
+      "id": "quark:warped_trapped_chest",
+      "required": false
+    },
+    {
+      "id": "woodworks:warped_chest",
+      "required": false
+    },
+    {
+      "id": "woodworks:trapped_warped_chest",
+      "required": false
+    },
+    {
+      "id": "lolmcv:warped_chest",
+      "required": false
+    },
+    {
+      "id": "lolmcv:warped_trapped_chest",
+      "required": false
+    },
+    {
+      "id": "carved_wood:warped_chest",
+      "required": false
+    },
+    {
+      "id": "carved_wood:trapped_warped_chest",
+      "required": false
+    },
+    {
+      "id": "quark:mangrove_chest",
+      "required": false
+    },
+    {
+      "id": "quark:mangrove_trapped_chest",
+      "required": false
+    },
+    {
+      "id": "woodworks:mangrove_chest",
+      "required": false
+    },
+    {
+      "id": "woodworks:trapped_mangrove_chest",
+      "required": false
+    },
+    {
+      "id": "lolmcv:mangrove_chest",
+      "required": false
+    },
+    {
+      "id": "lolmcv:mangrove_trapped_chest",
+      "required": false
+    },
+    {
+      "id": "carved_wood:mangrove_chest",
+      "required": false
+    },
+    {
+      "id": "carved_wood:trapped_mangrove_chest",
+      "required": false
+    },
+    {
+      "id": "quark:bamboo_chest",
+      "required": false
+    },
+    {
+      "id": "quark:bamboo_trapped_chest",
+      "required": false
+    },
+    {
+      "id": "woodworks:bamboo_chest",
+      "required": false
+    },
+    {
+      "id": "woodworks:trapped_bamboo_chest",
+      "required": false
+    },
+    {
+      "id": "lolmcv:bamboo_chest",
+      "required": false
+    },
+    {
+      "id": "lolmcv:bamboo_trapped_chest",
+      "required": false
+    },
+    {
+      "id": "carved_wood:bamboo_chest",
+      "required": false
+    },
+    {
+      "id": "carved_wood:trapped_bamboo_chest",
+      "required": false
+    },
+    {
+      "id": "quark:cherry_chest",
+      "required": false
+    },
+    {
+      "id": "quark:cherry_trapped_chest",
+      "required": false
+    },
+    {
+      "id": "woodworks:cherry_chest",
+      "required": false
+    },
+    {
+      "id": "woodworks:trapped_cherry_chest",
+      "required": false
+    },
+    {
+      "id": "lolmcv:cherry_chest",
+      "required": false
+    },
+    {
+      "id": "lolmcv:cherry_trapped_chest",
+      "required": false
+    },
+    {
+      "id": "carved_wood:cherry_chest",
+      "required": false
+    },
+    {
+      "id": "carved_wood:trapped_cherry_chest",
+      "required": false
+    },
+    {
+      "id": "autumnity:maple_chest",
+      "required": false
+    },
+    {
+      "id": "autumnity:trapped_maple_chest",
+      "required": false
+    },
+    {
+      "id": "atmospheric:rosewood_chest",
+      "required": false
+    },
+    {
+      "id": "atmospheric:trapped_rosewood_chest",
+      "required": false
+    },
+    {
+      "id": "atmospheric:morado_chest",
+      "required": false
+    },
+    {
+      "id": "atmospheric:trapped_morado_chest",
+      "required": false
+    },
+    {
+      "id": "atmospheric:yucca_chest",
+      "required": false
+    },
+    {
+      "id": "atmospheric:trapped_yucca_chest",
+      "required": false
+    },
+    {
+      "id": "atmospheric:laurel_chest",
+      "required": false
+    },
+    {
+      "id": "atmospheric:trapped_laurel_chest",
+      "required": false
+    },
+    {
+      "id": "atmospheric:aspen_chest",
+      "required": false
+    },
+    {
+      "id": "atmospheric:trapped_aspen_chest",
+      "required": false
+    },
+    {
+      "id": "atmospheric:kousa_chest",
+      "required": false
+    },
+    {
+      "id": "atmospheric:trapped_kousa_chest",
+      "required": false
+    },
+    {
+      "id": "atmospheric:grimwood_chest",
+      "required": false
+    },
+    {
+      "id": "atmospheric:trapped_grimwood_chest",
+      "required": false
+    },
+    {
+      "id": "environmental:willow_chest",
+      "required": false
+    },
+    {
+      "id": "environmental:trapped_willow_chest",
+      "required": false
+    },
+    {
+      "id": "environmental:pine_chest",
+      "required": false
+    },
+    {
+      "id": "environmental:trapped_pine_chest",
+      "required": false
+    },
+    {
+      "id": "environmental:plum_chest",
+      "required": false
+    },
+    {
+      "id": "environmental:trapped_plum_chest",
+      "required": false
+    },
+    {
+      "id": "environmental:wisteria_chest",
+      "required": false
+    },
+    {
+      "id": "environmental:trapped_wisteria_chest",
+      "required": false
+    },
+    {
+      "id": "upgrade_aquatic:driftwood_chest",
+      "required": false
+    },
+    {
+      "id": "upgrade_aquatic:trapped_driftwood_chest",
+      "required": false
+    },
+    {
+      "id": "upgrade_aquatic:river_chest",
+      "required": false
+    },
+    {
+      "id": "upgrade_aquatic:trapped_river_chest",
+      "required": false
+    },
+    {
+      "id": "endergetic:poise_chest",
+      "required": false
+    },
+    {
+      "id": "endergetic:trapped_poise_chest",
+      "required": false
+    },
+    {
+      "id": "windswept:holly_chest",
+      "required": false
+    },
+    {
+      "id": "windswept:trapped_holly_chest",
+      "required": false
+    },
+    {
+      "id": "windswept:chestnut_chest",
+      "required": false
+    },
+    {
+      "id": "windswept:trapped_chestnut_chest",
+      "required": false
+    },
+    {
+      "id": "windswept:pine_chest",
+      "required": false
+    },
+    {
+      "id": "windswept:trapped_pine_chest",
+      "required": false
+    },
+    {
+      "id": "quark:nether_brick_chest",
+      "required": false
+    },
+    {
+      "id": "quark:nether_brick_trapped_chest",
+      "required": false
+    },
+    {
+      "id": "quark:purpur_chest",
+      "required": false
+    },
+    {
+      "id": "quark:purpur_trapped_chest",
+      "required": false
+    },
+    {
+      "id": "quark:prismarine_chest",
+      "required": false
+    },
+    {
+      "id": "quark:prismarine_trapped_chest",
+      "required": false
+    },
+    {
+      "id": "quark:ancient_chest",
+      "required": false
+    },
+    {
+      "id": "quark:ancient_trapped_chest",
+      "required": false
+    },
+    {
+      "id": "quark:azalea_chest",
+      "required": false
+    },
+    {
+      "id": "quark:azalea_trapped_chest",
+      "required": false
+    },
+    {
+      "id": "quark:blossom_chest",
+      "required": false
+    },
+    {
+      "id": "quark:blossom_trapped_chest",
+      "required": false
+    },
+    {
+      "id": "stonechest:chest_andesite",
+      "required": false
+    },
+    {
+      "id": "stonechest:chest_calcite",
+      "required": false
+    },
+    {
+      "id": "stonechest:chest_cobbled_deepslate",
+      "required": false
+    },
+    {
+      "id": "stonechest:chest_cobblestone",
+      "required": false
+    },
+    {
+      "id": "stonechest:chest_deepslate",
+      "required": false
+    },
+    {
+      "id": "stonechest:chest_diorite",
+      "required": false
+    },
+    {
+      "id": "stonechest:chest_granite",
+      "required": false
+    },
+    {
+      "id": "stonechest:chest_prismarine",
+      "required": false
+    },
+    {
+      "id": "stonechest:chest_stone",
+      "required": false
+    },
+    {
+      "id": "stonechest:chest_tuff",
+      "required": false
+    },
+    {
+      "id": "hexerei:willow_chest",
+      "required": false
+    },
+    {
+      "id": "hexerei:witch_hazel_chest",
+      "required": false
+    },
+    {
+      "id": "hexerei:mahogany_chest",
+      "required": false
+    },
+    {
+      "id": "twilightforest:twilight_oak_chest",
+      "required": false
+    },
+    {
+      "id": "twilightforest:twilight_oak_trapped_chest",
+      "required": false
+    },
+    {
+      "id": "twilightforest:canopy_chest",
+      "required": false
+    },
+    {
+      "id": "twilightforest:canopy_trapped_chest",
+      "required": false
+    },
+    {
+      "id": "twilightforest:mangrove_chest",
+      "required": false
+    },
+    {
+      "id": "twilightforest:mangrove_trapped_chest",
+      "required": false
+    },
+    {
+      "id": "twilightforest:dark_chest",
+      "required": false
+    },
+    {
+      "id": "twilightforest:dark_trapped_chest",
+      "required": false
+    },
+    {
+      "id": "twilightforest:time_chest",
+      "required": false
+    },
+    {
+      "id": "twilightforest:time_trapped_chest",
+      "required": false
+    },
+    {
+      "id": "twilightforest:transformation_chest",
+      "required": false
+    },
+    {
+      "id": "twilightforest:transformation_trapped_chest",
+      "required": false
+    },
+    {
+      "id": "twilightforest:mining_chest",
+      "required": false
+    },
+    {
+      "id": "twilightforest:mining_trapped_chest",
+      "required": false
+    },
+    {
+      "id": "twilightforest:sorting_chest",
+      "required": false
+    },
+    {
+      "id": "twilightforest:sorting_trapped_chest",
+      "required": false
+    },
+    {
+      "id": "tfc:wood/chest/acacia",
+      "required": false
+    },
+    {
+      "id": "tfc:wood/trapped_chest/acacia",
+      "required": false
+    },
+    {
+      "id": "tfc:wood/chest/ash",
+      "required": false
+    },
+    {
+      "id": "tfc:wood/trapped_chest/ash",
+      "required": false
+    },
+    {
+      "id": "tfc:wood/chest/aspen",
+      "required": false
+    },
+    {
+      "id": "tfc:wood/trapped_chest/aspen",
+      "required": false
+    },
+    {
+      "id": "tfc:wood/chest/birch",
+      "required": false
+    },
+    {
+      "id": "tfc:wood/trapped_chest/birch",
+      "required": false
+    },
+    {
+      "id": "tfc:wood/chest/blackwood",
+      "required": false
+    },
+    {
+      "id": "tfc:wood/trapped_chest/blackwood",
+      "required": false
+    },
+    {
+      "id": "tfc:wood/chest/douglas_fir",
+      "required": false
+    },
+    {
+      "id": "tfc:wood/trapped_chest/douglas_fir",
+      "required": false
+    },
+    {
+      "id": "tfc:wood/chest/hickory",
+      "required": false
+    },
+    {
+      "id": "tfc:wood/trapped_chest/hickory",
+      "required": false
+    },
+    {
+      "id": "tfc:wood/chest/kapok",
+      "required": false
+    },
+    {
+      "id": "tfc:wood/trapped_chest/kapok",
+      "required": false
+    },
+    {
+      "id": "tfc:wood/chest/mangrove",
+      "required": false
+    },
+    {
+      "id": "tfc:wood/trapped_chest/mangrove",
+      "required": false
+    },
+    {
+      "id": "tfc:wood/chest/maple",
+      "required": false
+    },
+    {
+      "id": "tfc:wood/trapped_chest/maple",
+      "required": false
+    },
+    {
+      "id": "tfc:wood/chest/oak",
+      "required": false
+    },
+    {
+      "id": "tfc:wood/trapped_chest/oak",
+      "required": false
+    },
+    {
+      "id": "tfc:wood/chest/palm",
+      "required": false
+    },
+    {
+      "id": "tfc:wood/trapped_chest/palm",
+      "required": false
+    },
+    {
+      "id": "tfc:wood/chest/pine",
+      "required": false
+    },
+    {
+      "id": "tfc:wood/trapped_chest/pine",
+      "required": false
+    },
+    {
+      "id": "tfc:wood/chest/rosewood",
+      "required": false
+    },
+    {
+      "id": "tfc:wood/trapped_chest/rosewood",
+      "required": false
+    },
+    {
+      "id": "tfc:wood/chest/sequoia",
+      "required": false
+    },
+    {
+      "id": "tfc:wood/trapped_chest/sequoia",
+      "required": false
+    },
+    {
+      "id": "tfc:wood/chest/spruce",
+      "required": false
+    },
+    {
+      "id": "tfc:wood/trapped_chest/spruce",
+      "required": false
+    },
+    {
+      "id": "tfc:wood/chest/sycamore",
+      "required": false
+    },
+    {
+      "id": "tfc:wood/trapped_chest/sycamore",
+      "required": false
+    },
+    {
+      "id": "tfc:wood/chest/cedar",
+      "required": false
+    },
+    {
+      "id": "tfc:wood/trapped_chest/cedar",
+      "required": false
+    },
+    {
+      "id": "tfc:wood/chest/willow",
+      "required": false
+    },
+    {
+      "id": "tfc:wood/trapped_chest/willow",
+      "required": false
+    },
+    {
+      "id": "afc:wood/chest/baobab",
+      "required": false
+    },
+    {
+      "id": "afc:wood/trapped_chest/baobab",
+      "required": false
+    },
+    {
+      "id": "afc:wood/chest/eucalyptus",
+      "required": false
+    },
+    {
+      "id": "afc:wood/trapped_chest/eucalyptus",
+      "required": false
+    },
+    {
+      "id": "afc:wood/chest/mahogany",
+      "required": false
+    },
+    {
+      "id": "afc:wood/trapped_chest/mahogany",
+      "required": false
+    },
+    {
+      "id": "afc:wood/chest/hevea",
+      "required": false
+    },
+    {
+      "id": "afc:wood/trapped_chest/hevea",
+      "required": false
+    },
+    {
+      "id": "afc:wood/chest/tualang",
+      "required": false
+    },
+    {
+      "id": "afc:wood/trapped_chest/tualang",
+      "required": false
+    },
+    {
+      "id": "afc:wood/chest/teak",
+      "required": false
+    },
+    {
+      "id": "afc:wood/trapped_chest/teak",
+      "required": false
+    },
+    {
+      "id": "afc:wood/chest/cypress",
+      "required": false
+    },
+    {
+      "id": "afc:wood/trapped_chest/cypress",
+      "required": false
+    },
+    {
+      "id": "afc:wood/chest/fig",
+      "required": false
+    },
+    {
+      "id": "afc:wood/trapped_chest/fig",
+      "required": false
+    },
+    {
+      "id": "afc:wood/chest/ironwood",
+      "required": false
+    },
+    {
+      "id": "afc:wood/trapped_chest/ironwood",
+      "required": false
+    },
+    {
+      "id": "afc:wood/chest/ike",
+      "required": false
+    },
+    {
+      "id": "afc:wood/trapped_chest/ike",
+      "required": false
+    },
+    {
+      "id": "beneath:wood/chest/crimson",
+      "required": false
+    },
+    {
+      "id": "beneath:wood/trapped_chest/crimson",
+      "required": false
+    },
+    {
+      "id": "beneath:wood/chest/warped",
+      "required": false
+    },
+    {
+      "id": "beneath:wood/trapped_chest/warped",
+      "required": false
+    },
+    {
+      "id": "ars_nouveau:archwood_chest",
+      "required": false
+    }
+  ]
+}

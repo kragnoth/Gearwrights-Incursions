@@ -1,0 +1,151 @@
+{
+  "parent": "minecraft:block/block",
+  "elements": [
+    {
+      "faces": {
+        "north": {
+          "texture": "#stem",
+          "uv": [
+            8.0,
+            8.0,
+            11.5,
+            11.5
+          ]
+        },
+        "south": {
+          "texture": "#stem",
+          "uv": [
+            8.0,
+            8.0,
+            11.5,
+            11.5
+          ]
+        }
+      },
+      "from": [
+        5.0,
+        18.0,
+        8.0
+      ],
+      "shade": false,
+      "to": [
+        11.0,
+        24.0,
+        8.0
+      ]
+    },
+    {
+      "faces": {
+        "east": {
+          "texture": "#stem",
+          "uv": [
+            8.0,
+            8.0,
+            11.5,
+            11.5
+          ]
+        },
+        "west": {
+          "texture": "#stem",
+          "uv": [
+            8.0,
+            8.0,
+            11.5,
+            11.5
+          ]
+        }
+      },
+      "from": [
+        8.0,
+        18.0,
+        5.0
+      ],
+      "shade": false,
+      "to": [
+        8.0,
+        24.0,
+        11.0
+      ]
+    },
+    {
+      "faces": {
+        "down": {
+          "texture": "#bean",
+          "tintindex": 0,
+          "uv": [
+            4.0,
+            0.0,
+            6.0,
+            2.0
+          ]
+        },
+        "east": {
+          "texture": "#bean",
+          "tintindex": 0,
+          "uv": [
+            4.0,
+            2.0,
+            6.0,
+            4.0
+          ]
+        },
+        "north": {
+          "texture": "#bean",
+          "tintindex": 0,
+          "uv": [
+            4.0,
+            2.0,
+            6.0,
+            4.0
+          ]
+        },
+        "south": {
+          "texture": "#bean",
+          "tintindex": 0,
+          "uv": [
+            4.0,
+            2.0,
+            6.0,
+            4.0
+          ]
+        },
+        "up": {
+          "texture": "#bean",
+          "tintindex": 0,
+          "uv": [
+            4.0,
+            0.0,
+            6.0,
+            2.0
+          ]
+        },
+        "west": {
+          "texture": "#bean",
+          "tintindex": 0,
+          "uv": [
+            4.0,
+            2.0,
+            6.0,
+            4.0
+          ]
+        }
+      },
+      "from": [
+        7.0,
+        20.0,
+        7.0
+      ],
+      "to": [
+        9.0,
+        22.0,
+        9.0
+      ]
+    }
+  ],
+  "render_type": "minecraft:cutout",
+  "textures": {
+    "bean": "thaumaturge:block/mana_pod_bean",
+    "particle": "thaumaturge:block/mana_pod_stem",
+    "stem": "thaumaturge:block/mana_pod_stem"
+  }
+}

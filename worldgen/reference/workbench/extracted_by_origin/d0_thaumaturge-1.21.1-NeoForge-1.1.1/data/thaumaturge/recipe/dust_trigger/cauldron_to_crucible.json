@@ -1,0 +1,12 @@
+{
+  "type": "thaumaturge:dust_trigger_simple",
+  "research": {
+    "entry": "thaumaturge:unlock_alchemy",
+    "stage": 0
+  },
+  "result": {
+    "count": 1,
+    "id": "thaumaturge:crucible"
+  },
+  "target": "minecraft:cauldron"
+}

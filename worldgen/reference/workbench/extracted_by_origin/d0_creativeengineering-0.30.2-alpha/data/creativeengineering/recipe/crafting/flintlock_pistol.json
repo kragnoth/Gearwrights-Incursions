@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "BMF",
+    " W "
+  ],
+  "key": {
+    "B": {
+      "item": "creativeengineering:iron_barrel"
+    },
+    "M": {
+      "tag": "c:nuggets/iron"
+    },
+    "F": {
+      "item": "minecraft:flint"
+    },
+    "W": {
+      "tag": "minecraft:planks"
+    }
+  },
+  "result": {
+    "id": "creativeengineering:flintlock_pistol",
+    "count": 1
+  }
+}

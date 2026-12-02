@@ -1,0 +1,16 @@
+{
+  "values": {
+    "thaumaturge:greatwood": {
+      "stripped_block": "thaumaturge:stripped_greatwood"
+    },
+    "thaumaturge:log_greatwood": {
+      "stripped_block": "thaumaturge:stripped_log_greatwood"
+    },
+    "thaumaturge:log_silverwood": {
+      "stripped_block": "thaumaturge:stripped_log_silverwood"
+    },
+    "thaumaturge:silverwood": {
+      "stripped_block": "thaumaturge:stripped_silverwood"
+    }
+  }
+}

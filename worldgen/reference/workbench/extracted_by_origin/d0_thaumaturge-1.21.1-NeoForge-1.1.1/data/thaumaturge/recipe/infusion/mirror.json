@@ -1,0 +1,42 @@
+{
+  "type": "thaumaturge:infusion",
+  "aspects": [
+    {
+      "amount": 25,
+      "aspect": "thaumaturge:motus"
+    },
+    {
+      "amount": 25,
+      "aspect": "thaumaturge:tenebrae"
+    },
+    {
+      "amount": 25,
+      "aspect": "thaumaturge:permutatio"
+    }
+  ],
+  "catalyst": {
+    "item": "thaumaturge:mirrored_glass"
+  },
+  "components": [
+    {
+      "tag": "c:ingots/gold"
+    },
+    {
+      "tag": "c:ingots/gold"
+    },
+    {
+      "tag": "c:ingots/gold"
+    },
+    {
+      "tag": "c:ender_pearls"
+    }
+  ],
+  "instability": 1,
+  "research": {
+    "entry": "thaumaturge:mirror"
+  },
+  "result": {
+    "count": 1,
+    "id": "thaumaturge:mirror"
+  }
+}

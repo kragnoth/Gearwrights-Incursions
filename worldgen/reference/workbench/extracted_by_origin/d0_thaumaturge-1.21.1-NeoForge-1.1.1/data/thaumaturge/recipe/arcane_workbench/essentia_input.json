@@ -1,0 +1,37 @@
+{
+  "type": "thaumaturge:arcane_workbench_shaped",
+  "crystals": [
+    {
+      "aspect": "thaumaturge:aer"
+    },
+    {
+      "aspect": "thaumaturge:aqua"
+    }
+  ],
+  "key": {
+    "B": {
+      "tag": "c:plates/brass"
+    },
+    "G": {
+      "item": "thaumaturge:alchemical_construct"
+    },
+    "I": {
+      "tag": "c:plates/iron"
+    },
+    "Q": {
+      "item": "minecraft:dispenser"
+    }
+  },
+  "pattern": [
+    "BQB",
+    "IGI"
+  ],
+  "research": {
+    "entry": "thaumaturge:essentia_transport"
+  },
+  "result": {
+    "count": 1,
+    "id": "thaumaturge:essentia_input"
+  },
+  "vis": 100
+}

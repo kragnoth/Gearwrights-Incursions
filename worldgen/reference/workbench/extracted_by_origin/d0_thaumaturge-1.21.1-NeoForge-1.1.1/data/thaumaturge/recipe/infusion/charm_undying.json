@@ -1,0 +1,25 @@
+{
+  "type": "thaumaturge:infusion",
+  "aspects": [
+    {
+      "amount": 25,
+      "aspect": "thaumaturge:victus"
+    }
+  ],
+  "catalyst": {
+    "item": "minecraft:totem_of_undying"
+  },
+  "components": [
+    {
+      "tag": "c:plates/brass"
+    }
+  ],
+  "instability": 2,
+  "research": {
+    "entry": "thaumaturge:charm_undying"
+  },
+  "result": {
+    "count": 1,
+    "id": "thaumaturge:charm_undying"
+  }
+}

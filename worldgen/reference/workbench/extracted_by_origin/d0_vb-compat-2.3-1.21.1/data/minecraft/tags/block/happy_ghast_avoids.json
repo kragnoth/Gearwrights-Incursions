@@ -1,0 +1,49 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "regions_unexplored:saguaro_cactus",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:barrel_cactus",
+      "required": false
+    },
+    {
+      "id": "atmospheric:barrel_cactus",
+      "required": false
+    },
+    {
+      "id": "atmospheric:yucca_flower",
+      "required": false
+    },
+    {
+      "id": "biomesoplenty:burning_blossom",
+      "required": false
+    },
+    {
+      "id": "biomesoplenty:bramble",
+      "required": false
+    },
+    {
+      "id": "biomeswevegone:barrel_cactus",
+      "required": false
+    },
+    {
+      "id": "biomeswevegone:mini_cactus",
+      "required": false
+    },
+    {
+      "id": "biomeswevegone:prickly_pear_cactus",
+      "required": false
+    },
+    {
+      "id": "biomeswevegone:carved_barrel_cactus",
+      "required": false
+    },
+    {
+      "id": "biomeswevegone:flowering_barrel_cactus",
+      "required": false
+    }
+  ]
+}

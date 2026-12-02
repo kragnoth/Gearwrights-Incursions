@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "half=top": {
+      "model": "environmental:block/white_wisteria_leaves_top"
+    },
+    "half=bottom": {
+      "model": "environmental:block/white_wisteria_leaves"
+    }
+  }
+}

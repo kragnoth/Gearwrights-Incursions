@@ -1,0 +1,54 @@
+{
+  "type": "thaumaturge:infusion",
+  "aspects": [
+    {
+      "amount": 30,
+      "aspect": "thaumaturge:herba"
+    },
+    {
+      "amount": 30,
+      "aspect": "thaumaturge:ordo"
+    },
+    {
+      "amount": 30,
+      "aspect": "thaumaturge:perditio"
+    }
+  ],
+  "catalyst": {
+    "item": "thaumaturge:thaumium_hoe"
+  },
+  "components": [
+    {
+      "type": "neoforge:components",
+      "components": {
+        "thaumaturge:crystal_aspect": {
+          "aspect": "thaumaturge:ordo"
+        }
+      },
+      "items": "thaumaturge:essentia_crystal"
+    },
+    {
+      "type": "neoforge:components",
+      "components": {
+        "thaumaturge:crystal_aspect": {
+          "aspect": "thaumaturge:perditio"
+        }
+      },
+      "items": "thaumaturge:essentia_crystal"
+    },
+    {
+      "tag": "c:nuggets/quartz"
+    },
+    {
+      "tag": "c:planks/greatwood"
+    }
+  ],
+  "instability": 1,
+  "research": {
+    "entry": "thaumaturge:elemental_tools"
+  },
+  "result": {
+    "count": 1,
+    "id": "thaumaturge:elemental_hoe"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "type": "thaumaturge:arcane_workbench_shaped",
+  "crystals": [
+    {
+      "amount": 2,
+      "aspect": "thaumaturge:aqua"
+    },
+    {
+      "amount": 2,
+      "aspect": "thaumaturge:ordo"
+    },
+    {
+      "aspect": "thaumaturge:aer"
+    }
+  ],
+  "key": {
+    "B": {
+      "item": "thaumaturge:bellows"
+    },
+    "G": {
+      "item": "minecraft:iron_bars"
+    },
+    "O": {
+      "item": "thaumaturge:filter"
+    },
+    "S": {
+      "item": "thaumaturge:stone_arcane_brick"
+    },
+    "T": {
+      "item": "thaumaturge:tube"
+    }
+  },
+  "pattern": [
+    " B ",
+    "GOG",
+    "STS"
+  ],
+  "research": {
+    "entry": "thaumaturge:flux_scrubber"
+  },
+  "result": {
+    "count": 1,
+    "id": "thaumaturge:flux_scrubber"
+  },
+  "vis": 200
+}

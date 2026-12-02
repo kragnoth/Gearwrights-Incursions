@@ -1,0 +1,11 @@
+{
+  "parent": "minecraft:block/block",
+  "faces": {
+    "up": {
+      "sheet": "thaumaturge:block/paving_stone_travel_ctm",
+      "texture": "thaumaturge:block/paving_stone_travel"
+    }
+  },
+  "loader": "thaumaturge:connected",
+  "model": "thaumaturge:block/paving_stone_travel"
+}

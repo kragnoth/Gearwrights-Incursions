@@ -1,0 +1,54 @@
+{
+  "type": "thaumaturge:infusion",
+  "aspects": [
+    {
+      "amount": 150,
+      "aspect": "thaumaturge:cognitio"
+    },
+    {
+      "amount": 50,
+      "aspect": "thaumaturge:vacuos"
+    },
+    {
+      "amount": 100,
+      "aspect": "thaumaturge:vinculum"
+    }
+  ],
+  "catalyst": {
+    "item": "thaumaturge:girdle_fancy"
+  },
+  "components": [
+    {
+      "tag": "c:gems/emerald"
+    },
+    {
+      "item": "minecraft:writable_book"
+    },
+    {
+      "tag": "c:gems/emerald"
+    },
+    {
+      "item": "minecraft:writable_book"
+    },
+    {
+      "tag": "c:gems/emerald"
+    },
+    {
+      "item": "minecraft:writable_book"
+    },
+    {
+      "tag": "c:gems/emerald"
+    },
+    {
+      "item": "minecraft:writable_book"
+    }
+  ],
+  "instability": 5,
+  "research": {
+    "entry": "thaumaturge:curiosity_band"
+  },
+  "result": {
+    "count": 1,
+    "id": "thaumaturge:curiosity_band"
+  }
+}

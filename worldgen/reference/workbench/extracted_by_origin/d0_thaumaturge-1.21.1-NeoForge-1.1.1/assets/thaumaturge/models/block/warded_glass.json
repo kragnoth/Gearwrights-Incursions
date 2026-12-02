@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/block",
+  "loader": "thaumaturge:connected_corners",
+  "particle": "thaumaturge:block/warded_glass",
+  "sprites": "thaumaturge:block/ward"
+}

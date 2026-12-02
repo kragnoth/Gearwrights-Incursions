@@ -1,0 +1,36 @@
+{
+  "parent": "minecraft:block/block",
+  "faces": {
+    "down": {
+      "framed": "thaumaturge:block/arcane_stone_1_framed",
+      "sheet": "thaumaturge:block/arcane_stone_1_ctm",
+      "texture": "thaumaturge:block/arcane_stone_1"
+    },
+    "east": {
+      "framed": "thaumaturge:block/arcane_stone_2_framed",
+      "sheet": "thaumaturge:block/arcane_stone_2_ctm",
+      "texture": "thaumaturge:block/arcane_stone_2"
+    },
+    "north": {
+      "framed": "thaumaturge:block/arcane_stone_3_framed",
+      "sheet": "thaumaturge:block/arcane_stone_3_ctm",
+      "texture": "thaumaturge:block/arcane_stone_3"
+    },
+    "south": {
+      "framed": "thaumaturge:block/arcane_stone_3_framed",
+      "sheet": "thaumaturge:block/arcane_stone_3_ctm",
+      "texture": "thaumaturge:block/arcane_stone_3"
+    },
+    "up": {
+      "framed": "thaumaturge:block/arcane_stone_1_framed",
+      "sheet": "thaumaturge:block/arcane_stone_1_ctm",
+      "texture": "thaumaturge:block/arcane_stone_1"
+    },
+    "west": {
+      "framed": "thaumaturge:block/arcane_stone_2_framed",
+      "sheet": "thaumaturge:block/arcane_stone_2_ctm",
+      "texture": "thaumaturge:block/arcane_stone_2"
+    }
+  },
+  "loader": "thaumaturge:connected"
+}

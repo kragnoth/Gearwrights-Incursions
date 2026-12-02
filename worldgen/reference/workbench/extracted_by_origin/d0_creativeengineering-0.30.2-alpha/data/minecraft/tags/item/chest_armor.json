@@ -1,0 +1,16 @@
+{
+  "replace": false,
+  "values": [
+    "creativeengineering:blister_steel_chestplate",
+    "creativeengineering:scrapwright_rig_chestplate",
+    "creativeengineering:prospectors_kit_chestplate",
+    "creativeengineering:millwright_harness_chestplate",
+    "creativeengineering:foundry_plate_chestplate",
+    "creativeengineering:refinery_hazard_suit_chestplate",
+    "creativeengineering:salvage_diver_chestplate",
+    "creativeengineering:trench_kit_chestplate",
+    "creativeengineering:fogwalker_chestplate",
+    "creativeengineering:penitents_cage_chestplate",
+    "creativeengineering:night_choir_chestplate"
+  ]
+}

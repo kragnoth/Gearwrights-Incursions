@@ -1,0 +1,86 @@
+{
+  "credit": "Model and texture from Scorched Guns 2 by Ribs498 (GPL-3.0-or-later), modified by Kragnoth 2026-11",
+  "textures": {
+    "stan_mag_1": "creativeengineering:item/gun/nailer",
+    "particle": "creativeengineering:item/gun/nailer"
+  },
+  "elements": [
+    {
+      "from": [
+        7.51,
+        -2.82508,
+        8.5686
+      ],
+      "to": [
+        8.51,
+        4.67492,
+        10.5686
+      ],
+      "rotation": {
+        "angle": 0,
+        "axis": "y",
+        "origin": [
+          7.51,
+          0.67492,
+          11.5686
+        ]
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            0.75,
+            5.25,
+            1,
+            7.125
+          ],
+          "texture": "#stan_mag_1"
+        },
+        "east": {
+          "uv": [
+            0,
+            2,
+            0.5,
+            3.875
+          ],
+          "texture": "#stan_mag_1"
+        },
+        "south": {
+          "uv": [
+            1.5,
+            5.25,
+            1.75,
+            7.125
+          ],
+          "texture": "#stan_mag_1"
+        },
+        "west": {
+          "uv": [
+            0.5,
+            2,
+            1,
+            3.875
+          ],
+          "texture": "#stan_mag_1"
+        },
+        "up": {
+          "uv": [
+            3.5,
+            2,
+            3.25,
+            1.5
+          ],
+          "texture": "#stan_mag_1"
+        },
+        "down": {
+          "uv": [
+            6.5,
+            1,
+            6.25,
+            1.5
+          ],
+          "texture": "#stan_mag_1"
+        }
+      }
+    }
+  ]
+}

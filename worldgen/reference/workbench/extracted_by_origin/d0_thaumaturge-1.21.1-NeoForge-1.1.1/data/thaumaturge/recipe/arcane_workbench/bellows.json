@@ -1,0 +1,32 @@
+{
+  "type": "thaumaturge:arcane_workbench_shaped",
+  "crystals": [
+    {
+      "aspect": "thaumaturge:aer"
+    }
+  ],
+  "key": {
+    "I": {
+      "tag": "c:ingots/iron"
+    },
+    "L": {
+      "tag": "c:leathers"
+    },
+    "P": {
+      "tag": "minecraft:planks"
+    }
+  },
+  "pattern": [
+    "PP ",
+    "LLI",
+    "PP "
+  ],
+  "research": {
+    "entry": "thaumaturge:bellows"
+  },
+  "result": {
+    "count": 1,
+    "id": "thaumaturge:bellows"
+  },
+  "vis": 25
+}

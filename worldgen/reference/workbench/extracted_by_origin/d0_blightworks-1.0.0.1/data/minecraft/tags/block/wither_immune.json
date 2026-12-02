@@ -1,0 +1,20 @@
+{
+  "replace": false,
+  "values": [
+    "blightworks:grave_loam",
+    "blightworks:low_shaft",
+    "blightworks:low_gear",
+    "blightworks:low_belt",
+    "blightworks:grinder_head",
+    "blightworks:blackout_glass",
+    "blightworks:blackout_glass_pane",
+    "blightworks:blackout_glass_door",
+    "blightworks:blackout_glass_trapdoor",
+    "blightworks:lapis_light",
+    "blightworks:lapis_lamp",
+    "blightworks:inverted_lapis_lamp",
+    "blightworks:slime_loam",
+    "blightworks:magma_loam",
+    "blightworks:ender_loam"
+  ]
+}

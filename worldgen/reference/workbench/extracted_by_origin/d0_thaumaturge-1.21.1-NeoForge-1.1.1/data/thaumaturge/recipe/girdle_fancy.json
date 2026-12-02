@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "G": {
+      "tag": "c:gems/diamond"
+    },
+    "I": {
+      "tag": "c:ingots/gold"
+    },
+    "L": {
+      "tag": "c:leathers"
+    }
+  },
+  "pattern": [
+    " L ",
+    "LGL",
+    " I "
+  ],
+  "result": {
+    "count": 1,
+    "id": "thaumaturge:girdle_fancy"
+  }
+}

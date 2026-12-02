@@ -1,0 +1,28 @@
+{
+  "multipart": [
+    {
+      "when": {
+        "top": "false"
+      },
+      "apply": {
+        "model": "environmental:block/dwarf_spruce_torch"
+      }
+    },
+    {
+      "when": {
+        "top": "true"
+      },
+      "apply": {
+        "model": "environmental:block/dwarf_spruce_top_torch"
+      }
+    },
+    {
+      "when": {
+        "star": "true"
+      },
+      "apply": {
+        "model": "environmental:block/dwarf_spruce_star"
+      }
+    }
+  ]
+}

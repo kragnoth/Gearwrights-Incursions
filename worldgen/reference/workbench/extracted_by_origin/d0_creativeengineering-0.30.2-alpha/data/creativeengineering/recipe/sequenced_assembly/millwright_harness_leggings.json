@@ -1,0 +1,111 @@
+{
+  "type": "create:sequenced_assembly",
+  "ingredient": {
+    "item": "minecraft:leather_leggings"
+  },
+  "loops": 1,
+  "results": [
+    {
+      "id": "creativeengineering:millwright_harness_leggings"
+    }
+  ],
+  "sequence": [
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "creativeengineering:incomplete_armour"
+        },
+        {
+          "item": "create:cogwheel"
+        }
+      ],
+      "results": [
+        {
+          "id": "creativeengineering:incomplete_armour"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "creativeengineering:incomplete_armour"
+        },
+        {
+          "item": "creativeengineering:steel_mechanism"
+        }
+      ],
+      "results": [
+        {
+          "id": "creativeengineering:incomplete_armour"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "creativeengineering:incomplete_armour"
+        },
+        {
+          "tag": "c:plates/blister_steel"
+        }
+      ],
+      "results": [
+        {
+          "id": "creativeengineering:incomplete_armour"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "creativeengineering:incomplete_armour"
+        },
+        {
+          "item": "creativeengineering:rivet"
+        }
+      ],
+      "results": [
+        {
+          "id": "creativeengineering:incomplete_armour"
+        }
+      ]
+    },
+    {
+      "type": "create:pressing",
+      "ingredients": [
+        {
+          "item": "creativeengineering:incomplete_armour"
+        }
+      ],
+      "results": [
+        {
+          "id": "creativeengineering:incomplete_armour"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "creativeengineering:incomplete_armour"
+        },
+        {
+          "item": "creativeengineering:workshop_blueprint"
+        }
+      ],
+      "results": [
+        {
+          "id": "creativeengineering:incomplete_armour"
+        }
+      ],
+      "keep_held_item": true
+    }
+  ],
+  "transitional_item": {
+    "id": "creativeengineering:incomplete_armour"
+  }
+}

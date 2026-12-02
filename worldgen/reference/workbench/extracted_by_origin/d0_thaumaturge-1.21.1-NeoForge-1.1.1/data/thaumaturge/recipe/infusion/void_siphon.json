@@ -1,0 +1,52 @@
+{
+  "type": "thaumaturge:infusion",
+  "aspects": [
+    {
+      "amount": 50,
+      "aspect": "thaumaturge:alienis"
+    },
+    {
+      "amount": 50,
+      "aspect": "thaumaturge:perditio"
+    },
+    {
+      "amount": 100,
+      "aspect": "thaumaturge:vacuos"
+    },
+    {
+      "amount": 50,
+      "aspect": "thaumaturge:fabrico"
+    }
+  ],
+  "catalyst": {
+    "tag": "c:storage_blocks/void_metal"
+  },
+  "components": [
+    {
+      "item": "thaumaturge:stone_arcane"
+    },
+    {
+      "item": "thaumaturge:stone_arcane"
+    },
+    {
+      "item": "thaumaturge:mechanism_complex"
+    },
+    {
+      "tag": "c:plates/brass"
+    },
+    {
+      "tag": "c:plates/brass"
+    },
+    {
+      "tag": "c:nether_stars"
+    }
+  ],
+  "instability": 7,
+  "research": {
+    "entry": "thaumaturge:void_siphon"
+  },
+  "result": {
+    "count": 1,
+    "id": "thaumaturge:void_siphon"
+  }
+}

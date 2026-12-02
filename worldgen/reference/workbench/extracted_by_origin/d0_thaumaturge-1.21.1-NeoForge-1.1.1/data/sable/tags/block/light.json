@@ -1,0 +1,19 @@
+{
+  "values": [
+    "thaumaturge:hungry_chest",
+    "thaumaturge:table_wood",
+    "thaumaturge:research_table",
+    "thaumaturge:arcane_workbench",
+    "thaumaturge:loot_crate_common",
+    "thaumaturge:loot_crate_uncommon",
+    "thaumaturge:loot_crate_rare",
+    "thaumaturge:tube_buffer",
+    "thaumaturge:crystal_aer",
+    "thaumaturge:crystal_ignis",
+    "thaumaturge:crystal_aqua",
+    "thaumaturge:crystal_terra",
+    "thaumaturge:crystal_ordo",
+    "thaumaturge:crystal_perditio",
+    "thaumaturge:crystal_vitium"
+  ]
+}

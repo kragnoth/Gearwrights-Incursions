@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "thaumaturge:item/crimson_ranger_chest",
+    "layer1": "thaumaturge:item/crimson_ranger_chest_cloth"
+  }
+}

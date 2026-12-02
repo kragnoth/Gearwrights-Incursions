@@ -1,0 +1,287 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "iron": "create:block/industrial_iron_block",
+    "iron_top": "create:block/industrial_iron_block_top",
+    "dark": "create:block/dark_metal_block",
+    "casing": "create:block/railway_casing",
+    "brass": "create:block/brass_block",
+    "shaft": "create:block/axis",
+    "shaft_end": "create:block/axis_top",
+    "particle": "create:block/industrial_iron_block"
+  },
+  "elements": [
+    {
+      "from": [
+        3,
+        20,
+        7.5
+      ],
+      "to": [
+        13,
+        21,
+        9
+      ],
+      "faces": {
+        "north": {
+          "texture": "#iron",
+          "uv": [
+            3,
+            11,
+            13,
+            12
+          ]
+        },
+        "south": {
+          "texture": "#iron",
+          "uv": [
+            3,
+            11,
+            13,
+            12
+          ]
+        },
+        "east": {
+          "texture": "#iron",
+          "uv": [
+            7,
+            11,
+            8.5,
+            12
+          ]
+        },
+        "west": {
+          "texture": "#iron",
+          "uv": [
+            7.5,
+            11,
+            9,
+            12
+          ]
+        },
+        "up": {
+          "texture": "#iron_top",
+          "uv": [
+            3,
+            7.5,
+            13,
+            9
+          ]
+        },
+        "down": {
+          "texture": "#iron",
+          "uv": [
+            3,
+            7,
+            13,
+            8.5
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        7.25,
+        19.75,
+        7
+      ],
+      "to": [
+        8.75,
+        21.25,
+        9.5
+      ],
+      "faces": {
+        "north": {
+          "texture": "#shaft",
+          "uv": [
+            7.25,
+            10.75,
+            8.75,
+            12.25
+          ]
+        },
+        "south": {
+          "texture": "#shaft",
+          "uv": [
+            7.25,
+            10.75,
+            8.75,
+            12.25
+          ]
+        },
+        "east": {
+          "texture": "#shaft_end",
+          "uv": [
+            6.5,
+            10.75,
+            9,
+            12.25
+          ]
+        },
+        "west": {
+          "texture": "#shaft_end",
+          "uv": [
+            7,
+            10.75,
+            9.5,
+            12.25
+          ]
+        },
+        "up": {
+          "texture": "#shaft",
+          "uv": [
+            7.25,
+            7,
+            8.75,
+            9.5
+          ]
+        },
+        "down": {
+          "texture": "#shaft",
+          "uv": [
+            7.25,
+            6.5,
+            8.75,
+            9
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        3,
+        19.5,
+        7.75
+      ],
+      "to": [
+        4.5,
+        20,
+        8.75
+      ],
+      "faces": {
+        "north": {
+          "texture": "#brass",
+          "uv": [
+            11.5,
+            12,
+            13,
+            12.5
+          ]
+        },
+        "south": {
+          "texture": "#brass",
+          "uv": [
+            3,
+            12,
+            4.5,
+            12.5
+          ]
+        },
+        "east": {
+          "texture": "#brass",
+          "uv": [
+            7.25,
+            12,
+            8.25,
+            12.5
+          ]
+        },
+        "west": {
+          "texture": "#brass",
+          "uv": [
+            7.75,
+            12,
+            8.75,
+            12.5
+          ]
+        },
+        "up": {
+          "texture": "#brass",
+          "uv": [
+            3,
+            7.75,
+            4.5,
+            8.75
+          ]
+        },
+        "down": {
+          "texture": "#brass",
+          "uv": [
+            3,
+            7.25,
+            4.5,
+            8.25
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        11.5,
+        19.5,
+        7.75
+      ],
+      "to": [
+        13,
+        20,
+        8.75
+      ],
+      "faces": {
+        "north": {
+          "texture": "#brass",
+          "uv": [
+            3,
+            12,
+            4.5,
+            12.5
+          ]
+        },
+        "south": {
+          "texture": "#brass",
+          "uv": [
+            11.5,
+            12,
+            13,
+            12.5
+          ]
+        },
+        "east": {
+          "texture": "#brass",
+          "uv": [
+            7.25,
+            12,
+            8.25,
+            12.5
+          ]
+        },
+        "west": {
+          "texture": "#brass",
+          "uv": [
+            7.75,
+            12,
+            8.75,
+            12.5
+          ]
+        },
+        "up": {
+          "texture": "#brass",
+          "uv": [
+            11.5,
+            7.75,
+            13,
+            8.75
+          ]
+        },
+        "down": {
+          "texture": "#brass",
+          "uv": [
+            11.5,
+            7.25,
+            13,
+            8.25
+          ]
+        }
+      }
+    }
+  ]
+}

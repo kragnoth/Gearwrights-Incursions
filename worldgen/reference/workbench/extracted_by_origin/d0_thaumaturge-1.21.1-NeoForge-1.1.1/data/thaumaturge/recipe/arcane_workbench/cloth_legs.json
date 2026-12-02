@@ -1,0 +1,22 @@
+{
+  "type": "thaumaturge:arcane_workbench_shaped",
+  "crystals": [],
+  "key": {
+    "I": {
+      "item": "thaumaturge:fabric"
+    }
+  },
+  "pattern": [
+    "III",
+    "I I",
+    "I I"
+  ],
+  "research": {
+    "entry": "thaumaturge:unlock_infusion"
+  },
+  "result": {
+    "count": 1,
+    "id": "thaumaturge:cloth_legs"
+  },
+  "vis": 100
+}

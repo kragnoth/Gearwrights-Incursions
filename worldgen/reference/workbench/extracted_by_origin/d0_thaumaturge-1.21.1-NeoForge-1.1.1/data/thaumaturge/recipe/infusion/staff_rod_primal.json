@@ -1,0 +1,70 @@
+{
+  "type": "thaumaturge:infusion",
+  "aspects": [
+    {
+      "amount": 32,
+      "aspect": "thaumaturge:aer"
+    },
+    {
+      "amount": 32,
+      "aspect": "thaumaturge:ignis"
+    },
+    {
+      "amount": 32,
+      "aspect": "thaumaturge:aqua"
+    },
+    {
+      "amount": 32,
+      "aspect": "thaumaturge:terra"
+    },
+    {
+      "amount": 32,
+      "aspect": "thaumaturge:ordo"
+    },
+    {
+      "amount": 32,
+      "aspect": "thaumaturge:perditio"
+    },
+    {
+      "amount": 64,
+      "aspect": "thaumaturge:praecantatio"
+    }
+  ],
+  "catalyst": {
+    "item": "thaumaturge:wand_rod_silverwood"
+  },
+  "components": [
+    {
+      "item": "thaumaturge:primal_charm"
+    },
+    {
+      "item": "thaumaturge:wand_rod_obsidian"
+    },
+    {
+      "item": "thaumaturge:wand_rod_ice"
+    },
+    {
+      "item": "thaumaturge:wand_rod_quartz"
+    },
+    {
+      "item": "thaumaturge:primal_charm"
+    },
+    {
+      "item": "thaumaturge:wand_rod_reed"
+    },
+    {
+      "item": "thaumaturge:wand_rod_blaze"
+    },
+    {
+      "item": "thaumaturge:wand_rod_bone"
+    }
+  ],
+  "instability": 8,
+  "research": {
+    "entry": "thaumaturge:staff_primal"
+  },
+  "result": {
+    "count": 1,
+    "id": "thaumaturge:staff_rod_primal"
+  }
+}

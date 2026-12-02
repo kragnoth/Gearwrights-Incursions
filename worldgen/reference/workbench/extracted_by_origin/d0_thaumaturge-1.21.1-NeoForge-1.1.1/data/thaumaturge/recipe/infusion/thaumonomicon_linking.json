@@ -1,0 +1,43 @@
+{
+  "type": "thaumaturge:infusion",
+  "aspects": [
+    {
+      "amount": 40,
+      "aspect": "thaumaturge:cognitio"
+    },
+    {
+      "amount": 20,
+      "aspect": "thaumaturge:sensus"
+    },
+    {
+      "amount": 10,
+      "aspect": "thaumaturge:alienis"
+    }
+  ],
+  "catalyst": {
+    "item": "thaumaturge:thaumonomicon_sharing"
+  },
+  "components": [
+    {
+      "item": "thaumaturge:void_seed"
+    },
+    {
+      "item": "thaumaturge:brain"
+    },
+    {
+      "item": "thaumaturge:void_seed"
+    },
+    {
+      "item": "minecraft:ender_eye"
+    }
+  ],
+  "instability": 2,
+  "research": {
+    "entry": "thaumaturge:link_book",
+    "stage": 1
+  },
+  "result": {
+    "count": 1,
+    "id": "thaumaturge:thaumonomicon_linking"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "values": [
+    "thaumaturge:stone_arcane",
+    "thaumaturge:stone_ancient",
+    "thaumaturge:stone_ancient_rock",
+    "thaumaturge:stone_porous",
+    "thaumaturge:eldritch_stone",
+    "thaumaturge:eldritch_stone_inert",
+    "thaumaturge:eldritch_rock",
+    "thaumaturge:taint_rock",
+    "thaumaturge:obsidian_tile",
+    "thaumaturge:obsidian_totem",
+    "thaumaturge:obsidian_totem_charged",
+    "thaumaturge:alchemical_construct",
+    "thaumaturge:advanced_alchemical_construct"
+  ]
+}

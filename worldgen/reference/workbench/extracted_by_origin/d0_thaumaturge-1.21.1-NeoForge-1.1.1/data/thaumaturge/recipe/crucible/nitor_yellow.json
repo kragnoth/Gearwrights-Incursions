@@ -1,0 +1,28 @@
+{
+  "type": "thaumaturge:crucible",
+  "aspects": [
+    {
+      "amount": 10,
+      "aspect": "thaumaturge:potentia"
+    },
+    {
+      "amount": 10,
+      "aspect": "thaumaturge:ignis"
+    },
+    {
+      "amount": 10,
+      "aspect": "thaumaturge:lux"
+    }
+  ],
+  "catalyst": {
+    "tag": "c:dusts/glowstone"
+  },
+  "research": {
+    "entry": "thaumaturge:unlock_alchemy",
+    "stage": 2
+  },
+  "result": {
+    "count": 1,
+    "id": "thaumaturge:nitor_yellow"
+  }
+}

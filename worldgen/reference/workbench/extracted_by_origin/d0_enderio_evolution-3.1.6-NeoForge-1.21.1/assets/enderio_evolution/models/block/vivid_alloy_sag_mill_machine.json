@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "down": "enderio_evolution:block/standard_machine/machine_bottom",
+    "east": "enderio_evolution:block/standard_machine/machine_side",
+    "north": "enderio_evolution:block/sag_mill/vivid_alloy_sag_mill_front",
+    "particle": "enderio_evolution:block/sag_mill/vivid_alloy_sag_mill_front",
+    "south": "enderio_evolution:block/standard_machine/machine_back",
+    "up": "enderio_evolution:block/standard_machine/machine_top",
+    "west": "enderio_evolution:block/standard_machine/machine_side"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "type": "minecraft:random_selector",
+  "config": {
+    "default": {
+      "feature": "thaumaturge:magical_cave_bush",
+      "placement": []
+    },
+    "features": [
+      {
+        "chance": 0.10833333,
+        "feature": {
+          "feature": "thaumaturge:silverwood_tree_cave",
+          "placement": []
+        }
+      },
+      {
+        "chance": 0.10833333,
+        "feature": {
+          "feature": "thaumaturge:magical_cave_greatwood_tree",
+          "placement": []
+        }
+      },
+      {
+        "chance": 0.7,
+        "feature": {
+          "feature": "thaumaturge:oak_tree",
+          "placement": []
+        }
+      }
+    ]
+  }
+}

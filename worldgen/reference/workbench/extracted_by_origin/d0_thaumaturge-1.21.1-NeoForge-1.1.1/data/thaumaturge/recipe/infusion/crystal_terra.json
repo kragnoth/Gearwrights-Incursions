@@ -1,0 +1,41 @@
+{
+  "type": "thaumaturge:infusion",
+  "aspects": [
+    {
+      "amount": 10,
+      "aspect": "thaumaturge:terra"
+    },
+    {
+      "amount": 10,
+      "aspect": "thaumaturge:vitreus"
+    },
+    {
+      "amount": 5,
+      "aspect": "thaumaturge:vinculum"
+    }
+  ],
+  "catalyst": {
+    "type": "neoforge:components",
+    "components": {
+      "thaumaturge:crystal_aspect": {
+        "aspect": "thaumaturge:terra"
+      }
+    },
+    "items": "thaumaturge:essentia_crystal"
+  },
+  "components": [
+    {
+      "tag": "c:seeds/wheat"
+    },
+    {
+      "item": "thaumaturge:salis_mundus"
+    }
+  ],
+  "research": {
+    "entry": "thaumaturge:crystal_farmer"
+  },
+  "result": {
+    "count": 1,
+    "id": "thaumaturge:crystal_terra"
+  }
+}

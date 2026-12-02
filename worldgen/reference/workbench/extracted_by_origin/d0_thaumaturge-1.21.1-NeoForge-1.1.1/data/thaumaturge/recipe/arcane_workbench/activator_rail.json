@@ -1,0 +1,17 @@
+{
+  "type": "thaumaturge:arcane_workbench_shapeless",
+  "crystals": [],
+  "ingredients": [
+    {
+      "item": "minecraft:activator_rail"
+    }
+  ],
+  "research": {
+    "entry": "thaumaturge:first_steps"
+  },
+  "result": {
+    "count": 1,
+    "id": "thaumaturge:activator_rail"
+  },
+  "vis": 10
+}

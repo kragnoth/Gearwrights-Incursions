@@ -1,0 +1,42 @@
+{
+  "type": "thaumaturge:infusion",
+  "aspects": [
+    {
+      "amount": 25,
+      "aspect": "thaumaturge:motus"
+    },
+    {
+      "amount": 25,
+      "aspect": "thaumaturge:aqua"
+    },
+    {
+      "amount": 25,
+      "aspect": "thaumaturge:permutatio"
+    }
+  ],
+  "catalyst": {
+    "item": "thaumaturge:mirrored_glass"
+  },
+  "components": [
+    {
+      "tag": "c:ingots/iron"
+    },
+    {
+      "tag": "c:ingots/iron"
+    },
+    {
+      "tag": "c:ingots/iron"
+    },
+    {
+      "tag": "c:ender_pearls"
+    }
+  ],
+  "instability": 2,
+  "research": {
+    "entry": "thaumaturge:mirror_essentia"
+  },
+  "result": {
+    "count": 1,
+    "id": "thaumaturge:mirror_essentia"
+  }
+}

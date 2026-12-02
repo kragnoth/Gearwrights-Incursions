@@ -1,0 +1,14 @@
+{
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "item/light_gray_bundle_open"
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "filled": 1e-07
+      },
+      "model": "item/light_gray_bundle_filled"
+    }
+  ]
+}

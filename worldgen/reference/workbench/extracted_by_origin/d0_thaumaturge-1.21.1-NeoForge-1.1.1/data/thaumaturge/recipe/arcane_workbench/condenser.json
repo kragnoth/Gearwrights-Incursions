@@ -1,0 +1,47 @@
+{
+  "type": "thaumaturge:arcane_workbench_shaped",
+  "crystals": [
+    {
+      "amount": 5,
+      "aspect": "thaumaturge:aer"
+    },
+    {
+      "amount": 5,
+      "aspect": "thaumaturge:aqua"
+    },
+    {
+      "amount": 5,
+      "aspect": "thaumaturge:perditio"
+    }
+  ],
+  "key": {
+    "B": {
+      "tag": "c:plates/brass"
+    },
+    "C": {
+      "item": "thaumaturge:morphic_resonator"
+    },
+    "M": {
+      "item": "thaumaturge:mechanism_complex"
+    },
+    "T": {
+      "item": "thaumaturge:tube"
+    },
+    "W": {
+      "tag": "minecraft:planks"
+    }
+  },
+  "pattern": [
+    "BCB",
+    "WMW",
+    "BTB"
+  ],
+  "research": {
+    "entry": "thaumaturge:flux_cleanup"
+  },
+  "result": {
+    "count": 1,
+    "id": "thaumaturge:condenser"
+  },
+  "vis": 500
+}

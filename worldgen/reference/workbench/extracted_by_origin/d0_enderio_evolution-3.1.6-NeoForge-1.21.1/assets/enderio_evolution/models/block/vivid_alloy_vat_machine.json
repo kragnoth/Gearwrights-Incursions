@@ -1,0 +1,129 @@
+{
+  "elements": [
+    {
+      "faces": {
+        "down": {
+          "texture": "#bottom"
+        },
+        "north": {
+          "texture": "#front"
+        },
+        "south": {
+          "texture": "#back"
+        },
+        "up": {
+          "texture": "#top"
+        }
+      },
+      "from": [
+        7,
+        0,
+        0
+      ],
+      "to": [
+        9,
+        4,
+        16
+      ]
+    },
+    {
+      "faces": {
+        "down": {
+          "texture": "#bottom"
+        },
+        "east": {
+          "texture": "#side"
+        },
+        "north": {
+          "texture": "#front"
+        },
+        "south": {
+          "texture": "#back"
+        },
+        "up": {
+          "texture": "#vat_top"
+        },
+        "west": {
+          "texture": "#side"
+        }
+      },
+      "from": [
+        0,
+        0,
+        0
+      ],
+      "to": [
+        7,
+        16,
+        16
+      ]
+    },
+    {
+      "faces": {
+        "down": {
+          "texture": "#bottom"
+        },
+        "east": {
+          "texture": "#side"
+        },
+        "north": {
+          "texture": "#front"
+        },
+        "south": {
+          "texture": "#back"
+        },
+        "up": {
+          "texture": "#vat_top"
+        },
+        "west": {
+          "texture": "#side"
+        }
+      },
+      "from": [
+        9,
+        0,
+        0
+      ],
+      "to": [
+        16,
+        16,
+        16
+      ]
+    },
+    {
+      "faces": {
+        "down": {
+          "texture": "#bottom"
+        },
+        "north": {
+          "texture": "#front"
+        },
+        "south": {
+          "texture": "#back"
+        },
+        "up": {
+          "texture": "#vat_top"
+        }
+      },
+      "from": [
+        7,
+        5,
+        4
+      ],
+      "to": [
+        9,
+        15,
+        12
+      ]
+    }
+  ],
+  "textures": {
+    "back": "enderio_evolution:block/vat/vivid_alloy_vat_back",
+    "bottom": "enderio_evolution:block/vat/machine_bottom",
+    "front": "enderio_evolution:block/vat/vivid_alloy_vat_front",
+    "particle": "enderio_evolution:block/vat/machine_side",
+    "side": "enderio_evolution:block/vat/machine_side",
+    "top": "enderio_evolution:block/vat/machine_top",
+    "vat_top": "enderio_evolution:block/vat/machine_vat_top"
+  }
+}

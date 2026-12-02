@@ -1,0 +1,19 @@
+{
+  "type": "lithostitched:weighted_selector",
+  "config": {
+    "features": [
+      {
+        "feature": "regions_unexplored:special/blue_magnolia",
+        "placement": []
+      },
+      {
+        "feature": "regions_unexplored:special/pink_magnolia",
+        "placement": []
+      },
+      {
+        "feature": "regions_unexplored:special/white_magnolia",
+        "placement": []
+      }
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "values": [
+    "regions_unexplored:tall_dead_grass",
+    "regions_unexplored:frozen_grass",
+    "regions_unexplored:bladed_grass",
+    "regions_unexplored:short_sandy_grass",
+    "regions_unexplored:short_red_sandy_grass",
+    "regions_unexplored:tall_sandy_grass",
+    "regions_unexplored:tall_red_sandy_grass",
+    "regions_unexplored:short_dead_grass",
+    "regions_unexplored:bladed_tall_grass",
+    "regions_unexplored:clover",
+    "regions_unexplored:maple_leaf_litter",
+    "regions_unexplored:orange_maple_leaf_litter",
+    "regions_unexplored:red_maple_leaf_litter",
+    "regions_unexplored:silver_birch_leaf_litter",
+    "regions_unexplored:grass_sprouts",
+    "regions_unexplored:windswept_grass",
+    "regions_unexplored:prismoss_sprout",
+    "regions_unexplored:redstone_bud",
+    "regions_unexplored:elephant_ear"
+  ]
+}

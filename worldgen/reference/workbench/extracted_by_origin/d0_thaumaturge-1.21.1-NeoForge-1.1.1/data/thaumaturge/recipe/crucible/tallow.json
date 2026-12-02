@@ -1,0 +1,19 @@
+{
+  "type": "thaumaturge:crucible",
+  "aspects": [
+    {
+      "aspect": "thaumaturge:ignis"
+    }
+  ],
+  "catalyst": {
+    "item": "minecraft:rotten_flesh"
+  },
+  "research": {
+    "entry": "thaumaturge:hedge_alchemy",
+    "stage": 0
+  },
+  "result": {
+    "count": 1,
+    "id": "thaumaturge:tallow"
+  }
+}

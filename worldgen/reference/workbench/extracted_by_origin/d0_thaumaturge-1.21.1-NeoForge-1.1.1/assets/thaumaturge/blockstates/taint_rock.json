@@ -1,0 +1,26 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "thaumaturge:block/taint_rock",
+        "weight": 1
+      },
+      {
+        "model": "thaumaturge:block/taint_rock",
+        "weight": 1,
+        "x": 90
+      },
+      {
+        "model": "thaumaturge:block/taint_rock",
+        "weight": 1,
+        "y": 90
+      },
+      {
+        "model": "thaumaturge:block/taint_rock",
+        "weight": 1,
+        "x": 90,
+        "y": 90
+      }
+    ]
+  }
+}

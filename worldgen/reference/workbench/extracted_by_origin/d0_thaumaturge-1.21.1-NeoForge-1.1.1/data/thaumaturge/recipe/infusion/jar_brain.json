@@ -1,0 +1,42 @@
+{
+  "type": "thaumaturge:infusion",
+  "aspects": [
+    {
+      "amount": 25,
+      "aspect": "thaumaturge:cognitio"
+    },
+    {
+      "amount": 25,
+      "aspect": "thaumaturge:sensus"
+    },
+    {
+      "amount": 25,
+      "aspect": "thaumaturge:exanimis"
+    }
+  ],
+  "catalyst": {
+    "item": "thaumaturge:jar_normal"
+  },
+  "components": [
+    {
+      "item": "thaumaturge:brain"
+    },
+    {
+      "item": "minecraft:spider_eye"
+    },
+    {
+      "tag": "c:buckets/water"
+    },
+    {
+      "item": "minecraft:spider_eye"
+    }
+  ],
+  "instability": 4,
+  "research": {
+    "entry": "thaumaturge:jar_brain"
+  },
+  "result": {
+    "count": 1,
+    "id": "thaumaturge:jar_brain"
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "credit": "Model and texture from Scorched Guns 2 by Ribs498 (GPL-3.0-or-later), modified by Kragnoth 2026-11",
+  "textures": {
+    "hammer_8": "creativeengineering:item/gun/blunderbuss",
+    "particle": "creativeengineering:item/gun/blunderbuss"
+  },
+  "elements": [
+    {
+      "from": [
+        8.955,
+        3.14328,
+        14.47875
+      ],
+      "to": [
+        8.955,
+        4.79328,
+        16.38625
+      ],
+      "rotation": {
+        "angle": -45,
+        "axis": "x",
+        "origin": [
+          8.7875,
+          3.96828,
+          14.3575
+        ]
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            0,
+            0,
+            0.75
+          ],
+          "texture": "#hammer_8"
+        },
+        "east": {
+          "uv": [
+            6.5,
+            7.5,
+            7.5,
+            8.25
+          ],
+          "texture": "#hammer_8"
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            0,
+            0.75
+          ],
+          "texture": "#hammer_8",
+          "cullface": "south"
+        },
+        "west": {
+          "uv": [
+            7.5,
+            7.5,
+            8.5,
+            8.25
+          ],
+          "texture": "#hammer_8"
+        },
+        "up": {
+          "uv": [
+            0,
+            1,
+            0,
+            0
+          ],
+          "texture": "#hammer_8"
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "texture": "#hammer_8"
+        }
+      }
+    }
+  ]
+}

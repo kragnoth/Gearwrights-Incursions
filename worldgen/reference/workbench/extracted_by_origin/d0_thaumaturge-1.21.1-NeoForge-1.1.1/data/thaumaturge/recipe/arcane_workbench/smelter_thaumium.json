@@ -1,0 +1,36 @@
+{
+  "type": "thaumaturge:arcane_workbench_shaped",
+  "crystals": [
+    {
+      "amount": 2,
+      "aspect": "thaumaturge:ignis"
+    }
+  ],
+  "key": {
+    "C": {
+      "tag": "c:plates/thaumium"
+    },
+    "F": {
+      "item": "thaumaturge:alchemical_construct"
+    },
+    "P": {
+      "tag": "c:plates/brass"
+    },
+    "R": {
+      "item": "thaumaturge:smelter_basic"
+    }
+  },
+  "pattern": [
+    "PRP",
+    "CFC",
+    "CCC"
+  ],
+  "research": {
+    "entry": "thaumaturge:essentia_smelter_thaumium"
+  },
+  "result": {
+    "count": 1,
+    "id": "thaumaturge:smelter_thaumium"
+  },
+  "vis": 250
+}

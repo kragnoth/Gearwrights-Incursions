@@ -1,0 +1,23 @@
+{
+  "type": "thaumaturge:crucible",
+  "aspects": [
+    {
+      "amount": 10,
+      "aspect": "thaumaturge:desiderium"
+    },
+    {
+      "amount": 10,
+      "aspect": "thaumaturge:permutatio"
+    }
+  ],
+  "catalyst": {
+    "item": "thaumaturge:seal_empty_advanced"
+  },
+  "research": {
+    "entry": "thaumaturge:seal_provide"
+  },
+  "result": {
+    "count": 1,
+    "id": "thaumaturge:seal_provider"
+  }
+}

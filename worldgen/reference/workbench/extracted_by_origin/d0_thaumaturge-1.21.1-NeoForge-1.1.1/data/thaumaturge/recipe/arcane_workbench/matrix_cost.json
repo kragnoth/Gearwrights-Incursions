@@ -1,0 +1,38 @@
+{
+  "type": "thaumaturge:arcane_workbench_shaped",
+  "crystals": [
+    {
+      "aspect": "thaumaturge:aer"
+    },
+    {
+      "aspect": "thaumaturge:aqua"
+    },
+    {
+      "aspect": "thaumaturge:perditio"
+    }
+  ],
+  "key": {
+    "A": {
+      "item": "thaumaturge:alumentum"
+    },
+    "G": {
+      "tag": "c:storage_blocks/diamond"
+    },
+    "S": {
+      "item": "thaumaturge:stone_arcane"
+    }
+  },
+  "pattern": [
+    "SAS",
+    "AGA",
+    "SAS"
+  ],
+  "research": {
+    "entry": "thaumaturge:infusion_boost"
+  },
+  "result": {
+    "count": 1,
+    "id": "thaumaturge:matrix_cost"
+  },
+  "vis": 500
+}

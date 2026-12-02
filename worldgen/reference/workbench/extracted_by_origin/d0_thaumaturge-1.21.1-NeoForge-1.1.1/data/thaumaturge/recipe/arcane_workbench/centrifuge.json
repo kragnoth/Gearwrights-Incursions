@@ -1,0 +1,38 @@
+{
+  "type": "thaumaturge:arcane_workbench_shaped",
+  "crystals": [
+    {
+      "aspect": "thaumaturge:ordo"
+    },
+    {
+      "aspect": "thaumaturge:perditio"
+    }
+  ],
+  "key": {
+    "C": {
+      "item": "thaumaturge:alchemical_construct"
+    },
+    "P": {
+      "item": "thaumaturge:mechanism_simple"
+    },
+    "R": {
+      "item": "thaumaturge:morphic_resonator"
+    },
+    "T": {
+      "item": "thaumaturge:tube"
+    }
+  },
+  "pattern": [
+    " T ",
+    "RCP",
+    " T "
+  ],
+  "research": {
+    "entry": "thaumaturge:centrifuge"
+  },
+  "result": {
+    "count": 1,
+    "id": "thaumaturge:centrifuge"
+  },
+  "vis": 100
+}

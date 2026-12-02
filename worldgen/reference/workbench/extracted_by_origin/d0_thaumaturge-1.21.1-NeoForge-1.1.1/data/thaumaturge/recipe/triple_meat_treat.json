@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "tag": "thaumaturge:meat_chunks"
+    },
+    {
+      "tag": "thaumaturge:meat_chunks"
+    },
+    {
+      "tag": "thaumaturge:meat_chunks"
+    },
+    {
+      "item": "minecraft:sugar"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "thaumaturge:triple_meat_treat"
+  }
+}

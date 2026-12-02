@@ -1,0 +1,4 @@
+{
+  "type": "minecraft:entity",
+  "random_sequence": "thaumaturge:entities/mind_spider"
+}

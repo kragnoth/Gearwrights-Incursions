@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:blasting",
+  "category": "misc",
+  "cookingtime": 100,
+  "experience": 1.0,
+  "group": "quicksilver",
+  "ingredient": {
+    "item": "thaumaturge:cluster_cinnabar"
+  },
+  "result": {
+    "count": 2,
+    "id": "thaumaturge:quicksilver"
+  }
+}

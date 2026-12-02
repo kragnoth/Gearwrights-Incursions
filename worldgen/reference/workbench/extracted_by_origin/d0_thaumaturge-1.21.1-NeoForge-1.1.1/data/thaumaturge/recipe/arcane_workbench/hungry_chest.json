@@ -1,0 +1,32 @@
+{
+  "type": "thaumaturge:arcane_workbench_shaped",
+  "crystals": [
+    {
+      "aspect": "thaumaturge:terra"
+    },
+    {
+      "aspect": "thaumaturge:aqua"
+    }
+  ],
+  "key": {
+    "T": {
+      "tag": "minecraft:wooden_trapdoors"
+    },
+    "W": {
+      "tag": "c:planks/greatwood"
+    }
+  },
+  "pattern": [
+    "WTW",
+    "W W",
+    "WWW"
+  ],
+  "research": {
+    "entry": "thaumaturge:hungry_chest"
+  },
+  "result": {
+    "count": 1,
+    "id": "thaumaturge:hungry_chest"
+  },
+  "vis": 15
+}

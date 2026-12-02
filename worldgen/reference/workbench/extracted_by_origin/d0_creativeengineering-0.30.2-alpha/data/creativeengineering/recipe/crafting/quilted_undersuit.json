@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "CWC",
+    "WCW",
+    "C C"
+  ],
+  "key": {
+    "C": {
+      "item": "creativeengineering:canvas"
+    },
+    "W": {
+      "tag": "minecraft:wool"
+    }
+  },
+  "result": {
+    "id": "creativeengineering:quilted_undersuit",
+    "count": 1
+  }
+}

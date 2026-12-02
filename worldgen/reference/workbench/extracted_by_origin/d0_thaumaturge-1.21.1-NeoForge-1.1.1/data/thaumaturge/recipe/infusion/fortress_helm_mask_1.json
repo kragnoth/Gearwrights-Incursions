@@ -1,0 +1,47 @@
+{
+  "type": "thaumaturge:infusion",
+  "aspects": [
+    {
+      "amount": 80,
+      "aspect": "thaumaturge:perditio"
+    },
+    {
+      "amount": 80,
+      "aspect": "thaumaturge:mortuus"
+    },
+    {
+      "amount": 20,
+      "aspect": "thaumaturge:praemunio"
+    }
+  ],
+  "catalyst": {
+    "item": "thaumaturge:fortress_helm"
+  },
+  "catalyst_patch": {
+    "thaumaturge:fortress_mask": 1
+  },
+  "components": [
+    {
+      "tag": "c:dyes/white"
+    },
+    {
+      "tag": "c:plates/iron"
+    },
+    {
+      "tag": "c:leathers"
+    },
+    {
+      "item": "minecraft:poisonous_potato"
+    },
+    {
+      "item": "minecraft:wither_skeleton_skull"
+    },
+    {
+      "tag": "c:plates/iron"
+    }
+  ],
+  "instability": 8,
+  "research": {
+    "entry": "thaumaturge:fortress_mask"
+  }
+}

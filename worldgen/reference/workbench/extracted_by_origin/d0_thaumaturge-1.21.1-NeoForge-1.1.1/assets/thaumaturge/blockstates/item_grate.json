@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "open=false": {
+      "model": "thaumaturge:block/item_grate_closed"
+    },
+    "open=true": {
+      "model": "thaumaturge:block/item_grate"
+    }
+  }
+}

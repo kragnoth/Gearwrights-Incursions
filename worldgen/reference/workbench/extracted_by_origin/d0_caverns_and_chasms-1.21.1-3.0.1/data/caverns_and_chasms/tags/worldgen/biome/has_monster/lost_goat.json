@@ -1,0 +1,9 @@
+{
+  "values": [
+    "#c:is_mountain/peak",
+    "#minecraft:is_hill",
+    "minecraft:snowy_slopes",
+    "minecraft:meadow",
+    "minecraft:grove"
+  ]
+}

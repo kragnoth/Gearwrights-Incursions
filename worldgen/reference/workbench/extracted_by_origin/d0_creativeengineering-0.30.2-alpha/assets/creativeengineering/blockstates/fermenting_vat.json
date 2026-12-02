@@ -1,0 +1,17 @@
+{
+  "multipart": [
+    {
+      "apply": {
+        "model": "creativeengineering:block/fermenting_vat_body"
+      }
+    },
+    {
+      "when": {
+        "valve": "true"
+      },
+      "apply": {
+        "model": "creativeengineering:block/fermenting_vat_valve"
+      }
+    }
+  ]
+}

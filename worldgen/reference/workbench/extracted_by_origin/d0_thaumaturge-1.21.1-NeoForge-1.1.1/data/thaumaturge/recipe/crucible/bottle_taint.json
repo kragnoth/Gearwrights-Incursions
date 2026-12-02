@@ -1,0 +1,32 @@
+{
+  "type": "thaumaturge:crucible",
+  "aspects": [
+    {
+      "amount": 30,
+      "aspect": "thaumaturge:vitium"
+    },
+    {
+      "amount": 30,
+      "aspect": "thaumaturge:aqua"
+    }
+  ],
+  "catalyst": {
+    "type": "neoforge:components",
+    "components": {
+      "thaumaturge:aspects": [
+        {
+          "amount": 10,
+          "aspect": "thaumaturge:vitium"
+        }
+      ]
+    },
+    "items": "thaumaturge:phial"
+  },
+  "research": {
+    "entry": "thaumaturge:bottle_taint"
+  },
+  "result": {
+    "count": 1,
+    "id": "thaumaturge:bottle_taint"
+  }
+}

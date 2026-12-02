@@ -1,0 +1,60 @@
+{
+  "type": "thaumaturge:compat_tree",
+  "config": {
+    "decorators": [],
+    "dirt_provider": {
+      "type": "minecraft:simple_state_provider",
+      "state": {
+        "Name": "minecraft:dirt"
+      }
+    },
+    "foliage_placer": {
+      "type": "thaumaturge:crown_foliage_placer",
+      "absorb_foreign_leaves": true,
+      "offset": 0,
+      "radius": 0
+    },
+    "foliage_provider": {
+      "type": "minecraft:simple_state_provider",
+      "state": {
+        "Name": "minecraft:oak_leaves",
+        "Properties": {
+          "distance": "7",
+          "persistent": "false",
+          "waterlogged": "false"
+        }
+      }
+    },
+    "force_dirt": false,
+    "ignore_vines": true,
+    "minimum_size": {
+      "type": "minecraft:two_layers_feature_size",
+      "limit": 1,
+      "lower_size": 0,
+      "upper_size": 0
+    },
+    "trunk_placer": {
+      "type": "thaumaturge:crown_trunk_placer",
+      "base_height": 11,
+      "height_rand_a": 10,
+      "height_rand_b": 0,
+      "rule": "replaceable",
+      "shape": {
+        "branch_slope": 0.55,
+        "crown_width": 1.0,
+        "stacked_crown": false,
+        "trunk_share": 0.4,
+        "trunk_width": 1
+      }
+    },
+    "trunk_provider": {
+      "type": "minecraft:simple_state_provider",
+      "state": {
+        "Name": "minecraft:oak_log",
+        "Properties": {
+          "axis": "y"
+        }
+      }
+    }
+  }
+}

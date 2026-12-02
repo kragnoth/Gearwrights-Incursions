@@ -1,0 +1,31 @@
+{
+  "type": "thaumaturge:crucible",
+  "aspects": [
+    {
+      "amount": 75,
+      "aspect": "thaumaturge:cognitio"
+    },
+    {
+      "amount": 50,
+      "aspect": "thaumaturge:alienis"
+    },
+    {
+      "amount": 75,
+      "aspect": "thaumaturge:ordo"
+    },
+    {
+      "amount": 50,
+      "aspect": "thaumaturge:victus"
+    }
+  ],
+  "catalyst": {
+    "item": "minecraft:rotten_flesh"
+  },
+  "research": {
+    "entry": "thaumaturge:sane_soap"
+  },
+  "result": {
+    "count": 1,
+    "id": "thaumaturge:sanity_soap"
+  }
+}

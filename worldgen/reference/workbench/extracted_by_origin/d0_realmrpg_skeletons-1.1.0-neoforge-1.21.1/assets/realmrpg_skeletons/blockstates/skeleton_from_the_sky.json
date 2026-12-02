@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "realmrpg_skeletons:block/skeleton_from_the_sky"
+    },
+    "facing=east": {
+      "model": "realmrpg_skeletons:block/skeleton_from_the_sky",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "realmrpg_skeletons:block/skeleton_from_the_sky",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "realmrpg_skeletons:block/skeleton_from_the_sky",
+      "y": 270
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "parent": "minecraft:block/block",
+  "connects_with": "#thaumaturge:connected/eldritch_stone",
+  "faces": {
+    "down": {
+      "sheet": "thaumaturge:block/eldritch_stone_ctm",
+      "texture": "thaumaturge:block/eldritch_stone"
+    },
+    "east": {
+      "sheet": "thaumaturge:block/eldritch_stone_ctm",
+      "texture": "thaumaturge:block/eldritch_stone"
+    },
+    "north": {
+      "sheet": "thaumaturge:block/eldritch_stone_ctm",
+      "texture": "thaumaturge:block/eldritch_stone"
+    },
+    "south": {
+      "sheet": "thaumaturge:block/eldritch_stone_ctm",
+      "texture": "thaumaturge:block/eldritch_stone"
+    },
+    "up": {
+      "sheet": "thaumaturge:block/eldritch_stone_ctm",
+      "texture": "thaumaturge:block/eldritch_stone"
+    },
+    "west": {
+      "sheet": "thaumaturge:block/eldritch_stone_ctm",
+      "texture": "thaumaturge:block/eldritch_stone"
+    }
+  },
+  "loader": "thaumaturge:connected"
+}

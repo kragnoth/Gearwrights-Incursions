@@ -1,0 +1,12 @@
+{
+  "values": [
+    {
+      "id": "#dynamictrees:branches",
+      "required": false
+    },
+    {
+      "id": "#dynamictrees:branches_that_burn",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "creativeengineering:item/lightning_fork_blueprint"
+  }
+}

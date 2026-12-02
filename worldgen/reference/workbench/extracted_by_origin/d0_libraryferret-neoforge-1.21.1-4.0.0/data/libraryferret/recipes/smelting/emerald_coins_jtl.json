@@ -1,0 +1,11 @@
+{
+  "result": {
+    "id": "minecraft:emerald"
+  },
+  "ingredient": {
+    "item": "libraryferret:emerald_coins_jtl"
+  },
+  "type": "minecraft:smelting",
+  "experience": 1,
+  "cookingtime": 200
+}

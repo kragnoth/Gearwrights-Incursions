@@ -1,0 +1,17 @@
+{
+  "type": "create:deploying",
+  "ingredients": [
+    {
+      "tag": "c:rods/steel"
+    },
+    {
+      "tag": "c:nuggets/blister_steel"
+    }
+  ],
+  "results": [
+    {
+      "id": "creativeengineering:harpoon_bolt",
+      "count": 2
+    }
+  ]
+}

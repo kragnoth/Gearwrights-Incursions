@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "thaumaturge:item/crimson_ranger_legs",
+    "layer1": "thaumaturge:item/crimson_ranger_legs_cloth"
+  }
+}

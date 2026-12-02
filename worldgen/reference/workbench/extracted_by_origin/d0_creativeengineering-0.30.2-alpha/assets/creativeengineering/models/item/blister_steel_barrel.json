@@ -1,0 +1,284 @@
+{
+  "credit": "Cut from Scorched Guns 2 parts by Ribs498 (GPL-3.0-or-later), recoloured and modified by Kragnoth 2026-11",
+  "textures": {
+    "atlas": "creativeengineering:item/part/blister_steel_barrel",
+    "particle": "creativeengineering:item/part/blister_steel_barrel"
+  },
+  "elements": [
+    {
+      "from": [
+        7.30121678065093,
+        7.557142857142857,
+        0.8327067669172941
+      ],
+      "to": [
+        8.54432455007449,
+        8.800250626566417,
+        15.75
+      ],
+      "rotation": {
+        "angle": -45,
+        "axis": "z",
+        "origin": [
+          7.736304499949175,
+          7.992230576441103,
+          1.765037593984963
+        ]
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            7.0,
+            0.0,
+            8.0,
+            1.0
+          ],
+          "texture": "#atlas"
+        },
+        "east": {
+          "uv": [
+            0.0,
+            12.25,
+            12.0,
+            13.25
+          ],
+          "texture": "#atlas"
+        },
+        "south": {
+          "uv": [
+            12.25,
+            12.25,
+            13.25,
+            13.25
+          ],
+          "texture": "#atlas"
+        },
+        "west": {
+          "uv": [
+            0.0,
+            13.5,
+            12.0,
+            14.5
+          ],
+          "texture": "#atlas"
+        },
+        "up": {
+          "uv": [
+            1.0,
+            12.0,
+            0.0,
+            0.0
+          ],
+          "texture": "#atlas"
+        },
+        "down": {
+          "uv": [
+            2.25,
+            0.0,
+            1.25,
+            12.0
+          ],
+          "texture": "#atlas"
+        }
+      }
+    },
+    {
+      "from": [
+        7.215516931026869,
+        7.347368421052632,
+        0.25
+      ],
+      "to": [
+        8.70724625433514,
+        8.839097744360902,
+        0.8715538847117799
+      ],
+      "rotation": {
+        "angle": -45,
+        "axis": "z",
+        "origin": [
+          7.868148509974238,
+          8.0,
+          5.1913533834586465
+        ]
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            2.5,
+            0.0,
+            3.75,
+            1.25
+          ],
+          "texture": "#atlas"
+        },
+        "east": {
+          "uv": [
+            4.0,
+            0.0,
+            4.5,
+            1.25
+          ],
+          "texture": "#atlas"
+        },
+        "south": {
+          "uv": [
+            4.75,
+            0.0,
+            6.0,
+            1.25
+          ],
+          "texture": "#atlas"
+        },
+        "west": {
+          "uv": [
+            6.25,
+            0.0,
+            6.75,
+            1.25
+          ],
+          "texture": "#atlas"
+        },
+        "up": {
+          "uv": [
+            13.5,
+            14.0,
+            12.25,
+            13.5
+          ],
+          "texture": "#atlas"
+        },
+        "down": {
+          "uv": [
+            15.0,
+            13.5,
+            13.75,
+            14.0
+          ],
+          "texture": "#atlas"
+        }
+      }
+    }
+  ],
+  "display": {
+    "gui": {
+      "rotation": [
+        30,
+        225,
+        0
+      ],
+      "translation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        0.75,
+        0.75,
+        0.75
+      ]
+    },
+    "ground": {
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "translation": [
+        0,
+        2,
+        0
+      ],
+      "scale": [
+        0.4,
+        0.4,
+        0.4
+      ]
+    },
+    "fixed": {
+      "rotation": [
+        0,
+        90,
+        0
+      ],
+      "translation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        0.75,
+        0.75,
+        0.75
+      ]
+    },
+    "thirdperson_righthand": {
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "translation": [
+        0,
+        2,
+        1
+      ],
+      "scale": [
+        0.45,
+        0.45,
+        0.45
+      ]
+    },
+    "thirdperson_lefthand": {
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "translation": [
+        0,
+        2,
+        1
+      ],
+      "scale": [
+        0.45,
+        0.45,
+        0.45
+      ]
+    },
+    "firstperson_righthand": {
+      "rotation": [
+        0,
+        10,
+        0
+      ],
+      "translation": [
+        1,
+        2,
+        0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    "firstperson_lefthand": {
+      "rotation": [
+        0,
+        10,
+        0
+      ],
+      "translation": [
+        1,
+        2,
+        0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "atmospheric:smooth_arid_sandstone"
+  },
+  "result": {
+    "count": 2,
+    "id": "atmospheric:smooth_arid_sandstone_slab"
+  }
+}

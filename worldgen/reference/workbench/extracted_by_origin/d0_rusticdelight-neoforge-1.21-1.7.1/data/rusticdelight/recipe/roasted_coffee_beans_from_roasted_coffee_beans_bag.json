@@ -1,0 +1,19 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "rusticdelight:config_boolean",
+      "settingId": "enable_coffee"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "rusticdelight:roasted_coffee_beans_bag"
+    }
+  ],
+  "result": {
+    "count": 9,
+    "id": "rusticdelight:roasted_coffee_beans"
+  }
+}

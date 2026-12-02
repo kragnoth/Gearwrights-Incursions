@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "facing=down": {
+      "model": "atmospheric:block/warm_monkey_brush_down"
+    },
+    "facing=up": {
+      "model": "atmospheric:block/warm_monkey_brush_up"
+    }
+  }
+}

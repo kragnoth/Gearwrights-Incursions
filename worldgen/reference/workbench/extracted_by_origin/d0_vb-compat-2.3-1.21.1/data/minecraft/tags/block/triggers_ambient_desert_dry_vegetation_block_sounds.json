@@ -1,0 +1,61 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "atmospheric:arid_sand",
+      "required": false
+    },
+    {
+      "id": "atmospheric:red_arid_sand",
+      "required": false
+    },
+    {
+      "id": "natures_spirit:pink_sand",
+      "required": false
+    },
+    {
+      "id": "biomeswevegone:black_sand",
+      "required": false
+    },
+    {
+      "id": "biomeswevegone:white_sand",
+      "required": false
+    },
+    {
+      "id": "biomeswevegone:blue_sand",
+      "required": false
+    },
+    {
+      "id": "biomeswevegone:purple_sand",
+      "required": false
+    },
+    {
+      "id": "biomeswevegone:windswept_sand",
+      "required": false
+    },
+    {
+      "id": "biomeswevegone:red_quicksand",
+      "required": false
+    },
+    {
+      "id": "biomeswevegone:quicksand",
+      "required": false
+    },
+    {
+      "id": "biomeswevegone:sandy_dirt",
+      "required": false
+    },
+    {
+      "id": "biomesoplenty:orange_sand",
+      "required": false
+    },
+    {
+      "id": "biomesoplenty:mossy_black_sand",
+      "required": false
+    },
+    {
+      "id": "biomesoplenty:black_sand",
+      "required": false
+    }
+  ]
+}

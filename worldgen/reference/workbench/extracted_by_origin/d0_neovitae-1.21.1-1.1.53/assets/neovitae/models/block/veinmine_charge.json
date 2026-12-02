@@ -1,0 +1,9 @@
+{
+  "parent": "neovitae:block/sub/charge",
+  "textures": {
+    "casing": "neovitae:block/charge/charge_casing",
+    "core": "neovitae:block/charge/charge_core_veinmine",
+    "particle": "neovitae:block/charge/charge_core_veinmine",
+    "trim": "neovitae:block/charge/charge_trim"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "type": "thaumaturge:arcane_workbench_shaped",
+  "crystals": [
+    {
+      "aspect": "thaumaturge:ordo"
+    },
+    {
+      "aspect": "thaumaturge:perditio"
+    }
+  ],
+  "key": {
+    "B": {
+      "item": "thaumaturge:brain"
+    },
+    "M": {
+      "item": "thaumaturge:mirrored_glass"
+    },
+    "N": {
+      "tag": "c:nuggets/brass"
+    }
+  },
+  "pattern": [
+    "BN ",
+    "M N",
+    "BN "
+  ],
+  "research": {
+    "entry": "thaumaturge:warp"
+  },
+  "result": {
+    "count": 1,
+    "id": "thaumaturge:sanity_checker"
+  },
+  "vis": 20
+}

@@ -1,0 +1,247 @@
+{
+  "values": {
+    "minecraft:allay": {
+      "ev_per_damage": 50
+    },
+    "minecraft:armadillo": {
+      "ev_per_damage": 25
+    },
+    "minecraft:axolotl": {
+      "ev_per_damage": 30
+    },
+    "minecraft:bat": {
+      "ev_per_damage": 10
+    },
+    "minecraft:bee": {
+      "ev_per_damage": 20
+    },
+    "minecraft:blaze": {
+      "ev_per_damage": 100
+    },
+    "minecraft:bogged": {
+      "ev_per_damage": 60
+    },
+    "minecraft:breeze": {
+      "ev_per_damage": 100
+    },
+    "minecraft:camel": {
+      "ev_per_damage": 50
+    },
+    "minecraft:cat": {
+      "ev_per_damage": 25
+    },
+    "minecraft:cave_spider": {
+      "ev_per_damage": 40
+    },
+    "minecraft:chicken": {
+      "ev_per_damage": 15
+    },
+    "minecraft:cod": {
+      "ev_per_damage": 10
+    },
+    "minecraft:cow": {
+      "ev_per_damage": 25
+    },
+    "minecraft:creeper": {
+      "ev_per_damage": 75
+    },
+    "minecraft:dolphin": {
+      "ev_per_damage": 50
+    },
+    "minecraft:donkey": {
+      "ev_per_damage": 40
+    },
+    "minecraft:drowned": {
+      "ev_per_damage": 50
+    },
+    "minecraft:elder_guardian": {
+      "ev_per_damage": 250
+    },
+    "minecraft:ender_dragon": {
+      "ev_per_damage": 1000,
+      "max_ev_per_hit": 5000
+    },
+    "minecraft:enderman": {
+      "ev_per_damage": 100
+    },
+    "minecraft:endermite": {
+      "ev_per_damage": 25
+    },
+    "minecraft:evoker": {
+      "ev_per_damage": 250
+    },
+    "minecraft:fox": {
+      "ev_per_damage": 30
+    },
+    "minecraft:frog": {
+      "ev_per_damage": 15
+    },
+    "minecraft:ghast": {
+      "ev_per_damage": 150
+    },
+    "minecraft:giant": {
+      "ev_per_damage": 250
+    },
+    "minecraft:glow_squid": {
+      "ev_per_damage": 30
+    },
+    "minecraft:goat": {
+      "ev_per_damage": 30
+    },
+    "minecraft:guardian": {
+      "ev_per_damage": 100
+    },
+    "minecraft:hoglin": {
+      "ev_per_damage": 100
+    },
+    "minecraft:horse": {
+      "ev_per_damage": 40
+    },
+    "minecraft:husk": {
+      "ev_per_damage": 50
+    },
+    "minecraft:illusioner": {
+      "ev_per_damage": 250
+    },
+    "minecraft:iron_golem": {
+      "ev_per_damage": 200
+    },
+    "minecraft:llama": {
+      "ev_per_damage": 35
+    },
+    "minecraft:magma_cube": {
+      "ev_per_damage": 40
+    },
+    "minecraft:mooshroom": {
+      "ev_per_damage": 40
+    },
+    "minecraft:mule": {
+      "ev_per_damage": 40
+    },
+    "minecraft:ocelot": {
+      "ev_per_damage": 30
+    },
+    "minecraft:panda": {
+      "ev_per_damage": 50
+    },
+    "minecraft:parrot": {
+      "ev_per_damage": 20
+    },
+    "minecraft:phantom": {
+      "ev_per_damage": 75
+    },
+    "minecraft:pig": {
+      "ev_per_damage": 25
+    },
+    "minecraft:piglin": {
+      "ev_per_damage": 75
+    },
+    "minecraft:piglin_brute": {
+      "ev_per_damage": 150
+    },
+    "minecraft:pillager": {
+      "ev_per_damage": 75
+    },
+    "minecraft:polar_bear": {
+      "ev_per_damage": 75
+    },
+    "minecraft:pufferfish": {
+      "ev_per_damage": 20
+    },
+    "minecraft:rabbit": {
+      "ev_per_damage": 15
+    },
+    "minecraft:ravager": {
+      "ev_per_damage": 250
+    },
+    "minecraft:salmon": {
+      "ev_per_damage": 10
+    },
+    "minecraft:sheep": {
+      "ev_per_damage": 25
+    },
+    "minecraft:shulker": {
+      "ev_per_damage": 150
+    },
+    "minecraft:silverfish": {
+      "ev_per_damage": 15
+    },
+    "minecraft:skeleton": {
+      "ev_per_damage": 50
+    },
+    "minecraft:skeleton_horse": {
+      "ev_per_damage": 50
+    },
+    "minecraft:slime": {
+      "ev_per_damage": 20
+    },
+    "minecraft:sniffer": {
+      "ev_per_damage": 75
+    },
+    "minecraft:snow_golem": {
+      "ev_per_damage": 50
+    },
+    "minecraft:spider": {
+      "ev_per_damage": 50
+    },
+    "minecraft:squid": {
+      "ev_per_damage": 20
+    },
+    "minecraft:stray": {
+      "ev_per_damage": 50
+    },
+    "minecraft:tadpole": {
+      "ev_per_damage": 5
+    },
+    "minecraft:tropical_fish": {
+      "ev_per_damage": 10
+    },
+    "minecraft:turtle": {
+      "ev_per_damage": 35
+    },
+    "minecraft:vex": {
+      "ev_per_damage": 40
+    },
+    "minecraft:villager": {
+      "ev_per_damage": 100
+    },
+    "minecraft:vindicator": {
+      "ev_per_damage": 100
+    },
+    "minecraft:wandering_trader": {
+      "ev_per_damage": 150
+    },
+    "minecraft:warden": {
+      "ev_per_damage": 500,
+      "max_ev_per_hit": 2500
+    },
+    "minecraft:witch": {
+      "ev_per_damage": 100
+    },
+    "minecraft:wither": {
+      "ev_per_damage": 500,
+      "max_ev_per_hit": 2500
+    },
+    "minecraft:wither_skeleton": {
+      "ev_per_damage": 150
+    },
+    "minecraft:wolf": {
+      "ev_per_damage": 35
+    },
+    "minecraft:zoglin": {
+      "ev_per_damage": 100
+    },
+    "minecraft:zombie": {
+      "ev_per_damage": 50
+    },
+    "minecraft:zombie_horse": {
+      "ev_per_damage": 50
+    },
+    "minecraft:zombie_villager": {
+      "ev_per_damage": 75
+    },
+    "minecraft:zombified_piglin": {
+      "ev_per_damage": 75
+    }
+  }
+}

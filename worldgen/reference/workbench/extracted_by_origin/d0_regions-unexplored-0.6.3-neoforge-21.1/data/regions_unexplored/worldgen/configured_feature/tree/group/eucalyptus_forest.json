@@ -1,0 +1,19 @@
+{
+  "type": "lithostitched:weighted_selector",
+  "config": {
+    "features": [
+      {
+        "feature": "regions_unexplored:tree/eucalyptus",
+        "placement": []
+      },
+      {
+        "feature": "regions_unexplored:tree/small_eucalyptus",
+        "placement": []
+      },
+      {
+        "feature": "regions_unexplored:tree/oak_bush",
+        "placement": []
+      }
+    ]
+  }
+}

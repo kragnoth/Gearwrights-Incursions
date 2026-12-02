@@ -1,0 +1,35 @@
+{
+  "type": "thaumaturge:arcane_workbench_shaped",
+  "crystals": [
+    {
+      "aspect": "thaumaturge:aqua"
+    }
+  ],
+  "key": {
+    "B": {
+      "item": "minecraft:glass_bottle"
+    },
+    "E": {
+      "item": "minecraft:fermented_spider_eye"
+    },
+    "G": {
+      "item": "thaumaturge:mechanism_simple"
+    },
+    "P": {
+      "tag": "c:plates/brass"
+    }
+  },
+  "pattern": [
+    "B B",
+    "E E",
+    "PGP"
+  ],
+  "research": {
+    "entry": "thaumaturge:golem_vision"
+  },
+  "result": {
+    "count": 1,
+    "id": "thaumaturge:module_vision"
+  },
+  "vis": 50
+}

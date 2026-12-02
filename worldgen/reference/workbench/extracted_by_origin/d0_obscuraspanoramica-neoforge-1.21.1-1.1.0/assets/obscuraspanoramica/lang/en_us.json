@@ -1,0 +1,8 @@
+{
+  "key.categories.obscuraspanoramica": "Obscura's Panoramica",
+  "key.obscuraspanoramica.take_screenshot": "Capture Panorama",
+  "obscuraspanoramica.capture.saved": "Panorama saved to %s",
+  "obscuraspanoramica.capture.failed": "Could not capture the panorama: %s",
+  "obscuraspanoramica.capture.cancelled": "Panorama capture cancelled.",
+  "obscuraspanoramica.capture.unavailable": "A panorama can only be captured from your own point of view."
+}

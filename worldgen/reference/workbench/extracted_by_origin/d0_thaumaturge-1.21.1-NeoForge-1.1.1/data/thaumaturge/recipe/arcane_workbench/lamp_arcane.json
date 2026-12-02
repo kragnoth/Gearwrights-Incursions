@@ -1,0 +1,32 @@
+{
+  "type": "thaumaturge:arcane_workbench_shaped",
+  "crystals": [
+    {
+      "aspect": "thaumaturge:aer"
+    },
+    {
+      "aspect": "thaumaturge:ignis"
+    }
+  ],
+  "key": {
+    "A": {
+      "tag": "c:storage_blocks/amber"
+    },
+    "I": {
+      "tag": "c:plates/iron"
+    }
+  },
+  "pattern": [
+    " I ",
+    "IAI",
+    " I "
+  ],
+  "research": {
+    "entry": "thaumaturge:arcane_lamp"
+  },
+  "result": {
+    "count": 1,
+    "id": "thaumaturge:lamp_arcane"
+  },
+  "vis": 50
+}

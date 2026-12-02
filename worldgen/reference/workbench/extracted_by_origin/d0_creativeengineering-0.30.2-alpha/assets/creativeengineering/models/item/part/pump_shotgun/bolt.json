@@ -1,0 +1,240 @@
+{
+  "credit": "Model and texture from Scorched Guns 2 by Ribs498 (GPL-3.0-or-later), modified by Kragnoth 2026-11",
+  "textures": {
+    "bolt_3": "creativeengineering:item/gun/killer_23",
+    "particle": "creativeengineering:item/gun/killer_23"
+  },
+  "elements": [
+    {
+      "from": [
+        6.75,
+        4.7,
+        10.25
+      ],
+      "to": [
+        7.25,
+        5.2,
+        10.75
+      ],
+      "rotation": {
+        "angle": 0,
+        "axis": "y",
+        "origin": [
+          9,
+          0,
+          7
+        ]
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            5,
+            9.5,
+            5.125,
+            9.625
+          ],
+          "texture": "#bolt_3"
+        },
+        "east": {
+          "uv": [
+            9.5,
+            5,
+            9.625,
+            5.125
+          ],
+          "texture": "#bolt_3"
+        },
+        "south": {
+          "uv": [
+            5.25,
+            9.5,
+            5.375,
+            9.625
+          ],
+          "texture": "#bolt_3"
+        },
+        "west": {
+          "uv": [
+            9.5,
+            5.25,
+            9.625,
+            5.375
+          ],
+          "texture": "#bolt_3"
+        },
+        "up": {
+          "uv": [
+            5.625,
+            9.625,
+            5.5,
+            9.5
+          ],
+          "texture": "#bolt_3"
+        },
+        "down": {
+          "uv": [
+            9.625,
+            5.5,
+            9.5,
+            5.625
+          ],
+          "texture": "#bolt_3"
+        }
+      }
+    },
+    {
+      "from": [
+        6.875,
+        1.94767,
+        5.77733
+      ],
+      "to": [
+        9.125,
+        4.44767,
+        8.77733
+      ],
+      "rotation": {
+        "angle": 0,
+        "axis": "y",
+        "origin": [
+          7.425,
+          -1.37733,
+          5.67733
+        ]
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            4,
+            4.75,
+            4.625,
+            5.375
+          ],
+          "texture": "#bolt_3"
+        },
+        "east": {
+          "uv": [
+            2.75,
+            1.25,
+            3.5,
+            1.875
+          ],
+          "texture": "#bolt_3"
+        },
+        "south": {
+          "uv": [
+            4.75,
+            4.75,
+            5.375,
+            5.375
+          ],
+          "texture": "#bolt_3"
+        },
+        "west": {
+          "uv": [
+            1,
+            3,
+            1.75,
+            3.625
+          ],
+          "texture": "#bolt_3"
+        },
+        "up": {
+          "uv": [
+            2.375,
+            3.75,
+            1.75,
+            3
+          ],
+          "texture": "#bolt_3"
+        },
+        "down": {
+          "uv": [
+            3.625,
+            2,
+            3,
+            2.75
+          ],
+          "texture": "#bolt_3"
+        }
+      }
+    },
+    {
+      "from": [
+        7.125,
+        2.44767,
+        2.27733
+      ],
+      "to": [
+        8.875,
+        4.44767,
+        5.77733
+      ],
+      "rotation": {
+        "angle": 0,
+        "axis": "y",
+        "origin": [
+          7.675,
+          -1.37733,
+          1.17733
+        ]
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            6.25,
+            3.75,
+            6.75,
+            4.25
+          ],
+          "texture": "#bolt_3"
+        },
+        "east": {
+          "uv": [
+            3.5,
+            1,
+            4.375,
+            1.5
+          ],
+          "texture": "#bolt_3"
+        },
+        "south": {
+          "uv": [
+            6.25,
+            4.25,
+            6.75,
+            4.75
+          ],
+          "texture": "#bolt_3"
+        },
+        "west": {
+          "uv": [
+            3.5,
+            1.5,
+            4.375,
+            2
+          ],
+          "texture": "#bolt_3"
+        },
+        "up": {
+          "uv": [
+            4,
+            3.625,
+            3.5,
+            2.75
+          ],
+          "texture": "#bolt_3"
+        },
+        "down": {
+          "uv": [
+            4.25,
+            0,
+            3.75,
+            0.875
+          ],
+          "texture": "#bolt_3"
+        }
+      }
+    }
+  ]
+}

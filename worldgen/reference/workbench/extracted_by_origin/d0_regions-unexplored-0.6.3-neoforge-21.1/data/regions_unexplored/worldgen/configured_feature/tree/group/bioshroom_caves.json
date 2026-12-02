@@ -1,0 +1,15 @@
+{
+  "type": "lithostitched:weighted_selector",
+  "config": {
+    "features": [
+      {
+        "feature": "regions_unexplored:tree/giant_blue_bioshroom",
+        "placement": []
+      },
+      {
+        "feature": "regions_unexplored:tree/giant_green_bioshroom",
+        "placement": []
+      }
+    ]
+  }
+}

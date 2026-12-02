@@ -1,0 +1,30 @@
+{
+  "parent": "minecraft:block/block",
+  "faces": {
+    "down": {
+      "sheet": "thaumaturge:block/ancient_glyph_ctm",
+      "texture": "thaumaturge:block/ancient_glyph"
+    },
+    "east": {
+      "sheet": "thaumaturge:block/ancient_glyph_ctm",
+      "texture": "thaumaturge:block/ancient_glyph"
+    },
+    "north": {
+      "sheet": "thaumaturge:block/ancient_glyph_ctm",
+      "texture": "thaumaturge:block/ancient_glyph"
+    },
+    "south": {
+      "sheet": "thaumaturge:block/ancient_glyph_ctm",
+      "texture": "thaumaturge:block/ancient_glyph"
+    },
+    "up": {
+      "sheet": "thaumaturge:block/ancient_glyph_ctm",
+      "texture": "thaumaturge:block/ancient_glyph"
+    },
+    "west": {
+      "sheet": "thaumaturge:block/ancient_glyph_ctm",
+      "texture": "thaumaturge:block/ancient_glyph"
+    }
+  },
+  "loader": "thaumaturge:connected"
+}

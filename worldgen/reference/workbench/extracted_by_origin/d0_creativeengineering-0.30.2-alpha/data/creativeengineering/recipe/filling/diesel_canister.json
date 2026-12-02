@@ -1,0 +1,18 @@
+{
+  "type": "create:filling",
+  "ingredients": [
+    {
+      "item": "creativeengineering:empty_canister"
+    },
+    {
+      "type": "neoforge:tag",
+      "tag": "c:diesel",
+      "amount": 250
+    }
+  ],
+  "results": [
+    {
+      "id": "creativeengineering:diesel_canister"
+    }
+  ]
+}

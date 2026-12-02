@@ -1,0 +1,39 @@
+{
+  "type": "thaumaturge:infusion",
+  "aspects": [
+    {
+      "amount": 25,
+      "aspect": "thaumaturge:praecantatio"
+    },
+    {
+      "amount": 50,
+      "aspect": "thaumaturge:ordo"
+    }
+  ],
+  "catalyst": {
+    "item": "thaumaturge:focus_1"
+  },
+  "components": [
+    {
+      "tag": "c:gems/quicksilver"
+    },
+    {
+      "tag": "c:gems/diamond"
+    },
+    {
+      "tag": "c:gems/quicksilver"
+    },
+    {
+      "tag": "c:ender_pearls"
+    }
+  ],
+  "instability": 3,
+  "research": {
+    "entry": "thaumaturge:focus_advanced",
+    "stage": 0
+  },
+  "result": {
+    "count": 1,
+    "id": "thaumaturge:focus_2"
+  }
+}

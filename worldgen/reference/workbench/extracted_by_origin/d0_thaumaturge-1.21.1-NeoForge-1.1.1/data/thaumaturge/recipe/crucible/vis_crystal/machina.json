@@ -1,0 +1,24 @@
+{
+  "type": "thaumaturge:crucible",
+  "aspects": [
+    {
+      "amount": 2,
+      "aspect": "thaumaturge:machina"
+    }
+  ],
+  "catalyst": {
+    "tag": "c:nuggets/quartz"
+  },
+  "research": {
+    "entry": "thaumaturge:base_alchemy"
+  },
+  "result": {
+    "components": {
+      "thaumaturge:crystal_aspect": {
+        "aspect": "thaumaturge:machina"
+      }
+    },
+    "count": 1,
+    "id": "thaumaturge:essentia_crystal"
+  }
+}

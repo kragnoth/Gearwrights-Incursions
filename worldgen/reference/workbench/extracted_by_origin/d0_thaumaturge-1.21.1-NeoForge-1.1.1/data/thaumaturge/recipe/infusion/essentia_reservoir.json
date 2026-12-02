@@ -1,0 +1,52 @@
+{
+  "type": "thaumaturge:infusion",
+  "aspects": [
+    {
+      "amount": 8,
+      "aspect": "thaumaturge:aqua"
+    },
+    {
+      "amount": 8,
+      "aspect": "thaumaturge:vacuos"
+    },
+    {
+      "amount": 8,
+      "aspect": "thaumaturge:praecantatio"
+    },
+    {
+      "amount": 8,
+      "aspect": "thaumaturge:permutatio"
+    }
+  ],
+  "catalyst": {
+    "item": "thaumaturge:tube_buffer"
+  },
+  "components": [
+    {
+      "item": "thaumaturge:ingot_void"
+    },
+    {
+      "item": "thaumaturge:jar_normal"
+    },
+    {
+      "item": "thaumaturge:jar_normal"
+    },
+    {
+      "item": "thaumaturge:ingot_void"
+    },
+    {
+      "item": "thaumaturge:jar_normal"
+    },
+    {
+      "item": "thaumaturge:jar_normal"
+    }
+  ],
+  "instability": 6,
+  "research": {
+    "entry": "thaumaturge:essentia_reservoir"
+  },
+  "result": {
+    "count": 1,
+    "id": "thaumaturge:essentia_reservoir"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "creativeengineering:foundry_plate_helmet",
+    "creativeengineering:foundry_plate_chestplate",
+    "creativeengineering:foundry_plate_leggings",
+    "creativeengineering:foundry_plate_boots"
+  ]
+}

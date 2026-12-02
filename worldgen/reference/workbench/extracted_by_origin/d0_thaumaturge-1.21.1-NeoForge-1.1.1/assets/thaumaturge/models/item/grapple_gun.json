@@ -1,0 +1,11 @@
+{
+  "parent": "thaumaturge:item/grapple_gun_1",
+  "overrides": [
+    {
+      "model": "thaumaturge:item/grapple_gun_2",
+      "predicate": {
+        "thaumaturge:loaded": 1.0
+      }
+    }
+  ]
+}

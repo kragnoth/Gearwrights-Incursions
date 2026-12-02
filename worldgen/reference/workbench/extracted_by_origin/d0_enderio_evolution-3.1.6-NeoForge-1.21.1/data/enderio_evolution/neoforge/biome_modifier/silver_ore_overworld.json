@@ -1,0 +1,15 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "enderio_evolution:worldgen_flag",
+      "flag": "silver_ore"
+    }
+  ],
+  "type": "neoforge:add_features",
+  "biomes": "#minecraft:is_overworld",
+  "features": [
+    "enderio_evolution:silver_ore",
+    "enderio_evolution:silver_ore_lower"
+  ],
+  "step": "underground_ores"
+}

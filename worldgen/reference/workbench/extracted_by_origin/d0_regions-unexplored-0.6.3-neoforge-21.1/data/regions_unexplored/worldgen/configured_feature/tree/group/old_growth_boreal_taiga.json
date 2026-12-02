@@ -1,0 +1,47 @@
+{
+  "type": "lithostitched:weighted_selector",
+  "config": {
+    "features": [
+      {
+        "data": {
+          "feature": "regions_unexplored:tree/larch_large",
+          "placement": []
+        },
+        "weight": 7
+      },
+      {
+        "data": {
+          "feature": "regions_unexplored:tree/larch",
+          "placement": []
+        },
+        "weight": 3
+      },
+      {
+        "data": {
+          "feature": "regions_unexplored:tree/larch_pine",
+          "placement": []
+        },
+        "weight": 2
+      },
+      {
+        "data": {
+          "feature": "regions_unexplored:tree/larch_golden_large",
+          "placement": []
+        },
+        "weight": 2
+      },
+      {
+        "feature": "regions_unexplored:tree/larch_golden",
+        "placement": []
+      },
+      {
+        "feature": "regions_unexplored:tree/birch_aspen",
+        "placement": []
+      },
+      {
+        "feature": "regions_unexplored:tree/oak_bush",
+        "placement": []
+      }
+    ]
+  }
+}

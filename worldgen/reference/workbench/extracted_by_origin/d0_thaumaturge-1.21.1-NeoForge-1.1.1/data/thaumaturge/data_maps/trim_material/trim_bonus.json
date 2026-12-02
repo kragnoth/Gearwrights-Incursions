@@ -1,0 +1,11 @@
+{
+  "values": {
+    "thaumaturge:thaumium": {
+      "vis_discount": 1
+    },
+    "thaumaturge:void_metal": {
+      "vis_discount": 2,
+      "warp": 1
+    }
+  }
+}

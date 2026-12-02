@@ -1,0 +1,23 @@
+{
+  "type": "thaumaturge:crucible",
+  "aspects": [
+    {
+      "amount": 20,
+      "aspect": "thaumaturge:cognitio"
+    },
+    {
+      "amount": 20,
+      "aspect": "thaumaturge:sensus"
+    }
+  ],
+  "catalyst": {
+    "item": "thaumaturge:seal_guard"
+  },
+  "research": {
+    "entry": "thaumaturge:seal_guard"
+  },
+  "result": {
+    "count": 1,
+    "id": "thaumaturge:seal_guard_advanced"
+  }
+}

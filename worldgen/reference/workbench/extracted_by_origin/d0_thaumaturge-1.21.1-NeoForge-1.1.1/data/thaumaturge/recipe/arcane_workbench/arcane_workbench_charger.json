@@ -1,0 +1,37 @@
+{
+  "type": "thaumaturge:arcane_workbench_shaped",
+  "crystals": [
+    {
+      "amount": 2,
+      "aspect": "thaumaturge:aer"
+    },
+    {
+      "amount": 2,
+      "aspect": "thaumaturge:ordo"
+    }
+  ],
+  "key": {
+    "I": {
+      "tag": "c:ingots/iron"
+    },
+    "P": {
+      "tag": "c:planks/greatwood"
+    },
+    "R": {
+      "item": "thaumaturge:vis_resonator"
+    }
+  },
+  "pattern": [
+    " R ",
+    "P P",
+    "I I"
+  ],
+  "research": {
+    "entry": "thaumaturge:workbench_charger"
+  },
+  "result": {
+    "count": 1,
+    "id": "thaumaturge:arcane_workbench_charger"
+  },
+  "vis": 200
+}

@@ -1,0 +1,11 @@
+{
+  "values": [
+    "minecraft:grass_block",
+    "minecraft:podzol",
+    "minecraft:mycelium",
+    {
+      "id": "atmospheric:crustose",
+      "required": false
+    }
+  ]
+}

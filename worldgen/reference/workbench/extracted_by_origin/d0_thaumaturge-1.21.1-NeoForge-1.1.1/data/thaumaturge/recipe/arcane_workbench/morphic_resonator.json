@@ -1,0 +1,35 @@
+{
+  "type": "thaumaturge:arcane_workbench_shaped",
+  "crystals": [
+    {
+      "aspect": "thaumaturge:aer"
+    },
+    {
+      "aspect": "thaumaturge:ignis"
+    }
+  ],
+  "key": {
+    "B": {
+      "tag": "c:plates/brass"
+    },
+    "G": {
+      "tag": "c:glass_panes"
+    },
+    "S": {
+      "tag": "c:nuggets/quicksilver"
+    }
+  },
+  "pattern": [
+    " G ",
+    "BSB",
+    " G "
+  ],
+  "research": {
+    "entry": "thaumaturge:base_alchemy"
+  },
+  "result": {
+    "count": 1,
+    "id": "thaumaturge:morphic_resonator"
+  },
+  "vis": 50
+}

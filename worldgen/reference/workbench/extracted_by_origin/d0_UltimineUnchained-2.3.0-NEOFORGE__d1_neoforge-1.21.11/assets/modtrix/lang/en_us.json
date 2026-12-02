@@ -1,0 +1,10 @@
+{
+  "modtrix.config.previous.tooltip": "Shows the previous page of settings.",
+  "modtrix.config.next.tooltip": "Shows the next page of settings.",
+  "modtrix.config.reset": "Reset Page",
+  "modtrix.config.reset.tooltip": "Puts every setting on this page back to its default; nothing is saved until Done.",
+  "modtrix.config.cancel.tooltip": "Closes without saving any change.",
+  "modtrix.config.done.tooltip": "Saves every change to %s and closes.",
+  "modtrix.config.page": "Page %s of %s",
+  "modtrix.update.available": "%s %s is out (you have %s): "
+}

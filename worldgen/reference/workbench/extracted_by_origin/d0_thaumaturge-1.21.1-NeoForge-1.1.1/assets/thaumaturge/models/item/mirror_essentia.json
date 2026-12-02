@@ -1,0 +1,11 @@
+{
+  "parent": "thaumaturge:item/mirror_essentia_off",
+  "overrides": [
+    {
+      "model": "thaumaturge:item/mirror_essentia_on",
+      "predicate": {
+        "thaumaturge:linked": 1.0
+      }
+    }
+  ]
+}

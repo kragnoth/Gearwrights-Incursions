@@ -1,0 +1,95 @@
+{
+  "type": "create:sequenced_assembly",
+  "ingredient": {
+    "item": "creativeengineering:steel_barrel"
+  },
+  "loops": 1,
+  "results": [
+    {
+      "id": "creativeengineering:the_censer"
+    }
+  ],
+  "sequence": [
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "creativeengineering:incomplete_firearm"
+        },
+        {
+          "item": "minecraft:fermented_spider_eye"
+        }
+      ],
+      "results": [
+        {
+          "id": "creativeengineering:incomplete_firearm"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "creativeengineering:incomplete_firearm"
+        },
+        {
+          "item": "creativeengineering:steel_mechanism"
+        }
+      ],
+      "results": [
+        {
+          "id": "creativeengineering:incomplete_firearm"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "creativeengineering:incomplete_firearm"
+        },
+        {
+          "item": "creativeengineering:gun_stock"
+        }
+      ],
+      "results": [
+        {
+          "id": "creativeengineering:incomplete_firearm"
+        }
+      ]
+    },
+    {
+      "type": "create:pressing",
+      "ingredients": [
+        {
+          "item": "creativeengineering:incomplete_firearm"
+        }
+      ],
+      "results": [
+        {
+          "id": "creativeengineering:incomplete_firearm"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "creativeengineering:incomplete_firearm"
+        },
+        {
+          "item": "creativeengineering:the_censer_blueprint"
+        }
+      ],
+      "results": [
+        {
+          "id": "creativeengineering:incomplete_firearm"
+        }
+      ],
+      "keep_held_item": true
+    }
+  ],
+  "transitional_item": {
+    "id": "creativeengineering:incomplete_firearm"
+  }
+}

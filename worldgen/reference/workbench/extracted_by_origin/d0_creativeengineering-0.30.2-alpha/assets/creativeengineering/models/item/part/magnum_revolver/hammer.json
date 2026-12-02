@@ -1,0 +1,78 @@
+{
+  "credit": "Kitbashed from Scorched Guns 2 parts by Ribs498 (GPL-3.0-or-later), modified by Kragnoth 2026-11",
+  "textures": {
+    "atlas": "creativeengineering:item/gun/magnum_revolver",
+    "particle": "creativeengineering:item/gun/magnum_revolver"
+  },
+  "elements": [
+    {
+      "from": [
+        8,
+        3.35542,
+        13.84089
+      ],
+      "to": [
+        8,
+        5.00542,
+        15.99839
+      ],
+      "rotation": {
+        "angle": -22.5,
+        "axis": "x",
+        "origin": [
+          8.8325,
+          4.38042,
+          13.81964
+        ]
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            12.125,
+            7.625,
+            12.25,
+            8.5
+          ],
+          "texture": "#atlas"
+        },
+        "east": {
+          "uv": [
+            12.375,
+            7.625,
+            13.5,
+            8.5
+          ],
+          "texture": "#atlas"
+        },
+        "south": {
+          "uv": [
+            13.625,
+            7.625,
+            13.75,
+            8.5
+          ],
+          "texture": "#atlas",
+          "cullface": "south"
+        },
+        "up": {
+          "uv": [
+            7.375,
+            7.25,
+            7.5,
+            6.125
+          ],
+          "texture": "#atlas"
+        },
+        "down": {
+          "uv": [
+            7.625,
+            6.125,
+            7.75,
+            7.25
+          ],
+          "texture": "#atlas"
+        }
+      }
+    }
+  ]
+}

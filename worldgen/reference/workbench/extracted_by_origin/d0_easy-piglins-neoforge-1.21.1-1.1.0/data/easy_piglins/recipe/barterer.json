@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "GGG",
+    "GBG",
+    "IWI"
+  ],
+  "key": {
+    "G": {
+      "tag": "c:glass_panes/colorless"
+    },
+    "I": {
+      "tag": "c:ingots/iron"
+    },
+    "B": {
+      "tag": "c:storage_blocks/gold"
+    },
+    "W": {
+      "item": "minecraft:nether_bricks"
+    }
+  },
+  "result": {
+    "id": "easy_piglins:barterer"
+  }
+}

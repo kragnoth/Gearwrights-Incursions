@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/block",
+  "children": {
+    "frame": {
+      "parent": "thaumaturge:block/essentia_reservoir_frame"
+    },
+    "port": {
+      "parent": "thaumaturge:block/essentia_reservoir_port"
+    }
+  },
+  "loader": "neoforge:composite"
+}

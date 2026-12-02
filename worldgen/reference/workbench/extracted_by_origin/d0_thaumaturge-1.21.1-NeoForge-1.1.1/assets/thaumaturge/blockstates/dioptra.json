@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "enabled=false": {
+      "model": "thaumaturge:block/dioptra_off"
+    },
+    "enabled=true": {
+      "model": "thaumaturge:block/dioptra_on"
+    }
+  }
+}

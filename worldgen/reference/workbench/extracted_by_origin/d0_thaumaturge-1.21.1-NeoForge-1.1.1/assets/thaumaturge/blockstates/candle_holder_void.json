@@ -1,0 +1,55 @@
+{
+  "variants": {
+    "candle=black": {
+      "model": "thaumaturge:block/candle_holder_void_filled"
+    },
+    "candle=blue": {
+      "model": "thaumaturge:block/candle_holder_void_filled"
+    },
+    "candle=brown": {
+      "model": "thaumaturge:block/candle_holder_void_filled"
+    },
+    "candle=cyan": {
+      "model": "thaumaturge:block/candle_holder_void_filled"
+    },
+    "candle=gray": {
+      "model": "thaumaturge:block/candle_holder_void_filled"
+    },
+    "candle=green": {
+      "model": "thaumaturge:block/candle_holder_void_filled"
+    },
+    "candle=light_blue": {
+      "model": "thaumaturge:block/candle_holder_void_filled"
+    },
+    "candle=light_gray": {
+      "model": "thaumaturge:block/candle_holder_void_filled"
+    },
+    "candle=lime": {
+      "model": "thaumaturge:block/candle_holder_void_filled"
+    },
+    "candle=magenta": {
+      "model": "thaumaturge:block/candle_holder_void_filled"
+    },
+    "candle=none": {
+      "model": "thaumaturge:block/candle_holder_void"
+    },
+    "candle=orange": {
+      "model": "thaumaturge:block/candle_holder_void_filled"
+    },
+    "candle=pink": {
+      "model": "thaumaturge:block/candle_holder_void_filled"
+    },
+    "candle=purple": {
+      "model": "thaumaturge:block/candle_holder_void_filled"
+    },
+    "candle=red": {
+      "model": "thaumaturge:block/candle_holder_void_filled"
+    },
+    "candle=white": {
+      "model": "thaumaturge:block/candle_holder_void_filled"
+    },
+    "candle=yellow": {
+      "model": "thaumaturge:block/candle_holder_void_filled"
+    }
+  }
+}

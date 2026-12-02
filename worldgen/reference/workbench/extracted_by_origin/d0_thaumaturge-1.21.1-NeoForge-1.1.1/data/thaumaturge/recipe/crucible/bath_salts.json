@@ -1,0 +1,31 @@
+{
+  "type": "thaumaturge:crucible",
+  "aspects": [
+    {
+      "amount": 40,
+      "aspect": "thaumaturge:cognitio"
+    },
+    {
+      "amount": 40,
+      "aspect": "thaumaturge:aer"
+    },
+    {
+      "amount": 40,
+      "aspect": "thaumaturge:ordo"
+    },
+    {
+      "amount": 40,
+      "aspect": "thaumaturge:victus"
+    }
+  ],
+  "catalyst": {
+    "item": "thaumaturge:salis_mundus"
+  },
+  "research": {
+    "entry": "thaumaturge:bath_salts"
+  },
+  "result": {
+    "count": 1,
+    "id": "thaumaturge:bath_salts"
+  }
+}

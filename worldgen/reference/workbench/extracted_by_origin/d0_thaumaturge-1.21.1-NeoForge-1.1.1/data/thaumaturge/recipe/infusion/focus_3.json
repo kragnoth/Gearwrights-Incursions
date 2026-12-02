@@ -1,0 +1,43 @@
+{
+  "type": "thaumaturge:infusion",
+  "aspects": [
+    {
+      "amount": 25,
+      "aspect": "thaumaturge:praecantatio"
+    },
+    {
+      "amount": 50,
+      "aspect": "thaumaturge:ordo"
+    },
+    {
+      "amount": 100,
+      "aspect": "thaumaturge:vacuos"
+    }
+  ],
+  "catalyst": {
+    "item": "thaumaturge:focus_2"
+  },
+  "components": [
+    {
+      "tag": "c:gems/quicksilver"
+    },
+    {
+      "item": "thaumaturge:primordial_pearl"
+    },
+    {
+      "tag": "c:gems/quicksilver"
+    },
+    {
+      "tag": "c:nether_stars"
+    }
+  ],
+  "instability": 5,
+  "research": {
+    "entry": "thaumaturge:focus_greater",
+    "stage": 0
+  },
+  "result": {
+    "count": 1,
+    "id": "thaumaturge:focus_3"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "values": {
+    "thaumaturge:golem_bowtie": {
+      "accessory": "thaumaturge:bowtie"
+    },
+    "thaumaturge:golem_fez": {
+      "accessory": "thaumaturge:fez"
+    },
+    "thaumaturge:golem_glasses": {
+      "accessory": "thaumaturge:glasses"
+    },
+    "thaumaturge:golem_top_hat": {
+      "accessory": "thaumaturge:top_hat"
+    },
+    "thaumaturge:golem_visor": {
+      "accessory": "thaumaturge:visor"
+    }
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "type": "thaumaturge:arcane_workbench_shaped",
+  "crystals": [
+    {
+      "aspect": "thaumaturge:aer"
+    },
+    {
+      "aspect": "thaumaturge:aqua"
+    }
+  ],
+  "key": {
+    "A": {
+      "item": "thaumaturge:stone_arcane"
+    },
+    "G": {
+      "item": "thaumaturge:thaumometer"
+    },
+    "I": {
+      "tag": "c:plates/iron"
+    },
+    "P": {
+      "item": "thaumaturge:vis_resonator"
+    }
+  },
+  "pattern": [
+    "APA",
+    "IGI",
+    "AAA"
+  ],
+  "research": {
+    "entry": "thaumaturge:dioptra"
+  },
+  "result": {
+    "count": 1,
+    "id": "thaumaturge:dioptra"
+  },
+  "vis": 50
+}

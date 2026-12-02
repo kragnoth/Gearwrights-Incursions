@@ -1,0 +1,6818 @@
+[
+ {
+  "origin_chain": [
+   "mods/ApothicAttributes-1.21.1-2.11.0.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [],
+  "versions": {},
+  "dependencies": [
+   "minecraft",
+   "neoforge",
+   "placebo"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 22,
+  "output_folder": "extracted_by_origin/d0_ApothicAttributes-1.21.1-2.11.0"
+ },
+ {
+  "origin_chain": [
+   "mods/BetterF3-11.0.3-NeoForge-1.21.1.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [
+   "betterf3"
+  ],
+  "versions": {
+   "betterf3": "11.0.3"
+  },
+  "dependencies": [
+   "minecraft",
+   "cloth_config"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 108,
+  "output_folder": "extracted_by_origin/d0_BetterF3-11.0.3-NeoForge-1.21.1"
+ },
+ {
+  "origin_chain": [
+   "mods/BridgingMod-2.6.2+1.21.1.neoforge-release.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [
+   "bridgingmod"
+  ],
+  "versions": {
+   "bridgingmod": "2.6.2+1.21.1"
+  },
+  "dependencies": [
+   "neoforge",
+   "minecraft",
+   "yet_another_config_lib_v3",
+   "dynamiccrosshair"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 7,
+  "output_folder": "extracted_by_origin/d0_BridgingMod-2.6.2_1.21.1.neoforge-release"
+ },
+ {
+  "origin_chain": [
+   "mods/Chunky-NeoForge-1.4.23.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [
+   "chunky"
+  ],
+  "versions": {
+   "chunky": "1.4.23"
+  },
+  "dependencies": [
+   "neoforge",
+   "minecraft"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 0,
+  "output_folder": ""
+ },
+ {
+  "origin_chain": [
+   "mods/Clumps-neoforge-1.21.1-19.0.0.1.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [
+   "clumps"
+  ],
+  "versions": {
+   "clumps": "19.0.0.1"
+  },
+  "dependencies": [
+   "neoforge",
+   "minecraft"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 0,
+  "output_folder": ""
+ },
+ {
+  "origin_chain": [
+   "mods/ConstructionSticks-1.21.1-1.5.0.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [
+   "constructionstick"
+  ],
+  "versions": {
+   "constructionstick": "1.5.0"
+  },
+  "dependencies": [
+   "neoforge",
+   "minecraft"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 73,
+  "output_folder": "extracted_by_origin/d0_ConstructionSticks-1.21.1-1.5.0"
+ },
+ {
+  "origin_chain": [
+   "mods/Controlling-neoforge-1.21.1-19.0.5.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [
+   "controlling"
+  ],
+  "versions": {
+   "controlling": "19.0.5"
+  },
+  "dependencies": [
+   "neoforge",
+   "minecraft",
+   "searchables"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 24,
+  "output_folder": "extracted_by_origin/d0_Controlling-neoforge-1.21.1-19.0.5"
+ },
+ {
+  "origin_chain": [
+   "mods/Create-Encased-1.21.1-1.10.1-fix1.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [
+   "createcasing"
+  ],
+  "versions": {
+   "createcasing": "1.10.1-fix1"
+  },
+  "dependencies": [
+   "neoforge",
+   "minecraft",
+   "create",
+   "kubejs",
+   "sliceanddice"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 3581,
+  "output_folder": "extracted_by_origin/d0_Create-Encased-1.21.1-1.10.1-fix1"
+ },
+ {
+  "origin_chain": [
+   "mods/CreateDragonsPlus-1.11.9.jar",
+   "META-INF/jarjar/conditional-mixin-neoforge-0.6.4.jar"
+  ],
+  "depth": 1,
+  "mod_ids": [
+   "conditional_mixin"
+  ],
+  "versions": {
+   "conditional_mixin": "0.6.4"
+  },
+  "dependencies": [
+   "neoforge"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 0,
+  "output_folder": ""
+ },
+ {
+  "origin_chain": [
+   "mods/CreateDragonsPlus-1.11.9.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [
+   "create_dragons_plus"
+  ],
+  "versions": {
+   "create_dragons_plus": "1.11.9"
+  },
+  "dependencies": [
+   "neoforge",
+   "minecraft",
+   "create"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 480,
+  "output_folder": "extracted_by_origin/d0_CreateDragonsPlus-1.11.9"
+ },
+ {
+  "origin_chain": [
+   "mods/CutThrough-v21.1.0-1.21.1-NeoForge.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [
+   "cutthrough"
+  ],
+  "versions": {
+   "cutthrough": "21.1.0"
+  },
+  "dependencies": [
+   "neoforge",
+   "minecraft",
+   "puzzleslib"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 0,
+  "output_folder": ""
+ },
+ {
+  "origin_chain": [
+   "mods/ExplorersCompass-1.21.1-3.4.0-neoforge.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [
+   "explorerscompass"
+  ],
+  "versions": {
+   "explorerscompass": "1.21.1-3.4.0-neoforge"
+  },
+  "dependencies": [
+   "neoforge",
+   "minecraft"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 50,
+  "output_folder": "extracted_by_origin/d0_ExplorersCompass-1.21.1-3.4.0-neoforge"
+ },
+ {
+  "origin_chain": [
+   "mods/ExtremeSoundMuffler-3.57_NeoForge-1.21.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [
+   "extremesoundmuffler"
+  ],
+  "versions": {
+   "extremesoundmuffler": "3.57"
+  },
+  "dependencies": [
+   "neoforge",
+   "minecraft"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 5,
+  "output_folder": "extracted_by_origin/d0_ExtremeSoundMuffler-3.57_NeoForge-1.21"
+ },
+ {
+  "origin_chain": [
+   "mods/FallingTree-1.21.1-1.21.1.11.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [
+   "fallingtree"
+  ],
+  "versions": {
+   "fallingtree": "1.21.1.11"
+  },
+  "dependencies": [
+   "neoforge",
+   "minecraft",
+   "cloth-config",
+   "forge",
+   "fabricloader",
+   "fabric-resource-loader-v0",
+   "fabric-lifecycle-events-v1",
+   "fabric-api",
+   "java",
+   "modmenu"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 10,
+  "output_folder": "extracted_by_origin/d0_FallingTree-1.21.1-1.21.1.11"
+ },
+ {
+  "origin_chain": [
+   "mods/FarmersDelight-1.21.1-1.3.4.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [
+   "farmersdelight"
+  ],
+  "versions": {
+   "farmersdelight": "1.3.4"
+  },
+  "dependencies": [
+   "neoforge",
+   "minecraft",
+   "crafttweaker"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 1132,
+  "output_folder": "extracted_by_origin/d0_FarmersDelight-1.21.1-1.3.4"
+ },
+ {
+  "origin_chain": [
+   "mods/Geophilic v3.7.mod.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [
+   "geophilic"
+  ],
+  "versions": {
+   "geophilic": "3.7"
+  },
+  "dependencies": [
+   "minecraft",
+   "fabric-api"
+  ],
+  "has_pack_overlays": true,
+  "files_extracted": 1200,
+  "output_folder": "extracted_by_origin/d0_Geophilic_v3.7.mod"
+ },
+ {
+  "origin_chain": [
+   "mods/GeophilicBackported-v1.3.3 1.21.1.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [
+   "geophilic_backport"
+  ],
+  "versions": {
+   "geophilic_backport": "1.3.3"
+  },
+  "dependencies": [
+   "minecraft",
+   "vanillabackport",
+   "fabric-api"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 134,
+  "output_folder": "extracted_by_origin/d0_GeophilicBackported-v1.3.3_1.21.1"
+ },
+ {
+  "origin_chain": [
+   "mods/Glodium-1.21-2.2-neoforge.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [
+   "glodium"
+  ],
+  "versions": {
+   "glodium": "1.21-2.2-neoforge"
+  },
+  "dependencies": [
+   "neoforge",
+   "minecraft"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 0,
+  "output_folder": ""
+ },
+ {
+  "origin_chain": [
+   "mods/GnKinetics-1.21.1-1.0m.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [
+   "gnkinetics"
+  ],
+  "versions": {
+   "gnkinetics": "1.0m"
+  },
+  "dependencies": [
+   "neoforge",
+   "minecraft",
+   "create"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 167,
+  "output_folder": "extracted_by_origin/d0_GnKinetics-1.21.1-1.0m"
+ },
+ {
+  "origin_chain": [
+   "mods/Jade-1.21.1-NeoForge-15.10.6.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [
+   "jade"
+  ],
+  "versions": {
+   "jade": "15.10.6+neoforge"
+  },
+  "dependencies": [
+   "neoforge"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 13,
+  "output_folder": "extracted_by_origin/d0_Jade-1.21.1-NeoForge-15.10.6"
+ },
+ {
+  "origin_chain": [
+   "mods/JadeAddons-1.21.1-NeoForge-6.1.2.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [
+   "jadeaddons"
+  ],
+  "versions": {
+   "jadeaddons": "6.1.2+neoforge"
+  },
+  "dependencies": [
+   "jade"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 5,
+  "output_folder": "extracted_by_origin/d0_JadeAddons-1.21.1-NeoForge-6.1.2"
+ },
+ {
+  "origin_chain": [
+   "mods/Modern-Dynamics-0.9.6.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [
+   "moderndynamics"
+  ],
+  "versions": {
+   "moderndynamics": "0.9.6"
+  },
+  "dependencies": [
+   "neoforge"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 78,
+  "output_folder": "extracted_by_origin/d0_Modern-Dynamics-0.9.6"
+ },
+ {
+  "origin_chain": [
+   "mods/MouseTweaks-neoforge-mc1.21-2.26.1.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [
+   "mousetweaks"
+  ],
+  "versions": {
+   "mousetweaks": "2.26.1"
+  },
+  "dependencies": [],
+  "has_pack_overlays": false,
+  "files_extracted": 0,
+  "output_folder": ""
+ },
+ {
+  "origin_chain": [
+   "mods/MyNethersDelight-1.21.1-1.10.4.1.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [
+   "mynethersdelight"
+  ],
+  "versions": {
+   "mynethersdelight": "1.10.4.1"
+  },
+  "dependencies": [
+   "neoforge",
+   "minecraft",
+   "farmersdelight",
+   "minersdelight",
+   "brewinandchewin",
+   "farmersrespite"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 619,
+  "output_folder": "extracted_by_origin/d0_MyNethersDelight-1.21.1-1.10.4.1"
+ },
+ {
+  "origin_chain": [
+   "mods/NaturesCompass-1.21.1-3.4.0-neoforge.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [
+   "naturescompass"
+  ],
+  "versions": {
+   "naturescompass": "1.21.1-3.4.0-neoforge"
+  },
+  "dependencies": [
+   "neoforge",
+   "minecraft"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 60,
+  "output_folder": "extracted_by_origin/d0_NaturesCompass-1.21.1-3.4.0-neoforge"
+ },
+ {
+  "origin_chain": [
+   "mods/OctoLib-NEOFORGE-0.6.3.2-1.21.jar",
+   "META-INF/jars/snakeyaml-2.2.jar"
+  ],
+  "depth": 1,
+  "mod_ids": [],
+  "versions": {},
+  "dependencies": [],
+  "has_pack_overlays": false,
+  "files_extracted": 0,
+  "output_folder": ""
+ },
+ {
+  "origin_chain": [
+   "mods/OctoLib-NEOFORGE-0.6.3.2-1.21.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [
+   "octolib"
+  ],
+  "versions": {
+   "octolib": "0.6.3.2"
+  },
+  "dependencies": [
+   "neoforge",
+   "minecraft",
+   "architectury"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 0,
+  "output_folder": ""
+ },
+ {
+  "origin_chain": [
+   "mods/Patchouli-1.21.1-93-NEOFORGE.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [
+   "patchouli"
+  ],
+  "versions": {
+   "patchouli": "1.21.1-93-NEOFORGE"
+  },
+  "dependencies": [
+   "neoforge",
+   "minecraft"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 23,
+  "output_folder": "extracted_by_origin/d0_Patchouli-1.21.1-93-NEOFORGE"
+ },
+ {
+  "origin_chain": [
+   "mods/Placebo-1.21.1-9.9.4.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [],
+  "versions": {},
+  "dependencies": [
+   "minecraft",
+   "neoforge"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 9,
+  "output_folder": "extracted_by_origin/d0_Placebo-1.21.1-9.9.4"
+ },
+ {
+  "origin_chain": [
+   "mods/Platform-neoforge-1.21.1-1.4.2.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [
+   "platform"
+  ],
+  "versions": {
+   "platform": "1.4.2"
+  },
+  "dependencies": [
+   "neoforge",
+   "minecraft"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 1,
+  "output_folder": "extracted_by_origin/d0_Platform-neoforge-1.21.1-1.4.2"
+ },
+ {
+  "origin_chain": [
+   "mods/ProPlacer-v21.1.1-1.21.1-NeoForge.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [
+   "proplacer"
+  ],
+  "versions": {
+   "proplacer": "21.1.1"
+  },
+  "dependencies": [
+   "neoforge",
+   "minecraft",
+   "puzzleslib"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 1,
+  "output_folder": "extracted_by_origin/d0_ProPlacer-v21.1.1-1.21.1-NeoForge"
+ },
+ {
+  "origin_chain": [
+   "mods/ProbeJS-8.0.3.jar",
+   "META-INF/jarjar/javaparser-core-3.24.8.jar"
+  ],
+  "depth": 1,
+  "mod_ids": [],
+  "versions": {},
+  "dependencies": [],
+  "has_pack_overlays": false,
+  "files_extracted": 0,
+  "output_folder": ""
+ },
+ {
+  "origin_chain": [
+   "mods/ProbeJS-8.0.3.jar",
+   "META-INF/jarjar/javaparser-symbol-solver-core-3.24.8.jar"
+  ],
+  "depth": 1,
+  "mod_ids": [],
+  "versions": {},
+  "dependencies": [],
+  "has_pack_overlays": false,
+  "files_extracted": 0,
+  "output_folder": ""
+ },
+ {
+  "origin_chain": [
+   "mods/ProbeJS-8.0.3.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [
+   "probejs"
+  ],
+  "versions": {
+   "probejs": "8.0.3"
+  },
+  "dependencies": [
+   "neoforge",
+   "minecraft",
+   "kubejs"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 3,
+  "output_folder": "extracted_by_origin/d0_ProbeJS-8.0.3"
+ },
+ {
+  "origin_chain": [
+   "mods/RespawningAnimals-v21.1.2-1.21.1-NeoForge.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [
+   "respawninganimals"
+  ],
+  "versions": {
+   "respawninganimals": "21.1.2"
+  },
+  "dependencies": [
+   "neoforge",
+   "minecraft",
+   "puzzleslib"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 2,
+  "output_folder": "extracted_by_origin/d0_RespawningAnimals-v21.1.2-1.21.1-NeoForge"
+ },
+ {
+  "origin_chain": [
+   "mods/Searchables-neoforge-1.21.1-1.0.2.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [
+   "searchables"
+  ],
+  "versions": {
+   "searchables": "1.0.2"
+  },
+  "dependencies": [
+   "neoforge",
+   "minecraft"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 25,
+  "output_folder": "extracted_by_origin/d0_Searchables-neoforge-1.21.1-1.0.2"
+ },
+ {
+  "origin_chain": [
+   "mods/SophisticatedSorter-neoforge-1.21.1-1.1.1.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [
+   "sophisticatedsorter"
+  ],
+  "versions": {
+   "sophisticatedsorter": "1.1.1"
+  },
+  "dependencies": [
+   "neoforge",
+   "sophisticatedcore",
+   "minecraft"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 2,
+  "output_folder": "extracted_by_origin/d0_SophisticatedSorter-neoforge-1.21.1-1.1.1"
+ },
+ {
+  "origin_chain": [
+   "mods/Super Factory Manager (SFM)-MC1.21.1-4.34.0.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [],
+  "versions": {},
+  "dependencies": [
+   "minecraft",
+   "mekanism"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 97,
+  "output_folder": "extracted_by_origin/d0_Super_Factory_Manager_SFM_-MC1.21.1-4.34.0"
+ },
+ {
+  "origin_chain": [
+   "mods/TaxFreeLevels-1.4.27-neoforge-1.21.1.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [
+   "taxfreelevels"
+  ],
+  "versions": {
+   "taxfreelevels": "1.4.27"
+  },
+  "dependencies": [
+   "neoforge",
+   "minecraft",
+   "cloth_config"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 3,
+  "output_folder": "extracted_by_origin/d0_TaxFreeLevels-1.4.27-neoforge-1.21.1"
+ },
+ {
+  "origin_chain": [
+   "mods/UltimineUnchained-2.3.0-NEOFORGE.jar",
+   "META-INF/com.alkeari.ultimineunchained.modtrix.locator/neoforge-1.20.4.jar"
+  ],
+  "depth": 1,
+  "mod_ids": [
+   "ultimineunchained"
+  ],
+  "versions": {
+   "ultimineunchained": "2.3.0+1.20.4"
+  },
+  "dependencies": [
+   "neoforge",
+   "minecraft",
+   "ftbultimine"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 11,
+  "output_folder": "extracted_by_origin/d0_UltimineUnchained-2.3.0-NEOFORGE__d1_neoforge-1.20.4"
+ },
+ {
+  "origin_chain": [
+   "mods/UltimineUnchained-2.3.0-NEOFORGE.jar",
+   "META-INF/com.alkeari.ultimineunchained.modtrix.locator/neoforge-1.20.6.jar"
+  ],
+  "depth": 1,
+  "mod_ids": [
+   "ultimineunchained"
+  ],
+  "versions": {
+   "ultimineunchained": "2.3.0+1.20.6"
+  },
+  "dependencies": [
+   "neoforge",
+   "minecraft",
+   "ftbultimine"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 11,
+  "output_folder": "extracted_by_origin/d0_UltimineUnchained-2.3.0-NEOFORGE__d1_neoforge-1.20.6"
+ },
+ {
+  "origin_chain": [
+   "mods/UltimineUnchained-2.3.0-NEOFORGE.jar",
+   "META-INF/com.alkeari.ultimineunchained.modtrix.locator/neoforge-1.21.1.jar"
+  ],
+  "depth": 1,
+  "mod_ids": [
+   "ultimineunchained"
+  ],
+  "versions": {
+   "ultimineunchained": "2.3.0+1.21.1"
+  },
+  "dependencies": [
+   "neoforge",
+   "minecraft",
+   "ftbultimine"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 11,
+  "output_folder": "extracted_by_origin/d0_UltimineUnchained-2.3.0-NEOFORGE__d1_neoforge-1.21.1"
+ },
+ {
+  "origin_chain": [
+   "mods/UltimineUnchained-2.3.0-NEOFORGE.jar",
+   "META-INF/com.alkeari.ultimineunchained.modtrix.locator/neoforge-1.21.11.jar"
+  ],
+  "depth": 1,
+  "mod_ids": [
+   "ultimineunchained"
+  ],
+  "versions": {
+   "ultimineunchained": "2.3.0+1.21.11"
+  },
+  "dependencies": [
+   "neoforge",
+   "minecraft",
+   "ftbultimine"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 11,
+  "output_folder": "extracted_by_origin/d0_UltimineUnchained-2.3.0-NEOFORGE__d1_neoforge-1.21.11"
+ },
+ {
+  "origin_chain": [
+   "mods/UltimineUnchained-2.3.0-NEOFORGE.jar",
+   "META-INF/com.alkeari.ultimineunchained.modtrix.locator/neoforge-26.1.2.jar"
+  ],
+  "depth": 1,
+  "mod_ids": [
+   "ultimineunchained"
+  ],
+  "versions": {
+   "ultimineunchained": "2.3.0+26.1.2"
+  },
+  "dependencies": [
+   "neoforge",
+   "minecraft",
+   "ftbultimine"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 11,
+  "output_folder": "extracted_by_origin/d0_UltimineUnchained-2.3.0-NEOFORGE__d1_neoforge-26.1.2"
+ },
+ {
+  "origin_chain": [
+   "mods/UltimineUnchained-2.3.0-NEOFORGE.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [
+   "ultimineunchainedbundle"
+  ],
+  "versions": {
+   "ultimineunchainedbundle": "2.3.0"
+  },
+  "dependencies": [],
+  "has_pack_overlays": false,
+  "files_extracted": 55,
+  "output_folder": "extracted_by_origin/d0_UltimineUnchained-2.3.0-NEOFORGE"
+ },
+ {
+  "origin_chain": [
+   "mods/VanillaBackport-neoforge-1.21.1-1.2.2.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [
+   "vanillabackport"
+  ],
+  "versions": {
+   "vanillabackport": "1.2.2"
+  },
+  "dependencies": [
+   "neoforge",
+   "minecraft",
+   "platform"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 2568,
+  "output_folder": "extracted_by_origin/d0_VanillaBackport-neoforge-1.21.1-1.2.2"
+ },
+ {
+  "origin_chain": [
+   "mods/abnormals_delight-1.21.1-6.0.3.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [
+   "abnormals_delight"
+  ],
+  "versions": {
+   "abnormals_delight": "6.0.3"
+  },
+  "dependencies": [
+   "minecraft",
+   "neoforge",
+   "blueprint",
+   "farmersdelight"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 396,
+  "output_folder": "extracted_by_origin/d0_abnormals_delight-1.21.1-6.0.3"
+ },
+ {
+  "origin_chain": [
+   "mods/accessible-step-neoforge-1.21.1-2.4.0+1.21.1.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [
+   "accessible_step"
+  ],
+  "versions": {
+   "accessible_step": "2.4.0+1.21.1"
+  },
+  "dependencies": [
+   "neoforge",
+   "minecraft"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 4,
+  "output_folder": "extracted_by_origin/d0_accessible-step-neoforge-1.21.1-2.4.0_1.21.1"
+ },
+ {
+  "origin_chain": [
+   "mods/almanac-neoforge-1.21.1-1.26.11.1.jar",
+   "META-INF/jarjar/DungeonConfig-1.21.1-neoforge-1.26.11.1.jar"
+  ],
+  "depth": 1,
+  "mod_ids": [
+   "dungeonconfig"
+  ],
+  "versions": {
+   "dungeonconfig": "1.26.11.1"
+  },
+  "dependencies": [
+   "neoforge",
+   "minecraft"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 1,
+  "output_folder": "extracted_by_origin/d0_almanac-neoforge-1.21.1-1.26.11.1__d1_DungeonConfig-1.21.1-neoforge-1.26.11.1"
+ },
+ {
+  "origin_chain": [
+   "mods/almanac-neoforge-1.21.1-1.26.11.1.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [],
+  "versions": {},
+  "dependencies": [
+   "dungeonconfig",
+   "minecraft"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 1,
+  "output_folder": "extracted_by_origin/d0_almanac-neoforge-1.21.1-1.26.11.1"
+ },
+ {
+  "origin_chain": [
+   "mods/almostunified-neoforge-1.21.1-1.4.2.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [
+   "almostunified"
+  ],
+  "versions": {
+   "almostunified": "1.21.1-1.4.2"
+  },
+  "dependencies": [
+   "neoforge",
+   "minecraft",
+   "jei",
+   "roughlyenoughitems",
+   "emi"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 10,
+  "output_folder": "extracted_by_origin/d0_almostunified-neoforge-1.21.1-1.4.2"
+ },
+ {
+  "origin_chain": [
+   "mods/amendments-1.21-2.2.7-neoforge.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [
+   "amendments"
+  ],
+  "versions": {
+   "amendments": "1.21-2.2.7"
+  },
+  "dependencies": [
+   "neoforge",
+   "minecraft",
+   "moonlight",
+   "immersivewind"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 274,
+  "output_folder": "extracted_by_origin/d0_amendments-1.21-2.2.7-neoforge"
+ },
+ {
+  "origin_chain": [
+   "mods/appleskin-neoforge-mc1.21-3.0.9.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [
+   "appleskin"
+  ],
+  "versions": {
+   "appleskin": "3.0.9+mc1.21"
+  },
+  "dependencies": [
+   "neoforge"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 21,
+  "output_folder": "extracted_by_origin/d0_appleskin-neoforge-mc1.21-3.0.9"
+ },
+ {
+  "origin_chain": [
+   "mods/architectury-13.0.12-neoforge.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [
+   "architectury"
+  ],
+  "versions": {
+   "architectury": "13.0.12"
+  },
+  "dependencies": [
+   "minecraft",
+   "neoforge"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 1,
+  "output_folder": "extracted_by_origin/d0_architectury-13.0.12-neoforge"
+ },
+ {
+  "origin_chain": [
+   "mods/athena-neoforge-1.21.1-4.0.6.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [
+   "athena"
+  ],
+  "versions": {
+   "athena": "4.0.6"
+  },
+  "dependencies": [
+   "neoforge",
+   "minecraft"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 0,
+  "output_folder": ""
+ },
+ {
+  "origin_chain": [
+   "mods/atmospheric-1.21.1-7.0.1.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [
+   "atmospheric"
+  ],
+  "versions": {
+   "atmospheric": "7.0.1"
+  },
+  "dependencies": [
+   "minecraft",
+   "neoforge",
+   "blueprint"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 2840,
+  "output_folder": "extracted_by_origin/d0_atmospheric-1.21.1-7.0.1"
+ },
+ {
+  "origin_chain": [
+   "mods/attributefix-neoforge-1.21.1-21.1.3.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [
+   "attributefix"
+  ],
+  "versions": {
+   "attributefix": "21.1.3"
+  },
+  "dependencies": [
+   "neoforge",
+   "minecraft",
+   "bookshelf",
+   "prickle"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 0,
+  "output_folder": ""
+ },
+ {
+  "origin_chain": [
+   "mods/autumnity-1.21.1-6.0.1.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [
+   "autumnity"
+  ],
+  "versions": {
+   "autumnity": "6.0.1"
+  },
+  "dependencies": [
+   "minecraft",
+   "neoforge",
+   "blueprint"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 853,
+  "output_folder": "extracted_by_origin/d0_autumnity-1.21.1-6.0.1"
+ },
+ {
+  "origin_chain": [
+   "mods/azimuth-1.4.10.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [
+   "azimuth"
+  ],
+  "versions": {
+   "azimuth": "1.4.10"
+  },
+  "dependencies": [
+   "neoforge",
+   "minecraft"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 6,
+  "output_folder": "extracted_by_origin/d0_azimuth-1.4.10"
+ },
+ {
+  "origin_chain": [
+   "mods/baguettelib-1.21.1-NeoForge-2.0.7.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [
+   "baguettelib"
+  ],
+  "versions": {
+   "baguettelib": "2.0.7"
+  },
+  "dependencies": [
+   "neoforge",
+   "minecraft"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 1,
+  "output_folder": "extracted_by_origin/d0_baguettelib-1.21.1-NeoForge-2.0.7"
+ },
+ {
+  "origin_chain": [
+   "mods/balm-neoforge-1.21.1-21.0.67.jar",
+   "META-INF/jarjar/kuma-api-neoforge-21.0.8+1.21.jar"
+  ],
+  "depth": 1,
+  "mod_ids": [
+   "kuma_api"
+  ],
+  "versions": {
+   "kuma_api": "21.0.8"
+  },
+  "dependencies": [
+   "neoforge",
+   "minecraft"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 0,
+  "output_folder": ""
+ },
+ {
+  "origin_chain": [
+   "mods/balm-neoforge-1.21.1-21.0.67.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [
+   "balm"
+  ],
+  "versions": {
+   "balm": "21.0.67"
+  },
+  "dependencies": [
+   "neoforge",
+   "minecraft"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 12,
+  "output_folder": "extracted_by_origin/d0_balm-neoforge-1.21.1-21.0.67"
+ },
+ {
+  "origin_chain": [
+   "mods/bettercombat-neoforge-2.4.0+1.21.1.jar",
+   "META-INF/jars/tiny-config-3.1.0-neoforge.jar"
+  ],
+  "depth": 1,
+  "mod_ids": [
+   "tiny_config"
+  ],
+  "versions": {
+   "tiny_config": "3.1.0"
+  },
+  "dependencies": [
+   "neoforge",
+   "minecraft"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 0,
+  "output_folder": ""
+ },
+ {
+  "origin_chain": [
+   "mods/bettercombat-neoforge-2.4.0+1.21.1.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [
+   "bettercombat"
+  ],
+  "versions": {
+   "bettercombat": "2.4.0+1.21.1"
+  },
+  "dependencies": [
+   "neoforge",
+   "minecraft",
+   "playeranimator",
+   "cloth_config"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 26,
+  "output_folder": "extracted_by_origin/d0_bettercombat-neoforge-2.4.0_1.21.1"
+ },
+ {
+  "origin_chain": [
+   "mods/betterdays-1.21.1-3.3.6.3-NEOFORGE.jar",
+   "META-INF/jarjar/whitenoise-1.21.1-neoforge-2.2.0.jar"
+  ],
+  "depth": 1,
+  "mod_ids": [
+   "whitenoise"
+  ],
+  "versions": {
+   "whitenoise": "2.2.0"
+  },
+  "dependencies": [
+   "neoforge",
+   "minecraft"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 4,
+  "output_folder": "extracted_by_origin/d0_betterdays-1.21.1-3.3.6.3-NEOFORGE__d1_whitenoise-1.21.1-neoforge-2.2.0"
+ },
+ {
+  "origin_chain": [
+   "mods/betterdays-1.21.1-3.3.6.3-NEOFORGE.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [
+   "betterdays"
+  ],
+  "versions": {
+   "betterdays": "3.3.6.3"
+  },
+  "dependencies": [
+   "neoforge",
+   "minecraft",
+   "whitenoise"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 7,
+  "output_folder": "extracted_by_origin/d0_betterdays-1.21.1-3.3.6.3-NEOFORGE"
+ },
+ {
+  "origin_chain": [
+   "mods/biolith-neoforge-3.0.14.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [
+   "biolith"
+  ],
+  "versions": {
+   "biolith": "3.0.14"
+  },
+  "dependencies": [
+   "neoforge",
+   "minecraft"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 1,
+  "output_folder": "extracted_by_origin/d0_biolith-neoforge-3.0.14"
+ },
+ {
+  "origin_chain": [
+   "mods/biomereplacer-3.1-hippo-neo.jar",
+   "META-INF/jars/mixinsquared-neoforge-0.3.3.jar",
+   "META-INF/jars/MixinSquared-0.3.3.jar"
+  ],
+  "depth": 2,
+  "mod_ids": [],
+  "versions": {},
+  "dependencies": [],
+  "has_pack_overlays": false,
+  "files_extracted": 0,
+  "output_folder": ""
+ },
+ {
+  "origin_chain": [
+   "mods/biomereplacer-3.1-hippo-neo.jar",
+   "META-INF/jars/mixinsquared-neoforge-0.3.3.jar"
+  ],
+  "depth": 1,
+  "mod_ids": [],
+  "versions": {},
+  "dependencies": [],
+  "has_pack_overlays": false,
+  "files_extracted": 0,
+  "output_folder": ""
+ },
+ {
+  "origin_chain": [
+   "mods/biomereplacer-3.1-hippo-neo.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [
+   "biome_replacer"
+  ],
+  "versions": {
+   "biome_replacer": "3.1-hippo"
+  },
+  "dependencies": [],
+  "has_pack_overlays": false,
+  "files_extracted": 0,
+  "output_folder": ""
+ },
+ {
+  "origin_chain": [
+   "mods/biomespawnpoint-1.21.1-4.1.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [
+   "biomespawnpoint"
+  ],
+  "versions": {
+   "biomespawnpoint": "4.1"
+  },
+  "dependencies": [
+   "collective",
+   "minecraft",
+   "fabricloader",
+   "fabric",
+   "java"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 0,
+  "output_folder": ""
+ },
+ {
+  "origin_chain": [
+   "mods/bits_n_bobs-2.3.5.jar",
+   "META-INF/jarjar/sable-companion-common-1.21.1-1.4.2.jar"
+  ],
+  "depth": 1,
+  "mod_ids": [],
+  "versions": {},
+  "dependencies": [
+   "minecraft"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 0,
+  "output_folder": ""
+ },
+ {
+  "origin_chain": [
+   "mods/bits_n_bobs-2.3.5.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [
+   "bits_n_bobs"
+  ],
+  "versions": {
+   "bits_n_bobs": "2.3.5"
+  },
+  "dependencies": [
+   "neoforge",
+   "minecraft",
+   "create",
+   "azimuth",
+   "struts",
+   "createcasing",
+   "dndecor",
+   "create_connected",
+   "tfmg",
+   "bits_n_tracks"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 1063,
+  "output_folder": "extracted_by_origin/d0_bits_n_bobs-2.3.5"
+ },
+ {
+  "origin_chain": [
+   "mods/blightworks-1.0.0.1.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [
+   "blightworks"
+  ],
+  "versions": {
+   "blightworks": "1.0.0.1"
+  },
+  "dependencies": [
+   "neoforge",
+   "minecraft",
+   "create"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 88,
+  "output_folder": "extracted_by_origin/d0_blightworks-1.0.0.1"
+ },
+ {
+  "origin_chain": [
+   "mods/blueprint-1.21.1-8.2.0.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [
+   "blueprint"
+  ],
+  "versions": {
+   "blueprint": "8.2.0"
+  },
+  "dependencies": [
+   "minecraft",
+   "neoforge"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 72,
+  "output_folder": "extracted_by_origin/d0_blueprint-1.21.1-8.2.0"
+ },
+ {
+  "origin_chain": [
+   "mods/bookshelf-neoforge-1.21.1-21.1.81.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [
+   "bookshelf"
+  ],
+  "versions": {
+   "bookshelf": "21.1.81"
+  },
+  "dependencies": [
+   "neoforge",
+   "minecraft"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 18,
+  "output_folder": "extracted_by_origin/d0_bookshelf-neoforge-1.21.1-21.1.81"
+ },
+ {
+  "origin_chain": [
+   "mods/buildinggadgets2-21.1.1.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [],
+  "versions": {},
+  "dependencies": [
+   "minecraft"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 62,
+  "output_folder": "extracted_by_origin/d0_buildinggadgets2-21.1.1"
+ },
+ {
+  "origin_chain": [
+   "mods/bwncr-neoforge-1.21.1-3.20.4.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [
+   "bwncr"
+  ],
+  "versions": {
+   "bwncr": "3.20.4"
+  },
+  "dependencies": [
+   "minecraft"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 3,
+  "output_folder": "extracted_by_origin/d0_bwncr-neoforge-1.21.1-3.20.4"
+ },
+ {
+  "origin_chain": [
+   "mods/caelus-neoforge-7.0.1+1.21.1.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [
+   "caelus"
+  ],
+  "versions": {
+   "caelus": "7.0.1+1.21.1"
+  },
+  "dependencies": [
+   "neoforge",
+   "minecraft"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 9,
+  "output_folder": "extracted_by_origin/d0_caelus-neoforge-7.0.1_1.21.1"
+ },
+ {
+  "origin_chain": [
+   "mods/caverns_and_chasms-1.21.1-3.0.1.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [
+   "caverns_and_chasms"
+  ],
+  "versions": {
+   "caverns_and_chasms": "3.0.1"
+  },
+  "dependencies": [
+   "minecraft",
+   "neoforge",
+   "blueprint"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 5786,
+  "output_folder": "extracted_by_origin/d0_caverns_and_chasms-1.21.1-3.0.1"
+ },
+ {
+  "origin_chain": [
+   "mods/chloride-NEOFORGE-mc1.21.1-v1.8.1.jar",
+   "META-INF/jarjar/waterconfig-gamelib-1.0.0.2.jar"
+  ],
+  "depth": 1,
+  "mod_ids": [],
+  "versions": {},
+  "dependencies": [],
+  "has_pack_overlays": false,
+  "files_extracted": 0,
+  "output_folder": ""
+ },
+ {
+  "origin_chain": [
+   "mods/chloride-NEOFORGE-mc1.21.1-v1.8.1.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [
+   "chloride"
+  ],
+  "versions": {
+   "chloride": "1.8.1"
+  },
+  "dependencies": [
+   "neoforge",
+   "minecraft",
+   "sodium",
+   "smoothskies"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 88,
+  "output_folder": "extracted_by_origin/d0_chloride-NEOFORGE-mc1.21.1-v1.8.1"
+ },
+ {
+  "origin_chain": [
+   "mods/clearviews-2.0.6+1.21.1-neoforge.jar",
+   "META-INF/jars/mixinconstraints-1.1.0.jar"
+  ],
+  "depth": 1,
+  "mod_ids": [],
+  "versions": {},
+  "dependencies": [],
+  "has_pack_overlays": false,
+  "files_extracted": 0,
+  "output_folder": ""
+ },
+ {
+  "origin_chain": [
+   "mods/clearviews-2.0.6+1.21.1-neoforge.jar",
+   "META-INF/jars/mixinsquared-neoforge-0.2.0.jar",
+   "META-INF/jars/MixinSquared-0.2.0.jar"
+  ],
+  "depth": 2,
+  "mod_ids": [],
+  "versions": {},
+  "dependencies": [],
+  "has_pack_overlays": false,
+  "files_extracted": 0,
+  "output_folder": ""
+ },
+ {
+  "origin_chain": [
+   "mods/clearviews-2.0.6+1.21.1-neoforge.jar",
+   "META-INF/jars/mixinsquared-neoforge-0.2.0.jar"
+  ],
+  "depth": 1,
+  "mod_ids": [],
+  "versions": {},
+  "dependencies": [],
+  "has_pack_overlays": false,
+  "files_extracted": 0,
+  "output_folder": ""
+ },
+ {
+  "origin_chain": [
+   "mods/clearviews-2.0.6+1.21.1-neoforge.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [
+   "clearviews"
+  ],
+  "versions": {
+   "clearviews": "2.0.6"
+  },
+  "dependencies": [],
+  "has_pack_overlays": false,
+  "files_extracted": 1,
+  "output_folder": "extracted_by_origin/d0_clearviews-2.0.6_1.21.1-neoforge"
+ },
+ {
+  "origin_chain": [
+   "mods/cloth-config-15.0.140-neoforge.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [
+   "cloth_config"
+  ],
+  "versions": {
+   "cloth_config": "15.0.140"
+  },
+  "dependencies": [
+   "neoforge"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 23,
+  "output_folder": "extracted_by_origin/d0_cloth-config-15.0.140-neoforge"
+ },
+ {
+  "origin_chain": [
+   "mods/collective-1.21.1-8.87.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [
+   "collective"
+  ],
+  "versions": {
+   "collective": "8.87"
+  },
+  "dependencies": [
+   "minecraft",
+   "fabricloader",
+   "fabric",
+   "java"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 1,
+  "output_folder": "extracted_by_origin/d0_collective-1.21.1-8.87"
+ },
+ {
+  "origin_chain": [
+   "mods/colorfulhearts-neoforge-1.21.1-10.5.9.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [
+   "colorfulhearts"
+  ],
+  "versions": {
+   "colorfulhearts": "10.5.9"
+  },
+  "dependencies": [
+   "neoforge",
+   "minecraft"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 4,
+  "output_folder": "extracted_by_origin/d0_colorfulhearts-neoforge-1.21.1-10.5.9"
+ },
+ {
+  "origin_chain": [
+   "mods/colorwheel-neoforge-1.3.2-mc1.21.1.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [
+   "colorwheel"
+  ],
+  "versions": {
+   "colorwheel": "1.3.2+mc1.21.1"
+  },
+  "dependencies": [
+   "neoforge",
+   "minecraft",
+   "flywheel",
+   "iris",
+   "colorwheel_patcher",
+   "sable",
+   "irisflw"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 2,
+  "output_folder": "extracted_by_origin/d0_colorwheel-neoforge-1.3.2-mc1.21.1"
+ },
+ {
+  "origin_chain": [
+   "mods/colorwheel_patcher-neoforge-1.0.5+mc1.21.1.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [
+   "colorwheel_patcher"
+  ],
+  "versions": {
+   "colorwheel_patcher": "1.0.5+mc1.21.1"
+  },
+  "dependencies": [
+   "neoforge",
+   "minecraft",
+   "euphoria_patcher"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 0,
+  "output_folder": ""
+ },
+ {
+  "origin_chain": [
+   "mods/comforts-neoforge-9.0.5+1.21.1.jar",
+   "META-INF/jarjar/spectrelib-neoforge-0.17.2+1.21.jar"
+  ],
+  "depth": 1,
+  "mod_ids": [],
+  "versions": {},
+  "dependencies": [
+   "minecraft"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 1,
+  "output_folder": "extracted_by_origin/d0_comforts-neoforge-9.0.5_1.21.1__d1_spectrelib-neoforge-0.17.2_1.21"
+ },
+ {
+  "origin_chain": [
+   "mods/comforts-neoforge-9.0.5+1.21.1.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [
+   "comforts"
+  ],
+  "versions": {
+   "comforts": "9.0.5+1.21.1"
+  },
+  "dependencies": [
+   "neoforge",
+   "minecraft"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 173,
+  "output_folder": "extracted_by_origin/d0_comforts-neoforge-9.0.5_1.21.1"
+ },
+ {
+  "origin_chain": [
+   "mods/configurable-3.5.3+1.21.1-neoforge.jar",
+   "META-INF/jarjar/auto-service-1.0.jar"
+  ],
+  "depth": 1,
+  "mod_ids": [],
+  "versions": {},
+  "dependencies": [],
+  "has_pack_overlays": false,
+  "files_extracted": 0,
+  "output_folder": ""
+ },
+ {
+  "origin_chain": [
+   "mods/configurable-3.5.3+1.21.1-neoforge.jar",
+   "META-INF/jarjar/gson-0.3.1.jar"
+  ],
+  "depth": 1,
+  "mod_ids": [],
+  "versions": {},
+  "dependencies": [],
+  "has_pack_overlays": false,
+  "files_extracted": 0,
+  "output_folder": ""
+ },
+ {
+  "origin_chain": [
+   "mods/configurable-3.5.3+1.21.1-neoforge.jar",
+   "META-INF/jarjar/json-0.3.1.jar"
+  ],
+  "depth": 1,
+  "mod_ids": [],
+  "versions": {},
+  "dependencies": [],
+  "has_pack_overlays": false,
+  "files_extracted": 0,
+  "output_folder": ""
+ },
+ {
+  "origin_chain": [
+   "mods/configurable-3.5.3+1.21.1-neoforge.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [
+   "configurable"
+  ],
+  "versions": {
+   "configurable": "3.5.3"
+  },
+  "dependencies": [
+   "neoforge",
+   "minecraft"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 0,
+  "output_folder": ""
+ },
+ {
+  "origin_chain": [
+   "mods/configured-neoforge-1.21.1-2.6.3.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [
+   "configured"
+  ],
+  "versions": {
+   "configured": "2.6.3"
+  },
+  "dependencies": [
+   "neoforge",
+   "minecraft",
+   "framework",
+   "jei"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 5,
+  "output_folder": "extracted_by_origin/d0_configured-neoforge-1.21.1-2.6.3"
+ },
+ {
+  "origin_chain": [
+   "mods/corpse-neoforge-1.21.1-1.1.22.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [
+   "corpse"
+  ],
+  "versions": {
+   "corpse": "1.21.1-1.1.22"
+  },
+  "dependencies": [
+   "neoforge",
+   "minecraft",
+   "jade",
+   "openhud"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 21,
+  "output_folder": "extracted_by_origin/d0_corpse-neoforge-1.21.1-1.1.22"
+ },
+ {
+  "origin_chain": [
+   "mods/corpsecurioscompat-1.21.1-NeoForge-4.2.1.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [
+   "corpsecurioscompat"
+  ],
+  "versions": {
+   "corpsecurioscompat": "4.2.1"
+  },
+  "dependencies": [
+   "neoforge",
+   "minecraft",
+   "corpse",
+   "curios",
+   "baguettelib"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 0,
+  "output_folder": ""
+ },
+ {
+  "origin_chain": [
+   "mods/crafting_on_a_stick-1.21.0.6.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [
+   "crafting_on_a_stick"
+  ],
+  "versions": {
+   "crafting_on_a_stick": "1.21.0.6"
+  },
+  "dependencies": [
+   "neoforge",
+   "minecraft"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 47,
+  "output_folder": "extracted_by_origin/d0_crafting_on_a_stick-1.21.0.6"
+ },
+ {
+  "origin_chain": [
+   "mods/craftingtweaks-neoforge-1.21.1-21.1.11.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [
+   "craftingtweaks"
+  ],
+  "versions": {
+   "craftingtweaks": "21.1.11"
+  },
+  "dependencies": [
+   "neoforge",
+   "minecraft",
+   "balm"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 10,
+  "output_folder": "extracted_by_origin/d0_craftingtweaks-neoforge-1.21.1-21.1.11"
+ },
+ {
+  "origin_chain": [
+   "mods/create-1.21.1-6.0.10.jar",
+   "META-INF/jarjar/flywheel-neoforge-1.21.1-1.0.6.jar"
+  ],
+  "depth": 1,
+  "mod_ids": [
+   "flywheel"
+  ],
+  "versions": {
+   "flywheel": "1.0.6"
+  },
+  "dependencies": [
+   "minecraft",
+   "neoforge",
+   "embeddium",
+   "sodium"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 1,
+  "output_folder": "extracted_by_origin/d0_create-1.21.1-6.0.10__d1_flywheel-neoforge-1.21.1-1.0.6"
+ },
+ {
+  "origin_chain": [
+   "mods/create-1.21.1-6.0.10.jar",
+   "META-INF/jarjar/ponder-neoforge-1.0.82+mc1.21.1.jar"
+  ],
+  "depth": 1,
+  "mod_ids": [
+   "ponder"
+  ],
+  "versions": {
+   "ponder": "1.0.82+mc1.21.1"
+  },
+  "dependencies": [
+   "neoforge",
+   "minecraft",
+   "flywheel"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 34,
+  "output_folder": "extracted_by_origin/d0_create-1.21.1-6.0.10__d1_ponder-neoforge-1.0.82_mc1.21.1"
+ },
+ {
+  "origin_chain": [
+   "mods/create-1.21.1-6.0.10.jar",
+   "META-INF/jarjar/Registrate-MC1.21-1.3.0+67.jar"
+  ],
+  "depth": 1,
+  "mod_ids": [],
+  "versions": {},
+  "dependencies": [],
+  "has_pack_overlays": false,
+  "files_extracted": 0,
+  "output_folder": ""
+ },
+ {
+  "origin_chain": [
+   "mods/create-1.21.1-6.0.10.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [
+   "create"
+  ],
+  "versions": {
+   "create": "6.0.10"
+  },
+  "dependencies": [
+   "neoforge",
+   "minecraft",
+   "flywheel",
+   "ponder",
+   "sodium",
+   "lithium",
+   "journeymap",
+   "xaeroworldmap",
+   "radium",
+   "palladium"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 5696,
+  "output_folder": "extracted_by_origin/d0_create-1.21.1-6.0.10"
+ },
+ {
+  "origin_chain": [
+   "mods/create-aeronautics-bundled-1.21.1-1.3.2.jar",
+   "META-INF/jarjar/dev.eriksonn.aeronautics.aeronautics-neoforge-1.21.1-1.3.2.jar"
+  ],
+  "depth": 1,
+  "mod_ids": [],
+  "versions": {},
+  "dependencies": [
+   "minecraft",
+   "create",
+   "sable",
+   "simulated",
+   "jei"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 281,
+  "output_folder": "extracted_by_origin/d0_create-aeronautics-bundled-1.21.1-1.3.2__d1_dev.eriksonn.aeronautics.aeronautics-neoforge-1.21.1-1.3.2"
+ },
+ {
+  "origin_chain": [
+   "mods/create-aeronautics-bundled-1.21.1-1.3.2.jar",
+   "META-INF/jarjar/dev.ryanhcode.offroad.offroad-neoforge-1.21.1-1.3.2.jar"
+  ],
+  "depth": 1,
+  "mod_ids": [],
+  "versions": {},
+  "dependencies": [
+   "minecraft",
+   "create",
+   "sable",
+   "simulated"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 78,
+  "output_folder": "extracted_by_origin/d0_create-aeronautics-bundled-1.21.1-1.3.2__d1_dev.ryanhcode.offroad.offroad-neoforge-1.21.1-1.3.2"
+ },
+ {
+  "origin_chain": [
+   "mods/create-aeronautics-bundled-1.21.1-1.3.2.jar",
+   "META-INF/jarjar/dev.simulated_team.simulated.simulated-neoforge-1.21.1-1.3.2.jar"
+  ],
+  "depth": 1,
+  "mod_ids": [],
+  "versions": {},
+  "dependencies": [
+   "minecraft",
+   "create",
+   "flywheel",
+   "sable",
+   "jei"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 706,
+  "output_folder": "extracted_by_origin/d0_create-aeronautics-bundled-1.21.1-1.3.2__d1_dev.simulated_team.simulated.simulated-neoforge-1.21.1-1.3.2"
+ },
+ {
+  "origin_chain": [
+   "mods/create-aeronautics-bundled-1.21.1-1.3.2.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [],
+  "versions": {},
+  "dependencies": [
+   "minecraft"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 1065,
+  "output_folder": "extracted_by_origin/d0_create-aeronautics-bundled-1.21.1-1.3.2"
+ },
+ {
+  "origin_chain": [
+   "mods/create-enchantment-industry-2.5.4b.jar",
+   "META-INF/jarjar/conditional-mixin-neoforge-0.6.4.jar"
+  ],
+  "depth": 1,
+  "mod_ids": [
+   "conditional_mixin"
+  ],
+  "versions": {
+   "conditional_mixin": "0.6.4"
+  },
+  "dependencies": [
+   "neoforge"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 0,
+  "output_folder": ""
+ },
+ {
+  "origin_chain": [
+   "mods/create-enchantment-industry-2.5.4b.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [
+   "create_enchantment_industry"
+  ],
+  "versions": {
+   "create_enchantment_industry": "2.5.4b"
+  },
+  "dependencies": [
+   "neoforge",
+   "minecraft",
+   "create",
+   "create_dragons_plus",
+   "apothic_enchanting",
+   "apotheosis",
+   "apothic_spawners",
+   "sable",
+   "touhou_little_maid"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 249,
+  "output_folder": "extracted_by_origin/d0_create-enchantment-industry-2.5.4b"
+ },
+ {
+  "origin_chain": [
+   "mods/create-new-age-1.2.0+neoforge-mc1.21.1.jar",
+   "META-INF/jars/esl-neoforge-1.21.1-1.0.3+neoforge-mc1.21.1.jar"
+  ],
+  "depth": 1,
+  "mod_ids": [
+   "esl"
+  ],
+  "versions": {
+   "esl": "1.0.3"
+  },
+  "dependencies": [
+   "neoforge",
+   "minecraft"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 0,
+  "output_folder": ""
+ },
+ {
+  "origin_chain": [
+   "mods/create-new-age-1.2.0+neoforge-mc1.21.1.jar",
+   "META-INF/jars/mixinextras-neoforge-0.5.0.jar"
+  ],
+  "depth": 1,
+  "mod_ids": [],
+  "versions": {},
+  "dependencies": [],
+  "has_pack_overlays": false,
+  "files_extracted": 0,
+  "output_folder": ""
+ },
+ {
+  "origin_chain": [
+   "mods/create-new-age-1.2.0+neoforge-mc1.21.1.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [
+   "create_new_age"
+  ],
+  "versions": {
+   "create_new_age": "1.2.0+mc1.21.1"
+  },
+  "dependencies": [
+   "neoforge",
+   "minecraft",
+   "esl",
+   "create",
+   "computercraft"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 286,
+  "output_folder": "extracted_by_origin/d0_create-new-age-1.2.0_neoforge-mc1.21.1"
+ },
+ {
+  "origin_chain": [
+   "mods/create_aquatic_ambitions-1.21.1-2.0.4.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [
+   "create_aquatic_ambitions"
+  ],
+  "versions": {
+   "create_aquatic_ambitions": "2.0.4"
+  },
+  "dependencies": [
+   "neoforge",
+   "minecraft",
+   "create",
+   "kubejs",
+   "jei"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 160,
+  "output_folder": "extracted_by_origin/d0_create_aquatic_ambitions-1.21.1-2.0.4"
+ },
+ {
+  "origin_chain": [
+   "mods/create_compatible_storage-2.14.0-mc1.21.1-neoforge.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [],
+  "versions": {},
+  "dependencies": [
+   "minecraft",
+   "moonlight\" #mandatory",
+   "create"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 59,
+  "output_folder": "extracted_by_origin/d0_create_compatible_storage-2.14.0-mc1.21.1-neoforge"
+ },
+ {
+  "origin_chain": [
+   "mods/create_connected-1.3.3-mc1.21.1.jar",
+   "META-INF/jarjar/sable-companion-common-1.21.1-1.6.0.jar"
+  ],
+  "depth": 1,
+  "mod_ids": [],
+  "versions": {},
+  "dependencies": [
+   "minecraft"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 0,
+  "output_folder": ""
+ },
+ {
+  "origin_chain": [
+   "mods/create_connected-1.3.3-mc1.21.1.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [
+   "create_connected"
+  ],
+  "versions": {
+   "create_connected": "1.3.3-mc1.21.1"
+  },
+  "dependencies": [
+   "neoforge",
+   "minecraft",
+   "create"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 1043,
+  "output_folder": "extracted_by_origin/d0_create_connected-1.3.3-mc1.21.1"
+ },
+ {
+  "origin_chain": [
+   "mods/create_cyber_goggles-1.21.1-8.8.1-neoforge.jar",
+   "META-INF/jarjar/flexconfig-1.21.1-0.2.2-neoforge.jar"
+  ],
+  "depth": 1,
+  "mod_ids": [
+   "flexconfig"
+  ],
+  "versions": {
+   "flexconfig": "0.2.2"
+  },
+  "dependencies": [
+   "neoforge",
+   "minecraft"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 23,
+  "output_folder": "extracted_by_origin/d0_create_cyber_goggles-1.21.1-8.8.1-neoforge__d1_flexconfig-1.21.1-0.2.2-neoforge"
+ },
+ {
+  "origin_chain": [
+   "mods/create_cyber_goggles-1.21.1-8.8.1-neoforge.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [
+   "create_cyber_goggles"
+  ],
+  "versions": {
+   "create_cyber_goggles": "8.8.1"
+  },
+  "dependencies": [
+   "neoforge",
+   "minecraft",
+   "create"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 45,
+  "output_folder": "extracted_by_origin/d0_create_cyber_goggles-1.21.1-8.8.1-neoforge"
+ },
+ {
+  "origin_chain": [
+   "mods/create_jetpack-forge-5.2.1.jar",
+   "META-INF/jarjar/flightlib-1.21.1-neoforge-4.0.36.jar"
+  ],
+  "depth": 1,
+  "mod_ids": [
+   "flightlib"
+  ],
+  "versions": {
+   "flightlib": "4.0.36"
+  },
+  "dependencies": [
+   "neoforge",
+   "minecraft",
+   "kotlinforforge"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 7,
+  "output_folder": "extracted_by_origin/d0_create_jetpack-forge-5.2.1__d1_flightlib-1.21.1-neoforge-4.0.36"
+ },
+ {
+  "origin_chain": [
+   "mods/create_jetpack-forge-5.2.1.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [
+   "create_jetpack"
+  ],
+  "versions": {
+   "create_jetpack": "5.2.1"
+  },
+  "dependencies": [
+   "neoforge",
+   "minecraft",
+   "kotlinforforge",
+   "create",
+   "flightlib"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 37,
+  "output_folder": "extracted_by_origin/d0_create_jetpack-forge-5.2.1"
+ },
+ {
+  "origin_chain": [
+   "mods/create_jetpack_curios-1.2.0-neoforge-1.21.1.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [
+   "create_jetpack_curios"
+  ],
+  "versions": {
+   "create_jetpack_curios": "1.2.0"
+  },
+  "dependencies": [
+   "neoforge",
+   "minecraft",
+   "create"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 2,
+  "output_folder": "extracted_by_origin/d0_create_jetpack_curios-1.2.0-neoforge-1.21.1"
+ },
+ {
+  "origin_chain": [
+   "mods/create_mechanical_extruder-1.21.1-2.2.2-6.0.10.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [
+   "create_mechanical_extruder"
+  ],
+  "versions": {
+   "create_mechanical_extruder": "1.21.1-2.2.1-6.0.10"
+  },
+  "dependencies": [
+   "neoforge",
+   "minecraft",
+   "create",
+   "mechanicals"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 40,
+  "output_folder": "extracted_by_origin/d0_create_mechanical_extruder-1.21.1-2.2.2-6.0.10"
+ },
+ {
+  "origin_chain": [
+   "mods/createcontraptionterminals-1.21-1.4.0.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [],
+  "versions": {},
+  "dependencies": [
+   "create",
+   "toms_storage",
+   "minecraft"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 3,
+  "output_folder": "extracted_by_origin/d0_createcontraptionterminals-1.21-1.4.0"
+ },
+ {
+  "origin_chain": [
+   "mods/createdeco-2.1.3.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [],
+  "versions": {},
+  "dependencies": [
+   "minecraft",
+   "create"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 3524,
+  "output_folder": "extracted_by_origin/d0_createdeco-2.1.3"
+ },
+ {
+  "origin_chain": [
+   "mods/createjeicompat-1.0.3.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [],
+  "versions": {},
+  "dependencies": [
+   "minecraft",
+   "create",
+   "jei",
+   "emi"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 0,
+  "output_folder": ""
+ },
+ {
+  "origin_chain": [
+   "mods/createpropulsion-1.1.5.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [
+   "createpropulsion"
+  ],
+  "versions": {
+   "createpropulsion": "1.1.5"
+  },
+  "dependencies": [
+   "neoforge",
+   "minecraft",
+   "create",
+   "createdieselgenerators",
+   "createbigcannons",
+   "tfmg",
+   "immersiveengineering",
+   "mekanism",
+   "mekanismgenerators",
+   "northstar",
+   "stellaris",
+   "computercraft",
+   "jei",
+   "sable",
+   "sablecompanion",
+   "rocketnautics"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 378,
+  "output_folder": "extracted_by_origin/d0_createpropulsion-1.1.5"
+ },
+ {
+  "origin_chain": [
+   "mods/createultimine-1.21.1-neoforge-1.3.2.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [
+   "createultimine"
+  ],
+  "versions": {
+   "createultimine": "1.3.2"
+  },
+  "dependencies": [
+   "neoforge",
+   "minecraft",
+   "create",
+   "ftbultimine"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 3,
+  "output_folder": "extracted_by_origin/d0_createultimine-1.21.1-neoforge-1.3.2"
+ },
+ {
+  "origin_chain": [
+   "mods/creativeengineering-0.30.2-alpha.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [
+   "creativeengineering"
+  ],
+  "versions": {
+   "creativeengineering": "0.30.2-alpha"
+  },
+  "dependencies": [
+   "neoforge",
+   "minecraft",
+   "create",
+   "ponder",
+   "tarbound",
+   "mobrules",
+   "jade"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 990,
+  "output_folder": "extracted_by_origin/d0_creativeengineering-0.30.2-alpha"
+ },
+ {
+  "origin_chain": [
+   "mods/cultivar-0.2.21.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [
+   "cultivar"
+  ],
+  "versions": {
+   "cultivar": "0.2.21"
+  },
+  "dependencies": [
+   "neoforge",
+   "minecraft",
+   "create",
+   "farmersdelight",
+   "expandeddelight",
+   "rusticdelight",
+   "mynethersdelight"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 152,
+  "output_folder": "extracted_by_origin/d0_cultivar-0.2.21"
+ },
+ {
+  "origin_chain": [
+   "mods/cupboard-1.21.1-4.2.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [],
+  "versions": {},
+  "dependencies": [
+   "minecraft"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 0,
+  "output_folder": ""
+ },
+ {
+  "origin_chain": [
+   "mods/curios-neoforge-9.5.1+1.21.1.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [
+   "curios"
+  ],
+  "versions": {
+   "curios": "9.5.1+1.21.1"
+  },
+  "dependencies": [
+   "neoforge",
+   "minecraft"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 17,
+  "output_folder": "extracted_by_origin/d0_curios-neoforge-9.5.1_1.21.1"
+ },
+ {
+  "origin_chain": [
+   "mods/distractingtrims-neoforge-1.21.1-21.1.1.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [
+   "distractingtrims"
+  ],
+  "versions": {
+   "distractingtrims": "21.1.1"
+  },
+  "dependencies": [
+   "neoforge",
+   "minecraft",
+   "bookshelf",
+   "prickle"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 2,
+  "output_folder": "extracted_by_origin/d0_distractingtrims-neoforge-1.21.1-21.1.1"
+ },
+ {
+  "origin_chain": [
+   "mods/easy-piglins-neoforge-1.21.1-1.1.0.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [
+   "easy_piglins"
+  ],
+  "versions": {
+   "easy_piglins": "1.21.1-1.1.0"
+  },
+  "dependencies": [
+   "neoforge",
+   "minecraft"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 16,
+  "output_folder": "extracted_by_origin/d0_easy-piglins-neoforge-1.21.1-1.1.0"
+ },
+ {
+  "origin_chain": [
+   "mods/easy-villagers-neoforge-1.21.1-1.1.49.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [
+   "easy_villagers"
+  ],
+  "versions": {
+   "easy_villagers": "1.21.1-1.1.49"
+  },
+  "dependencies": [
+   "neoforge",
+   "minecraft",
+   "jei",
+   "theoneprobe",
+   "jade"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 51,
+  "output_folder": "extracted_by_origin/d0_easy-villagers-neoforge-1.21.1-1.1.49"
+ },
+ {
+  "origin_chain": [
+   "mods/easyautocycler-neoforge-1.21.1-3.1.0.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [
+   "easyautocycler"
+  ],
+  "versions": {
+   "easyautocycler": "3.1.0"
+  },
+  "dependencies": [
+   "neoforge",
+   "minecraft",
+   "easy_villagers",
+   "trade_cycling"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 1,
+  "output_folder": "extracted_by_origin/d0_easyautocycler-neoforge-1.21.1-3.1.0"
+ },
+ {
+  "origin_chain": [
+   "mods/enderio-8.2.14-beta.jar",
+   "META-INF/jarjar/GraphLib3-3.0.5.jar"
+  ],
+  "depth": 1,
+  "mod_ids": [],
+  "versions": {},
+  "dependencies": [],
+  "has_pack_overlays": false,
+  "files_extracted": 0,
+  "output_folder": ""
+ },
+ {
+  "origin_chain": [
+   "mods/enderio-8.2.14-beta.jar",
+   "META-INF/jarjar/com.enderio.endercore-8.2.14-beta.jar"
+  ],
+  "depth": 1,
+  "mod_ids": [
+   "endercore"
+  ],
+  "versions": {
+   "endercore": "8.2.14-beta"
+  },
+  "dependencies": [
+   "minecraft",
+   "neoforge"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 0,
+  "output_folder": ""
+ },
+ {
+  "origin_chain": [
+   "mods/enderio-8.2.14-beta.jar",
+   "META-INF/jarjar/com.enderio.enderio-modded-conduits-8.2.14-beta.jar"
+  ],
+  "depth": 1,
+  "mod_ids": [
+   "enderio_modded_conduits"
+  ],
+  "versions": {
+   "enderio_modded_conduits": "8.2.14-beta"
+  },
+  "dependencies": [
+   "minecraft",
+   "neoforge",
+   "endercore",
+   "enderio",
+   "mekanism",
+   "ae2",
+   "refinedstorage"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 47,
+  "output_folder": "extracted_by_origin/d0_enderio-8.2.14-beta__d1_com.enderio.enderio-modded-conduits-8.2.14-beta"
+ },
+ {
+  "origin_chain": [
+   "mods/enderio-8.2.14-beta.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [
+   "enderio"
+  ],
+  "versions": {
+   "enderio": "8.2.14-beta"
+  },
+  "dependencies": [
+   "minecraft",
+   "neoforge",
+   "endercore",
+   "ftbultimine",
+   "mekanism",
+   "ae2",
+   "refinedstorage"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 3463,
+  "output_folder": "extracted_by_origin/d0_enderio-8.2.14-beta"
+ },
+ {
+  "origin_chain": [
+   "mods/enderio_conduit_opt-1.1.7-1.21.1.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [
+   "enderio_conduit_opt"
+  ],
+  "versions": {
+   "enderio_conduit_opt": "1.1.7-1.21.1"
+  },
+  "dependencies": [
+   "neoforge",
+   "minecraft",
+   "enderio"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 13,
+  "output_folder": "extracted_by_origin/d0_enderio_conduit_opt-1.1.7-1.21.1"
+ },
+ {
+  "origin_chain": [
+   "mods/enderio_evolution-3.1.6-NeoForge-1.21.1.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [
+   "enderio_evolution"
+  ],
+  "versions": {
+   "enderio_evolution": "3.1.6-NeoForge-1.21.1"
+  },
+  "dependencies": [
+   "neoforge",
+   "minecraft",
+   "enderio",
+   "enderio_conduit_opt",
+   "ae2",
+   "mekanism",
+   "industrialforegoing",
+   "allthemodium",
+   "eio_pressure_conduits"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 486,
+  "output_folder": "extracted_by_origin/d0_enderio_evolution-3.1.6-NeoForge-1.21.1"
+ },
+ {
+  "origin_chain": [
+   "mods/entangled-1.3.21-neoforge-mc1.21.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [],
+  "versions": {},
+  "dependencies": [
+   "minecraft",
+   "supermartijn642corelib",
+   "supermartijn642configlib"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 25,
+  "output_folder": "extracted_by_origin/d0_entangled-1.3.21-neoforge-mc1.21"
+ },
+ {
+  "origin_chain": [
+   "mods/entity_model_features-3.3.12-1.21-neoforge.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [
+   "entity_model_features"
+  ],
+  "versions": {
+   "entity_model_features": "3.3.12"
+  },
+  "dependencies": [
+   "neoforge",
+   "minecraft",
+   "entity_texture_features"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 14,
+  "output_folder": "extracted_by_origin/d0_entity_model_features-3.3.12-1.21-neoforge"
+ },
+ {
+  "origin_chain": [
+   "mods/entity_texture_features-7.2.7-1.21-neoforge.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [
+   "entity_texture_features"
+  ],
+  "versions": {
+   "entity_texture_features": "7.2.7"
+  },
+  "dependencies": [
+   "minecraft"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 15,
+  "output_folder": "extracted_by_origin/d0_entity_texture_features-7.2.7-1.21-neoforge"
+ },
+ {
+  "origin_chain": [
+   "mods/entityculling-neoforge-1.12.1-mc1.21.1.jar",
+   "META-INF/jars/TRansition-1.0.28-1.21.1-neoforge-SNAPSHOT.jar"
+  ],
+  "depth": 1,
+  "mod_ids": [
+   "transition"
+  ],
+  "versions": {
+   "transition": "1.0.28"
+  },
+  "dependencies": [
+   "minecraft",
+   "neoforge"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 0,
+  "output_folder": ""
+ },
+ {
+  "origin_chain": [
+   "mods/entityculling-neoforge-1.12.1-mc1.21.1.jar",
+   "META-INF/jars/TRender-1.0.17-1.21.1-neoforge-SNAPSHOT.jar"
+  ],
+  "depth": 1,
+  "mod_ids": [
+   "trender"
+  ],
+  "versions": {
+   "trender": "1.0.17"
+  },
+  "dependencies": [
+   "minecraft",
+   "neoforge"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 2,
+  "output_folder": "extracted_by_origin/d0_entityculling-neoforge-1.12.1-mc1.21.1__d1_TRender-1.0.17-1.21.1-neoforge-SNAPSHOT"
+ },
+ {
+  "origin_chain": [
+   "mods/entityculling-neoforge-1.12.1-mc1.21.1.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [
+   "entityculling"
+  ],
+  "versions": {
+   "entityculling": "1.12.1"
+  },
+  "dependencies": [
+   "minecraft",
+   "neoforge"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 23,
+  "output_folder": "extracted_by_origin/d0_entityculling-neoforge-1.12.1-mc1.21.1"
+ },
+ {
+  "origin_chain": [
+   "mods/environmental-1.21.1-5.0.1.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [
+   "environmental"
+  ],
+  "versions": {
+   "environmental": "5.0.1"
+  },
+  "dependencies": [
+   "minecraft",
+   "neoforge",
+   "blueprint"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 1895,
+  "output_folder": "extracted_by_origin/d0_environmental-1.21.1-5.0.1"
+ },
+ {
+  "origin_chain": [
+   "mods/farmers-cutting-regions-unexplored-1.21.1-1.1b-neoforge.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [],
+  "versions": {},
+  "dependencies": [],
+  "has_pack_overlays": false,
+  "files_extracted": 195,
+  "output_folder": "extracted_by_origin/d0_farmers-cutting-regions-unexplored-1.21.1-1.1b-neoforge"
+ },
+ {
+  "origin_chain": [
+   "mods/farmingforblockheads-neoforge-1.21.1-21.1.14.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [
+   "farmingforblockheads"
+  ],
+  "versions": {
+   "farmingforblockheads": "21.1.14"
+  },
+  "dependencies": [
+   "neoforge",
+   "minecraft",
+   "balm"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 870,
+  "output_folder": "extracted_by_origin/d0_farmingforblockheads-neoforge-1.21.1-21.1.14"
+ },
+ {
+  "origin_chain": [
+   "mods/fastleafdecay-35.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [],
+  "versions": {},
+  "dependencies": [
+   "minecraft"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 1,
+  "output_folder": "extracted_by_origin/d0_fastleafdecay-35"
+ },
+ {
+  "origin_chain": [
+   "mods/featurify-neoforge-2.0.17+mc1.21.1.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [
+   "featurify"
+  ],
+  "versions": {
+   "featurify": "2.0.17"
+  },
+  "dependencies": [
+   "neoforge",
+   "minecraft",
+   "yet_another_config_lib_v3"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 2,
+  "output_folder": "extracted_by_origin/d0_featurify-neoforge-2.0.17_mc1.21.1"
+ },
+ {
+  "origin_chain": [
+   "mods/ferritecore-7.0.3-neoforge.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [
+   "ferritecore"
+  ],
+  "versions": {
+   "ferritecore": "7.0.3"
+  },
+  "dependencies": [
+   "neoforge",
+   "minecraft"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 0,
+  "output_folder": ""
+ },
+ {
+  "origin_chain": [
+   "mods/fluidlogistics-1.3.2-mc1.21.1.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [
+   "fluidlogistics"
+  ],
+  "versions": {
+   "fluidlogistics": "1.3.2"
+  },
+  "dependencies": [
+   "neoforge",
+   "minecraft",
+   "create",
+   "jei",
+   "emi",
+   "jade",
+   "create_enchantment_industry",
+   "create_dragons_plus"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 364,
+  "output_folder": "extracted_by_origin/d0_fluidlogistics-1.3.2-mc1.21.1"
+ },
+ {
+  "origin_chain": [
+   "mods/fragmentum-5.4.0+1.21.1-neoforge.jar",
+   "META-INF/jarjar/kotlinforforge-neoforge-5.3.0-all.jar",
+   "META-INF/jarjar/kotlinx-serialization-core-jvm-1.7.0.jar"
+  ],
+  "depth": 2,
+  "mod_ids": [],
+  "versions": {},
+  "dependencies": [],
+  "has_pack_overlays": false,
+  "files_extracted": 0,
+  "output_folder": ""
+ },
+ {
+  "origin_chain": [
+   "mods/fragmentum-5.4.0+1.21.1-neoforge.jar",
+   "META-INF/jarjar/kotlinforforge-neoforge-5.3.0-all.jar",
+   "META-INF/jarjar/kotlinx-coroutines-jdk8-1.8.1.jar"
+  ],
+  "depth": 2,
+  "mod_ids": [],
+  "versions": {},
+  "dependencies": [],
+  "has_pack_overlays": false,
+  "files_extracted": 0,
+  "output_folder": ""
+ },
+ {
+  "origin_chain": [
+   "mods/fragmentum-5.4.0+1.21.1-neoforge.jar",
+   "META-INF/jarjar/kotlinforforge-neoforge-5.3.0-all.jar",
+   "META-INF/jarjar/kotlin-stdlib-2.0.0.jar"
+  ],
+  "depth": 2,
+  "mod_ids": [],
+  "versions": {},
+  "dependencies": [],
+  "has_pack_overlays": false,
+  "files_extracted": 0,
+  "output_folder": ""
+ },
+ {
+  "origin_chain": [
+   "mods/fragmentum-5.4.0+1.21.1-neoforge.jar",
+   "META-INF/jarjar/kotlinforforge-neoforge-5.3.0-all.jar",
+   "META-INF/jarjar/kotlin-reflect-2.0.0.jar"
+  ],
+  "depth": 2,
+  "mod_ids": [],
+  "versions": {},
+  "dependencies": [],
+  "has_pack_overlays": false,
+  "files_extracted": 0,
+  "output_folder": ""
+ },
+ {
+  "origin_chain": [
+   "mods/fragmentum-5.4.0+1.21.1-neoforge.jar",
+   "META-INF/jarjar/kotlinforforge-neoforge-5.3.0-all.jar",
+   "META-INF/jarjar/kotlinx-coroutines-core-jvm-1.8.1.jar"
+  ],
+  "depth": 2,
+  "mod_ids": [],
+  "versions": {},
+  "dependencies": [],
+  "has_pack_overlays": false,
+  "files_extracted": 0,
+  "output_folder": ""
+ },
+ {
+  "origin_chain": [
+   "mods/fragmentum-5.4.0+1.21.1-neoforge.jar",
+   "META-INF/jarjar/kotlinforforge-neoforge-5.3.0-all.jar",
+   "META-INF/jarjar/kotlinx-serialization-json-jvm-1.7.0.jar"
+  ],
+  "depth": 2,
+  "mod_ids": [],
+  "versions": {},
+  "dependencies": [],
+  "has_pack_overlays": false,
+  "files_extracted": 0,
+  "output_folder": ""
+ },
+ {
+  "origin_chain": [
+   "mods/fragmentum-5.4.0+1.21.1-neoforge.jar",
+   "META-INF/jarjar/kotlinforforge-neoforge-5.3.0-all.jar",
+   "META-INF/jarjar/kotlin-stdlib-jdk8-2.0.0.jar"
+  ],
+  "depth": 2,
+  "mod_ids": [],
+  "versions": {},
+  "dependencies": [],
+  "has_pack_overlays": false,
+  "files_extracted": 0,
+  "output_folder": ""
+ },
+ {
+  "origin_chain": [
+   "mods/fragmentum-5.4.0+1.21.1-neoforge.jar",
+   "META-INF/jarjar/kotlinforforge-neoforge-5.3.0-all.jar",
+   "META-INF/jarjar/kotlin-stdlib-jdk7-2.0.0.jar"
+  ],
+  "depth": 2,
+  "mod_ids": [],
+  "versions": {},
+  "dependencies": [],
+  "has_pack_overlays": false,
+  "files_extracted": 0,
+  "output_folder": ""
+ },
+ {
+  "origin_chain": [
+   "mods/fragmentum-5.4.0+1.21.1-neoforge.jar",
+   "META-INF/jarjar/kotlinforforge-neoforge-5.3.0-all.jar"
+  ],
+  "depth": 1,
+  "mod_ids": [],
+  "versions": {},
+  "dependencies": [],
+  "has_pack_overlays": false,
+  "files_extracted": 0,
+  "output_folder": ""
+ },
+ {
+  "origin_chain": [
+   "mods/fragmentum-5.4.0+1.21.1-neoforge.jar",
+   "META-INF/jarjar/yet-another-config-lib-3.6.6+1.21.1-neoforge.jar",
+   "META-INF/jarjar/common-io-3.12.0.jar"
+  ],
+  "depth": 2,
+  "mod_ids": [],
+  "versions": {},
+  "dependencies": [],
+  "has_pack_overlays": false,
+  "files_extracted": 0,
+  "output_folder": ""
+ },
+ {
+  "origin_chain": [
+   "mods/fragmentum-5.4.0+1.21.1-neoforge.jar",
+   "META-INF/jarjar/yet-another-config-lib-3.6.6+1.21.1-neoforge.jar",
+   "META-INF/jarjar/imageio-metadata-3.12.0.jar"
+  ],
+  "depth": 2,
+  "mod_ids": [],
+  "versions": {},
+  "dependencies": [],
+  "has_pack_overlays": false,
+  "files_extracted": 0,
+  "output_folder": ""
+ },
+ {
+  "origin_chain": [
+   "mods/fragmentum-5.4.0+1.21.1-neoforge.jar",
+   "META-INF/jarjar/yet-another-config-lib-3.6.6+1.21.1-neoforge.jar",
+   "META-INF/jarjar/gson-0.2.1.jar"
+  ],
+  "depth": 2,
+  "mod_ids": [],
+  "versions": {},
+  "dependencies": [],
+  "has_pack_overlays": false,
+  "files_extracted": 0,
+  "output_folder": ""
+ },
+ {
+  "origin_chain": [
+   "mods/fragmentum-5.4.0+1.21.1-neoforge.jar",
+   "META-INF/jarjar/yet-another-config-lib-3.6.6+1.21.1-neoforge.jar",
+   "META-INF/jarjar/imageio-webp-3.12.0.jar"
+  ],
+  "depth": 2,
+  "mod_ids": [],
+  "versions": {},
+  "dependencies": [],
+  "has_pack_overlays": false,
+  "files_extracted": 0,
+  "output_folder": ""
+ },
+ {
+  "origin_chain": [
+   "mods/fragmentum-5.4.0+1.21.1-neoforge.jar",
+   "META-INF/jarjar/yet-another-config-lib-3.6.6+1.21.1-neoforge.jar",
+   "META-INF/jarjar/common-image-3.12.0.jar"
+  ],
+  "depth": 2,
+  "mod_ids": [],
+  "versions": {},
+  "dependencies": [],
+  "has_pack_overlays": false,
+  "files_extracted": 0,
+  "output_folder": ""
+ },
+ {
+  "origin_chain": [
+   "mods/fragmentum-5.4.0+1.21.1-neoforge.jar",
+   "META-INF/jarjar/yet-another-config-lib-3.6.6+1.21.1-neoforge.jar",
+   "META-INF/jarjar/imageio-core-3.12.0.jar"
+  ],
+  "depth": 2,
+  "mod_ids": [],
+  "versions": {},
+  "dependencies": [],
+  "has_pack_overlays": false,
+  "files_extracted": 0,
+  "output_folder": ""
+ },
+ {
+  "origin_chain": [
+   "mods/fragmentum-5.4.0+1.21.1-neoforge.jar",
+   "META-INF/jarjar/yet-another-config-lib-3.6.6+1.21.1-neoforge.jar",
+   "META-INF/jarjar/common-lang-3.12.0.jar"
+  ],
+  "depth": 2,
+  "mod_ids": [],
+  "versions": {},
+  "dependencies": [],
+  "has_pack_overlays": false,
+  "files_extracted": 0,
+  "output_folder": ""
+ },
+ {
+  "origin_chain": [
+   "mods/fragmentum-5.4.0+1.21.1-neoforge.jar",
+   "META-INF/jarjar/yet-another-config-lib-3.6.6+1.21.1-neoforge.jar",
+   "META-INF/jarjar/json-0.2.1.jar"
+  ],
+  "depth": 2,
+  "mod_ids": [],
+  "versions": {},
+  "dependencies": [],
+  "has_pack_overlays": false,
+  "files_extracted": 0,
+  "output_folder": ""
+ },
+ {
+  "origin_chain": [
+   "mods/fragmentum-5.4.0+1.21.1-neoforge.jar",
+   "META-INF/jarjar/yet-another-config-lib-3.6.6+1.21.1-neoforge.jar"
+  ],
+  "depth": 1,
+  "mod_ids": [
+   "yet_another_config_lib_v3"
+  ],
+  "versions": {
+   "yet_another_config_lib_v3": "3.6.6+1.21.1-neoforge"
+  },
+  "dependencies": [],
+  "has_pack_overlays": false,
+  "files_extracted": 23,
+  "output_folder": "extracted_by_origin/d0_fragmentum-5.4.0_1.21.1-neoforge__d1_yet-another-config-lib-3.6.6_1.21.1-neoforge"
+ },
+ {
+  "origin_chain": [
+   "mods/fragmentum-5.4.0+1.21.1-neoforge.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [
+   "fragmentum"
+  ],
+  "versions": {
+   "fragmentum": "5.4.0"
+  },
+  "dependencies": [
+   "minecraft",
+   "neoforge"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 24,
+  "output_folder": "extracted_by_origin/d0_fragmentum-5.4.0_1.21.1-neoforge"
+ },
+ {
+  "origin_chain": [
+   "mods/freecam-neoforge-1.3.0+mc1.21.jar",
+   "META-INF/jars/cloth-config-neoforge-15.0.128-neoforge.jar"
+  ],
+  "depth": 1,
+  "mod_ids": [
+   "cloth_config"
+  ],
+  "versions": {
+   "cloth_config": "15.0.128"
+  },
+  "dependencies": [
+   "neoforge"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 14,
+  "output_folder": "extracted_by_origin/d0_freecam-neoforge-1.3.0_mc1.21__d1_cloth-config-neoforge-15.0.128-neoforge"
+ },
+ {
+  "origin_chain": [
+   "mods/freecam-neoforge-1.3.0+mc1.21.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [
+   "freecam"
+  ],
+  "versions": {
+   "freecam": "1.3.0+mc1.21"
+  },
+  "dependencies": [
+   "neoforge",
+   "minecraft"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 24,
+  "output_folder": "extracted_by_origin/d0_freecam-neoforge-1.3.0_mc1.21"
+ },
+ {
+  "origin_chain": [
+   "mods/ftb-chunks-neoforge-2101.1.24.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [
+   "ftbchunks"
+  ],
+  "versions": {
+   "ftbchunks": "2101.1.24"
+  },
+  "dependencies": [
+   "neoforge",
+   "minecraft",
+   "architectury",
+   "ftblibrary",
+   "ftbteams",
+   "ftbbackups3"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 15,
+  "output_folder": "extracted_by_origin/d0_ftb-chunks-neoforge-2101.1.24"
+ },
+ {
+  "origin_chain": [
+   "mods/ftb-essentials-neoforge-2101.1.10.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [
+   "ftbessentials"
+  ],
+  "versions": {
+   "ftbessentials": "2101.1.10"
+  },
+  "dependencies": [
+   "neoforge",
+   "minecraft",
+   "ftblibrary",
+   "ftbranks",
+   "luckperms"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 9,
+  "output_folder": "extracted_by_origin/d0_ftb-essentials-neoforge-2101.1.10"
+ },
+ {
+  "origin_chain": [
+   "mods/ftb-ez-crystals-21.1.1.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [
+   "ftbezcrystals"
+  ],
+  "versions": {
+   "ftbezcrystals": "21.1.1"
+  },
+  "dependencies": [
+   "neoforge"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 1,
+  "output_folder": "extracted_by_origin/d0_ftb-ez-crystals-21.1.1"
+ },
+ {
+  "origin_chain": [
+   "mods/ftb-jei-extras-21.1.7.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [],
+  "versions": {},
+  "dependencies": [
+   "minecraft"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 1,
+  "output_folder": "extracted_by_origin/d0_ftb-jei-extras-21.1.7"
+ },
+ {
+  "origin_chain": [
+   "mods/ftb-library-neoforge-2101.1.40.jar",
+   "META-INF/jars/webp-0.2.0.jar"
+  ],
+  "depth": 1,
+  "mod_ids": [],
+  "versions": {},
+  "dependencies": [],
+  "has_pack_overlays": false,
+  "files_extracted": 0,
+  "output_folder": ""
+ },
+ {
+  "origin_chain": [
+   "mods/ftb-library-neoforge-2101.1.40.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [
+   "ftblibrary"
+  ],
+  "versions": {
+   "ftblibrary": "2101.1.40"
+  },
+  "dependencies": [
+   "neoforge",
+   "minecraft",
+   "architectury",
+   "ftbxmodcompat"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 11,
+  "output_folder": "extracted_by_origin/d0_ftb-library-neoforge-2101.1.40"
+ },
+ {
+  "origin_chain": [
+   "mods/ftb-quests-neoforge-2101.1.39.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [
+   "ftbquests"
+  ],
+  "versions": {
+   "ftbquests": "2101.1.39"
+  },
+  "dependencies": [
+   "neoforge",
+   "minecraft",
+   "architectury",
+   "ftblibrary",
+   "ftbteams",
+   "ftbxmodcompat"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 53,
+  "output_folder": "extracted_by_origin/d0_ftb-quests-neoforge-2101.1.39"
+ },
+ {
+  "origin_chain": [
+   "mods/ftb-teams-neoforge-2101.1.12.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [
+   "ftbteams"
+  ],
+  "versions": {
+   "ftbteams": "2101.1.12"
+  },
+  "dependencies": [
+   "neoforge",
+   "minecraft",
+   "architectury",
+   "ftblibrary"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 11,
+  "output_folder": "extracted_by_origin/d0_ftb-teams-neoforge-2101.1.12"
+ },
+ {
+  "origin_chain": [
+   "mods/ftb-ultimine-neoforge-2101.1.15.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [
+   "ftbultimine"
+  ],
+  "versions": {
+   "ftbultimine": "2101.1.15"
+  },
+  "dependencies": [
+   "neoforge",
+   "minecraft",
+   "architectury",
+   "ftblibrary",
+   "ftbezcrystals"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 19,
+  "output_folder": "extracted_by_origin/d0_ftb-ultimine-neoforge-2101.1.15"
+ },
+ {
+  "origin_chain": [
+   "mods/fzzy_config-0.7.7+fix1+1.21+neoforge.jar",
+   "META-INF/jars/jankson-1.2.3.jar"
+  ],
+  "depth": 1,
+  "mod_ids": [],
+  "versions": {},
+  "dependencies": [],
+  "has_pack_overlays": false,
+  "files_extracted": 0,
+  "output_folder": ""
+ },
+ {
+  "origin_chain": [
+   "mods/fzzy_config-0.7.7+fix1+1.21+neoforge.jar",
+   "META-INF/jars/tomlkt-jvm-0.3.7.jar"
+  ],
+  "depth": 1,
+  "mod_ids": [],
+  "versions": {},
+  "dependencies": [],
+  "has_pack_overlays": false,
+  "files_extracted": 0,
+  "output_folder": ""
+ },
+ {
+  "origin_chain": [
+   "mods/fzzy_config-0.7.7+fix1+1.21+neoforge.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [
+   "fzzy_config"
+  ],
+  "versions": {
+   "fzzy_config": "0.7.7+fix1+1.21+neoforge"
+  },
+  "dependencies": [
+   "neoforge",
+   "minecraft",
+   "kotlinforforge"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 6,
+  "output_folder": "extracted_by_origin/d0_fzzy_config-0.7.7_fix1_1.21_neoforge"
+ },
+ {
+  "origin_chain": [
+   "mods/gag-neoforge-1.21.1-5.2.0.jar",
+   "META-INF/jarjar/Placebo-1.21.1-9.9.0.jar"
+  ],
+  "depth": 1,
+  "mod_ids": [],
+  "versions": {},
+  "dependencies": [
+   "minecraft",
+   "neoforge"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 8,
+  "output_folder": "extracted_by_origin/d0_gag-neoforge-1.21.1-5.2.0__d1_Placebo-1.21.1-9.9.0"
+ },
+ {
+  "origin_chain": [
+   "mods/gag-neoforge-1.21.1-5.2.0.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [
+   "gag"
+  ],
+  "versions": {
+   "gag": "1.21.1-5.2.0"
+  },
+  "dependencies": [
+   "minecraft",
+   "neoforge",
+   "placebo",
+   "jei",
+   "emi"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 49,
+  "output_folder": "extracted_by_origin/d0_gag-neoforge-1.21.1-5.2.0"
+ },
+ {
+  "origin_chain": [
+   "mods/geckolib-neoforge-1.21.1-4.9.3.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [
+   "geckolib"
+  ],
+  "versions": {
+   "geckolib": "4.9.3"
+  },
+  "dependencies": [
+   "neoforge",
+   "minecraft",
+   "geckoanimfix"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 0,
+  "output_folder": ""
+ },
+ {
+  "origin_chain": [
+   "mods/gnetum-3.3.7.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [],
+  "versions": {},
+  "dependencies": [
+   "minecraft"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 1,
+  "output_folder": "extracted_by_origin/d0_gnetum-3.3.7"
+ },
+ {
+  "origin_chain": [
+   "mods/gravelminer-neoforge-1.21.1-21.1.3.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [
+   "gravelminer"
+  ],
+  "versions": {
+   "gravelminer": "21.1.3"
+  },
+  "dependencies": [
+   "neoforge",
+   "minecraft",
+   "balm"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 1,
+  "output_folder": "extracted_by_origin/d0_gravelminer-neoforge-1.21.1-21.1.3"
+ },
+ {
+  "origin_chain": [
+   "mods/grind-enchantments-4.0.1+neoforge-1.21.1.jar",
+   "META-INF/jarjar/codec-config-api-3.0.2+1.21.1.jar"
+  ],
+  "depth": 1,
+  "mod_ids": [],
+  "versions": {},
+  "dependencies": [
+   "minecraft"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 0,
+  "output_folder": ""
+ },
+ {
+  "origin_chain": [
+   "mods/grind-enchantments-4.0.1+neoforge-1.21.1.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [],
+  "versions": {},
+  "dependencies": [
+   "minecraft"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 0,
+  "output_folder": ""
+ },
+ {
+  "origin_chain": [
+   "mods/hallmarked-neoforge-1.21.1-1.20.3.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [
+   "hallmarked"
+  ],
+  "versions": {
+   "hallmarked": "1.20.3"
+  },
+  "dependencies": [
+   "neoforge",
+   "minecraft",
+   "curios",
+   "jei"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 58,
+  "output_folder": "extracted_by_origin/d0_hallmarked-neoforge-1.21.1-1.20.3"
+ },
+ {
+  "origin_chain": [
+   "mods/hooked-neoforge-2.0.3.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [
+   "hooked"
+  ],
+  "versions": {
+   "hooked": "2.0.3"
+  },
+  "dependencies": [
+   "neoforge",
+   "minecraft",
+   "kotlinforforge",
+   "architectury",
+   "curios",
+   "liblib_mosaic",
+   "liblib_glitter",
+   "liblib_etcetera"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 23,
+  "output_folder": "extracted_by_origin/d0_hooked-neoforge-2.0.3"
+ },
+ {
+  "origin_chain": [
+   "mods/immersive_aircraft-neoforge-1.7.0+1.21.1.jar",
+   "META-INF/jarjar/MathParser.org-mXparser-5.2.1.jar"
+  ],
+  "depth": 1,
+  "mod_ids": [],
+  "versions": {},
+  "dependencies": [],
+  "has_pack_overlays": false,
+  "files_extracted": 0,
+  "output_folder": ""
+ },
+ {
+  "origin_chain": [
+   "mods/immersive_aircraft-neoforge-1.7.0+1.21.1.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [
+   "immersive_aircraft"
+  ],
+  "versions": {
+   "immersive_aircraft": "1.7.0+1.21.1"
+  },
+  "dependencies": [
+   "minecraft",
+   "neoforge",
+   "controlify",
+   "controllable",
+   "midnightcontrols"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 181,
+  "output_folder": "extracted_by_origin/d0_immersive_aircraft-neoforge-1.7.0_1.21.1"
+ },
+ {
+  "origin_chain": [
+   "mods/infinitetrading-1.21.1-6.0.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [
+   "infinitetrading"
+  ],
+  "versions": {
+   "infinitetrading": "6.0"
+  },
+  "dependencies": [
+   "collective",
+   "minecraft",
+   "fabricloader",
+   "fabric",
+   "java"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 0,
+  "output_folder": ""
+ },
+ {
+  "origin_chain": [
+   "mods/iris-neoforge-1.8.14-beta.1+mc1.21.1.jar",
+   "META-INF/jarjar/fabric-api-base-0.4.42+d1308ded19.jar"
+  ],
+  "depth": 1,
+  "mod_ids": [
+   "fabric_api_base"
+  ],
+  "versions": {
+   "fabric_api_base": "0.4.42+d1308ded19"
+  },
+  "dependencies": [
+   "neoforge",
+   "minecraft"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 0,
+  "output_folder": ""
+ },
+ {
+  "origin_chain": [
+   "mods/iris-neoforge-1.8.14-beta.1+mc1.21.1.jar",
+   "META-INF/jarjar/fabric-block-view-api-v2-1.0.10+9afaaf8c19.jar"
+  ],
+  "depth": 1,
+  "mod_ids": [
+   "fabric_block_view_api_v2"
+  ],
+  "versions": {
+   "fabric_block_view_api_v2": "1.0.10+9afaaf8c19"
+  },
+  "dependencies": [
+   "neoforge",
+   "minecraft"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 0,
+  "output_folder": ""
+ },
+ {
+  "origin_chain": [
+   "mods/iris-neoforge-1.8.14-beta.1+mc1.21.1.jar",
+   "META-INF/jarjar/fabric-renderer-api-v1-3.4.0+acb05a3919.jar"
+  ],
+  "depth": 1,
+  "mod_ids": [
+   "fabric_renderer_api_v1"
+  ],
+  "versions": {
+   "fabric_renderer_api_v1": "3.4.0+acb05a3919"
+  },
+  "dependencies": [
+   "neoforge",
+   "minecraft",
+   "fabric_api_base"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 0,
+  "output_folder": ""
+ },
+ {
+  "origin_chain": [
+   "mods/iris-neoforge-1.8.14-beta.1+mc1.21.1.jar",
+   "META-INF/jarjar/fabric-rendering-data-attachment-v1-0.3.48+73761d2e19.jar"
+  ],
+  "depth": 1,
+  "mod_ids": [
+   "fabric_rendering_data_attachment_v1"
+  ],
+  "versions": {
+   "fabric_rendering_data_attachment_v1": "0.3.48+73761d2e19"
+  },
+  "dependencies": [
+   "neoforge",
+   "minecraft",
+   "fabric_block_view_api_v2"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 0,
+  "output_folder": ""
+ },
+ {
+  "origin_chain": [
+   "mods/iris-neoforge-1.8.14-beta.1+mc1.21.1.jar",
+   "META-INF/jarjar/glsl-transformer-3.0.0-pre3.jar"
+  ],
+  "depth": 1,
+  "mod_ids": [],
+  "versions": {},
+  "dependencies": [],
+  "has_pack_overlays": false,
+  "files_extracted": 0,
+  "output_folder": ""
+ },
+ {
+  "origin_chain": [
+   "mods/iris-neoforge-1.8.14-beta.1+mc1.21.1.jar",
+   "META-INF/jarjar/jcpp-1.4.14.jar"
+  ],
+  "depth": 1,
+  "mod_ids": [],
+  "versions": {},
+  "dependencies": [],
+  "has_pack_overlays": false,
+  "files_extracted": 0,
+  "output_folder": ""
+ },
+ {
+  "origin_chain": [
+   "mods/iris-neoforge-1.8.14-beta.1+mc1.21.1.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [
+   "iris"
+  ],
+  "versions": {
+   "iris": "1.8.14-beta.1+mc1.21.1"
+  },
+  "dependencies": [
+   "minecraft",
+   "embeddium"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 29,
+  "output_folder": "extracted_by_origin/d0_iris-neoforge-1.8.14-beta.1_mc1.21.1"
+ },
+ {
+  "origin_chain": [
+   "mods/itemcollectors-1.1.10-neoforge-mc1.21.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [],
+  "versions": {},
+  "dependencies": [
+   "minecraft",
+   "supermartijn642corelib",
+   "supermartijn642configlib"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 16,
+  "output_folder": "extracted_by_origin/d0_itemcollectors-1.1.10-neoforge-mc1.21"
+ },
+ {
+  "origin_chain": [
+   "mods/jamlib-neoforge-1.3.6+1.21.1.jar",
+   "META-INF/jars/jankson-1.2.3.jar"
+  ],
+  "depth": 1,
+  "mod_ids": [],
+  "versions": {},
+  "dependencies": [],
+  "has_pack_overlays": false,
+  "files_extracted": 0,
+  "output_folder": ""
+ },
+ {
+  "origin_chain": [
+   "mods/jamlib-neoforge-1.3.6+1.21.1.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [
+   "jamlib"
+  ],
+  "versions": {
+   "jamlib": "1.3.6+1.21.1"
+  },
+  "dependencies": [
+   "neoforge",
+   "minecraft",
+   "architectury"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 2,
+  "output_folder": "extracted_by_origin/d0_jamlib-neoforge-1.3.6_1.21.1"
+ },
+ {
+  "origin_chain": [
+   "mods/jei-1.21.1-neoforge-19.70.0.469.jar",
+   "META-INF/jarjar/mezz_config-1.21.1-neoforge-0.6.10.jar"
+  ],
+  "depth": 1,
+  "mod_ids": [
+   "mezz_config"
+  ],
+  "versions": {
+   "mezz_config": "0.6.10"
+  },
+  "dependencies": [
+   "neoforge",
+   "minecraft"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 3,
+  "output_folder": "extracted_by_origin/d0_jei-1.21.1-neoforge-19.70.0.469__d1_mezz_config-1.21.1-neoforge-0.6.10"
+ },
+ {
+  "origin_chain": [
+   "mods/jei-1.21.1-neoforge-19.70.0.469.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [],
+  "versions": {},
+  "dependencies": [
+   "mezz_config\" #mandatory",
+   "mezz_config_gui",
+   "neoforge\" #mandatory",
+   "minecraft\" #mandatory"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 35,
+  "output_folder": "extracted_by_origin/d0_jei-1.21.1-neoforge-19.70.0.469"
+ },
+ {
+  "origin_chain": [
+   "mods/journeymap-neoforge-1.21.1-6.0.9.jar",
+   "META-INF/jarjar/common-networking-neoforge-1.0.21-1.21.1.jar"
+  ],
+  "depth": 1,
+  "mod_ids": [
+   "commonnetworking"
+  ],
+  "versions": {
+   "commonnetworking": "1.0.21-1.21.1"
+  },
+  "dependencies": [
+   "neoforge",
+   "minecraft"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 0,
+  "output_folder": ""
+ },
+ {
+  "origin_chain": [
+   "mods/journeymap-neoforge-1.21.1-6.0.9.jar",
+   "META-INF/jarjar/journeymap-api-neoforge-2.0.0-1.21.1.jar"
+  ],
+  "depth": 1,
+  "mod_ids": [
+   "journeymap_api\" #mandatory"
+  ],
+  "versions": {
+   "journeymap_api\" #mandatory": "2.0.0-1.21.1"
+  },
+  "dependencies": [
+   "neoforge"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 0,
+  "output_folder": ""
+ },
+ {
+  "origin_chain": [
+   "mods/journeymap-neoforge-1.21.1-6.0.9.jar",
+   "META-INF/jarjar/pngj-2.1.0.jar"
+  ],
+  "depth": 1,
+  "mod_ids": [],
+  "versions": {},
+  "dependencies": [],
+  "has_pack_overlays": false,
+  "files_extracted": 0,
+  "output_folder": ""
+ },
+ {
+  "origin_chain": [
+   "mods/journeymap-neoforge-1.21.1-6.0.9.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [
+   "journeymap",
+   "journeymap-wrongloader"
+  ],
+  "versions": {
+   "journeymap": "1.21.1-6.0.9",
+   "journeymap-wrongloader": "not a fabric mod"
+  },
+  "dependencies": [
+   "neoforge",
+   "commonnetworking"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 30,
+  "output_folder": "extracted_by_origin/d0_journeymap-neoforge-1.21.1-6.0.9"
+ },
+ {
+  "origin_chain": [
+   "mods/just-hammers-neoforge-21.1.4.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [
+   "justhammers"
+  ],
+  "versions": {
+   "justhammers": "21.1.4"
+  },
+  "dependencies": [
+   "neoforge",
+   "minecraft"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 69,
+  "output_folder": "extracted_by_origin/d0_just-hammers-neoforge-21.1.4"
+ },
+ {
+  "origin_chain": [
+   "mods/justenoughbreeding-neoforge-1.21.1-3.3.1.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [
+   "justenoughbreeding"
+  ],
+  "versions": {
+   "justenoughbreeding": "3.3.1"
+  },
+  "dependencies": [
+   "neoforge",
+   "minecraft"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 1121,
+  "output_folder": "extracted_by_origin/d0_justenoughbreeding-neoforge-1.21.1-3.3.1"
+ },
+ {
+  "origin_chain": [
+   "mods/konkrete_neoforge_1.9.9_MC_1.21.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [],
+  "versions": {},
+  "dependencies": [
+   "minecraft"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 0,
+  "output_folder": ""
+ },
+ {
+  "origin_chain": [
+   "mods/kotlinforforge-5.13.0-all.jar",
+   "META-INF/jarjar/thedarkcolour.kffmod-5.13.0.jar"
+  ],
+  "depth": 1,
+  "mod_ids": [
+   "kotlinforforge"
+  ],
+  "versions": {
+   "kotlinforforge": "5.13.0"
+  },
+  "dependencies": [
+   "minecraft"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 0,
+  "output_folder": ""
+ },
+ {
+  "origin_chain": [
+   "mods/kotlinforforge-5.13.0-all.jar",
+   "META-INF/jarjar/thedarkcolour.kfflang-5.13.0.jar"
+  ],
+  "depth": 1,
+  "mod_ids": [],
+  "versions": {},
+  "dependencies": [],
+  "has_pack_overlays": false,
+  "files_extracted": 0,
+  "output_folder": ""
+ },
+ {
+  "origin_chain": [
+   "mods/kotlinforforge-5.13.0-all.jar",
+   "META-INF/jarjar/kotlin-stdlib-2.4.21.jar"
+  ],
+  "depth": 1,
+  "mod_ids": [],
+  "versions": {},
+  "dependencies": [],
+  "has_pack_overlays": false,
+  "files_extracted": 0,
+  "output_folder": ""
+ },
+ {
+  "origin_chain": [
+   "mods/kotlinforforge-5.13.0-all.jar",
+   "META-INF/jarjar/kotlinx-serialization-json-jvm-1.13.0.jar"
+  ],
+  "depth": 1,
+  "mod_ids": [],
+  "versions": {},
+  "dependencies": [],
+  "has_pack_overlays": false,
+  "files_extracted": 0,
+  "output_folder": ""
+ },
+ {
+  "origin_chain": [
+   "mods/kotlinforforge-5.13.0-all.jar",
+   "META-INF/jarjar/kotlin-reflect-2.4.21.jar"
+  ],
+  "depth": 1,
+  "mod_ids": [],
+  "versions": {},
+  "dependencies": [],
+  "has_pack_overlays": false,
+  "files_extracted": 0,
+  "output_folder": ""
+ },
+ {
+  "origin_chain": [
+   "mods/kotlinforforge-5.13.0-all.jar",
+   "META-INF/jarjar/kotlin-stdlib-jdk7-2.4.21.jar"
+  ],
+  "depth": 1,
+  "mod_ids": [],
+  "versions": {},
+  "dependencies": [],
+  "has_pack_overlays": false,
+  "files_extracted": 0,
+  "output_folder": ""
+ },
+ {
+  "origin_chain": [
+   "mods/kotlinforforge-5.13.0-all.jar",
+   "META-INF/jarjar/kotlinx-serialization-core-jvm-1.13.0.jar"
+  ],
+  "depth": 1,
+  "mod_ids": [],
+  "versions": {},
+  "dependencies": [],
+  "has_pack_overlays": false,
+  "files_extracted": 0,
+  "output_folder": ""
+ },
+ {
+  "origin_chain": [
+   "mods/kotlinforforge-5.13.0-all.jar",
+   "META-INF/jarjar/kotlinx-coroutines-jdk8-1.11.0.jar"
+  ],
+  "depth": 1,
+  "mod_ids": [],
+  "versions": {},
+  "dependencies": [],
+  "has_pack_overlays": false,
+  "files_extracted": 0,
+  "output_folder": ""
+ },
+ {
+  "origin_chain": [
+   "mods/kotlinforforge-5.13.0-all.jar",
+   "META-INF/jarjar/kotlinx-coroutines-core-jvm-1.11.0.jar"
+  ],
+  "depth": 1,
+  "mod_ids": [],
+  "versions": {},
+  "dependencies": [],
+  "has_pack_overlays": false,
+  "files_extracted": 0,
+  "output_folder": ""
+ },
+ {
+  "origin_chain": [
+   "mods/kotlinforforge-5.13.0-all.jar",
+   "META-INF/jarjar/kotlin-stdlib-jdk8-2.4.21.jar"
+  ],
+  "depth": 1,
+  "mod_ids": [],
+  "versions": {},
+  "dependencies": [],
+  "has_pack_overlays": false,
+  "files_extracted": 0,
+  "output_folder": ""
+ },
+ {
+  "origin_chain": [
+   "mods/kotlinforforge-5.13.0-all.jar",
+   "META-INF/jarjar/thedarkcolour.kfflib-5.13.0.jar"
+  ],
+  "depth": 1,
+  "mod_ids": [],
+  "versions": {},
+  "dependencies": [],
+  "has_pack_overlays": false,
+  "files_extracted": 0,
+  "output_folder": ""
+ },
+ {
+  "origin_chain": [
+   "mods/kotlinforforge-5.13.0-all.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [],
+  "versions": {},
+  "dependencies": [],
+  "has_pack_overlays": false,
+  "files_extracted": 0,
+  "output_folder": ""
+ },
+ {
+  "origin_chain": [
+   "mods/kskills_perks-1.7.0.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [
+   "kskills_perks"
+  ],
+  "versions": {
+   "kskills_perks": "1.7.0"
+  },
+  "dependencies": [
+   "neoforge",
+   "minecraft",
+   "puffish_skills",
+   "ponder",
+   "thaumaturge"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 4,
+  "output_folder": "extracted_by_origin/d0_kskills_perks-1.7.0"
+ },
+ {
+  "origin_chain": [
+   "mods/kubejs-neoforge-2101.7.2-build.381.jar",
+   "META-INF/jarjar/animated-gif-lib-for-java-animated-gif-lib-1.7.jar"
+  ],
+  "depth": 1,
+  "mod_ids": [],
+  "versions": {},
+  "dependencies": [],
+  "has_pack_overlays": false,
+  "files_extracted": 0,
+  "output_folder": ""
+ },
+ {
+  "origin_chain": [
+   "mods/kubejs-neoforge-2101.7.2-build.381.jar",
+   "META-INF/jarjar/better-advanced-tooltips-2101.1.0-build.1.jar"
+  ],
+  "depth": 1,
+  "mod_ids": [
+   "betteradvancedtooltips"
+  ],
+  "versions": {
+   "betteradvancedtooltips": "2101.1.0-build.1"
+  },
+  "dependencies": [
+   "neoforge"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 1,
+  "output_folder": "extracted_by_origin/d0_kubejs-neoforge-2101.7.2-build.381__d1_better-advanced-tooltips-2101.1.0-build.1"
+ },
+ {
+  "origin_chain": [
+   "mods/kubejs-neoforge-2101.7.2-build.381.jar",
+   "META-INF/jarjar/tiny-java-server-1.0.0-build.33.jar"
+  ],
+  "depth": 1,
+  "mod_ids": [],
+  "versions": {},
+  "dependencies": [],
+  "has_pack_overlays": false,
+  "files_extracted": 0,
+  "output_folder": ""
+ },
+ {
+  "origin_chain": [
+   "mods/kubejs-neoforge-2101.7.2-build.381.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [
+   "kubejs"
+  ],
+  "versions": {
+   "kubejs": "2101.7.2-build.381"
+  },
+  "dependencies": [
+   "neoforge",
+   "rhino",
+   "jei",
+   "roughlyenoughitems",
+   "emi",
+   "betteradvancedtooltips"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 4,
+  "output_folder": "extracted_by_origin/d0_kubejs-neoforge-2101.7.2-build.381"
+ },
+ {
+  "origin_chain": [
+   "mods/letmedespawn-neoforge-1.21.1-1.26.11.1.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [],
+  "versions": {},
+  "dependencies": [
+   "minecraft",
+   "almanac",
+   "dungeonconfig"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 0,
+  "output_folder": ""
+ },
+ {
+  "origin_chain": [
+   "mods/librarianlib-5.0.0-neoforge.jar",
+   "META-INF/jars/librarianlib_albedo_neoforge-5.0.0.jar"
+  ],
+  "depth": 1,
+  "mod_ids": [
+   "liblib_albedo"
+  ],
+  "versions": {
+   "liblib_albedo": "5.0.0"
+  },
+  "dependencies": [
+   "neoforge",
+   "minecraft",
+   "kotlinforforge",
+   "liblib_core"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 0,
+  "output_folder": ""
+ },
+ {
+  "origin_chain": [
+   "mods/librarianlib-5.0.0-neoforge.jar",
+   "META-INF/jars/librarianlib_core_neoforge-5.0.0.jar"
+  ],
+  "depth": 1,
+  "mod_ids": [
+   "liblib_core"
+  ],
+  "versions": {
+   "liblib_core": "5.0.0"
+  },
+  "dependencies": [
+   "neoforge",
+   "minecraft",
+   "kotlinforforge"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 0,
+  "output_folder": ""
+ },
+ {
+  "origin_chain": [
+   "mods/librarianlib-5.0.0-neoforge.jar",
+   "META-INF/jars/librarianlib_etcetera_neoforge-5.0.0.jar"
+  ],
+  "depth": 1,
+  "mod_ids": [
+   "liblib_etcetera"
+  ],
+  "versions": {
+   "liblib_etcetera": "5.0.0"
+  },
+  "dependencies": [
+   "neoforge",
+   "minecraft",
+   "kotlinforforge",
+   "liblib_core"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 0,
+  "output_folder": ""
+ },
+ {
+  "origin_chain": [
+   "mods/librarianlib-5.0.0-neoforge.jar",
+   "META-INF/jars/librarianlib_glitter_neoforge-5.0.0.jar"
+  ],
+  "depth": 1,
+  "mod_ids": [
+   "liblib_glitter"
+  ],
+  "versions": {
+   "liblib_glitter": "5.0.0"
+  },
+  "dependencies": [
+   "neoforge",
+   "minecraft",
+   "kotlinforforge",
+   "liblib_core",
+   "liblib_etcetera",
+   "liblib_albedo"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 0,
+  "output_folder": ""
+ },
+ {
+  "origin_chain": [
+   "mods/librarianlib-5.0.0-neoforge.jar",
+   "META-INF/jars/librarianlib_mosaic_neoforge-5.0.0.jar"
+  ],
+  "depth": 1,
+  "mod_ids": [
+   "liblib_mosaic"
+  ],
+  "versions": {
+   "liblib_mosaic": "5.0.0"
+  },
+  "dependencies": [
+   "neoforge",
+   "minecraft",
+   "kotlinforforge",
+   "liblib_core",
+   "liblib_albedo"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 0,
+  "output_folder": ""
+ },
+ {
+  "origin_chain": [
+   "mods/librarianlib-5.0.0-neoforge.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [
+   "librarianlib"
+  ],
+  "versions": {
+   "librarianlib": "5.0.0"
+  },
+  "dependencies": [
+   "neoforge",
+   "minecraft",
+   "kotlinforforge"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 0,
+  "output_folder": ""
+ },
+ {
+  "origin_chain": [
+   "mods/libraryferret-neoforge-1.21.1-4.0.0.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [
+   "libraryferret"
+  ],
+  "versions": {
+   "libraryferret": "4.0.0"
+  },
+  "dependencies": [
+   "neoforge",
+   "minecraft"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 16,
+  "output_folder": "extracted_by_origin/d0_libraryferret-neoforge-1.21.1-4.0.0"
+ },
+ {
+  "origin_chain": [
+   "mods/lithium-neoforge-0.15.4+mc1.21.1.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [
+   "lithium"
+  ],
+  "versions": {
+   "lithium": "0.15.4+mc1.21.1"
+  },
+  "dependencies": [
+   "minecraft"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 0,
+  "output_folder": ""
+ },
+ {
+  "origin_chain": [
+   "mods/lithostitched-1.8.1-neoforge-21.1.jar",
+   "META-INF/jarjar/apollib-1.2.0-neoforge-21.1.jar",
+   "META-INF/jarjar/json5-java-3.0.0.jar"
+  ],
+  "depth": 2,
+  "mod_ids": [],
+  "versions": {},
+  "dependencies": [],
+  "has_pack_overlays": false,
+  "files_extracted": 0,
+  "output_folder": ""
+ },
+ {
+  "origin_chain": [
+   "mods/lithostitched-1.8.1-neoforge-21.1.jar",
+   "META-INF/jarjar/apollib-1.2.0-neoforge-21.1.jar"
+  ],
+  "depth": 1,
+  "mod_ids": [
+   "apollib"
+  ],
+  "versions": {
+   "apollib": "1.2.0"
+  },
+  "dependencies": [
+   "minecraft"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 1,
+  "output_folder": "extracted_by_origin/d0_lithostitched-1.8.1-neoforge-21.1__d1_apollib-1.2.0-neoforge-21.1"
+ },
+ {
+  "origin_chain": [
+   "mods/lithostitched-1.8.1-neoforge-21.1.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [
+   "lithostitched"
+  ],
+  "versions": {
+   "lithostitched": "1.8.1"
+  },
+  "dependencies": [
+   "minecraft",
+   "apollib"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 107,
+  "output_folder": "extracted_by_origin/d0_lithostitched-1.8.1-neoforge-21.1"
+ },
+ {
+  "origin_chain": [
+   "mods/littlejoys-neoforge-1.21.1-21.1.18.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [
+   "littlejoys"
+  ],
+  "versions": {
+   "littlejoys": "21.1.18"
+  },
+  "dependencies": [
+   "neoforge",
+   "minecraft",
+   "balm"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 659,
+  "output_folder": "extracted_by_origin/d0_littlejoys-neoforge-1.21.1-21.1.18"
+ },
+ {
+  "origin_chain": [
+   "mods/lmft-1.1.1+1.21.9-neoforge.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [
+   "lmft"
+  ],
+  "versions": {
+   "lmft": "1.1.1+1.21.9"
+  },
+  "dependencies": [
+   "neoforge",
+   "minecraft"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 0,
+  "output_folder": ""
+ },
+ {
+  "origin_chain": [
+   "mods/lodestone-1.21.1-1.8.2.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [
+   "lodestone"
+  ],
+  "versions": {
+   "lodestone": "1.8.2"
+  },
+  "dependencies": [
+   "neoforge",
+   "minecraft"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 48,
+  "output_folder": "extracted_by_origin/d0_lodestone-1.21.1-1.8.2"
+ },
+ {
+  "origin_chain": [
+   "mods/lootintegrations-1.21.1-4.9.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [],
+  "versions": {},
+  "dependencies": [
+   "minecraft",
+   "cupboard"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 8,
+  "output_folder": "extracted_by_origin/d0_lootintegrations-1.21.1-4.9"
+ },
+ {
+  "origin_chain": [
+   "mods/lootintegrations_vanilla-1.8.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [
+   "lootintegrations_vanilla"
+  ],
+  "versions": {
+   "lootintegrations_vanilla": "1"
+  },
+  "dependencies": [
+   "lootintegrations",
+   "another-mod"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 0,
+  "output_folder": ""
+ },
+ {
+  "origin_chain": [
+   "mods/lootjs-neoforge-1.21.1-3.7.0.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [
+   "lootjs"
+  ],
+  "versions": {
+   "lootjs": "1.21.1-3.7.0"
+  },
+  "dependencies": [
+   "neoforge",
+   "minecraft",
+   "kubejs"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 1,
+  "output_folder": "extracted_by_origin/d0_lootjs-neoforge-1.21.1-3.7.0"
+ },
+ {
+  "origin_chain": [
+   "mods/mechanicals-1.21.1-1.1.6.jar",
+   "META-INF/jarjar/Registrate-MC1.21-1.3.0+67.jar"
+  ],
+  "depth": 1,
+  "mod_ids": [],
+  "versions": {},
+  "dependencies": [],
+  "has_pack_overlays": false,
+  "files_extracted": 0,
+  "output_folder": ""
+ },
+ {
+  "origin_chain": [
+   "mods/mechanicals-1.21.1-1.1.6.jar",
+   "META-INF/jarjar/flywheel-neoforge-1.21.1-1.0.6.jar"
+  ],
+  "depth": 1,
+  "mod_ids": [
+   "flywheel"
+  ],
+  "versions": {
+   "flywheel": "1.0.6"
+  },
+  "dependencies": [
+   "minecraft",
+   "neoforge",
+   "embeddium",
+   "sodium"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 1,
+  "output_folder": "extracted_by_origin/d0_mechanicals-1.21.1-1.1.6__d1_flywheel-neoforge-1.21.1-1.0.6"
+ },
+ {
+  "origin_chain": [
+   "mods/mechanicals-1.21.1-1.1.6.jar",
+   "META-INF/jarjar/ponder-neoforge-1.0.82+mc1.21.1.jar"
+  ],
+  "depth": 1,
+  "mod_ids": [
+   "ponder"
+  ],
+  "versions": {
+   "ponder": "1.0.82+mc1.21.1"
+  },
+  "dependencies": [
+   "neoforge",
+   "minecraft",
+   "flywheel"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 34,
+  "output_folder": "extracted_by_origin/d0_mechanicals-1.21.1-1.1.6__d1_ponder-neoforge-1.0.82_mc1.21.1"
+ },
+ {
+  "origin_chain": [
+   "mods/mechanicals-1.21.1-1.1.6.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [],
+  "versions": {},
+  "dependencies": [
+   "neoforge",
+   "minecraft",
+   "jei",
+   "kubejs"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 43,
+  "output_folder": "extracted_by_origin/d0_mechanicals-1.21.1-1.1.6"
+ },
+ {
+  "origin_chain": [
+   "mods/melody_neoforge_1.0.10_MC_1.21.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [],
+  "versions": {},
+  "dependencies": [
+   "minecraft"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 0,
+  "output_folder": ""
+ },
+ {
+  "origin_chain": [
+   "mods/mezz_config-1.21.1-neoforge-0.7.1-standalone.jar",
+   "META-INF/jarjar/mezz_config-1.21.1-neoforge-0.7.1.jar"
+  ],
+  "depth": 1,
+  "mod_ids": [
+   "mezz_config"
+  ],
+  "versions": {
+   "mezz_config": "0.7.1"
+  },
+  "dependencies": [
+   "neoforge",
+   "minecraft"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 3,
+  "output_folder": "extracted_by_origin/d0_mezz_config-1.21.1-neoforge-0.7.1-standalone__d1_mezz_config-1.21.1-neoforge-0.7.1"
+ },
+ {
+  "origin_chain": [
+   "mods/mezz_config-1.21.1-neoforge-0.7.1-standalone.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [],
+  "versions": {},
+  "dependencies": [],
+  "has_pack_overlays": false,
+  "files_extracted": 3,
+  "output_folder": "extracted_by_origin/d0_mezz_config-1.21.1-neoforge-0.7.1-standalone"
+ },
+ {
+  "origin_chain": [
+   "mods/middletorch-8.0.11.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [
+   "middletorch"
+  ],
+  "versions": {
+   "middletorch": "8.0.11"
+  },
+  "dependencies": [
+   "neoforge",
+   "minecraft"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 5,
+  "output_folder": "extracted_by_origin/d0_middletorch-8.0.11"
+ },
+ {
+  "origin_chain": [
+   "mods/minersdelight-1.21.1-1.4.5.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [
+   "minersdelight"
+  ],
+  "versions": {
+   "minersdelight": "1.4.5"
+  },
+  "dependencies": [
+   "neoforge",
+   "minecraft",
+   "lodestone",
+   "farmersdelight"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 230,
+  "output_folder": "extracted_by_origin/d0_minersdelight-1.21.1-1.4.5"
+ },
+ {
+  "origin_chain": [
+   "mods/mobrules-0.7.1.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [
+   "mobrules"
+  ],
+  "versions": {
+   "mobrules": "0.7.1"
+  },
+  "dependencies": [
+   "neoforge",
+   "minecraft"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 1,
+  "output_folder": "extracted_by_origin/d0_mobrules-0.7.1"
+ },
+ {
+  "origin_chain": [
+   "mods/modernfix-neoforge-5.27.27+mc1.21.1.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [],
+  "versions": {},
+  "dependencies": [
+   "minecraft",
+   "jei"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 9,
+  "output_folder": "extracted_by_origin/d0_modernfix-neoforge-5.27.27_mc1.21.1"
+ },
+ {
+  "origin_chain": [
+   "mods/modonomicon-1.21.1-neoforge-1.123.1.jar",
+   "META-INF/jarjar/commonmark-0.32.0.jar"
+  ],
+  "depth": 1,
+  "mod_ids": [],
+  "versions": {},
+  "dependencies": [],
+  "has_pack_overlays": false,
+  "files_extracted": 0,
+  "output_folder": ""
+ },
+ {
+  "origin_chain": [
+   "mods/modonomicon-1.21.1-neoforge-1.123.1.jar",
+   "META-INF/jarjar/commonmark-ext-gfm-strikethrough-0.32.0.jar"
+  ],
+  "depth": 1,
+  "mod_ids": [],
+  "versions": {},
+  "dependencies": [],
+  "has_pack_overlays": false,
+  "files_extracted": 0,
+  "output_folder": ""
+ },
+ {
+  "origin_chain": [
+   "mods/modonomicon-1.21.1-neoforge-1.123.1.jar",
+   "META-INF/jarjar/commonmark-ext-ins-0.32.0.jar"
+  ],
+  "depth": 1,
+  "mod_ids": [],
+  "versions": {},
+  "dependencies": [],
+  "has_pack_overlays": false,
+  "files_extracted": 0,
+  "output_folder": ""
+ },
+ {
+  "origin_chain": [
+   "mods/modonomicon-1.21.1-neoforge-1.123.1.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [],
+  "versions": {},
+  "dependencies": [
+   "neoforge",
+   "jei",
+   "patchouli"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 12,
+  "output_folder": "extracted_by_origin/d0_modonomicon-1.21.1-neoforge-1.123.1"
+ },
+ {
+  "origin_chain": [
+   "mods/moonlight-1.21.1-3.8.3-neoforge.jar",
+   "META-INF/jarjar/codecui-neoforge-1.21.1-1.4.10.jar"
+  ],
+  "depth": 1,
+  "mod_ids": [
+   "codecui"
+  ],
+  "versions": {
+   "codecui": "1.21.1-1.4.10"
+  },
+  "dependencies": [
+   "neoforge",
+   "minecraft"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 0,
+  "output_folder": ""
+ },
+ {
+  "origin_chain": [
+   "mods/moonlight-1.21.1-3.8.3-neoforge.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [
+   "moonlight"
+  ],
+  "versions": {
+   "moonlight": "1.21.1-3.8.3"
+  },
+  "dependencies": [
+   "minecraft"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 20,
+  "output_folder": "extracted_by_origin/d0_moonlight-1.21.1-3.8.3-neoforge"
+ },
+ {
+  "origin_chain": [
+   "mods/morejs-neoforge-1.21.1-0.16.0.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [
+   "morejs"
+  ],
+  "versions": {
+   "morejs": "1.21.1-0.16.0"
+  },
+  "dependencies": [
+   "neoforge",
+   "minecraft",
+   "kubejs"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 0,
+  "output_folder": ""
+ },
+ {
+  "origin_chain": [
+   "mods/moreoverlays-1.24.2-mc1.21.1-neoforge.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [],
+  "versions": {},
+  "dependencies": [
+   "jei"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 6,
+  "output_folder": "extracted_by_origin/d0_moreoverlays-1.24.2-mc1.21.1-neoforge"
+ },
+ {
+  "origin_chain": [
+   "mods/naturalist-2.0.7-neoforge-1.21.1.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [
+   "naturalist"
+  ],
+  "versions": {
+   "naturalist": "2.0.7"
+  },
+  "dependencies": [
+   "neoforge",
+   "minecraft",
+   "lambdynlights_api"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 814,
+  "output_folder": "extracted_by_origin/d0_naturalist-2.0.7-neoforge-1.21.1"
+ },
+ {
+  "origin_chain": [
+   "mods/naturalsizes-1.2-neoforge-1.21.1.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [],
+  "versions": {},
+  "dependencies": [
+   "minecraft"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 1,
+  "output_folder": "extracted_by_origin/d0_naturalsizes-1.2-neoforge-1.21.1"
+ },
+ {
+  "origin_chain": [
+   "mods/nearbydelight-1.6.0.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [
+   "nearbydelight"
+  ],
+  "versions": {
+   "nearbydelight": "1.6.0"
+  },
+  "dependencies": [
+   "neoforge",
+   "minecraft",
+   "farmersdelight",
+   "dungeonsdelight"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 1,
+  "output_folder": "extracted_by_origin/d0_nearbydelight-1.6.0"
+ },
+ {
+  "origin_chain": [
+   "mods/neovitae-1.21.1-1.1.53.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [],
+  "versions": {},
+  "dependencies": [
+   "minecraft",
+   "geckolib",
+   "modonomicon"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 2626,
+  "output_folder": "extracted_by_origin/d0_neovitae-1.21.1-1.1.53"
+ },
+ {
+  "origin_chain": [
+   "mods/neruina-3.3.5+1.21.1-neoforge.jar",
+   "META-INF/jarjar/github-api-2.0-rc.6.jar"
+  ],
+  "depth": 1,
+  "mod_ids": [],
+  "versions": {},
+  "dependencies": [],
+  "has_pack_overlays": false,
+  "files_extracted": 0,
+  "output_folder": ""
+ },
+ {
+  "origin_chain": [
+   "mods/neruina-3.3.5+1.21.1-neoforge.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [
+   "neruina"
+  ],
+  "versions": {
+   "neruina": "3.3.5"
+  },
+  "dependencies": [
+   "neoforge",
+   "minecraft",
+   "configurable"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 4,
+  "output_folder": "extracted_by_origin/d0_neruina-3.3.5_1.21.1-neoforge"
+ },
+ {
+  "origin_chain": [
+   "mods/netherportalfix-neoforge-1.21.1-21.1.1.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [
+   "netherportalfix"
+  ],
+  "versions": {
+   "netherportalfix": "21.1.1"
+  },
+  "dependencies": [
+   "neoforge",
+   "minecraft",
+   "balm"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 0,
+  "output_folder": ""
+ },
+ {
+  "origin_chain": [
+   "mods/obscuraspanoramica-neoforge-1.21.1-1.1.0.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [
+   "obscuraspanoramica"
+  ],
+  "versions": {
+   "obscuraspanoramica": "1.1.0"
+  },
+  "dependencies": [
+   "neoforge",
+   "minecraft"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 1,
+  "output_folder": "extracted_by_origin/d0_obscuraspanoramica-neoforge-1.21.1-1.1.0"
+ },
+ {
+  "origin_chain": [
+   "mods/paxels-0.1.3-neoforge-1.21.1.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [
+   "paxels"
+  ],
+  "versions": {
+   "paxels": "0.1.3"
+  },
+  "dependencies": [
+   "neoforge",
+   "minecraft"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 20,
+  "output_folder": "extracted_by_origin/d0_paxels-0.1.3-neoforge-1.21.1"
+ },
+ {
+  "origin_chain": [
+   "mods/player-animation-lib-forge-2.0.4+1.21.1.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [
+   "playeranimator"
+  ],
+  "versions": {
+   "playeranimator": "2.0.4+1.21.1"
+  },
+  "dependencies": [
+   "minecraft"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 0,
+  "output_folder": ""
+ },
+ {
+  "origin_chain": [
+   "mods/polylib-2100.1.0-build.183-neoforge.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [
+   "polylib"
+  ],
+  "versions": {
+   "polylib": "2100.1.0-build.183"
+  },
+  "dependencies": [
+   "neoforge",
+   "minecraft",
+   "architectury"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 1,
+  "output_folder": "extracted_by_origin/d0_polylib-2100.1.0-build.183-neoforge"
+ },
+ {
+  "origin_chain": [
+   "mods/polymorph-neoforge-1.2.0+1.21.1.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [
+   "polymorph"
+  ],
+  "versions": {
+   "polymorph": "1.2.0+1.21.1"
+  },
+  "dependencies": [
+   "neoforge",
+   "minecraft",
+   "jei"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 16,
+  "output_folder": "extracted_by_origin/d0_polymorph-neoforge-1.2.0_1.21.1"
+ },
+ {
+  "origin_chain": [
+   "mods/prickle-neoforge-1.21.1-21.1.11.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [
+   "prickle"
+  ],
+  "versions": {
+   "prickle": "21.1.11"
+  },
+  "dependencies": [
+   "neoforge",
+   "minecraft"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 0,
+  "output_folder": ""
+ },
+ {
+  "origin_chain": [
+   "mods/puffish_attributes-0.8.3-1.21-neoforge.jar",
+   "META-INF/jars/mixinextras-neoforge-0.4.1.jar"
+  ],
+  "depth": 1,
+  "mod_ids": [],
+  "versions": {},
+  "dependencies": [],
+  "has_pack_overlays": false,
+  "files_extracted": 0,
+  "output_folder": ""
+ },
+ {
+  "origin_chain": [
+   "mods/puffish_attributes-0.8.3-1.21-neoforge.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [
+   "puffish_attributes"
+  ],
+  "versions": {
+   "puffish_attributes": "0.8.3"
+  },
+  "dependencies": [
+   "neoforge",
+   "minecraft",
+   "puffish_skills"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 11,
+  "output_folder": "extracted_by_origin/d0_puffish_attributes-0.8.3-1.21-neoforge"
+ },
+ {
+  "origin_chain": [
+   "mods/puffish_skills-0.19.2-1.21-neoforge.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [
+   "puffish_skills"
+  ],
+  "versions": {
+   "puffish_skills": "0.19.2"
+  },
+  "dependencies": [
+   "neoforge",
+   "minecraft"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 11,
+  "output_folder": "extracted_by_origin/d0_puffish_skills-0.19.2-1.21-neoforge"
+ },
+ {
+  "origin_chain": [
+   "mods/puzzleslib-v21.1.66-mc1.21.1+neoforge.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [
+   "puzzleslib"
+  ],
+  "versions": {
+   "puzzleslib": "21.1.66"
+  },
+  "dependencies": [
+   "minecraft",
+   "neoforge"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 0,
+  "output_folder": ""
+ },
+ {
+  "origin_chain": [
+   "mods/realmrpg_skeletons-1.1.0-neoforge-1.21.1.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [
+   "realmrpg_skeletons"
+  ],
+  "versions": {
+   "realmrpg_skeletons": "1.1.0"
+  },
+  "dependencies": [
+   "neoforge",
+   "minecraft"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 346,
+  "output_folder": "extracted_by_origin/d0_realmrpg_skeletons-1.1.0-neoforge-1.21.1"
+ },
+ {
+  "origin_chain": [
+   "mods/reeses-sodium-options-neoforge-2.2.4+mc1.21.1.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [
+   "reeses_sodium_options"
+  ],
+  "versions": {
+   "reeses_sodium_options": "2.2.4+mc1.21.1"
+  },
+  "dependencies": [
+   "minecraft",
+   "sodium",
+   "controlify",
+   "sodiumoptionsapi"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 18,
+  "output_folder": "extracted_by_origin/d0_reeses-sodium-options-neoforge-2.2.4_mc1.21.1"
+ },
+ {
+  "origin_chain": [
+   "mods/regions-unexplored-0.6.3-neoforge-21.1.jar",
+   "META-INF/jarjar/apollib-1.2.0-neoforge-21.1.jar",
+   "META-INF/jarjar/json5-java-3.0.0.jar"
+  ],
+  "depth": 2,
+  "mod_ids": [],
+  "versions": {},
+  "dependencies": [],
+  "has_pack_overlays": false,
+  "files_extracted": 0,
+  "output_folder": ""
+ },
+ {
+  "origin_chain": [
+   "mods/regions-unexplored-0.6.3-neoforge-21.1.jar",
+   "META-INF/jarjar/apollib-1.2.0-neoforge-21.1.jar"
+  ],
+  "depth": 1,
+  "mod_ids": [
+   "apollib"
+  ],
+  "versions": {
+   "apollib": "1.2.0"
+  },
+  "dependencies": [
+   "minecraft"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 1,
+  "output_folder": "extracted_by_origin/d0_regions-unexplored-0.6.3-neoforge-21.1__d1_apollib-1.2.0-neoforge-21.1"
+ },
+ {
+  "origin_chain": [
+   "mods/regions-unexplored-0.6.3-neoforge-21.1.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [
+   "regions_unexplored"
+  ],
+  "versions": {
+   "regions_unexplored": "0.6.3"
+  },
+  "dependencies": [
+   "minecraft",
+   "lithostitched",
+   "apollib"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 5032,
+  "output_folder": "extracted_by_origin/d0_regions-unexplored-0.6.3-neoforge-21.1"
+ },
+ {
+  "origin_chain": [
+   "mods/reliable_replacer-1.8.3-1.21.1-neoforge.jar",
+   "META-INF/jarjar/mixinconstraints-1.1.0.jar"
+  ],
+  "depth": 1,
+  "mod_ids": [],
+  "versions": {},
+  "dependencies": [],
+  "has_pack_overlays": false,
+  "files_extracted": 0,
+  "output_folder": ""
+ },
+ {
+  "origin_chain": [
+   "mods/reliable_replacer-1.8.3-1.21.1-neoforge.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [
+   "reliable_replacer"
+  ],
+  "versions": {
+   "reliable_replacer": "1.8.3+1.21.1"
+  },
+  "dependencies": [
+   "neoforge",
+   "minecraft",
+   "yet_another_config_lib_v3"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 1,
+  "output_folder": "extracted_by_origin/d0_reliable_replacer-1.8.3-1.21.1-neoforge"
+ },
+ {
+  "origin_chain": [
+   "mods/repeatable_trial_vaults-neoforge-1.21-1.0.3.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [],
+  "versions": {},
+  "dependencies": [
+   "minecraft"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 4,
+  "output_folder": "extracted_by_origin/d0_repeatable_trial_vaults-neoforge-1.21-1.0.3"
+ },
+ {
+  "origin_chain": [
+   "mods/resourcefulconfig-neoforge-1.21-3.0.11.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [
+   "resourcefulconfig"
+  ],
+  "versions": {
+   "resourcefulconfig": "3.0.11"
+  },
+  "dependencies": [
+   "neoforge",
+   "minecraft"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 2,
+  "output_folder": "extracted_by_origin/d0_resourcefulconfig-neoforge-1.21-3.0.11"
+ },
+ {
+  "origin_chain": [
+   "mods/resourcefullib-neoforge-1.21-3.0.12.jar",
+   "META-INF/jars/bytecodecs-1.1.2.jar"
+  ],
+  "depth": 1,
+  "mod_ids": [],
+  "versions": {},
+  "dependencies": [],
+  "has_pack_overlays": false,
+  "files_extracted": 0,
+  "output_folder": ""
+ },
+ {
+  "origin_chain": [
+   "mods/resourcefullib-neoforge-1.21-3.0.12.jar",
+   "META-INF/jars/yabn-1.0.3.jar"
+  ],
+  "depth": 1,
+  "mod_ids": [],
+  "versions": {},
+  "dependencies": [],
+  "has_pack_overlays": false,
+  "files_extracted": 0,
+  "output_folder": ""
+ },
+ {
+  "origin_chain": [
+   "mods/resourcefullib-neoforge-1.21-3.0.12.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [
+   "resourcefullib"
+  ],
+  "versions": {
+   "resourcefullib": "3.0.12"
+  },
+  "dependencies": [
+   "neoforge",
+   "minecraft"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 0,
+  "output_folder": ""
+ },
+ {
+  "origin_chain": [
+   "mods/rhino-2101.2.8-build.91.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [
+   "rhino"
+  ],
+  "versions": {
+   "rhino": "2101.2.8-build.91"
+  },
+  "dependencies": [],
+  "has_pack_overlays": false,
+  "files_extracted": 0,
+  "output_folder": ""
+ },
+ {
+  "origin_chain": [
+   "mods/rightclickharvest-neoforge-4.7.1-1.21.1.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [
+   "rightclickharvest"
+  ],
+  "versions": {
+   "rightclickharvest": "4.7.1+1.21.1"
+  },
+  "dependencies": [
+   "neoforge",
+   "minecraft",
+   "architectury",
+   "jamlib"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 16,
+  "output_folder": "extracted_by_origin/d0_rightclickharvest-neoforge-4.7.1-1.21.1"
+ },
+ {
+  "origin_chain": [
+   "mods/rustandrebar-3.6.2.3-beta.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [
+   "rustandrebar"
+  ],
+  "versions": {
+   "rustandrebar": "3.6.2.2-beta"
+  },
+  "dependencies": [
+   "neoforge",
+   "minecraft",
+   "create"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 1565,
+  "output_folder": "extracted_by_origin/d0_rustandrebar-3.6.2.3-beta"
+ },
+ {
+  "origin_chain": [
+   "mods/rusticdelight-neoforge-1.21-1.7.1.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [
+   "rusticdelight"
+  ],
+  "versions": {
+   "rusticdelight": "1.7.1"
+  },
+  "dependencies": [
+   "neoforge",
+   "minecraft",
+   "farmersdelight",
+   "thirst"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 923,
+  "output_folder": "extracted_by_origin/d0_rusticdelight-neoforge-1.21-1.7.1"
+ },
+ {
+  "origin_chain": [
+   "mods/sable-neoforge-1.21.1-2.0.6.jar",
+   "META-INF/jarjar/dev.ryanhcode.sable.sable-sable_rapier-1.21.1-2.0.6.jar"
+  ],
+  "depth": 1,
+  "mod_ids": [
+   "sable_rapier"
+  ],
+  "versions": {
+   "sable_rapier": "2.0.6"
+  },
+  "dependencies": [],
+  "has_pack_overlays": false,
+  "files_extracted": 0,
+  "output_folder": ""
+ },
+ {
+  "origin_chain": [
+   "mods/sable-neoforge-1.21.1-2.0.6.jar",
+   "META-INF/jarjar/sable-companion-common-1.21.1-1.6.0.jar"
+  ],
+  "depth": 1,
+  "mod_ids": [],
+  "versions": {},
+  "dependencies": [
+   "minecraft"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 0,
+  "output_folder": ""
+ },
+ {
+  "origin_chain": [
+   "mods/sable-neoforge-1.21.1-2.0.6.jar",
+   "META-INF/jarjar/veil-neoforge-1.21.1-4.3.2.jar",
+   "META-INF/jarjar/glsl-processor-0.2.3.jar"
+  ],
+  "depth": 2,
+  "mod_ids": [],
+  "versions": {},
+  "dependencies": [],
+  "has_pack_overlays": false,
+  "files_extracted": 0,
+  "output_folder": ""
+ },
+ {
+  "origin_chain": [
+   "mods/sable-neoforge-1.21.1-2.0.6.jar",
+   "META-INF/jarjar/veil-neoforge-1.21.1-4.3.2.jar",
+   "META-INF/jarjar/molang-compiler-3.1.1.19.jar"
+  ],
+  "depth": 2,
+  "mod_ids": [],
+  "versions": {},
+  "dependencies": [],
+  "has_pack_overlays": false,
+  "files_extracted": 0,
+  "output_folder": ""
+ },
+ {
+  "origin_chain": [
+   "mods/sable-neoforge-1.21.1-2.0.6.jar",
+   "META-INF/jarjar/veil-neoforge-1.21.1-4.3.2.jar"
+  ],
+  "depth": 1,
+  "mod_ids": [],
+  "versions": {},
+  "dependencies": [
+   "neoforge",
+   "minecraft",
+   "rubidium",
+   "embeddium",
+   "celeritas",
+   "sodium",
+   "imguimc"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 4,
+  "output_folder": "extracted_by_origin/d0_sable-neoforge-1.21.1-2.0.6__d1_veil-neoforge-1.21.1-4.3.2"
+ },
+ {
+  "origin_chain": [
+   "mods/sable-neoforge-1.21.1-2.0.6.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [
+   "sable"
+  ],
+  "versions": {
+   "sable": "2.0.6"
+  },
+  "dependencies": [
+   "neoforge",
+   "minecraft",
+   "flywheel",
+   "create",
+   "sablecompanion",
+   "sodium",
+   "scalablelux"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 36,
+  "output_folder": "extracted_by_origin/d0_sable-neoforge-1.21.1-2.0.6"
+ },
+ {
+  "origin_chain": [
+   "mods/sablephysicscompat-1.3.0.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [],
+  "versions": {},
+  "dependencies": [
+   "minecraft",
+   "sable"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 27,
+  "output_folder": "extracted_by_origin/d0_sablephysicscompat-1.3.0"
+ },
+ {
+  "origin_chain": [
+   "mods/saros-boosted-brightness-remastered-1.21.1-neoforge-1.0.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [
+   "boostedbrightness"
+  ],
+  "versions": {
+   "boostedbrightness": "1.0.0"
+  },
+  "dependencies": [
+   "neoforge",
+   "minecraft"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 7,
+  "output_folder": "extracted_by_origin/d0_saros-boosted-brightness-remastered-1.21.1-neoforge-1.0"
+ },
+ {
+  "origin_chain": [
+   "mods/saturn-mc1.21.1-0.1.5.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [],
+  "versions": {},
+  "dependencies": [
+   "minecraft"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 0,
+  "output_folder": ""
+ },
+ {
+  "origin_chain": [
+   "mods/sawmill-1.21-1.9.0-neoforge.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [
+   "sawmill"
+  ],
+  "versions": {
+   "sawmill": "1.21-1.9.0"
+  },
+  "dependencies": [
+   "neoforge",
+   "minecraft",
+   "moonlight"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 34,
+  "output_folder": "extracted_by_origin/d0_sawmill-1.21-1.9.0-neoforge"
+ },
+ {
+  "origin_chain": [
+   "mods/scarecrowsterritory-1.1.12-neoforge-mc1.21.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [],
+  "versions": {},
+  "dependencies": [
+   "minecraft",
+   "supermartijn642corelib",
+   "supermartijn642configlib"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 91,
+  "output_folder": "extracted_by_origin/d0_scarecrowsterritory-1.1.12-neoforge-mc1.21"
+ },
+ {
+  "origin_chain": [
+   "mods/schematicannon_substitutes-1.2.0.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [],
+  "versions": {},
+  "dependencies": [
+   "create",
+   "minecraft"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 42,
+  "output_folder": "extracted_by_origin/d0_schematicannon_substitutes-1.2.0"
+ },
+ {
+  "origin_chain": [
+   "mods/simple_snowy_fix-1.21.1-1.21.11-2.2.1-neoforge.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [
+   "simple_snowy_fix"
+  ],
+  "versions": {
+   "simple_snowy_fix": "2.2.1"
+  },
+  "dependencies": [
+   "neoforge",
+   "minecraft"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 0,
+  "output_folder": ""
+ },
+ {
+  "origin_chain": [
+   "mods/snowundertrees-1.21.1-1.7.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [
+   "snowundertrees"
+  ],
+  "versions": {
+   "snowundertrees": "1.7"
+  },
+  "dependencies": [
+   "neoforge",
+   "minecraft"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 5,
+  "output_folder": "extracted_by_origin/d0_snowundertrees-1.21.1-1.7"
+ },
+ {
+  "origin_chain": [
+   "mods/sodium-neoforge-0.8.13+mc1.21.1.jar",
+   "META-INF/jarjar/fabric-api-base-0.4.42+d1308ded19.jar"
+  ],
+  "depth": 1,
+  "mod_ids": [
+   "fabric_api_base"
+  ],
+  "versions": {
+   "fabric_api_base": "0.4.42+d1308ded19"
+  },
+  "dependencies": [
+   "neoforge",
+   "minecraft"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 0,
+  "output_folder": ""
+ },
+ {
+  "origin_chain": [
+   "mods/sodium-neoforge-0.8.13+mc1.21.1.jar",
+   "META-INF/jarjar/fabric-block-view-api-v2-1.0.10+9afaaf8c19.jar"
+  ],
+  "depth": 1,
+  "mod_ids": [
+   "fabric_block_view_api_v2"
+  ],
+  "versions": {
+   "fabric_block_view_api_v2": "1.0.10+9afaaf8c19"
+  },
+  "dependencies": [
+   "neoforge",
+   "minecraft"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 0,
+  "output_folder": ""
+ },
+ {
+  "origin_chain": [
+   "mods/sodium-neoforge-0.8.13+mc1.21.1.jar",
+   "META-INF/jarjar/fabric-renderer-api-v1-3.4.1+9125b6dc19.jar"
+  ],
+  "depth": 1,
+  "mod_ids": [
+   "fabric_renderer_api_v1"
+  ],
+  "versions": {
+   "fabric_renderer_api_v1": "3.4.1+9125b6dc19"
+  },
+  "dependencies": [
+   "neoforge",
+   "minecraft",
+   "fabric_api_base"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 0,
+  "output_folder": ""
+ },
+ {
+  "origin_chain": [
+   "mods/sodium-neoforge-0.8.13+mc1.21.1.jar",
+   "META-INF/jarjar/fabric-rendering-data-attachment-v1-0.3.48+73761d2e19.jar"
+  ],
+  "depth": 1,
+  "mod_ids": [
+   "fabric_rendering_data_attachment_v1"
+  ],
+  "versions": {
+   "fabric_rendering_data_attachment_v1": "0.3.48+73761d2e19"
+  },
+  "dependencies": [
+   "neoforge",
+   "minecraft",
+   "fabric_block_view_api_v2"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 0,
+  "output_folder": ""
+ },
+ {
+  "origin_chain": [
+   "mods/sodium-neoforge-0.8.13+mc1.21.1.jar",
+   "META-INF/jarjar/net.caffeinemc.sodium-neoforge-0.8.13+mc1.21.1-mod.jar"
+  ],
+  "depth": 1,
+  "mod_ids": [
+   "sodium"
+  ],
+  "versions": {
+   "sodium": "0.8.13+mc1.21.1"
+  },
+  "dependencies": [
+   "minecraft",
+   "neoforge",
+   "embeddium"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 34,
+  "output_folder": "extracted_by_origin/d0_sodium-neoforge-0.8.13_mc1.21.1__d1_net.caffeinemc.sodium-neoforge-0.8.13_mc1.21.1-mod"
+ },
+ {
+  "origin_chain": [
+   "mods/sodium-neoforge-0.8.13+mc1.21.1.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [
+   "sodium"
+  ],
+  "versions": {
+   "sodium": "0.8.13+mc1.21.1"
+  },
+  "dependencies": [
+   "minecraft",
+   "neoforge",
+   "embeddium"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 34,
+  "output_folder": "extracted_by_origin/d0_sodium-neoforge-0.8.13_mc1.21.1"
+ },
+ {
+  "origin_chain": [
+   "mods/solcarrot-1.21.1-1.16.6.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [],
+  "versions": {},
+  "dependencies": [
+   "neoforge"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 9,
+  "output_folder": "extracted_by_origin/d0_solcarrot-1.21.1-1.16.6"
+ },
+ {
+  "origin_chain": [
+   "mods/sophisticatedbackpacks-1.21.1-3.26.21.2249.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [
+   "sophisticatedbackpacks"
+  ],
+  "versions": {
+   "sophisticatedbackpacks": "3.26.21"
+  },
+  "dependencies": [
+   "sophisticatedcore",
+   "neoforge",
+   "minecraft"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 218,
+  "output_folder": "extracted_by_origin/d0_sophisticatedbackpacks-1.21.1-3.26.21.2249"
+ },
+ {
+  "origin_chain": [
+   "mods/sophisticatedbackpackscreateintegration-1.21.1-0.2.3.194.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [
+   "sophisticatedbackpackscreateintegration"
+  ],
+  "versions": {
+   "sophisticatedbackpackscreateintegration": "0.2.3"
+  },
+  "dependencies": [
+   "sophisticatedbackpacks",
+   "create",
+   "jei",
+   "neoforge",
+   "minecraft"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 0,
+  "output_folder": ""
+ },
+ {
+  "origin_chain": [
+   "mods/sophisticatedcore-1.21.1-1.5.38.2484.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [
+   "sophisticatedcore"
+  ],
+  "versions": {
+   "sophisticatedcore": "1.5.38"
+  },
+  "dependencies": [
+   "jei",
+   "neoforge\" #mandatory",
+   "minecraft"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 21,
+  "output_folder": "extracted_by_origin/d0_sophisticatedcore-1.21.1-1.5.38.2484"
+ },
+ {
+  "origin_chain": [
+   "mods/sophisticateditemactions-1.21.1-0.5.19.446.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [
+   "sophisticateditemactions"
+  ],
+  "versions": {
+   "sophisticateditemactions": "0.5.19"
+  },
+  "dependencies": [
+   "sophisticatedcore",
+   "sophisticatedstorageinmotion",
+   "jei",
+   "ae2",
+   "refinedstorage",
+   "sophisticatedbackpacks",
+   "neoforge",
+   "minecraft"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 6,
+  "output_folder": "extracted_by_origin/d0_sophisticateditemactions-1.21.1-0.5.19.446"
+ },
+ {
+  "origin_chain": [
+   "mods/sophisticatedstorage-1.21.1-1.6.19.2234.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [
+   "sophisticatedstorage"
+  ],
+  "versions": {
+   "sophisticatedstorage": "1.6.19"
+  },
+  "dependencies": [
+   "sophisticatedcore",
+   "jei",
+   "neoforge",
+   "minecraft"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 790,
+  "output_folder": "extracted_by_origin/d0_sophisticatedstorage-1.21.1-1.6.19.2234"
+ },
+ {
+  "origin_chain": [
+   "mods/sophisticatedstoragecreateintegration-1.21.1-0.1.23.246.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [
+   "sophisticatedstoragecreateintegration"
+  ],
+  "versions": {
+   "sophisticatedstoragecreateintegration": "0.1.23"
+  },
+  "dependencies": [
+   "sophisticatedstorage",
+   "create",
+   "jei",
+   "neoforge",
+   "minecraft"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 0,
+  "output_folder": ""
+ },
+ {
+  "origin_chain": [
+   "mods/spark-1.10.124-neoforge.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [
+   "spark"
+  ],
+  "versions": {
+   "spark": "1.10.124"
+  },
+  "dependencies": [
+   "neoforge"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 0,
+  "output_folder": ""
+ },
+ {
+  "origin_chain": [
+   "mods/stackrefill-1.21.1-6.2.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [
+   "stackrefill"
+  ],
+  "versions": {
+   "stackrefill": "6.2"
+  },
+  "dependencies": [
+   "collective",
+   "minecraft",
+   "fabricloader",
+   "fabric",
+   "java"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 0,
+  "output_folder": ""
+ },
+ {
+  "origin_chain": [
+   "mods/structureessentials-1.21.1-5.1.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [],
+  "versions": {},
+  "dependencies": [
+   "minecraft",
+   "cupboard"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 0,
+  "output_folder": ""
+ },
+ {
+  "origin_chain": [
+   "mods/struts-1.3.1.jar",
+   "META-INF/jarjar/sable-companion-common-1.21.1-1.5.0.jar"
+  ],
+  "depth": 1,
+  "mod_ids": [],
+  "versions": {},
+  "dependencies": [
+   "minecraft"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 0,
+  "output_folder": ""
+ },
+ {
+  "origin_chain": [
+   "mods/struts-1.3.1.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [
+   "struts"
+  ],
+  "versions": {
+   "struts": "1.3.1"
+  },
+  "dependencies": [
+   "neoforge"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 2,
+  "output_folder": "extracted_by_origin/d0_struts-1.3.1"
+ },
+ {
+  "origin_chain": [
+   "mods/supermartijn642configlib-1.1.8-neoforge-mc1.21.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [],
+  "versions": {},
+  "dependencies": [
+   "minecraft"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 0,
+  "output_folder": ""
+ },
+ {
+  "origin_chain": [
+   "mods/supermartijn642corelib-1.1.26a-neoforge-mc1.21.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [],
+  "versions": {},
+  "dependencies": [
+   "minecraft"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 8,
+  "output_folder": "extracted_by_origin/d0_supermartijn642corelib-1.1.26a-neoforge-mc1.21"
+ },
+ {
+  "origin_chain": [
+   "mods/supplementaries-1.21.1-4.1.2-neoforge.jar",
+   "META-INF/jarjar/mixinsquared-forge-0.3.8.jar",
+   "META-INF/jars/MixinSquared-0.3.8.jar"
+  ],
+  "depth": 2,
+  "mod_ids": [],
+  "versions": {},
+  "dependencies": [],
+  "has_pack_overlays": false,
+  "files_extracted": 0,
+  "output_folder": ""
+ },
+ {
+  "origin_chain": [
+   "mods/supplementaries-1.21.1-4.1.2-neoforge.jar",
+   "META-INF/jarjar/mixinsquared-forge-0.3.8.jar"
+  ],
+  "depth": 1,
+  "mod_ids": [
+   "mixinsquared"
+  ],
+  "versions": {
+   "mixinsquared": "0.3.8"
+  },
+  "dependencies": [],
+  "has_pack_overlays": false,
+  "files_extracted": 0,
+  "output_folder": ""
+ },
+ {
+  "origin_chain": [
+   "mods/supplementaries-1.21.1-4.1.2-neoforge.jar",
+   "META-INF/jarjar/sable-companion-common-1.21.1-1.6.0.jar"
+  ],
+  "depth": 1,
+  "mod_ids": [],
+  "versions": {},
+  "dependencies": [
+   "minecraft"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 0,
+  "output_folder": ""
+ },
+ {
+  "origin_chain": [
+   "mods/supplementaries-1.21.1-4.1.2-neoforge.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [
+   "supplementaries"
+  ],
+  "versions": {
+   "supplementaries": "1.21.1-4.1.2"
+  },
+  "dependencies": [
+   "neoforge",
+   "minecraft",
+   "moonlight",
+   "create",
+   "amendments",
+   "farmersdelight",
+   "sodium"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 3293,
+  "output_folder": "extracted_by_origin/d0_supplementaries-1.21.1-4.1.2-neoforge"
+ },
+ {
+  "origin_chain": [
+   "mods/tarbound-0.67.0-alpha.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [
+   "tarbound"
+  ],
+  "versions": {
+   "tarbound": "0.67.0-alpha"
+  },
+  "dependencies": [
+   "neoforge",
+   "minecraft",
+   "jei",
+   "emi",
+   "jade",
+   "ponder"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 234,
+  "output_folder": "extracted_by_origin/d0_tarbound-0.67.0-alpha"
+ },
+ {
+  "origin_chain": [
+   "mods/thaumaturge-1.21.1-NeoForge-1.1.1.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [],
+  "versions": {},
+  "dependencies": [
+   "minecraft",
+   "lithostitched",
+   "curios",
+   "jade",
+   "dynamictrees",
+   "sable"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 2646,
+  "output_folder": "extracted_by_origin/d0_thaumaturge-1.21.1-NeoForge-1.1.1"
+ },
+ {
+  "origin_chain": [
+   "mods/tipsmod-neoforge-1.21.1-21.1.3.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [
+   "tipsmod"
+  ],
+  "versions": {
+   "tipsmod": "21.1.3"
+  },
+  "dependencies": [
+   "neoforge",
+   "minecraft",
+   "bookshelf",
+   "prickle"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 18,
+  "output_folder": "extracted_by_origin/d0_tipsmod-neoforge-1.21.1-21.1.3"
+ },
+ {
+  "origin_chain": [
+   "mods/titanium-1.21-4.0.56.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [],
+  "versions": {},
+  "dependencies": [],
+  "has_pack_overlays": false,
+  "files_extracted": 18,
+  "output_folder": "extracted_by_origin/d0_titanium-1.21-4.0.56"
+ },
+ {
+  "origin_chain": [
+   "mods/toms_storage-1.21-2.4.2.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [],
+  "versions": {},
+  "dependencies": [
+   "minecraft",
+   "sophisticatedstorage"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 102,
+  "output_folder": "extracted_by_origin/d0_toms_storage-1.21-2.4.2"
+ },
+ {
+  "origin_chain": [
+   "mods/torchmaster-neoforge-1.21.1-21.1.13.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [],
+  "versions": {},
+  "dependencies": [
+   "minecraft"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 31,
+  "output_folder": "extracted_by_origin/d0_torchmaster-neoforge-1.21.1-21.1.13"
+ },
+ {
+  "origin_chain": [
+   "mods/trading_floor-3.0.16.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [],
+  "versions": {},
+  "dependencies": [
+   "minecraft",
+   "create"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 13,
+  "output_folder": "extracted_by_origin/d0_trading_floor-3.0.16"
+ },
+ {
+  "origin_chain": [
+   "mods/trashcans-1.1.2-neoforge-mc1.21.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [],
+  "versions": {},
+  "dependencies": [
+   "minecraft",
+   "supermartijn642corelib",
+   "supermartijn642configlib"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 32,
+  "output_folder": "extracted_by_origin/d0_trashcans-1.1.2-neoforge-mc1.21"
+ },
+ {
+  "origin_chain": [
+   "mods/utilitarian-1.21.1-0.19.2.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [
+   "utilitarian"
+  ],
+  "versions": {
+   "utilitarian": "1.21.1-0.19.2"
+  },
+  "dependencies": [
+   "neoforge",
+   "minecraft",
+   "letmedespawn"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 552,
+  "output_folder": "extracted_by_origin/d0_utilitarian-1.21.1-0.19.2"
+ },
+ {
+  "origin_chain": [
+   "mods/variantsandventures-neoforge-1.0.30-mc1.21.1.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [
+   "variantsandventures"
+  ],
+  "versions": {
+   "variantsandventures": "1.0.30"
+  },
+  "dependencies": [
+   "neoforge",
+   "minecraft",
+   "yet_another_config_lib_v3",
+   "resourcefullib"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 65,
+  "output_folder": "extracted_by_origin/d0_variantsandventures-neoforge-1.0.30-mc1.21.1"
+ },
+ {
+  "origin_chain": [
+   "mods/vb-compat-2.3-1.21.1.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [
+   "mr_vb_compat"
+  ],
+  "versions": {
+   "mr_vb_compat": "2.2"
+  },
+  "dependencies": [
+   "fabric-resource-loader-v0"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 46,
+  "output_folder": "extracted_by_origin/d0_vb-compat-2.3-1.21.1"
+ },
+ {
+  "origin_chain": [
+   "mods/wastelandvision-0.24.6.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [
+   "wastelandvision"
+  ],
+  "versions": {
+   "wastelandvision": "0.24.6"
+  },
+  "dependencies": [
+   "neoforge",
+   "minecraft",
+   "jade",
+   "jei"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 1,
+  "output_folder": "extracted_by_origin/d0_wastelandvision-0.24.6"
+ },
+ {
+  "origin_chain": [
+   "mods/waystones-neoforge-1.21.1-21.1.47.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [
+   "waystones"
+  ],
+  "versions": {
+   "waystones": "21.1.47"
+  },
+  "dependencies": [
+   "neoforge",
+   "minecraft",
+   "balm"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 316,
+  "output_folder": "extracted_by_origin/d0_waystones-neoforge-1.21.1-21.1.47"
+ },
+ {
+  "origin_chain": [
+   "mods/waystonessable-2.0.0-SNAPSHOT.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [],
+  "versions": {},
+  "dependencies": [
+   "minecraft",
+   "waystones",
+   "sable"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 3,
+  "output_folder": "extracted_by_origin/d0_waystonessable-2.0.0-SNAPSHOT"
+ },
+ {
+  "origin_chain": [
+   "mods/whatdurability-1.21.1-2.1.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [
+   "whatdurability"
+  ],
+  "versions": {
+   "whatdurability": "2.1"
+  },
+  "dependencies": [
+   "collective",
+   "minecraft",
+   "fabricloader",
+   "fabric",
+   "java"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 0,
+  "output_folder": ""
+ },
+ {
+  "origin_chain": [
+   "mods/windswept-1.21.1-4.0.4.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [
+   "windswept"
+  ],
+  "versions": {
+   "windswept": "4.0.4"
+  },
+  "dependencies": [
+   "minecraft",
+   "neoforge",
+   "blueprint"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 2446,
+  "output_folder": "extracted_by_origin/d0_windswept-1.21.1-4.0.4"
+ },
+ {
+  "origin_chain": [
+   "mods/wits-neoforge-1.3.1.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [
+   "wits"
+  ],
+  "versions": {
+   "wits": "1.3.1"
+  },
+  "dependencies": [],
+  "has_pack_overlays": false,
+  "files_extracted": 0,
+  "output_folder": ""
+ },
+ {
+  "origin_chain": [
+   "mods/woodenshears-neoforge-1.21-3.2.3.0.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [
+   "woodenshears"
+  ],
+  "versions": {
+   "woodenshears": "1.21-3.2.3.0"
+  },
+  "dependencies": [
+   "neoforge",
+   "minecraft"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 14,
+  "output_folder": "extracted_by_origin/d0_woodenshears-neoforge-1.21-3.2.3.0"
+ },
+ {
+  "origin_chain": [
+   "mods/workbenchwisdom-2.0.4.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [
+   "workbenchwisdom"
+  ],
+  "versions": {
+   "workbenchwisdom": "2.0.4"
+  },
+  "dependencies": [
+   "neoforge",
+   "minecraft"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 8,
+  "output_folder": "extracted_by_origin/d0_workbenchwisdom-2.0.4"
+ },
+ {
+  "origin_chain": [
+   "mods/worldstripper-1.21-6.0.0-neoforge.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [
+   "worldstripper"
+  ],
+  "versions": {
+   "worldstripper": "6.0.0"
+  },
+  "dependencies": [
+   "neoforge",
+   "minecraft"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 1,
+  "output_folder": "extracted_by_origin/d0_worldstripper-1.21-6.0.0-neoforge"
+ },
+ {
+  "origin_chain": [
+   "mods/yeetusexperimentus-neoforge-87.0.0.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [
+   "yeetusexperimentus"
+  ],
+  "versions": {
+   "yeetusexperimentus": "87.0.0"
+  },
+  "dependencies": [
+   "neoforge",
+   "minecraft"
+  ],
+  "has_pack_overlays": false,
+  "files_extracted": 0,
+  "output_folder": ""
+ },
+ {
+  "origin_chain": [
+   "mods/yet_another_config_lib_v3-3.8.2+1.21.1-neoforge.jar",
+   "META-INF/jarjar/common-image-3.12.0.jar"
+  ],
+  "depth": 1,
+  "mod_ids": [],
+  "versions": {},
+  "dependencies": [],
+  "has_pack_overlays": false,
+  "files_extracted": 0,
+  "output_folder": ""
+ },
+ {
+  "origin_chain": [
+   "mods/yet_another_config_lib_v3-3.8.2+1.21.1-neoforge.jar",
+   "META-INF/jarjar/common-io-3.12.0.jar"
+  ],
+  "depth": 1,
+  "mod_ids": [],
+  "versions": {},
+  "dependencies": [],
+  "has_pack_overlays": false,
+  "files_extracted": 0,
+  "output_folder": ""
+ },
+ {
+  "origin_chain": [
+   "mods/yet_another_config_lib_v3-3.8.2+1.21.1-neoforge.jar",
+   "META-INF/jarjar/common-lang-3.12.0.jar"
+  ],
+  "depth": 1,
+  "mod_ids": [],
+  "versions": {},
+  "dependencies": [],
+  "has_pack_overlays": false,
+  "files_extracted": 0,
+  "output_folder": ""
+ },
+ {
+  "origin_chain": [
+   "mods/yet_another_config_lib_v3-3.8.2+1.21.1-neoforge.jar",
+   "META-INF/jarjar/gson-0.2.1.jar"
+  ],
+  "depth": 1,
+  "mod_ids": [],
+  "versions": {},
+  "dependencies": [],
+  "has_pack_overlays": false,
+  "files_extracted": 0,
+  "output_folder": ""
+ },
+ {
+  "origin_chain": [
+   "mods/yet_another_config_lib_v3-3.8.2+1.21.1-neoforge.jar",
+   "META-INF/jarjar/imageio-core-3.12.0.jar"
+  ],
+  "depth": 1,
+  "mod_ids": [],
+  "versions": {},
+  "dependencies": [],
+  "has_pack_overlays": false,
+  "files_extracted": 0,
+  "output_folder": ""
+ },
+ {
+  "origin_chain": [
+   "mods/yet_another_config_lib_v3-3.8.2+1.21.1-neoforge.jar",
+   "META-INF/jarjar/imageio-metadata-3.12.0.jar"
+  ],
+  "depth": 1,
+  "mod_ids": [],
+  "versions": {},
+  "dependencies": [],
+  "has_pack_overlays": false,
+  "files_extracted": 0,
+  "output_folder": ""
+ },
+ {
+  "origin_chain": [
+   "mods/yet_another_config_lib_v3-3.8.2+1.21.1-neoforge.jar",
+   "META-INF/jarjar/imageio-webp-3.12.0.jar"
+  ],
+  "depth": 1,
+  "mod_ids": [],
+  "versions": {},
+  "dependencies": [],
+  "has_pack_overlays": false,
+  "files_extracted": 0,
+  "output_folder": ""
+ },
+ {
+  "origin_chain": [
+   "mods/yet_another_config_lib_v3-3.8.2+1.21.1-neoforge.jar",
+   "META-INF/jarjar/json-0.2.1.jar"
+  ],
+  "depth": 1,
+  "mod_ids": [],
+  "versions": {},
+  "dependencies": [],
+  "has_pack_overlays": false,
+  "files_extracted": 0,
+  "output_folder": ""
+ },
+ {
+  "origin_chain": [
+   "mods/yet_another_config_lib_v3-3.8.2+1.21.1-neoforge.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [
+   "yet_another_config_lib_v3"
+  ],
+  "versions": {},
+  "dependencies": [],
+  "has_pack_overlays": false,
+  "files_extracted": 24,
+  "output_folder": "extracted_by_origin/d0_yet_another_config_lib_v3-3.8.2_1.21.1-neoforge"
+ },
+ {
+  "origin_chain": [
+   "extra/minecraft-1.21.1-client.jar"
+  ],
+  "depth": 0,
+  "mod_ids": [],
+  "versions": {},
+  "dependencies": [],
+  "has_pack_overlays": false,
+  "files_extracted": 9536,
+  "output_folder": "extracted_by_origin/d0_minecraft-1.21.1-client"
+ }
+]

@@ -1,0 +1,12 @@
+{
+  "values": {
+    "thaumaturge:matrix_cost": {
+      "cost": -0.02,
+      "cycle_time": 1
+    },
+    "thaumaturge:matrix_speed": {
+      "cost": 0.01,
+      "cycle_time": -1
+    }
+  }
+}

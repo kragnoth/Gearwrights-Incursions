@@ -1,0 +1,1538 @@
+{
+  "values": {
+    "minecraft:allay": [
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:spiritus"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:volatus"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:sensus"
+      },
+      {
+        "amount": 3,
+        "aspect": "thaumaturge:desiderium"
+      }
+    ],
+    "minecraft:armadillo": [
+      {
+        "amount": 8,
+        "aspect": "thaumaturge:bestia"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:praemunio"
+      },
+      {
+        "amount": 3,
+        "aspect": "thaumaturge:terra"
+      }
+    ],
+    "minecraft:axolotl": [
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:bestia"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "minecraft:bat": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:bestia"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:volatus"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:tenebrae"
+      }
+    ],
+    "minecraft:bee": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:bestia"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:volatus"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:fabrico"
+      }
+    ],
+    "minecraft:blaze": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:alienis"
+      },
+      {
+        "amount": 15,
+        "aspect": "thaumaturge:ignis"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:volatus"
+      }
+    ],
+    "minecraft:bogged": [
+      {
+        "amount": 20,
+        "aspect": "thaumaturge:exanimis"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:humanus"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:herba"
+      }
+    ],
+    "minecraft:breeze": [
+      {
+        "amount": 15,
+        "aspect": "thaumaturge:aer"
+      },
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:motus"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:potentia"
+      },
+      {
+        "amount": 3,
+        "aspect": "thaumaturge:praecantatio"
+      }
+    ],
+    "minecraft:camel": [
+      {
+        "amount": 12,
+        "aspect": "thaumaturge:bestia"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:terra"
+      },
+      {
+        "amount": 3,
+        "aspect": "thaumaturge:motus"
+      }
+    ],
+    "minecraft:cat": [
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:bestia"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:sensus"
+      }
+    ],
+    "minecraft:cave_spider": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:bestia"
+      },
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:mortuus"
+      },
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:vinculum"
+      }
+    ],
+    "minecraft:chicken": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:bestia"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:volatus"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:aer"
+      }
+    ],
+    "minecraft:cod": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:bestia"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:aqua"
+      }
+    ],
+    "minecraft:cow": [
+      {
+        "amount": 15,
+        "aspect": "thaumaturge:bestia"
+      },
+      {
+        "amount": 15,
+        "aspect": "thaumaturge:terra"
+      }
+    ],
+    "minecraft:creeper": [
+      {
+        "amount": 15,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 15,
+        "aspect": "thaumaturge:ignis"
+      }
+    ],
+    "minecraft:dolphin": [
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:bestia"
+      },
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:motus"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:cognitio"
+      }
+    ],
+    "minecraft:donkey": [
+      {
+        "amount": 15,
+        "aspect": "thaumaturge:bestia"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:terra"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:aer"
+      }
+    ],
+    "minecraft:drowned": [
+      {
+        "amount": 20,
+        "aspect": "thaumaturge:exanimis"
+      },
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:humanus"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:aqua"
+      }
+    ],
+    "minecraft:elder_guardian": [
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:bestia"
+      },
+      {
+        "amount": 15,
+        "aspect": "thaumaturge:alienis"
+      },
+      {
+        "amount": 15,
+        "aspect": "thaumaturge:aqua"
+      }
+    ],
+    "minecraft:end_crystal": [
+      {
+        "amount": 15,
+        "aspect": "thaumaturge:alienis"
+      },
+      {
+        "amount": 15,
+        "aspect": "thaumaturge:auram"
+      },
+      {
+        "amount": 15,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "minecraft:ender_dragon": [
+      {
+        "amount": 50,
+        "aspect": "thaumaturge:alienis"
+      },
+      {
+        "amount": 30,
+        "aspect": "thaumaturge:bestia"
+      },
+      {
+        "amount": 50,
+        "aspect": "thaumaturge:perditio"
+      },
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:volatus"
+      }
+    ],
+    "minecraft:enderman": [
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:alienis"
+      },
+      {
+        "amount": 15,
+        "aspect": "thaumaturge:motus"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:desiderium"
+      }
+    ],
+    "minecraft:endermite": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:bestia"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:alienis"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:motus"
+      }
+    ],
+    "minecraft:evoker": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:alienis"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:praecantatio"
+      },
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:humanus"
+      }
+    ],
+    "minecraft:experience_orb": [
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:cognitio"
+      }
+    ],
+    "minecraft:fox": [
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:bestia"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:sensus"
+      },
+      {
+        "amount": 3,
+        "aspect": "thaumaturge:motus"
+      }
+    ],
+    "minecraft:frog": [
+      {
+        "amount": 8,
+        "aspect": "thaumaturge:bestia"
+      },
+      {
+        "amount": 4,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 3,
+        "aspect": "thaumaturge:motus"
+      }
+    ],
+    "minecraft:ghast": [
+      {
+        "amount": 15,
+        "aspect": "thaumaturge:exanimis"
+      },
+      {
+        "amount": 15,
+        "aspect": "thaumaturge:ignis"
+      }
+    ],
+    "minecraft:giant": [
+      {
+        "amount": 25,
+        "aspect": "thaumaturge:exanimis"
+      },
+      {
+        "amount": 15,
+        "aspect": "thaumaturge:humanus"
+      },
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:terra"
+      }
+    ],
+    "minecraft:glow_item_frame": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:sensus"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:fabrico"
+      }
+    ],
+    "minecraft:glow_squid": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:bestia"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:lux"
+      }
+    ],
+    "minecraft:goat": [
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:bestia"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:terra"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:motus"
+      }
+    ],
+    "minecraft:guardian": [
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:bestia"
+      },
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:alienis"
+      },
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:aqua"
+      }
+    ],
+    "minecraft:hoglin": [
+      {
+        "amount": 15,
+        "aspect": "thaumaturge:bestia"
+      },
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:aversio"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:ignis"
+      }
+    ],
+    "minecraft:horse": [
+      {
+        "amount": 15,
+        "aspect": "thaumaturge:bestia"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:terra"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:aer"
+      }
+    ],
+    "minecraft:husk": [
+      {
+        "amount": 20,
+        "aspect": "thaumaturge:exanimis"
+      },
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:humanus"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:ignis"
+      }
+    ],
+    "minecraft:illusioner": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:sensus"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:praecantatio"
+      },
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:humanus"
+      }
+    ],
+    "minecraft:iron_golem": [
+      {
+        "amount": 15,
+        "aspect": "thaumaturge:metallum"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:humanus"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:machina"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:praecantatio"
+      }
+    ],
+    "minecraft:item_frame": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:sensus"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:fabrico"
+      }
+    ],
+    "minecraft:llama": [
+      {
+        "amount": 15,
+        "aspect": "thaumaturge:bestia"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:aqua"
+      }
+    ],
+    "minecraft:magma_cube": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:ignis"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:alkimia"
+      }
+    ],
+    "minecraft:mooshroom": [
+      {
+        "amount": 15,
+        "aspect": "thaumaturge:bestia"
+      },
+      {
+        "amount": 15,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 15,
+        "aspect": "thaumaturge:terra"
+      }
+    ],
+    "minecraft:mule": [
+      {
+        "amount": 15,
+        "aspect": "thaumaturge:bestia"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:terra"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:aer"
+      }
+    ],
+    "minecraft:ocelot": [
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:bestia"
+      },
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:perditio"
+      }
+    ],
+    "minecraft:painting": [
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:sensus"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:fabrico"
+      }
+    ],
+    "minecraft:panda": [
+      {
+        "amount": 15,
+        "aspect": "thaumaturge:bestia"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:herba"
+      }
+    ],
+    "minecraft:parrot": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:bestia"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:volatus"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:sensus"
+      }
+    ],
+    "minecraft:phantom": [
+      {
+        "amount": 15,
+        "aspect": "thaumaturge:exanimis"
+      },
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:volatus"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:tenebrae"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:spiritus"
+      }
+    ],
+    "minecraft:pig": [
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:bestia"
+      },
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:terra"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:desiderium"
+      }
+    ],
+    "minecraft:piglin": [
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:humanus"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:bestia"
+      },
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:desiderium"
+      }
+    ],
+    "minecraft:piglin_brute": [
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:humanus"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:bestia"
+      },
+      {
+        "amount": 15,
+        "aspect": "thaumaturge:aversio"
+      }
+    ],
+    "minecraft:pillager": [
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:humanus"
+      },
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:aversio"
+      }
+    ],
+    "minecraft:polar_bear": [
+      {
+        "amount": 15,
+        "aspect": "thaumaturge:bestia"
+      },
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:gelum"
+      }
+    ],
+    "minecraft:pufferfish": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:bestia"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 3,
+        "aspect": "thaumaturge:aversio"
+      }
+    ],
+    "minecraft:rabbit": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:bestia"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:terra"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:motus"
+      }
+    ],
+    "minecraft:ravager": [
+      {
+        "amount": 20,
+        "aspect": "thaumaturge:bestia"
+      },
+      {
+        "amount": 15,
+        "aspect": "thaumaturge:aversio"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:terra"
+      }
+    ],
+    "minecraft:salmon": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:bestia"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:aqua"
+      }
+    ],
+    "minecraft:sheep": [
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:bestia"
+      },
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:terra"
+      }
+    ],
+    "minecraft:shulker": [
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:alienis"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:vinculum"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:volatus"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:praemunio"
+      }
+    ],
+    "minecraft:silverfish": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:bestia"
+      },
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:terra"
+      }
+    ],
+    "minecraft:skeleton": [
+      {
+        "amount": 20,
+        "aspect": "thaumaturge:exanimis"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:humanus"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:terra"
+      }
+    ],
+    "minecraft:skeleton_horse": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:bestia"
+      },
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:exanimis"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:terra"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:aer"
+      }
+    ],
+    "minecraft:slime": [
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:victus"
+      },
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:alkimia"
+      }
+    ],
+    "minecraft:sniffer": [
+      {
+        "amount": 15,
+        "aspect": "thaumaturge:bestia"
+      },
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:sensus"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:terra"
+      }
+    ],
+    "minecraft:snow_golem": [
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:gelum"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:humanus"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:machina"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:praecantatio"
+      }
+    ],
+    "minecraft:spider": [
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:bestia"
+      },
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:perditio"
+      },
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:vinculum"
+      }
+    ],
+    "minecraft:squid": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:bestia"
+      },
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:aqua"
+      }
+    ],
+    "minecraft:stray": [
+      {
+        "amount": 20,
+        "aspect": "thaumaturge:exanimis"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:humanus"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:vinculum"
+      }
+    ],
+    "minecraft:strider": [
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:bestia"
+      },
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:ignis"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:motus"
+      }
+    ],
+    "minecraft:tadpole": [
+      {
+        "amount": 4,
+        "aspect": "thaumaturge:bestia"
+      },
+      {
+        "amount": 4,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "minecraft:trader_llama": [
+      {
+        "amount": 15,
+        "aspect": "thaumaturge:bestia"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:aqua"
+      }
+    ],
+    "minecraft:tropical_fish": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:bestia"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 3,
+        "aspect": "thaumaturge:sensus"
+      }
+    ],
+    "minecraft:turtle": [
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:bestia"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:praemunio"
+      }
+    ],
+    "minecraft:vex": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:alienis"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:volatus"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:praecantatio"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:humanus"
+      }
+    ],
+    "minecraft:villager": [
+      {
+        "amount": 15,
+        "aspect": "thaumaturge:humanus"
+      }
+    ],
+    "minecraft:vindicator": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:aversio"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:praecantatio"
+      },
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:humanus"
+      }
+    ],
+    "minecraft:wandering_trader": [
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:humanus"
+      },
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:permutatio"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:desiderium"
+      }
+    ],
+    "minecraft:warden": [
+      {
+        "amount": 20,
+        "aspect": "thaumaturge:tenebrae"
+      },
+      {
+        "amount": 15,
+        "aspect": "thaumaturge:sensus"
+      },
+      {
+        "amount": 15,
+        "aspect": "thaumaturge:aversio"
+      },
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:terra"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:vitium"
+      }
+    ],
+    "minecraft:witch": [
+      {
+        "amount": 15,
+        "aspect": "thaumaturge:humanus"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:praecantatio"
+      },
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:alkimia"
+      }
+    ],
+    "minecraft:wither": [
+      {
+        "amount": 50,
+        "aspect": "thaumaturge:exanimis"
+      },
+      {
+        "amount": 25,
+        "aspect": "thaumaturge:perditio"
+      },
+      {
+        "amount": 25,
+        "aspect": "thaumaturge:ignis"
+      }
+    ],
+    "minecraft:wither_skeleton": [
+      {
+        "amount": 25,
+        "aspect": "thaumaturge:exanimis"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:humanus"
+      },
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:perditio"
+      }
+    ],
+    "minecraft:wolf": [
+      {
+        "amount": 15,
+        "aspect": "thaumaturge:bestia"
+      },
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:terra"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:aversio"
+      }
+    ],
+    "minecraft:zoglin": [
+      {
+        "amount": 15,
+        "aspect": "thaumaturge:exanimis"
+      },
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:bestia"
+      },
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:aversio"
+      }
+    ],
+    "minecraft:zombie": [
+      {
+        "amount": 20,
+        "aspect": "thaumaturge:exanimis"
+      },
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:humanus"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:terra"
+      }
+    ],
+    "minecraft:zombie_horse": [
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:bestia"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:exanimis"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:terra"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:aer"
+      }
+    ],
+    "minecraft:zombie_villager": [
+      {
+        "amount": 20,
+        "aspect": "thaumaturge:exanimis"
+      },
+      {
+        "amount": 15,
+        "aspect": "thaumaturge:humanus"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:terra"
+      }
+    ],
+    "minecraft:zombified_piglin": [
+      {
+        "amount": 15,
+        "aspect": "thaumaturge:exanimis"
+      },
+      {
+        "amount": 15,
+        "aspect": "thaumaturge:ignis"
+      },
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:bestia"
+      }
+    ],
+    "thaumaturge:brainy_drowned": [
+      {
+        "amount": 20,
+        "aspect": "thaumaturge:exanimis"
+      },
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:humanus"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:cognitio"
+      },
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:aqua"
+      }
+    ],
+    "thaumaturge:brainy_husk": [
+      {
+        "amount": 20,
+        "aspect": "thaumaturge:exanimis"
+      },
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:humanus"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:cognitio"
+      },
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:terra"
+      }
+    ],
+    "thaumaturge:brainy_zombie": [
+      {
+        "amount": 20,
+        "aspect": "thaumaturge:exanimis"
+      },
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:humanus"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:cognitio"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:aversio"
+      }
+    ],
+    "thaumaturge:cultist_cleric": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:alienis"
+      },
+      {
+        "amount": 15,
+        "aspect": "thaumaturge:humanus"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:aversio"
+      }
+    ],
+    "thaumaturge:cultist_knight": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:alienis"
+      },
+      {
+        "amount": 15,
+        "aspect": "thaumaturge:humanus"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:aversio"
+      }
+    ],
+    "thaumaturge:cultist_leader": [
+      {
+        "amount": 15,
+        "aspect": "thaumaturge:alienis"
+      },
+      {
+        "amount": 25,
+        "aspect": "thaumaturge:humanus"
+      },
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:aversio"
+      },
+      {
+        "amount": 15,
+        "aspect": "thaumaturge:praecantatio"
+      },
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:cognitio"
+      }
+    ],
+    "thaumaturge:eldritch_crab": [
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:alienis"
+      },
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:bestia"
+      },
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:vinculum"
+      }
+    ],
+    "thaumaturge:eldritch_golem": [
+      {
+        "amount": 25,
+        "aspect": "thaumaturge:alienis"
+      },
+      {
+        "amount": 20,
+        "aspect": "thaumaturge:metallum"
+      },
+      {
+        "amount": 15,
+        "aspect": "thaumaturge:motus"
+      }
+    ],
+    "thaumaturge:eldritch_guardian": [
+      {
+        "amount": 20,
+        "aspect": "thaumaturge:alienis"
+      },
+      {
+        "amount": 20,
+        "aspect": "thaumaturge:mortuus"
+      },
+      {
+        "amount": 20,
+        "aspect": "thaumaturge:exanimis"
+      }
+    ],
+    "thaumaturge:firebat": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:bestia"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:volatus"
+      },
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:ignis"
+      }
+    ],
+    "thaumaturge:giant_brainy_zombie": [
+      {
+        "amount": 25,
+        "aspect": "thaumaturge:exanimis"
+      },
+      {
+        "amount": 15,
+        "aspect": "thaumaturge:humanus"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:cognitio"
+      },
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:aversio"
+      }
+    ],
+    "thaumaturge:golem": [
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:motus"
+      },
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:machina"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:praecantatio"
+      }
+    ],
+    "thaumaturge:inhabited_zombie": [
+      {
+        "amount": 20,
+        "aspect": "thaumaturge:exanimis"
+      },
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:humanus"
+      },
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:alienis"
+      },
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:bestia"
+      }
+    ],
+    "thaumaturge:mind_spider": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:vitium"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:ignis"
+      }
+    ],
+    "thaumaturge:pech": [
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:humanus"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:auram"
+      },
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:permutatio"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:desiderium"
+      }
+    ],
+    "thaumaturge:taint_seed": [
+      {
+        "amount": 20,
+        "aspect": "thaumaturge:vitium"
+      },
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:auram"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:herba"
+      }
+    ],
+    "thaumaturge:taint_seed_prime": [
+      {
+        "amount": 25,
+        "aspect": "thaumaturge:vitium"
+      },
+      {
+        "amount": 15,
+        "aspect": "thaumaturge:auram"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:herba"
+      }
+    ],
+    "thaumaturge:taint_spore": [
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:vitium"
+      },
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:aer"
+      }
+    ],
+    "thaumaturge:taint_spore_swarmer": [
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:vitium"
+      },
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:aer"
+      }
+    ],
+    "thaumaturge:taint_swarm": [
+      {
+        "amount": 15,
+        "aspect": "thaumaturge:vitium"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:aer"
+      }
+    ],
+    "thaumaturge:taintacle": [
+      {
+        "amount": 15,
+        "aspect": "thaumaturge:vitium"
+      },
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:bestia"
+      }
+    ],
+    "thaumaturge:taintacle_giant": [
+      {
+        "amount": 30,
+        "aspect": "thaumaturge:vitium"
+      },
+      {
+        "amount": 20,
+        "aspect": "thaumaturge:bestia"
+      }
+    ],
+    "thaumaturge:taintacle_small": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:vitium"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:bestia"
+      }
+    ],
+    "thaumaturge:thaumic_slime": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:victus"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:vitium"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:alkimia"
+      }
+    ]
+  }
+}

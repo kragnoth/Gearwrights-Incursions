@@ -1,0 +1,41 @@
+{
+  "type": "thaumaturge:arcane_workbench_shaped",
+  "crystals": [
+    {
+      "aspect": "thaumaturge:aer"
+    },
+    {
+      "aspect": "thaumaturge:ignis"
+    }
+  ],
+  "key": {
+    "B": {
+      "tag": "c:plates/brass"
+    },
+    "I": {
+      "tag": "c:plates/iron"
+    },
+    "S": {
+      "item": "thaumaturge:grapple_gun_spool"
+    },
+    "T": {
+      "item": "thaumaturge:grapple_gun_tip"
+    },
+    "W": {
+      "tag": "minecraft:planks"
+    }
+  },
+  "pattern": [
+    "  S",
+    "TII",
+    " BW"
+  ],
+  "research": {
+    "entry": "thaumaturge:grapple_gun"
+  },
+  "result": {
+    "count": 1,
+    "id": "thaumaturge:grapple_gun"
+  },
+  "vis": 75
+}

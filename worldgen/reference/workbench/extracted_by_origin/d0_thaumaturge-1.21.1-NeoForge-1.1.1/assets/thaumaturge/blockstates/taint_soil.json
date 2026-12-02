@@ -1,0 +1,66 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "thaumaturge:block/taint_soil_0",
+        "weight": 16
+      },
+      {
+        "model": "thaumaturge:block/taint_soil_0",
+        "weight": 16,
+        "x": 90
+      },
+      {
+        "model": "thaumaturge:block/taint_soil_0",
+        "weight": 16,
+        "y": 90
+      },
+      {
+        "model": "thaumaturge:block/taint_soil_0",
+        "weight": 16,
+        "x": 90,
+        "y": 90
+      },
+      {
+        "model": "thaumaturge:block/taint_soil_1",
+        "weight": 1
+      },
+      {
+        "model": "thaumaturge:block/taint_soil_1",
+        "weight": 1,
+        "x": 90
+      },
+      {
+        "model": "thaumaturge:block/taint_soil_1",
+        "weight": 1,
+        "y": 90
+      },
+      {
+        "model": "thaumaturge:block/taint_soil_1",
+        "weight": 1,
+        "x": 90,
+        "y": 90
+      },
+      {
+        "model": "thaumaturge:block/taint_soil_2",
+        "weight": 1
+      },
+      {
+        "model": "thaumaturge:block/taint_soil_2",
+        "weight": 1,
+        "x": 90
+      },
+      {
+        "model": "thaumaturge:block/taint_soil_2",
+        "weight": 1,
+        "y": 90
+      },
+      {
+        "model": "thaumaturge:block/taint_soil_2",
+        "weight": 1,
+        "x": 90,
+        "y": 90
+      }
+    ]
+  }
+}

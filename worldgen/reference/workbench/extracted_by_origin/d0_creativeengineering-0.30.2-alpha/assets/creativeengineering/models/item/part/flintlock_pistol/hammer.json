@@ -1,0 +1,87 @@
+{
+  "credit": "Model and texture from Scorched Guns 2 by Ribs498 (GPL-3.0-or-later), modified by Kragnoth 2026-11",
+  "textures": {
+    "hammer_0": "creativeengineering:item/gun/flintlock_pistol",
+    "particle": "creativeengineering:item/gun/flintlock_pistol"
+  },
+  "elements": [
+    {
+      "from": [
+        8.955,
+        3.48042,
+        12.24089
+      ],
+      "to": [
+        8.955,
+        4.98042,
+        14.24089
+      ],
+      "rotation": {
+        "angle": -45,
+        "axis": "x",
+        "origin": [
+          8.7875,
+          4.18042,
+          12.56964
+        ]
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            0,
+            0,
+            0.75
+          ],
+          "texture": "#hammer_0"
+        },
+        "east": {
+          "uv": [
+            5.5,
+            0,
+            6.5,
+            0.75
+          ],
+          "texture": "#hammer_0"
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            0,
+            0.75
+          ],
+          "texture": "#hammer_0",
+          "cullface": "south"
+        },
+        "west": {
+          "uv": [
+            5.5,
+            1,
+            6.5,
+            1.75
+          ],
+          "texture": "#hammer_0"
+        },
+        "up": {
+          "uv": [
+            0,
+            1,
+            0,
+            0
+          ],
+          "texture": "#hammer_0"
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "texture": "#hammer_0"
+        }
+      }
+    }
+  ]
+}

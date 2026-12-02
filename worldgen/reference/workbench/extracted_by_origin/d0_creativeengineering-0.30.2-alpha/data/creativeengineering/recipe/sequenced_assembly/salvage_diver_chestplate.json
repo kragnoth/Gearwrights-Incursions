@@ -1,0 +1,111 @@
+{
+  "type": "create:sequenced_assembly",
+  "ingredient": {
+    "item": "minecraft:leather_chestplate"
+  },
+  "loops": 1,
+  "results": [
+    {
+      "id": "creativeengineering:salvage_diver_chestplate"
+    }
+  ],
+  "sequence": [
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "creativeengineering:incomplete_armour"
+        },
+        {
+          "item": "create:fluid_pipe"
+        }
+      ],
+      "results": [
+        {
+          "id": "creativeengineering:incomplete_armour"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "creativeengineering:incomplete_armour"
+        },
+        {
+          "item": "creativeengineering:brass_mechanism"
+        }
+      ],
+      "results": [
+        {
+          "id": "creativeengineering:incomplete_armour"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "creativeengineering:incomplete_armour"
+        },
+        {
+          "tag": "c:plates/copper"
+        }
+      ],
+      "results": [
+        {
+          "id": "creativeengineering:incomplete_armour"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "creativeengineering:incomplete_armour"
+        },
+        {
+          "item": "creativeengineering:rivet"
+        }
+      ],
+      "results": [
+        {
+          "id": "creativeengineering:incomplete_armour"
+        }
+      ]
+    },
+    {
+      "type": "create:pressing",
+      "ingredients": [
+        {
+          "item": "creativeengineering:incomplete_armour"
+        }
+      ],
+      "results": [
+        {
+          "id": "creativeengineering:incomplete_armour"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "creativeengineering:incomplete_armour"
+        },
+        {
+          "item": "creativeengineering:frontier_blueprint"
+        }
+      ],
+      "results": [
+        {
+          "id": "creativeengineering:incomplete_armour"
+        }
+      ],
+      "keep_held_item": true
+    }
+  ],
+  "transitional_item": {
+    "id": "creativeengineering:incomplete_armour"
+  }
+}

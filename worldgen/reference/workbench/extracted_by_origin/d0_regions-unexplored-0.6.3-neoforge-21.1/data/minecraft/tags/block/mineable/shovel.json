@@ -1,0 +1,10 @@
+{
+  "values": [
+    "#regions_unexplored:peat/all",
+    "#regions_unexplored:silt/all",
+    "regions_unexplored:alpha_grass_block",
+    "regions_unexplored:ash",
+    "regions_unexplored:ashen_dirt",
+    "regions_unexplored:volcanic_ash"
+  ]
+}

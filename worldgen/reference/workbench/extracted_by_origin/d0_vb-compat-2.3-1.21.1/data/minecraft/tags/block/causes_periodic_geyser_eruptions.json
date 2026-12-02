@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "biomesoplenty:thermal_calcite",
+      "required": false
+    },
+    {
+      "id": "biomesoplenty:thermal_calcite_vent",
+      "required": false
+    }
+  ]
+}

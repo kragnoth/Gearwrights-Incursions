@@ -1,0 +1,8 @@
+{
+  "asset_id": "caverns_and_chasms:forger",
+  "decal": false,
+  "description": {
+    "translate": "trim_pattern.caverns_and_chasms.forger"
+  },
+  "template_item": "caverns_and_chasms:forger_armor_trim_smithing_template"
+}

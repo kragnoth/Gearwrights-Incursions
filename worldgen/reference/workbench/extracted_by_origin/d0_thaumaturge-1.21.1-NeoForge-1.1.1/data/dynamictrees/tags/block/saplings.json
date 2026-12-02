@@ -1,0 +1,12 @@
+{
+  "values": [
+    {
+      "id": "dynamictrees:silverwood_sapling",
+      "required": false
+    },
+    {
+      "id": "dynamictrees:greatwood_sapling",
+      "required": false
+    }
+  ]
+}

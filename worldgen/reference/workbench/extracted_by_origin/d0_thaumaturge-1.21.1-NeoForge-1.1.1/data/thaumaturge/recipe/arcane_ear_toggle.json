@@ -1,0 +1,20 @@
+{
+  "type": "thaumaturge:arcane_workbench_shapeless",
+  "crystals": [],
+  "ingredients": [
+    {
+      "item": "thaumaturge:arcane_ear"
+    },
+    {
+      "item": "minecraft:lever"
+    }
+  ],
+  "research": {
+    "entry": "thaumaturge:arcane_ear"
+  },
+  "result": {
+    "count": 1,
+    "id": "thaumaturge:arcane_ear_toggle"
+  },
+  "vis": 5
+}

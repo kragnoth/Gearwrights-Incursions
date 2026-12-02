@@ -1,0 +1,75 @@
+{
+  "variants": {
+    "down=false,up=false": {
+      "model": "thaumaturge:block/obsidian_totem_base"
+    },
+    "down=false,up=true": {
+      "model": "thaumaturge:block/obsidian_totem_shaded"
+    },
+    "down=true,up=false": [
+      {
+        "model": "thaumaturge:block/obsidian_totem_carved_1"
+      },
+      {
+        "model": "thaumaturge:block/obsidian_totem_carved_1",
+        "y": 90
+      },
+      {
+        "model": "thaumaturge:block/obsidian_totem_carved_1",
+        "y": 180
+      },
+      {
+        "model": "thaumaturge:block/obsidian_totem_carved_1",
+        "y": 270
+      },
+      {
+        "model": "thaumaturge:block/obsidian_totem_carved_2"
+      },
+      {
+        "model": "thaumaturge:block/obsidian_totem_carved_2",
+        "y": 90
+      },
+      {
+        "model": "thaumaturge:block/obsidian_totem_carved_2",
+        "y": 180
+      },
+      {
+        "model": "thaumaturge:block/obsidian_totem_carved_2",
+        "y": 270
+      },
+      {
+        "model": "thaumaturge:block/obsidian_totem_carved_3"
+      },
+      {
+        "model": "thaumaturge:block/obsidian_totem_carved_3",
+        "y": 90
+      },
+      {
+        "model": "thaumaturge:block/obsidian_totem_carved_3",
+        "y": 180
+      },
+      {
+        "model": "thaumaturge:block/obsidian_totem_carved_3",
+        "y": 270
+      },
+      {
+        "model": "thaumaturge:block/obsidian_totem_carved_4"
+      },
+      {
+        "model": "thaumaturge:block/obsidian_totem_carved_4",
+        "y": 90
+      },
+      {
+        "model": "thaumaturge:block/obsidian_totem_carved_4",
+        "y": 180
+      },
+      {
+        "model": "thaumaturge:block/obsidian_totem_carved_4",
+        "y": 270
+      }
+    ],
+    "down=true,up=true": {
+      "model": "thaumaturge:block/obsidian_totem_shaded"
+    }
+  }
+}

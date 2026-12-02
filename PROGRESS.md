@@ -1042,3 +1042,12 @@ and kubejs/data identical to the repo. Taken:
 - worldgen/reference/datapack_workbench.zip replaced with his 2026-12-02 run (not in git; same mods).
 - Open: verify in game - JEI shows the new recipes (press: thaumium/void plates; arcane workbench complex mechanism;
   crushing clusters; compacting tar; mixer XP conversions; casing/forge), Neo Vitae's experience array fills a CEI tank.
+
+## Pass I-63 (2026-12-02) - scraper output committed as a working folder
+Kragnoth: unzip the workbench data into a working folder in git (sections approved one by one).
+- NEW worldgen/reference/workbench/ from his 2026-12-02 extract_datapack_ref.py run: extracted_by_origin/<jar>/ with all
+  data/ (recipes, structure nbt, tags, loot, advancements, worldgen, modifiers, data maps, overlays), assets en_us lang,
+  block models and blockstates; plus _jars.json and _SUMMARY.md. 76,491 files, 84 MB.
+- Left out (rebuildable or duplicates of pack/): _index.json, _llm_manifest.jsonl, config_snapshot/, kubejs_snapshot/,
+  non-English lang. The full zip stays local at worldgen/reference/datapack_workbench.zip (build.py still reads it).
+- CLAUDE.md notes the folder. To refresh after mod changes: rerun the scraper, replace the folder with the same filter.

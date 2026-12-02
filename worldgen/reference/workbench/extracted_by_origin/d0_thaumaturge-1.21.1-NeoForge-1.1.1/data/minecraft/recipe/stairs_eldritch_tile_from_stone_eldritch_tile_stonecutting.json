@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "thaumaturge:stone_eldritch_tile"
+  },
+  "result": {
+    "count": 1,
+    "id": "thaumaturge:stairs_eldritch_tile"
+  }
+}

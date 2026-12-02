@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "redstone",
+  "group": "wooden_button",
+  "ingredients": [
+    {
+      "tag": "c:planks/silverwood"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "thaumaturge:button_silverwood"
+  }
+}

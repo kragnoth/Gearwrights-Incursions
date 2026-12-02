@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "thaumaturge:block/smelter_vent",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "thaumaturge:block/smelter_vent"
+    },
+    "facing=south": {
+      "model": "thaumaturge:block/smelter_vent",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "thaumaturge:block/smelter_vent",
+      "y": 270
+    }
+  }
+}

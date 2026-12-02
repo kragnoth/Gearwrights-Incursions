@@ -1,0 +1,9 @@
+{
+  "asset_name": "thaumaturge_void_metal",
+  "description": {
+    "color": "#6B4E8C",
+    "translate": "trim_material.thaumaturge.void_metal"
+  },
+  "ingredient": "thaumaturge:ingot_void",
+  "item_model_index": 0.033
+}

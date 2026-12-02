@@ -1,0 +1,19 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "rusticdelight:config_boolean",
+      "settingId": "enable_coffee"
+    }
+  ],
+  "type": "minecraft:smelting",
+  "category": "food",
+  "cookingtime": 200,
+  "experience": 0.35,
+  "ingredient": {
+    "item": "rusticdelight:coffee_beans"
+  },
+  "result": {
+    "count": 1,
+    "id": "rusticdelight:roasted_coffee_beans"
+  }
+}

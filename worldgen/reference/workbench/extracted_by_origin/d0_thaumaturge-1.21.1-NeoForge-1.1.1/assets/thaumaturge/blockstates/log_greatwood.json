@@ -1,0 +1,64 @@
+{
+  "variants": {
+    "axis=x,trunk=none": {
+      "model": "thaumaturge:block/log_greatwood_horizontal",
+      "x": 90,
+      "y": 90
+    },
+    "axis=x,trunk=north_east": {
+      "model": "thaumaturge:block/log_greatwood_horizontal",
+      "x": 90,
+      "y": 90
+    },
+    "axis=x,trunk=north_west": {
+      "model": "thaumaturge:block/log_greatwood_horizontal",
+      "x": 90,
+      "y": 90
+    },
+    "axis=x,trunk=south_east": {
+      "model": "thaumaturge:block/log_greatwood_horizontal",
+      "x": 90,
+      "y": 90
+    },
+    "axis=x,trunk=south_west": {
+      "model": "thaumaturge:block/log_greatwood_horizontal",
+      "x": 90,
+      "y": 90
+    },
+    "axis=y,trunk=none": {
+      "model": "thaumaturge:block/log_greatwood"
+    },
+    "axis=y,trunk=north_east": {
+      "model": "thaumaturge:block/log_greatwood_trunk_north_east"
+    },
+    "axis=y,trunk=north_west": {
+      "model": "thaumaturge:block/log_greatwood_trunk_north_west"
+    },
+    "axis=y,trunk=south_east": {
+      "model": "thaumaturge:block/log_greatwood_trunk_south_east"
+    },
+    "axis=y,trunk=south_west": {
+      "model": "thaumaturge:block/log_greatwood_trunk_south_west"
+    },
+    "axis=z,trunk=none": {
+      "model": "thaumaturge:block/log_greatwood_horizontal",
+      "x": 90
+    },
+    "axis=z,trunk=north_east": {
+      "model": "thaumaturge:block/log_greatwood_horizontal",
+      "x": 90
+    },
+    "axis=z,trunk=north_west": {
+      "model": "thaumaturge:block/log_greatwood_horizontal",
+      "x": 90
+    },
+    "axis=z,trunk=south_east": {
+      "model": "thaumaturge:block/log_greatwood_horizontal",
+      "x": 90
+    },
+    "axis=z,trunk=south_west": {
+      "model": "thaumaturge:block/log_greatwood_horizontal",
+      "x": 90
+    }
+  }
+}

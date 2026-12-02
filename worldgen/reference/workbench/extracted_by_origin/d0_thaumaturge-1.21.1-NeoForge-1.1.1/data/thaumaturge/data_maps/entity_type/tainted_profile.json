@@ -1,0 +1,124 @@
+{
+  "values": {
+    "minecraft:chicken": {
+      "attributes": {
+        "minecraft:generic.armor": 2.0,
+        "minecraft:generic.attack_damage": 3.0,
+        "minecraft:generic.follow_range": 24.0,
+        "minecraft:generic.max_health": 8.0,
+        "minecraft:generic.movement_speed": 0.4
+      },
+      "hunts_animals": true,
+      "hunts_villagers": true,
+      "loot_table": "thaumaturge:entities/tainted/chicken",
+      "natural_spawns": true,
+      "traits": [
+        "thaumaturge:leaping",
+        "thaumaturge:taint_laying"
+      ]
+    },
+    "minecraft:cow": {
+      "attributes": {
+        "minecraft:generic.attack_damage": 6.0,
+        "minecraft:generic.follow_range": 24.0,
+        "minecraft:generic.max_health": 40.0,
+        "minecraft:generic.movement_speed": 0.27
+      },
+      "hunts_animals": true,
+      "hunts_villagers": true,
+      "loot_table": "thaumaturge:entities/tainted/cow",
+      "natural_spawns": true,
+      "traits": [
+        "thaumaturge:flux_milk"
+      ]
+    },
+    "minecraft:creeper": {
+      "attributes": {
+        "minecraft:generic.follow_range": 24.0,
+        "minecraft:generic.max_health": 24.0,
+        "minecraft:generic.movement_speed": 0.28
+      },
+      "loot_table": "thaumaturge:entities/tainted/creeper",
+      "traits": [
+        "thaumaturge:taint_blast"
+      ]
+    },
+    "minecraft:enderman": {
+      "natural_spawns": true,
+      "traits": [
+        "thaumaturge:taintacle_lure"
+      ]
+    },
+    "minecraft:phantom": {
+      "natural_spawns": true,
+      "traits": [
+        "thaumaturge:lifting_strike"
+      ]
+    },
+    "minecraft:pig": {
+      "attributes": {
+        "minecraft:generic.armor": 2.0,
+        "minecraft:generic.attack_damage": 4.0,
+        "minecraft:generic.follow_range": 24.0,
+        "minecraft:generic.max_health": 20.0,
+        "minecraft:generic.movement_speed": 0.275
+      },
+      "hunts_animals": true,
+      "hunts_villagers": true,
+      "loot_table": "thaumaturge:entities/tainted/pig",
+      "natural_spawns": true,
+      "traits": [
+        "thaumaturge:swarm_burst"
+      ]
+    },
+    "minecraft:pillager": {
+      "traits": [
+        "thaumaturge:taint_arrows"
+      ]
+    },
+    "minecraft:sheep": {
+      "attributes": {
+        "minecraft:generic.armor": 2.0,
+        "minecraft:generic.attack_damage": 3.0,
+        "minecraft:generic.follow_range": 24.0,
+        "minecraft:generic.max_health": 20.0,
+        "minecraft:generic.movement_speed": 0.25
+      },
+      "hunts_villagers": true,
+      "loot_table": "thaumaturge:entities/tainted/sheep",
+      "natural_spawns": true,
+      "traits": [
+        "thaumaturge:taint_grazing",
+        "thaumaturge:taint_shearing"
+      ]
+    },
+    "minecraft:skeleton": {
+      "natural_spawns": true,
+      "traits": [
+        "thaumaturge:taint_arrows"
+      ]
+    },
+    "minecraft:villager": {
+      "attributes": {
+        "minecraft:generic.attack_damage": 4.0,
+        "minecraft:generic.follow_range": 24.0,
+        "minecraft:generic.max_health": 30.0,
+        "minecraft:generic.movement_speed": 0.3
+      },
+      "loot_table": "thaumaturge:entities/tainted/villager",
+      "natural_spawns": true
+    },
+    "minecraft:witch": {
+      "natural_spawns": true,
+      "traits": [
+        "thaumaturge:taint_brewing"
+      ]
+    },
+    "minecraft:zombie": {
+      "natural_spawns": true,
+      "traits": [
+        "thaumaturge:warping_strike"
+      ]
+    }
+  }
+}

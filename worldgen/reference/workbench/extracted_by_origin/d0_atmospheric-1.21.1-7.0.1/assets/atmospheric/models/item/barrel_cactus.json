@@ -1,0 +1,12 @@
+{
+  "parent": "atmospheric:block/barrel_cactus_stage2",
+  "loader": "neoforge:separate_transforms",
+  "base": {
+    "parent": "atmospheric:item/barrel_cactus_inventory"
+  },
+  "perspectives": {
+    "head": {
+      "parent": "atmospheric:item/barrel_cactus_head"
+    }
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "type": "thaumaturge:infusion",
+  "aspects": [
+    {
+      "amount": 10,
+      "aspect": "thaumaturge:herba"
+    },
+    {
+      "amount": 10,
+      "aspect": "thaumaturge:sensus"
+    },
+    {
+      "amount": 10,
+      "aspect": "thaumaturge:humanus"
+    }
+  ],
+  "catalyst": {
+    "item": "thaumaturge:seal_blank"
+  },
+  "components": [
+    {
+      "tag": "c:seeds/wheat"
+    },
+    {
+      "tag": "c:seeds/pumpkin"
+    },
+    {
+      "tag": "c:seeds/melon"
+    },
+    {
+      "tag": "c:seeds/beetroot"
+    },
+    {
+      "tag": "c:crops/sugar_cane"
+    },
+    {
+      "tag": "c:crops/cactus"
+    }
+  ],
+  "research": {
+    "entry": "thaumaturge:seal_harvest"
+  },
+  "result": {
+    "count": 1,
+    "id": "thaumaturge:seal_harvest"
+  }
+}

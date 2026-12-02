@@ -1,0 +1,45 @@
+{
+  "type": "thaumaturge:arcane_workbench_shaped",
+  "crystals": [
+    {
+      "amount": 5,
+      "aspect": "thaumaturge:aqua"
+    },
+    {
+      "amount": 10,
+      "aspect": "thaumaturge:ordo"
+    },
+    {
+      "amount": 5,
+      "aspect": "thaumaturge:terra"
+    },
+    {
+      "amount": 5,
+      "aspect": "thaumaturge:ignis"
+    }
+  ],
+  "key": {
+    "B": {
+      "item": "thaumaturge:brain"
+    },
+    "G": {
+      "tag": "c:glass_blocks"
+    },
+    "W": {
+      "item": "thaumaturge:plank_greatwood"
+    }
+  },
+  "pattern": [
+    "GGG",
+    "WBW",
+    "GGG"
+  ],
+  "research": {
+    "entry": "thaumaturge:warded_arcana"
+  },
+  "result": {
+    "count": 8,
+    "id": "thaumaturge:warded_glass"
+  },
+  "vis": 25
+}

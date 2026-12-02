@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "CSC",
+    "CCC",
+    "C C"
+  ],
+  "key": {
+    "C": {
+      "tag": "c:leathers"
+    },
+    "S": {
+      "item": "minecraft:string"
+    }
+  },
+  "result": {
+    "id": "creativeengineering:leather_undersuit",
+    "count": 1
+  }
+}

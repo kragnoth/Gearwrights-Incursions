@@ -1,0 +1,139 @@
+{
+  "render_type": "minecraft:cutout",
+  "textures": {
+    "metal": "create:block/bracket_metal",
+    "plate": "create:block/bracket_plate_metal",
+    "saw": "blightworks:block/grinder_saw",
+    "particle": "create:block/bracket_metal"
+  },
+  "elements": [
+    {
+      "from": [
+        4.0,
+        1,
+        1
+      ],
+      "to": [
+        5.0,
+        15,
+        15
+      ],
+      "faces": {
+        "west": {
+          "texture": "#saw",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "east": {
+          "texture": "#saw",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        6.333,
+        1,
+        1
+      ],
+      "to": [
+        7.333,
+        15,
+        15
+      ],
+      "faces": {
+        "west": {
+          "texture": "#saw",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "east": {
+          "texture": "#saw",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        8.667,
+        1,
+        1
+      ],
+      "to": [
+        9.667,
+        15,
+        15
+      ],
+      "faces": {
+        "west": {
+          "texture": "#saw",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "east": {
+          "texture": "#saw",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        11.0,
+        1,
+        1
+      ],
+      "to": [
+        12.0,
+        15,
+        15
+      ],
+      "faces": {
+        "west": {
+          "texture": "#saw",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "east": {
+          "texture": "#saw",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "type": "thaumaturge:infusion",
+  "aspects": [
+    {
+      "amount": 80,
+      "aspect": "thaumaturge:cognitio"
+    },
+    {
+      "amount": 80,
+      "aspect": "thaumaturge:victus"
+    },
+    {
+      "amount": 20,
+      "aspect": "thaumaturge:praemunio"
+    }
+  ],
+  "catalyst": {
+    "item": "thaumaturge:fortress_helm"
+  },
+  "catalyst_patch": {
+    "thaumaturge:fortress_mask": 0
+  },
+  "components": [
+    {
+      "tag": "c:dyes/black"
+    },
+    {
+      "tag": "c:plates/iron"
+    },
+    {
+      "tag": "c:leathers"
+    },
+    {
+      "item": "thaumaturge:shimmerleaf"
+    },
+    {
+      "item": "thaumaturge:brain"
+    },
+    {
+      "tag": "c:plates/iron"
+    }
+  ],
+  "instability": 8,
+  "research": {
+    "entry": "thaumaturge:fortress_mask"
+  }
+}

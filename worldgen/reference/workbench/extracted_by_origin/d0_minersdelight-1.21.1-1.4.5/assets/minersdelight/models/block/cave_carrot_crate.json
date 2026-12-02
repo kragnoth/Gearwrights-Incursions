@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "side": "minersdelight:block/cave_carrot_crate_side",
+    "bottom": "farmersdelight:block/crate_bottom",
+    "top": "minersdelight:block/cave_carrot_crate_top"
+  }
+}

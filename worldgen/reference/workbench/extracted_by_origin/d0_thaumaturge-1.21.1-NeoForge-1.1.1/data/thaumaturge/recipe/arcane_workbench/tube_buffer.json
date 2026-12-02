@@ -1,0 +1,34 @@
+{
+  "type": "thaumaturge:arcane_workbench_shaped",
+  "crystals": [],
+  "key": {
+    "I": {
+      "tag": "c:plates/iron"
+    },
+    "P": {
+      "item": "thaumaturge:phial"
+    },
+    "R": {
+      "item": "thaumaturge:tube_restrict"
+    },
+    "T": {
+      "item": "thaumaturge:tube"
+    },
+    "V": {
+      "item": "thaumaturge:tube_valve"
+    }
+  },
+  "pattern": [
+    "PVP",
+    "TIT",
+    "PRP"
+  ],
+  "research": {
+    "entry": "thaumaturge:tubes"
+  },
+  "result": {
+    "count": 1,
+    "id": "thaumaturge:tube_buffer"
+  },
+  "vis": 25
+}

@@ -1,0 +1,25 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "undergarden:ditchbulb",
+      "required": false
+    },
+    {
+      "id": "undergarden:twistytwig",
+      "required": false
+    },
+    {
+      "id": "undergarden:brute_tusk",
+      "required": false
+    },
+    {
+      "id": "undergarden:raw_cloggrum",
+      "required": false
+    },
+    {
+      "id": "undergarden:utheric_shard",
+      "required": false
+    }
+  ]
+}

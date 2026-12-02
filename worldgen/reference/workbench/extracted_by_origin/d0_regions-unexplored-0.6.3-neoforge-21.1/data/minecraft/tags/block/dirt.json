@@ -1,0 +1,16 @@
+{
+  "values": [
+    "regions_unexplored:alpha_grass_block",
+    "regions_unexplored:ashen_dirt",
+    "regions_unexplored:chalk_grass_block",
+    "regions_unexplored:deepslate_grass_block",
+    "regions_unexplored:deepslate_prismoss",
+    "regions_unexplored:deepslate_viridescent_nylium",
+    "#regions_unexplored:peat/substrate",
+    "#regions_unexplored:silt/substrate",
+    "regions_unexplored:prismoss",
+    "regions_unexplored:stone_grass_block",
+    "regions_unexplored:argillite_grass_block",
+    "regions_unexplored:viridescent_nylium"
+  ]
+}

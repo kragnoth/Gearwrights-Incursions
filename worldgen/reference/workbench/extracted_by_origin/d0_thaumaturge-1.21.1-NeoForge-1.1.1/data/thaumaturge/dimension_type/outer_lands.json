@@ -1,0 +1,19 @@
+{
+  "ambient_light": 0.05,
+  "bed_works": false,
+  "coordinate_scale": 1.0,
+  "effects": "thaumaturge:outer_lands",
+  "has_ceiling": false,
+  "has_raids": false,
+  "has_skylight": false,
+  "height": 128,
+  "infiniburn": "#minecraft:infiniburn_overworld",
+  "logical_height": 128,
+  "min_y": 0,
+  "monster_spawn_block_light_limit": 15,
+  "monster_spawn_light_level": 7,
+  "natural": false,
+  "piglin_safe": false,
+  "respawn_anchor_works": false,
+  "ultrawarm": false
+}

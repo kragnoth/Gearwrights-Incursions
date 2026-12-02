@@ -1,0 +1,161 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "environmental:pine_leaves",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:dead_pine_leaves",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:pine_leaves",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:blackwood_leaves",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:larch_leaves",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:golden_larch_leaves",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:redwood_leaves",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:ashen_leaves",
+      "required": false
+    },
+    {
+      "id": "biomesoplenty:fir_leaves",
+      "required": false
+    },
+    {
+      "id": "blue_skies:starlit_leaves",
+      "required": false
+    },
+    {
+      "id": "blue_skies:frostbright_leaves",
+      "required": false
+    },
+    {
+      "id": "aether:holiday_leaves",
+      "required": false
+    },
+    {
+      "id": "aether:decorated_holiday_leaves",
+      "required": false
+    },
+    {
+      "id": "biomesoplenty:pine_leaves",
+      "required": false
+    },
+    {
+      "id": "biomesoplenty:umbran_leaves",
+      "required": false
+    },
+    {
+      "id": "biomesoplenty:redwood_leaves",
+      "required": false
+    },
+    {
+      "id": "biomesoplenty:umbran_leaves",
+      "required": false
+    },
+    {
+      "id": "windswept:pine_leaves",
+      "required": false
+    },
+    {
+      "id": "natures_spirit:cedar_leaves",
+      "required": false
+    },
+    {
+      "id": "natures_spirit:larch_leaves",
+      "required": false
+    },
+    {
+      "id": "natures_spirit:fir_leaves",
+      "required": false
+    },
+    {
+      "id": "natures_spirit:redwood_leaves",
+      "required": false
+    },
+    {
+      "id": "natures_spirit:frosty_redwood_leaves",
+      "required": false
+    },
+    {
+      "id": "natures_spirit:frosty_fir_leaves",
+      "required": false
+    },
+    {
+      "id": "nomansland:pine_leaves",
+      "required": false
+    },
+    {
+      "id": "nomansland:maple_leaves",
+      "required": false
+    },
+    {
+      "id": "nomansland:red_maple_leaves",
+      "required": false
+    },
+    {
+      "id": "nomansland:frosted_leaves",
+      "required": false
+    },
+    {
+      "id": "twilightforest:canopy_leaves",
+      "required": false
+    },
+    {
+      "id": "twilightforest:sorting_leaves",
+      "required": false
+    },
+    {
+      "id": "biomeswevegone:fir_leaves",
+      "required": false
+    },
+    {
+      "id": "biomeswevegone:cika_leaves",
+      "required": false
+    },
+    {
+      "id": "biomeswevegone:redwood_leaves",
+      "required": false
+    },
+    {
+      "id": "biomeswevegone:blue_spruce_leaves",
+      "required": false
+    },
+    {
+      "id": "biomeswevegone:araucaria_leaves",
+      "required": false
+    },
+    {
+      "id": "biomeswevegone:orange_spruce_leaves",
+      "required": false
+    },
+    {
+      "id": "biomeswevegone:red_spruce_leaves",
+      "required": false
+    },
+    {
+      "id": "biomeswevegone:yellow_spruce_leaves",
+      "required": false
+    },
+    {
+      "id": "biomeswevegone:pine_leaves",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "type": "lithostitched:weighted_selector",
+  "config": {
+    "features": [
+      {
+        "data": {
+          "feature": "regions_unexplored:tree/willow",
+          "placement": []
+        },
+        "weight": 5
+      },
+      {
+        "data": {
+          "feature": "regions_unexplored:tree/big_willow",
+          "placement": []
+        },
+        "weight": 3
+      },
+      {
+        "feature": "regions_unexplored:tree/small_oak",
+        "placement": []
+      },
+      {
+        "feature": "regions_unexplored:tree/blue_magnolia",
+        "placement": []
+      }
+    ]
+  }
+}

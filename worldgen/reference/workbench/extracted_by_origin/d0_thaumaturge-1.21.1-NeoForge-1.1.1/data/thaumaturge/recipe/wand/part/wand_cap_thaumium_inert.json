@@ -1,0 +1,21 @@
+{
+  "type": "thaumaturge:arcane_workbench_shaped",
+  "crystals": [],
+  "key": {
+    "N": {
+      "tag": "c:nuggets/thaumium"
+    }
+  },
+  "pattern": [
+    "NNN",
+    "N N"
+  ],
+  "research": {
+    "entry": "thaumaturge:cap_thaumium"
+  },
+  "result": {
+    "count": 1,
+    "id": "thaumaturge:wand_cap_thaumium_inert"
+  },
+  "vis": 18
+}

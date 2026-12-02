@@ -1,0 +1,156 @@
+{
+  "credit": "Model and texture from Scorched Guns 2 by Ribs498 (GPL-3.0-or-later), modified by Kragnoth 2026-11",
+  "textures": {
+    "hammer_1": "creativeengineering:item/gun/saketini",
+    "particle": "creativeengineering:item/gun/saketini"
+  },
+  "elements": [
+    {
+      "from": [
+        8.9,
+        3.67331,
+        13.58378
+      ],
+      "to": [
+        8.9,
+        5.17331,
+        15.58378
+      ],
+      "rotation": {
+        "angle": -22.5,
+        "axis": "x",
+        "origin": [
+          8.8,
+          4.42331,
+          14.78378
+        ]
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            0,
+            0,
+            0.375
+          ],
+          "texture": "#hammer_1"
+        },
+        "east": {
+          "uv": [
+            2,
+            5.5,
+            2.5,
+            5.875
+          ],
+          "texture": "#hammer_1"
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            0,
+            0.375
+          ],
+          "texture": "#hammer_1",
+          "cullface": "south"
+        },
+        "up": {
+          "uv": [
+            0,
+            0.5,
+            0,
+            0
+          ],
+          "texture": "#hammer_1"
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            0,
+            0.5
+          ],
+          "texture": "#hammer_1"
+        }
+      }
+    },
+    {
+      "from": [
+        8.75,
+        2.87331,
+        13.03378
+      ],
+      "to": [
+        9.25,
+        3.87331,
+        14.03378
+      ],
+      "rotation": {
+        "angle": -45,
+        "axis": "x",
+        "origin": [
+          9,
+          3.62331,
+          13.28378
+        ]
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            5.5,
+            7.5,
+            5.625,
+            7.75
+          ],
+          "texture": "#hammer_1"
+        },
+        "east": {
+          "uv": [
+            0,
+            6.75,
+            0.25,
+            7
+          ],
+          "texture": "#hammer_1"
+        },
+        "south": {
+          "uv": [
+            7.5,
+            5.5,
+            7.625,
+            5.75
+          ],
+          "texture": "#hammer_1",
+          "cullface": "south"
+        },
+        "west": {
+          "uv": [
+            0.25,
+            6.75,
+            0.5,
+            7
+          ],
+          "texture": "#hammer_1"
+        },
+        "up": {
+          "uv": [
+            7.625,
+            6.25,
+            7.5,
+            6
+          ],
+          "texture": "#hammer_1"
+        },
+        "down": {
+          "uv": [
+            6.375,
+            7.5,
+            6.25,
+            7.75
+          ],
+          "texture": "#hammer_1"
+        }
+      }
+    }
+  ]
+}

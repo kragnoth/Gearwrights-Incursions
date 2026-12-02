@@ -1,0 +1,42 @@
+{
+  "parent": "caverns_and_chasms:adventure/repair_with_zirconia",
+  "criteria": {
+    "repair_pants_with_zirconia": {
+      "conditions": {
+        "ingredient": {
+          "items": "caverns_and_chasms:zirconia"
+        },
+        "input": {
+          "items": "#minecraft:leg_armor"
+        }
+      },
+      "trigger": "caverns_and_chasms:repaired_item"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.caverns_and_chasms.adventure.repair_pants_with_zirconia.description"
+    },
+    "hidden": true,
+    "icon": {
+      "components": {
+        "minecraft:enchantments": {
+          "levels": {
+            "minecraft:unbreaking": 3
+          }
+        }
+      },
+      "count": 1,
+      "id": "minecraft:diamond_leggings"
+    },
+    "title": {
+      "translate": "advancements.caverns_and_chasms.adventure.repair_pants_with_zirconia.title"
+    }
+  },
+  "requirements": [
+    [
+      "repair_pants_with_zirconia"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

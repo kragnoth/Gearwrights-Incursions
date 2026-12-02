@@ -1,0 +1,12 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "enderio_evolution:worldgen_flag",
+      "flag": "silver_ore_badlands"
+    }
+  ],
+  "type": "neoforge:add_features",
+  "biomes": "#minecraft:is_badlands",
+  "features": "enderio_evolution:silver_ore_extra",
+  "step": "underground_ores"
+}

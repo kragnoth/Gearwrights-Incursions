@@ -1,0 +1,49 @@
+{
+  "type": "minecraft:flower",
+  "config": {
+    "feature": {
+      "feature": {
+        "type": "minecraft:simple_block",
+        "config": {
+          "to_place": {
+            "type": "minecraft:noise_provider",
+            "noise": {
+              "amplitudes": [
+                1.3
+              ],
+              "firstOctave": -6
+            },
+            "scale": 1.0,
+            "seed": 498625,
+            "states": [
+              {
+                "Name": "regions_unexplored:poppy_bush"
+              },
+              {
+                "Name": "minecraft:poppy"
+              },
+              {
+                "Name": "regions_unexplored:salmon_poppy"
+              },
+              {
+                "Name": "regions_unexplored:salmon_poppy_bush"
+              }
+            ]
+          }
+        }
+      },
+      "placement": [
+        {
+          "type": "minecraft:block_predicate_filter",
+          "predicate": {
+            "type": "minecraft:matching_blocks",
+            "blocks": "minecraft:air"
+          }
+        }
+      ]
+    },
+    "tries": 64,
+    "xz_spread": 7,
+    "y_spread": 3
+  }
+}

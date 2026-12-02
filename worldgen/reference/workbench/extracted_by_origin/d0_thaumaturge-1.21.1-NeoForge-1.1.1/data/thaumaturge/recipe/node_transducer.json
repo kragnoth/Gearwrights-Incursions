@@ -1,0 +1,34 @@
+{
+  "type": "thaumaturge:arcane_workbench_shaped",
+  "crystals": [],
+  "key": {
+    "A": {
+      "tag": "thaumaturge:nitors"
+    },
+    "C": {
+      "item": "minecraft:comparator"
+    },
+    "I": {
+      "tag": "c:ingots/iron"
+    },
+    "R": {
+      "tag": "c:storage_blocks/redstone"
+    },
+    "S": {
+      "item": "thaumaturge:node_stabilizer"
+    }
+  },
+  "pattern": [
+    "RCR",
+    "ISI",
+    "RAR"
+  ],
+  "research": {
+    "entry": "thaumaturge:node_transducer"
+  },
+  "result": {
+    "count": 1,
+    "id": "thaumaturge:node_transducer"
+  },
+  "vis": 96
+}

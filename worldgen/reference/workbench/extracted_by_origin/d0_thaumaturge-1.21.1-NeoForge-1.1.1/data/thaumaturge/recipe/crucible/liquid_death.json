@@ -1,0 +1,28 @@
+{
+  "type": "thaumaturge:crucible",
+  "aspects": [
+    {
+      "amount": 100,
+      "aspect": "thaumaturge:mortuus"
+    },
+    {
+      "amount": 50,
+      "aspect": "thaumaturge:perditio"
+    },
+    {
+      "amount": 20,
+      "aspect": "thaumaturge:alkimia"
+    }
+  ],
+  "catalyst": {
+    "tag": "c:buckets/empty"
+  },
+  "research": {
+    "entry": "thaumaturge:liquid_death",
+    "stage": 0
+  },
+  "result": {
+    "count": 1,
+    "id": "thaumaturge:liquid_death_bucket"
+  }
+}

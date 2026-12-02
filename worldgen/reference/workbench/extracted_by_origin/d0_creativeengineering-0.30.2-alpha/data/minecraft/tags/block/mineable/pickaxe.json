@@ -1,0 +1,29 @@
+{
+  "replace": false,
+  "values": [
+    "creativeengineering:blister_steel_block",
+    "creativeengineering:coke_block",
+    "creativeengineering:cast_iron_block",
+    "creativeengineering:steel_block",
+    "creativeengineering:coke_oven_bricks",
+    "creativeengineering:blast_furnace_bricks",
+    "creativeengineering:pumpjack",
+    "creativeengineering:walking_beam_bearing",
+    "creativeengineering:wellhead",
+    "creativeengineering:asphalt",
+    "creativeengineering:asphalt_slab",
+    "creativeengineering:asphalt_stairs",
+    "creativeengineering:diesel_crankcase",
+    "creativeengineering:diesel_cylinder",
+    "creativeengineering:diesel_flywheel",
+    "creativeengineering:drive_pulley",
+    "creativeengineering:fermenting_vat",
+    "creativeengineering:distilling_tank",
+    "creativeengineering:steel_tank",
+    "creativeengineering:steel_pipe",
+    "creativeengineering:tap",
+    "creativeengineering:andesite_campfire_stand",
+    "creativeengineering:brass_campfire_stand",
+    "creativeengineering:copper_campfire_stand"
+  ]
+}

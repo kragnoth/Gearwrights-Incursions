@@ -1,0 +1,53 @@
+{
+  "parent": "minecraft:block/block",
+  "children": {
+    "core": {
+      "parent": "thaumaturge:block/alembic"
+    },
+    "east": {
+      "parent": "thaumaturge:block/alembic_pane",
+      "transform": {
+        "origin": "center",
+        "rotation": [
+          0.0,
+          -90.0,
+          0.0
+        ]
+      }
+    },
+    "north": {
+      "parent": "thaumaturge:block/alembic_pane",
+      "transform": {
+        "origin": "center",
+        "rotation": [
+          0.0,
+          -0.0,
+          0.0
+        ]
+      }
+    },
+    "south": {
+      "parent": "thaumaturge:block/alembic_pane",
+      "transform": {
+        "origin": "center",
+        "rotation": [
+          0.0,
+          -180.0,
+          0.0
+        ]
+      }
+    },
+    "west": {
+      "parent": "thaumaturge:block/alembic_pane",
+      "transform": {
+        "origin": "center",
+        "rotation": [
+          0.0,
+          -270.0,
+          0.0
+        ]
+      }
+    }
+  },
+  "loader": "neoforge:composite"
+}

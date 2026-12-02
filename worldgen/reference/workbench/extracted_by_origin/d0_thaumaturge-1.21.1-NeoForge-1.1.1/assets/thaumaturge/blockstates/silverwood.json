@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "axis=x": {
+      "model": "thaumaturge:block/silverwood",
+      "x": 90,
+      "y": 90
+    },
+    "axis=y": {
+      "model": "thaumaturge:block/silverwood"
+    },
+    "axis=z": {
+      "model": "thaumaturge:block/silverwood",
+      "x": 90
+    }
+  }
+}

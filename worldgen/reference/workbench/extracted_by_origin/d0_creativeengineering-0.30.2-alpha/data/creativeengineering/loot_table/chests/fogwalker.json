@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "bonus_rolls": 0,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "creativeengineering:fogwalker_helmet"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "creativeengineering:fogwalker_chestplate"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "creativeengineering:fogwalker_leggings"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "creativeengineering:fogwalker_boots"
+        }
+      ]
+    }
+  ],
+  "random_sequence": "creativeengineering:chests/fogwalker"
+}

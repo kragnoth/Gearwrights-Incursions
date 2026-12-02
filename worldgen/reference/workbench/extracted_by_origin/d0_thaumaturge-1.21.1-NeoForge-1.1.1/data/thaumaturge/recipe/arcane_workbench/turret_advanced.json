@@ -1,0 +1,32 @@
+{
+  "type": "thaumaturge:arcane_workbench_shaped",
+  "crystals": [
+    {
+      "amount": 2,
+      "aspect": "thaumaturge:aer"
+    }
+  ],
+  "key": {
+    "M": {
+      "item": "thaumaturge:mind_biothaumic"
+    },
+    "P": {
+      "tag": "c:plates/iron"
+    },
+    "T": {
+      "item": "thaumaturge:turret_basic"
+    }
+  },
+  "pattern": [
+    "PMP",
+    "PTP"
+  ],
+  "research": {
+    "entry": "thaumaturge:advanced_turret"
+  },
+  "result": {
+    "count": 1,
+    "id": "thaumaturge:turret_advanced"
+  },
+  "vis": 150
+}

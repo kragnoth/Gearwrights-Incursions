@@ -1,0 +1,11 @@
+{
+  "type": "thaumaturge:dust_trigger_multiblock",
+  "blueprint": "thaumaturge:infusion_altar_ancient",
+  "research": {
+    "entry": "thaumaturge:infusion_ancient"
+  },
+  "result": {
+    "count": 1,
+    "id": "thaumaturge:infusion_matrix"
+  }
+}

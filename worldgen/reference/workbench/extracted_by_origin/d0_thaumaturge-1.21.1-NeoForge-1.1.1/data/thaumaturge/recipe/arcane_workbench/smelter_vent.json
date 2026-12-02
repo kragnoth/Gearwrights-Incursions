@@ -1,0 +1,35 @@
+{
+  "type": "thaumaturge:arcane_workbench_shaped",
+  "crystals": [
+    {
+      "aspect": "thaumaturge:aer"
+    }
+  ],
+  "key": {
+    "B": {
+      "tag": "c:plates/brass"
+    },
+    "C": {
+      "item": "thaumaturge:alchemical_construct"
+    },
+    "F": {
+      "item": "thaumaturge:filter"
+    },
+    "I": {
+      "tag": "c:plates/iron"
+    }
+  },
+  "pattern": [
+    "IBI",
+    "FCF",
+    "IBI"
+  ],
+  "research": {
+    "entry": "thaumaturge:improved_smelting_2"
+  },
+  "result": {
+    "count": 1,
+    "id": "thaumaturge:smelter_vent"
+  },
+  "vis": 150
+}

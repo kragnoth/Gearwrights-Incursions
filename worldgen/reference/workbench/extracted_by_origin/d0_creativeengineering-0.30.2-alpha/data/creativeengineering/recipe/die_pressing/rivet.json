@@ -1,0 +1,15 @@
+{
+  "type": "creativeengineering:die_pressing",
+  "die": {
+    "item": "creativeengineering:rivet_die"
+  },
+  "ingredient": {
+    "tag": "c:nuggets/iron"
+  },
+  "results": [
+    {
+      "id": "creativeengineering:rivet",
+      "count": 2
+    }
+  ]
+}

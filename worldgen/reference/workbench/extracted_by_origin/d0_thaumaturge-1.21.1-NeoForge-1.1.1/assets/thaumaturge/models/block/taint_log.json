@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "down": "thaumaturge:block/taint_log_top",
+    "east": "thaumaturge:block/taint_log_0",
+    "north": "thaumaturge:block/taint_log_0",
+    "particle": "thaumaturge:block/taint_log_top",
+    "south": "thaumaturge:block/taint_log_0",
+    "up": "thaumaturge:block/taint_log_top",
+    "west": "thaumaturge:block/taint_log_0"
+  }
+}

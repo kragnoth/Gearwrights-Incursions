@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:smithing_trim",
+  "addition": {
+    "tag": "thaumaturge:trim_materials"
+  },
+  "base": {
+    "tag": "thaumaturge:trimmable_armor"
+  },
+  "template": {
+    "item": "thaumaturge:occult_armor_trim_smithing_template"
+  }
+}

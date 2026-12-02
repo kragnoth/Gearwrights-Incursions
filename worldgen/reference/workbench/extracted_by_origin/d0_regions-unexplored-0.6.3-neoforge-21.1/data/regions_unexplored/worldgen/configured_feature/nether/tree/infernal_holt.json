@@ -1,0 +1,15 @@
+{
+  "type": "lithostitched:weighted_selector",
+  "config": {
+    "features": [
+      {
+        "feature": "regions_unexplored:nether/tree/brim_willow",
+        "placement": []
+      },
+      {
+        "feature": "regions_unexplored:nether/tree/tall_brim_willow",
+        "placement": []
+      }
+    ]
+  }
+}

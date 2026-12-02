@@ -1,0 +1,73 @@
+{
+  "type": "minecraft:disk",
+  "config": {
+    "half_height": 0,
+    "radius": {
+      "type": "minecraft:uniform",
+      "max_inclusive": 4,
+      "min_inclusive": 3
+    },
+    "state_provider": {
+      "fallback": {
+        "type": "minecraft:simple_state_provider",
+        "state": {
+          "Name": "minecraft:magma_block"
+        }
+      },
+      "rules": [
+        {
+          "if_true": {
+            "type": "minecraft:all_of",
+            "predicates": [
+              {
+                "type": "minecraft:not",
+                "predicate": {
+                  "type": "minecraft:solid",
+                  "offset": [
+                    0,
+                    1,
+                    0
+                  ]
+                }
+              },
+              {
+                "type": "lithostitched:random_chance",
+                "chance": 0.25
+              }
+            ]
+          },
+          "then": {
+            "type": "minecraft:simple_state_provider",
+            "state": {
+              "Name": "minecraft:lava",
+              "Properties": {
+                "level": "0"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "target": {
+      "type": "lithostitched:grid",
+      "allowed_count": 0,
+      "distance_between_points": 1,
+      "predicate": {
+        "type": "minecraft:not",
+        "predicate": {
+          "type": "minecraft:any_of",
+          "predicates": [
+            {
+              "type": "minecraft:solid"
+            },
+            {
+              "type": "minecraft:matching_blocks",
+              "blocks": "minecraft:lava"
+            }
+          ]
+        }
+      },
+      "radius": 1
+    }
+  }
+}

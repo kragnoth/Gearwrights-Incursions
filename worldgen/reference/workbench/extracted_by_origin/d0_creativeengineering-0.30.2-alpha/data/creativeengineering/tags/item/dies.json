@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "creativeengineering:rod_die",
+    "creativeengineering:gear_die",
+    "creativeengineering:casing_die",
+    "creativeengineering:rivet_die"
+  ]
+}

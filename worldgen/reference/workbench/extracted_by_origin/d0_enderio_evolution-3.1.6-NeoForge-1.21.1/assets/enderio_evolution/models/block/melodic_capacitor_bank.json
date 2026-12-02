@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "enderio_evolution:block/capacitor_bank/melodic_capacitor_bank"
+  }
+}

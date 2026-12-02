@@ -1,0 +1,14 @@
+{
+  "values": {
+    "thaumaturge:pillar_ancient": {
+      "cost": -0.1,
+      "cycle_time": -1,
+      "stability": -0.1
+    },
+    "thaumaturge:pillar_eldritch": {
+      "cost": 0.05,
+      "cycle_time": -3,
+      "stability": 0.2
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "type": "thaumaturge:crucible",
+  "aspects": [
+    {
+      "amount": 10,
+      "aspect": "thaumaturge:desiderium"
+    }
+  ],
+  "catalyst": {
+    "item": "thaumaturge:seal_blank"
+  },
+  "research": {
+    "entry": "thaumaturge:seal_collect"
+  },
+  "result": {
+    "count": 1,
+    "id": "thaumaturge:seal_pickup"
+  }
+}

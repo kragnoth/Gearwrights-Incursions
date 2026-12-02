@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "powered=false": {
+      "model": "thaumaturge:block/pressure_plate_silverwood"
+    },
+    "powered=true": {
+      "model": "thaumaturge:block/pressure_plate_silverwood_down"
+    }
+  }
+}

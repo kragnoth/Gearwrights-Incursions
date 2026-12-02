@@ -1,0 +1,157 @@
+{
+  "credit": "Kitbashed from Scorched Guns 2 parts by Ribs498 (GPL-3.0-or-later), modified by Kragnoth 2026-11",
+  "textures": {
+    "atlas": "creativeengineering:item/gun/pipe_pistol",
+    "particle": "creativeengineering:item/gun/pipe_pistol",
+    "pipe": "create:block/pipes",
+    "dark": "create:block/dark_metal_block",
+    "flint": "minecraft:item/flint"
+  },
+  "elements": [
+    {
+      "from": [
+        7.75,
+        4.8,
+        12.6
+      ],
+      "to": [
+        8.25,
+        5.8,
+        13.1
+      ],
+      "faces": {
+        "north": {
+          "texture": "#dark",
+          "uv": [
+            0,
+            0,
+            1,
+            2
+          ]
+        },
+        "south": {
+          "texture": "#dark",
+          "uv": [
+            0,
+            0,
+            1,
+            2
+          ]
+        },
+        "east": {
+          "texture": "#dark",
+          "uv": [
+            0,
+            0,
+            1,
+            2
+          ]
+        },
+        "west": {
+          "texture": "#dark",
+          "uv": [
+            0,
+            0,
+            1,
+            2
+          ]
+        },
+        "up": {
+          "texture": "#dark",
+          "uv": [
+            0,
+            0,
+            1,
+            2
+          ]
+        },
+        "down": {
+          "texture": "#dark",
+          "uv": [
+            0,
+            0,
+            1,
+            2
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        7.6,
+        5.4,
+        11.9
+      ],
+      "to": [
+        8.4,
+        6.3,
+        12.7
+      ],
+      "faces": {
+        "north": {
+          "texture": "#flint",
+          "uv": [
+            6,
+            5,
+            9,
+            8
+          ]
+        },
+        "south": {
+          "texture": "#flint",
+          "uv": [
+            6,
+            5,
+            9,
+            8
+          ]
+        },
+        "east": {
+          "texture": "#flint",
+          "uv": [
+            6,
+            5,
+            9,
+            8
+          ]
+        },
+        "west": {
+          "texture": "#flint",
+          "uv": [
+            6,
+            5,
+            9,
+            8
+          ]
+        },
+        "up": {
+          "texture": "#flint",
+          "uv": [
+            6,
+            5,
+            9,
+            8
+          ]
+        },
+        "down": {
+          "texture": "#flint",
+          "uv": [
+            6,
+            5,
+            9,
+            8
+          ]
+        }
+      },
+      "rotation": {
+        "angle": -22.5,
+        "axis": "x",
+        "origin": [
+          8,
+          5.8,
+          12.85
+        ]
+      }
+    }
+  ]
+}

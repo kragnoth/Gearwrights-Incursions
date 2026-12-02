@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "enderio_evolution:item/nugget/melodic_alloy_nugget"
+  }
+}

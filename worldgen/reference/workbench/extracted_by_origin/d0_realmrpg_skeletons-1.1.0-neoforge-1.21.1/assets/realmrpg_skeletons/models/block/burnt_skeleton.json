@@ -1,0 +1,9 @@
+{
+  "parent": "realmrpg_skeletons:custom/basic_skeleton",
+  "textures": {
+    "all": "realmrpg_skeletons:block/wither_skeleton_base",
+    "particle": "realmrpg_skeletons:block/wither_skeleton_base",
+    "0": "realmrpg_skeletons:block/burnt_skeleton"
+  },
+  "render_type": "cutout_mipped"
+}

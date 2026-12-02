@@ -1,0 +1,45 @@
+{
+  "multipart": [
+    {
+      "apply": {
+        "model": "creativeengineering:block/brass_campfire_stand"
+      }
+    },
+    {
+      "when": {
+        "fire": "campfire",
+        "lit": "true"
+      },
+      "apply": {
+        "model": "creativeengineering:block/stand_campfire"
+      }
+    },
+    {
+      "when": {
+        "fire": "campfire",
+        "lit": "false"
+      },
+      "apply": {
+        "model": "creativeengineering:block/stand_campfire_off"
+      }
+    },
+    {
+      "when": {
+        "fire": "soul",
+        "lit": "true"
+      },
+      "apply": {
+        "model": "creativeengineering:block/stand_soul_campfire"
+      }
+    },
+    {
+      "when": {
+        "fire": "soul",
+        "lit": "false"
+      },
+      "apply": {
+        "model": "creativeengineering:block/stand_campfire_off"
+      }
+    }
+  ]
+}

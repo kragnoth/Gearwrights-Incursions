@@ -1,0 +1,14 @@
+{
+  "values": [
+    "#c:storage_blocks/all_copper",
+    "#c:storage_blocks/silver",
+    "#c:storage_blocks/tin",
+    "#c:storage_blocks/spinel",
+    "#c:storage_blocks/necromium",
+    "#c:storage_blocks/raw_silver",
+    "#c:storage_blocks/raw_tin",
+    "#c:storage_blocks/zirconia",
+    "#c:storage_blocks/turquoise",
+    "#c:storage_blocks/charcoal"
+  ]
+}

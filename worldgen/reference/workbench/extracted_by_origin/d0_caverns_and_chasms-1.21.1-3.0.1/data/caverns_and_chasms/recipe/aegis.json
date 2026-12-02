@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "B": {
+      "tag": "c:storage_blocks/tin"
+    },
+    "I": {
+      "tag": "c:ingots/tin"
+    },
+    "L": {
+      "item": "minecraft:leather"
+    }
+  },
+  "pattern": [
+    "ILI",
+    "IBI",
+    " I "
+  ],
+  "result": {
+    "count": 1,
+    "id": "caverns_and_chasms:aegis"
+  }
+}

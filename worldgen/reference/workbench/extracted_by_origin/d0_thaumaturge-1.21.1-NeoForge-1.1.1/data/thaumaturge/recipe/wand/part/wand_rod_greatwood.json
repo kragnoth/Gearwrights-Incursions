@@ -1,0 +1,21 @@
+{
+  "type": "thaumaturge:arcane_workbench_shaped",
+  "crystals": [],
+  "key": {
+    "G": {
+      "tag": "thaumaturge:greatwood_logs"
+    }
+  },
+  "pattern": [
+    " G",
+    "G "
+  ],
+  "research": {
+    "entry": "thaumaturge:rod_greatwood"
+  },
+  "result": {
+    "count": 1,
+    "id": "thaumaturge:wand_rod_greatwood"
+  },
+  "vis": 3
+}

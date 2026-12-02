@@ -1,0 +1,14 @@
+{
+  "replace": false,
+  "values": [
+    "creativeengineering:pipe_pistol",
+    "creativeengineering:flintlock_pistol",
+    "creativeengineering:musket",
+    "creativeengineering:blunderbuss",
+    "creativeengineering:scrap_shotgun",
+    "creativeengineering:scrapwright_rig_helmet",
+    "creativeengineering:scrapwright_rig_chestplate",
+    "creativeengineering:scrapwright_rig_leggings",
+    "creativeengineering:scrapwright_rig_boots"
+  ]
+}

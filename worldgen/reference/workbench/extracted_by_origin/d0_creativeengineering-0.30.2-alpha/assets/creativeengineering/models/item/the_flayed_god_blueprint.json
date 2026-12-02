@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "creativeengineering:item/the_flayed_god_blueprint"
+  }
+}

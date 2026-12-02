@@ -1,0 +1,27 @@
+{
+  "type": "creativeengineering:distilling",
+  "input": {
+    "tag": "c:crude_oil",
+    "amount": 100
+  },
+  "fractions": [
+    {
+      "id": "creativeengineering:heavy_oil",
+      "amount": 20
+    },
+    {
+      "id": "creativeengineering:diesel",
+      "amount": 30
+    },
+    {
+      "id": "creativeengineering:kerosene",
+      "amount": 25
+    },
+    {
+      "id": "creativeengineering:gasoline",
+      "amount": 25
+    }
+  ],
+  "heat": 2,
+  "time": 100
+}

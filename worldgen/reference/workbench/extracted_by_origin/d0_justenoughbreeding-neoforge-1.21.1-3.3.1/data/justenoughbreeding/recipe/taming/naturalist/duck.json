@@ -1,0 +1,19 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "naturalist"
+    }
+  ],
+  "type": "justenoughbreeding:taming",
+  "mod": "naturalist",
+  "input_entity": "naturalist:duck",
+  "input_entity_nbt": {
+    "Age": -24000
+  },
+  "inputs": [
+    {
+      "tag": "naturalist:duck_food_items"
+    }
+  ]
+}

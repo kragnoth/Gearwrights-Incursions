@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "SLS",
+    "S S",
+    "L L"
+  ],
+  "key": {
+    "S": {
+      "tag": "c:plates/iron"
+    },
+    "L": {
+      "tag": "c:leathers"
+    }
+  },
+  "result": {
+    "id": "creativeengineering:scrapwright_rig_leggings",
+    "count": 1
+  }
+}

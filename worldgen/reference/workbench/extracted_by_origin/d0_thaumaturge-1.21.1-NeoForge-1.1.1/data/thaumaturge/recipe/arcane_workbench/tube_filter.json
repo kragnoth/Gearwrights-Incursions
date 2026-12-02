@@ -1,0 +1,20 @@
+{
+  "type": "thaumaturge:arcane_workbench_shapeless",
+  "crystals": [],
+  "ingredients": [
+    {
+      "item": "thaumaturge:tube"
+    },
+    {
+      "item": "thaumaturge:filter"
+    }
+  ],
+  "research": {
+    "entry": "thaumaturge:tubes"
+  },
+  "result": {
+    "count": 1,
+    "id": "thaumaturge:tube_filter"
+  },
+  "vis": 10
+}

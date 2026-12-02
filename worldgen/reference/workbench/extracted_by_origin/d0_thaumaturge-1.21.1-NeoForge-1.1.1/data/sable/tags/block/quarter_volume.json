@@ -1,0 +1,29 @@
+{
+  "values": [
+    "#thaumaturge:candles",
+    "thaumaturge:tube",
+    "thaumaturge:tube_valve",
+    "thaumaturge:tube_restrict",
+    "thaumaturge:tube_filter",
+    "thaumaturge:tube_oneway",
+    "thaumaturge:mana_pod",
+    "thaumaturge:vis_relay",
+    "thaumaturge:redstone_relay",
+    "thaumaturge:nitor_white",
+    "thaumaturge:nitor_orange",
+    "thaumaturge:nitor_magenta",
+    "thaumaturge:nitor_light_blue",
+    "thaumaturge:nitor_yellow",
+    "thaumaturge:nitor_lime",
+    "thaumaturge:nitor_pink",
+    "thaumaturge:nitor_gray",
+    "thaumaturge:nitor_light_gray",
+    "thaumaturge:nitor_cyan",
+    "thaumaturge:nitor_purple",
+    "thaumaturge:nitor_blue",
+    "thaumaturge:nitor_brown",
+    "thaumaturge:nitor_green",
+    "thaumaturge:nitor_red",
+    "thaumaturge:nitor_black"
+  ]
+}

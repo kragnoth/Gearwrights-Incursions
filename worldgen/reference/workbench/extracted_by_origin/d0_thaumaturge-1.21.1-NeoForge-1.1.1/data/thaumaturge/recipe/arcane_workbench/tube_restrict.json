@@ -1,0 +1,24 @@
+{
+  "type": "thaumaturge:arcane_workbench_shapeless",
+  "crystals": [
+    {
+      "aspect": "thaumaturge:terra"
+    }
+  ],
+  "ingredients": [
+    {
+      "item": "thaumaturge:tube"
+    },
+    {
+      "tag": "c:stones"
+    }
+  ],
+  "research": {
+    "entry": "thaumaturge:tubes"
+  },
+  "result": {
+    "count": 1,
+    "id": "thaumaturge:tube_restrict"
+  },
+  "vis": 10
+}

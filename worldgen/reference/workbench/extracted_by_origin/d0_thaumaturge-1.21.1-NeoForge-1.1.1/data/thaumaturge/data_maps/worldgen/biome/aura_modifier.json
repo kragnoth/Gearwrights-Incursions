@@ -1,0 +1,211 @@
+{
+  "values": {
+    "minecraft:badlands": {
+      "value": 0.33
+    },
+    "minecraft:bamboo_jungle": {
+      "value": 0.65
+    },
+    "minecraft:basalt_deltas": {
+      "value": 0.125
+    },
+    "minecraft:beach": {
+      "value": 0.3
+    },
+    "minecraft:birch_forest": {
+      "value": 0.5
+    },
+    "minecraft:cherry_grove": {
+      "value": 0.6
+    },
+    "minecraft:cold_ocean": {
+      "value": 0.33
+    },
+    "minecraft:crimson_forest": {
+      "value": 0.125
+    },
+    "minecraft:dark_forest": {
+      "value": 0.5
+    },
+    "minecraft:deep_cold_ocean": {
+      "value": 0.33
+    },
+    "minecraft:deep_dark": {
+      "value": 0.1
+    },
+    "minecraft:deep_frozen_ocean": {
+      "value": 0.3
+    },
+    "minecraft:deep_lukewarm_ocean": {
+      "value": 0.33
+    },
+    "minecraft:deep_ocean": {
+      "value": 0.33
+    },
+    "minecraft:desert": {
+      "value": 0.25
+    },
+    "minecraft:dripstone_caves": {
+      "value": 0.3
+    },
+    "minecraft:end_barrens": {
+      "value": 0.125
+    },
+    "minecraft:end_highlands": {
+      "value": 0.125
+    },
+    "minecraft:end_midlands": {
+      "value": 0.125
+    },
+    "minecraft:eroded_badlands": {
+      "value": 0.33
+    },
+    "minecraft:flower_forest": {
+      "value": 0.5
+    },
+    "minecraft:forest": {
+      "value": 0.5
+    },
+    "minecraft:frozen_ocean": {
+      "value": 0.3
+    },
+    "minecraft:frozen_peaks": {
+      "value": 0.275
+    },
+    "minecraft:frozen_river": {
+      "value": 0.35
+    },
+    "minecraft:grove": {
+      "value": 0.4
+    },
+    "minecraft:ice_spikes": {
+      "value": 0.25
+    },
+    "minecraft:jagged_peaks": {
+      "value": 0.3
+    },
+    "minecraft:jungle": {
+      "value": 0.6
+    },
+    "minecraft:lukewarm_ocean": {
+      "value": 0.33
+    },
+    "minecraft:lush_caves": {
+      "value": 0.5
+    },
+    "minecraft:mangrove_swamp": {
+      "value": 0.55
+    },
+    "minecraft:meadow": {
+      "value": 0.4
+    },
+    "minecraft:mushroom_fields": {
+      "value": 0.75
+    },
+    "minecraft:nether_wastes": {
+      "value": 0.125
+    },
+    "minecraft:ocean": {
+      "value": 0.33
+    },
+    "minecraft:old_growth_birch_forest": {
+      "value": 0.5
+    },
+    "minecraft:old_growth_pine_taiga": {
+      "value": 0.4
+    },
+    "minecraft:old_growth_spruce_taiga": {
+      "value": 0.4
+    },
+    "minecraft:plains": {
+      "value": 0.3
+    },
+    "minecraft:river": {
+      "value": 0.4
+    },
+    "minecraft:savanna": {
+      "value": 0.25
+    },
+    "minecraft:savanna_plateau": {
+      "value": 0.25
+    },
+    "minecraft:small_end_islands": {
+      "value": 0.125
+    },
+    "minecraft:snowy_beach": {
+      "value": 0.275
+    },
+    "minecraft:snowy_plains": {
+      "value": 0.275
+    },
+    "minecraft:snowy_slopes": {
+      "value": 0.275
+    },
+    "minecraft:snowy_taiga": {
+      "value": 0.35
+    },
+    "minecraft:soul_sand_valley": {
+      "value": 0.125
+    },
+    "minecraft:sparse_jungle": {
+      "value": 0.4
+    },
+    "minecraft:stony_peaks": {
+      "value": 0.3
+    },
+    "minecraft:stony_shore": {
+      "value": 0.3
+    },
+    "minecraft:sunflower_plains": {
+      "value": 0.3
+    },
+    "minecraft:swamp": {
+      "value": 0.5
+    },
+    "minecraft:taiga": {
+      "value": 0.4
+    },
+    "minecraft:the_end": {
+      "value": 0.125
+    },
+    "minecraft:the_void": {
+      "value": 0.0
+    },
+    "minecraft:warm_ocean": {
+      "value": 0.33
+    },
+    "minecraft:warped_forest": {
+      "value": 0.125
+    },
+    "minecraft:windswept_forest": {
+      "value": 0.4
+    },
+    "minecraft:windswept_gravelly_hills": {
+      "value": 0.3
+    },
+    "minecraft:windswept_hills": {
+      "value": 0.3
+    },
+    "minecraft:windswept_savanna": {
+      "value": 0.275
+    },
+    "minecraft:wooded_badlands": {
+      "value": 0.4
+    },
+    "thaumaturge:eerie": {
+      "value": 0.625
+    },
+    "thaumaturge:eldritch": {
+      "value": 0.458
+    },
+    "thaumaturge:magical_forest": {
+      "value": 0.625
+    },
+    "thaumaturge:magical_forest_caves": {
+      "value": 0.625
+    },
+    "thaumaturge:tainted_lands": {
+      "value": 0.45
+    }
+  }
+}

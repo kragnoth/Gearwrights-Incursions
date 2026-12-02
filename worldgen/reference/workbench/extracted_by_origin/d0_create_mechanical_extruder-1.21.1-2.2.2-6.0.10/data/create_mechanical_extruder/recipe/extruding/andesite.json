@@ -1,0 +1,24 @@
+{
+  "type": "create_mechanical_extruder:extruding",
+  "blockIngredients": {
+    "first": {
+      "blocks": "minecraft:water"
+    },
+    "second": {
+      "blocks": "minecraft:lava"
+    }
+  },
+  "requirements": [
+    {
+      "type": "mechanicals:min_y",
+      "value": 0
+    },
+    {
+      "type": "mechanicals:max_y",
+      "value": 60
+    }
+  ],
+  "result": {
+    "id": "minecraft:andesite"
+  }
+}

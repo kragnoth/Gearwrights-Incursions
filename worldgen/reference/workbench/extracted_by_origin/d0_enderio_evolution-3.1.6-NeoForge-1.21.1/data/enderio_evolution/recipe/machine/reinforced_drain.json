@@ -1,0 +1,27 @@
+{
+  "type": "enderio_evolution:machine_upgrade",
+  "category": "misc",
+  "key": {
+    "B": {
+      "item": "enderio:basic_capacitor"
+    },
+    "C": {
+      "item": "minecraft:bucket"
+    },
+    "D": {
+      "item": "enderio:drain"
+    },
+    "I": {
+      "item": "enderio_evolution:construction_alloy_ingot"
+    }
+  },
+  "pattern": [
+    " I ",
+    "CDC",
+    " B "
+  ],
+  "result": {
+    "count": 1,
+    "id": "enderio_evolution:reinforced_drain"
+  }
+}

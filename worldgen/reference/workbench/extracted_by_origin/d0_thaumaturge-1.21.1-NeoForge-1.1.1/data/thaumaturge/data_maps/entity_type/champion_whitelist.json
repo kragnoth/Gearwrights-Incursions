@@ -1,0 +1,23 @@
+{
+  "values": {
+    "minecraft:blaze": 0,
+    "minecraft:cave_spider": 0,
+    "minecraft:drowned": 0,
+    "minecraft:enderman": 0,
+    "minecraft:husk": 0,
+    "minecraft:skeleton": 0,
+    "minecraft:spider": 0,
+    "minecraft:witch": 1,
+    "minecraft:zombie": 0,
+    "minecraft:zombie_villager": 0,
+    "minecraft:zombified_piglin": 0,
+    "thaumaturge:brainy_drowned": 0,
+    "thaumaturge:brainy_husk": 0,
+    "thaumaturge:brainy_zombie": 0,
+    "thaumaturge:eldritch_crab": 0,
+    "thaumaturge:giant_brainy_zombie": 0,
+    "thaumaturge:inhabited_zombie": 3,
+    "thaumaturge:taintacle": 2,
+    "thaumaturge:taintacle_small": 2
+  }
+}

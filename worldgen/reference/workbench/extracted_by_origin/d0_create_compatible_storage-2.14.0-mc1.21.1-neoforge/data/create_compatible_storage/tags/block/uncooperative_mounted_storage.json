@@ -1,0 +1,168 @@
+{
+  "values": [
+    {
+      "id": "candlelight:sideboard",
+      "required": false
+    },
+    {
+      "id": "brewery:sideboard",
+      "required": false
+    },
+    {
+      "id": "meadow:pine_cabinet",
+      "required": false
+    },
+    {
+      "id": "meadow:pine_dresser",
+      "required": false
+    },
+    {
+      "id": "#create_compatible_storage:sd/drawers",
+      "required": false
+    },
+    {
+      "id": "#create_compatible_storage:sd/small_drawers",
+      "required": false
+    },
+    {
+      "id": "#create_compatible_storage:sd/drawers_with_books",
+      "required": false
+    },
+    {
+      "id": "#create_compatible_storage:sd/cabinet_variants",
+      "required": false
+    },
+    {
+      "id": "#create_compatible_storage:sd/glass_cabinets",
+      "required": false
+    },
+    {
+      "id": "#create_compatible_storage:sd/bookshelves_with_door",
+      "required": false
+    },
+    {
+      "id": "#create_compatible_storage:sd/drawers_with_door",
+      "required": false
+    },
+    {
+      "id": "#create_compatible_storage:sd/cabinets_with_countertops",
+      "required": false
+    },
+    {
+      "id": "#another_furniture:drawers",
+      "required": false
+    },
+    {
+      "id": "#create_compatible_storage:fr/storage_cabinets",
+      "required": false
+    },
+    {
+      "id": "#create_compatible_storage:fr/coolers",
+      "required": false
+    },
+    {
+      "id": "#create_compatible_storage:fr/drawers",
+      "required": false
+    },
+    {
+      "id": "#create_compatible_storage:fr/kitchen_drawers",
+      "required": false
+    },
+    {
+      "id": "#create_compatible_storage:fr/crates",
+      "required": false
+    },
+    {
+      "id": "#create_compatible_storage:fr/mailboxes",
+      "required": false
+    },
+    {
+      "id": "#create_compatible_storage:ldv/barrels",
+      "required": false
+    },
+    {
+      "id": "#create_compatible_storage:ldv/drawer",
+      "required": false
+    },
+    {
+      "id": "#create_compatible_storage:ldv/cabinet",
+      "required": false
+    },
+    {
+      "id": "#create_compatible_storage:ldv/storage_pot",
+      "required": false
+    },
+    {
+      "id": "#create_compatible_storage:ldbp/palm_cabinet",
+      "required": false
+    },
+    {
+      "id": "#create_compatible_storage:ldba/cabinets",
+      "required": false
+    },
+    {
+      "id": "#create_compatible_storage:ldba/drawer",
+      "required": false
+    },
+    {
+      "id": "#create_compatible_storage:ldbr/cabinets",
+      "required": false
+    },
+    {
+      "id": "#create_compatible_storage:ldbr/drawer",
+      "required": false
+    },
+    {
+      "id": "#create_compatible_storage:ldm/shelf",
+      "required": false
+    },
+    {
+      "id": "#create_compatible_storage:ldcl/cabinets",
+      "required": false
+    },
+    {
+      "id": "#create_compatible_storage:ldcl/drawers",
+      "required": false
+    },
+    {
+      "id": "#create_compatible_storage:ldf/cabinets",
+      "required": false
+    },
+    {
+      "id": "#create_compatible_storage:ldf/coffer",
+      "required": false
+    },
+    {
+      "id": "#handcrafted:desks",
+      "required": false
+    },
+    {
+      "id": "#handcrafted:nightstands",
+      "required": false
+    },
+    {
+      "id": "#handcrafted:counters",
+      "required": false
+    },
+    {
+      "id": "#handcrafted:cupboards",
+      "required": false
+    },
+    {
+      "id": "#handcrafted:drawers",
+      "required": false
+    },
+    {
+      "id": "#handcrafted:shelves",
+      "required": false
+    },
+    {
+      "id": "#handcrafted:side_tables",
+      "required": false
+    },
+    {
+      "id": "#chipped:barrel",
+      "required": false
+    }
+  ]
+}

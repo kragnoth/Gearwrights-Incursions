@@ -1,0 +1,95 @@
+{
+  "type": "create:sequenced_assembly",
+  "ingredient": {
+    "item": "creativeengineering:iron_barrel"
+  },
+  "loops": 1,
+  "results": [
+    {
+      "id": "creativeengineering:brass_air_rifle"
+    }
+  ],
+  "sequence": [
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "creativeengineering:incomplete_firearm"
+        },
+        {
+          "item": "create:fluid_pipe"
+        }
+      ],
+      "results": [
+        {
+          "id": "creativeengineering:incomplete_firearm"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "creativeengineering:incomplete_firearm"
+        },
+        {
+          "item": "creativeengineering:brass_mechanism"
+        }
+      ],
+      "results": [
+        {
+          "id": "creativeengineering:incomplete_firearm"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "creativeengineering:incomplete_firearm"
+        },
+        {
+          "item": "creativeengineering:gun_stock"
+        }
+      ],
+      "results": [
+        {
+          "id": "creativeengineering:incomplete_firearm"
+        }
+      ]
+    },
+    {
+      "type": "create:pressing",
+      "ingredients": [
+        {
+          "item": "creativeengineering:incomplete_firearm"
+        }
+      ],
+      "results": [
+        {
+          "id": "creativeengineering:incomplete_firearm"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "creativeengineering:incomplete_firearm"
+        },
+        {
+          "item": "creativeengineering:frontier_blueprint"
+        }
+      ],
+      "results": [
+        {
+          "id": "creativeengineering:incomplete_firearm"
+        }
+      ],
+      "keep_held_item": true
+    }
+  ],
+  "transitional_item": {
+    "id": "creativeengineering:incomplete_firearm"
+  }
+}

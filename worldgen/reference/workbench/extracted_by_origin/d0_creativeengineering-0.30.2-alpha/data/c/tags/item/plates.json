@@ -1,0 +1,7 @@
+{
+  "replace": false,
+  "values": [
+    "#c:plates/blister_steel",
+    "#c:plates/steel"
+  ]
+}

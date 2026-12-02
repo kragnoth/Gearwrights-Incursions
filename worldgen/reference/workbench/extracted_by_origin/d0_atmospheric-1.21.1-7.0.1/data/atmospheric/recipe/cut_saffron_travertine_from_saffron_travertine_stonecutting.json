@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "atmospheric:saffron_travertine"
+  },
+  "result": {
+    "count": 1,
+    "id": "atmospheric:cut_saffron_travertine"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "parent": "block/cross",
+  "textures": {
+    "cross": "environmental:block/dwarf_spruce_middle_redstone_torch_on"
+  }
+}

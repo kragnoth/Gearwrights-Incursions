@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "realmrpg_skeletons:block/crimson_tangled_skeleton"
+    },
+    "facing=east": {
+      "model": "realmrpg_skeletons:block/crimson_tangled_skeleton",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "realmrpg_skeletons:block/crimson_tangled_skeleton",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "realmrpg_skeletons:block/crimson_tangled_skeleton",
+      "y": 270
+    }
+  }
+}

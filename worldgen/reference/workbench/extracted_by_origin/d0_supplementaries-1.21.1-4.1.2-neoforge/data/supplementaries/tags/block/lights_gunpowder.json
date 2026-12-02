@@ -1,0 +1,23 @@
+{
+  "values": [
+    "#minecraft:fire",
+    "supplementaries:blaze_rod",
+    "minecraft:magma_block",
+    "minecraft:lava",
+    {
+      "id": "supplementaries:lumisene",
+      "fabric:load_conditions": [
+        {
+          "condition": "supplementaries:flag",
+          "flag": "lumisene"
+        }
+      ],
+      "neoforge:conditions": [
+        {
+          "type": "supplementaries:flag",
+          "flag": "lumisene"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,200 @@
+{
+  "values": {
+    "rusticdelight:bell_pepper_black": {
+      "can_villager_compost": true,
+      "chance": 0.65
+    },
+    "rusticdelight:bell_pepper_black_block": {
+      "can_villager_compost": true,
+      "chance": 0.65
+    },
+    "rusticdelight:bell_pepper_blue": {
+      "can_villager_compost": true,
+      "chance": 0.65
+    },
+    "rusticdelight:bell_pepper_blue_block": {
+      "can_villager_compost": true,
+      "chance": 0.65
+    },
+    "rusticdelight:bell_pepper_green": {
+      "can_villager_compost": true,
+      "chance": 0.65
+    },
+    "rusticdelight:bell_pepper_green_block": {
+      "can_villager_compost": true,
+      "chance": 0.65
+    },
+    "rusticdelight:bell_pepper_orange": {
+      "can_villager_compost": true,
+      "chance": 0.65
+    },
+    "rusticdelight:bell_pepper_orange_block": {
+      "can_villager_compost": true,
+      "chance": 0.65
+    },
+    "rusticdelight:bell_pepper_pink": {
+      "can_villager_compost": true,
+      "chance": 0.65
+    },
+    "rusticdelight:bell_pepper_pink_block": {
+      "can_villager_compost": true,
+      "chance": 0.65
+    },
+    "rusticdelight:bell_pepper_purple": {
+      "can_villager_compost": true,
+      "chance": 0.65
+    },
+    "rusticdelight:bell_pepper_purple_block": {
+      "can_villager_compost": true,
+      "chance": 0.65
+    },
+    "rusticdelight:bell_pepper_red": {
+      "can_villager_compost": true,
+      "chance": 0.65
+    },
+    "rusticdelight:bell_pepper_red_block": {
+      "can_villager_compost": true,
+      "chance": 0.65
+    },
+    "rusticdelight:bell_pepper_seeds": {
+      "can_villager_compost": true,
+      "chance": 0.3
+    },
+    "rusticdelight:bell_pepper_slice_black": {
+      "can_villager_compost": true,
+      "chance": 0.5
+    },
+    "rusticdelight:bell_pepper_slice_blue": {
+      "can_villager_compost": true,
+      "chance": 0.5
+    },
+    "rusticdelight:bell_pepper_slice_green": {
+      "can_villager_compost": true,
+      "chance": 0.5
+    },
+    "rusticdelight:bell_pepper_slice_orange": {
+      "can_villager_compost": true,
+      "chance": 0.5
+    },
+    "rusticdelight:bell_pepper_slice_pink": {
+      "can_villager_compost": true,
+      "chance": 0.5
+    },
+    "rusticdelight:bell_pepper_slice_purple": {
+      "can_villager_compost": true,
+      "chance": 0.5
+    },
+    "rusticdelight:bell_pepper_slice_red": {
+      "can_villager_compost": true,
+      "chance": 0.5
+    },
+    "rusticdelight:bell_pepper_slice_white": {
+      "can_villager_compost": true,
+      "chance": 0.5
+    },
+    "rusticdelight:bell_pepper_slice_yellow": {
+      "can_villager_compost": true,
+      "chance": 0.5
+    },
+    "rusticdelight:bell_pepper_white": {
+      "can_villager_compost": true,
+      "chance": 0.65
+    },
+    "rusticdelight:bell_pepper_white_block": {
+      "can_villager_compost": true,
+      "chance": 0.65
+    },
+    "rusticdelight:bell_pepper_yellow": {
+      "can_villager_compost": true,
+      "chance": 0.65
+    },
+    "rusticdelight:bell_pepper_yellow_block": {
+      "can_villager_compost": true,
+      "chance": 0.65
+    },
+    "rusticdelight:cherry_blossom_cheesecake": {
+      "can_villager_compost": true,
+      "chance": 1.0
+    },
+    "rusticdelight:cherry_blossom_cheesecake_slice": {
+      "can_villager_compost": true,
+      "chance": 0.85
+    },
+    "rusticdelight:cherry_blossom_cookie": {
+      "can_villager_compost": true,
+      "chance": 0.85
+    },
+    "rusticdelight:coffee_beans": {
+      "can_villager_compost": true,
+      "chance": 0.5
+    },
+    "rusticdelight:coffee_cheesecake": {
+      "can_villager_compost": true,
+      "chance": 1.0
+    },
+    "rusticdelight:coffee_cheesecake_slice": {
+      "can_villager_compost": true,
+      "chance": 0.85
+    },
+    "rusticdelight:coffee_cookie": {
+      "can_villager_compost": true,
+      "chance": 0.85
+    },
+    "rusticdelight:cotton_boll": {
+      "can_villager_compost": true,
+      "chance": 0.5
+    },
+    "rusticdelight:cotton_seeds": {
+      "can_villager_compost": true,
+      "chance": 0.3
+    },
+    "rusticdelight:dark_bell_pepper_seeds": {
+      "can_villager_compost": true,
+      "chance": 0.3
+    },
+    "rusticdelight:pale_bell_pepper_seeds": {
+      "can_villager_compost": true,
+      "chance": 0.3
+    },
+    "rusticdelight:potato_slices": {
+      "can_villager_compost": true,
+      "chance": 0.5
+    },
+    "rusticdelight:roasted_coffee_beans": {
+      "can_villager_compost": true,
+      "chance": 0.65
+    },
+    "rusticdelight:syrup_cheesecake": {
+      "can_villager_compost": true,
+      "chance": 1.0
+    },
+    "rusticdelight:syrup_cheesecake_slice": {
+      "can_villager_compost": true,
+      "chance": 0.85
+    },
+    "rusticdelight:syrup_cookie": {
+      "can_villager_compost": true,
+      "chance": 0.85
+    },
+    "rusticdelight:wild_bell_peppers": {
+      "can_villager_compost": true,
+      "chance": 0.65
+    },
+    "rusticdelight:wild_coffee": {
+      "can_villager_compost": true,
+      "chance": 0.65
+    },
+    "rusticdelight:wild_cotton": {
+      "can_villager_compost": true,
+      "chance": 0.65
+    },
+    "rusticdelight:wild_dark_bell_peppers": {
+      "can_villager_compost": true,
+      "chance": 0.65
+    },
+    "rusticdelight:wild_pale_bell_peppers": {
+      "can_villager_compost": true,
+      "chance": 0.65
+    }
+  }
+}

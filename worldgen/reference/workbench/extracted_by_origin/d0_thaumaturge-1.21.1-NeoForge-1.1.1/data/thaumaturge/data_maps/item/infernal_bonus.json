@@ -1,0 +1,172 @@
+{
+  "values": {
+    "#c:ores/cinnabar": [
+      {
+        "chance": 0.33,
+        "count": 2,
+        "items": "#c:nuggets/quicksilver"
+      }
+    ],
+    "#c:ores/copper": [
+      {
+        "chance": 0.33,
+        "count": 2,
+        "items": "#c:nuggets/copper"
+      }
+    ],
+    "#c:ores/gold": [
+      {
+        "chance": 0.33,
+        "count": 2,
+        "items": "#c:nuggets/gold"
+      }
+    ],
+    "#c:ores/iron": [
+      {
+        "chance": 0.33,
+        "count": 2,
+        "items": "#c:nuggets/iron"
+      }
+    ],
+    "#c:ores/lead": [
+      {
+        "chance": 0.33,
+        "count": 2,
+        "items": "#c:nuggets/lead"
+      }
+    ],
+    "#c:ores/quartz": [
+      {
+        "chance": 0.33,
+        "count": 2,
+        "items": "#c:nuggets/quartz"
+      }
+    ],
+    "#c:ores/silver": [
+      {
+        "chance": 0.33,
+        "count": 2,
+        "items": "#c:nuggets/silver"
+      }
+    ],
+    "#c:ores/tin": [
+      {
+        "chance": 0.33,
+        "count": 2,
+        "items": "#c:nuggets/tin"
+      }
+    ],
+    "#c:raw_materials/cinnabar": [
+      {
+        "chance": 0.33,
+        "count": 1,
+        "items": "#c:nuggets/quicksilver"
+      }
+    ],
+    "#c:raw_materials/copper": [
+      {
+        "chance": 0.33,
+        "count": 1,
+        "items": "#c:nuggets/copper"
+      }
+    ],
+    "#c:raw_materials/gold": [
+      {
+        "chance": 0.33,
+        "count": 1,
+        "items": "#c:nuggets/gold"
+      }
+    ],
+    "#c:raw_materials/iron": [
+      {
+        "chance": 0.33,
+        "count": 1,
+        "items": "#c:nuggets/iron"
+      }
+    ],
+    "#thaumaturge:rare_earth_chance_high": [
+      {
+        "chance": 0.025,
+        "count": 1,
+        "items": "thaumaturge:rare_earth"
+      }
+    ],
+    "#thaumaturge:rare_earth_chance_low": [
+      {
+        "chance": 0.01,
+        "count": 1,
+        "items": "thaumaturge:rare_earth"
+      }
+    ],
+    "#thaumaturge:rare_earth_chance_normal": [
+      {
+        "chance": 0.02,
+        "count": 1,
+        "items": "thaumaturge:rare_earth"
+      }
+    ],
+    "minecraft:beef": [
+      {
+        "chance": 0.33,
+        "count": 1,
+        "items": "thaumaturge:chunk_beef"
+      }
+    ],
+    "minecraft:chicken": [
+      {
+        "chance": 0.33,
+        "count": 1,
+        "items": "thaumaturge:chunk_chicken"
+      }
+    ],
+    "minecraft:cod": [
+      {
+        "chance": 0.33,
+        "count": 1,
+        "items": "thaumaturge:chunk_fish"
+      }
+    ],
+    "minecraft:mutton": [
+      {
+        "chance": 0.33,
+        "count": 1,
+        "items": "thaumaturge:chunk_mutton"
+      }
+    ],
+    "minecraft:porkchop": [
+      {
+        "chance": 0.33,
+        "count": 1,
+        "items": "thaumaturge:chunk_pork"
+      }
+    ],
+    "minecraft:pufferfish": [
+      {
+        "chance": 0.33,
+        "count": 1,
+        "items": "thaumaturge:chunk_fish"
+      }
+    ],
+    "minecraft:rabbit": [
+      {
+        "chance": 0.33,
+        "count": 1,
+        "items": "thaumaturge:chunk_rabbit"
+      }
+    ],
+    "minecraft:salmon": [
+      {
+        "chance": 0.33,
+        "count": 1,
+        "items": "thaumaturge:chunk_fish"
+      }
+    ],
+    "minecraft:tropical_fish": [
+      {
+        "chance": 0.33,
+        "count": 1,
+        "items": "thaumaturge:chunk_fish"
+      }
+    ]
+  }
+}

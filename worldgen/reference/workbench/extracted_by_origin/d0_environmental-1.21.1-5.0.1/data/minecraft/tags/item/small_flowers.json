@@ -1,0 +1,17 @@
+{
+  "values": [
+    "environmental:cartwheel",
+    "environmental:bluebell",
+    "environmental:violet",
+    "environmental:dianthus",
+    "environmental:red_lotus_flower",
+    "environmental:white_lotus_flower",
+    "environmental:tasselflower",
+    "environmental:yellow_hibiscus",
+    "environmental:orange_hibiscus",
+    "environmental:red_hibiscus",
+    "environmental:pink_hibiscus",
+    "environmental:magenta_hibiscus",
+    "environmental:purple_hibiscus"
+  ]
+}

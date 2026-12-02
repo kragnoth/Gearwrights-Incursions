@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "bonus_rolls": 0,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "creativeengineering:shroud_undersuit"
+        }
+      ]
+    }
+  ],
+  "random_sequence": "creativeengineering:chests/penumbra_shroud"
+}

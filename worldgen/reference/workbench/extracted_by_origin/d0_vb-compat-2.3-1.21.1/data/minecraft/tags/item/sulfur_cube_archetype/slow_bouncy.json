@@ -1,0 +1,1397 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "biomesoplenty:brimstone",
+      "required": false
+    },
+    {
+      "id": "biomesoplenty:brimstone_bricks",
+      "required": false
+    },
+    {
+      "id": "biomesoplenty:chiseled_brimstone_bricks",
+      "required": false
+    },
+    {
+      "id": "biomesoplenty:white_sandstone",
+      "required": false
+    },
+    {
+      "id": "biomesoplenty:cut_white_sandstone",
+      "required": false
+    },
+    {
+      "id": "biomesoplenty:chiseled_white_sandstone",
+      "required": false
+    },
+    {
+      "id": "biomesoplenty:smooth_white_sandstone",
+      "required": false
+    },
+    {
+      "id": "biomesoplenty:orange_sandstone",
+      "required": false
+    },
+    {
+      "id": "biomesoplenty:cut_orange_sandstone",
+      "required": false
+    },
+    {
+      "id": "biomesoplenty:chiseled_orange_sandstone",
+      "required": false
+    },
+    {
+      "id": "biomesoplenty:smooth_orange_sandstone",
+      "required": false
+    },
+    {
+      "id": "biomesoplenty:black_sandstone",
+      "required": false
+    },
+    {
+      "id": "biomesoplenty:cut_black_sandstone",
+      "required": false
+    },
+    {
+      "id": "biomesoplenty:rose_quartz_block",
+      "required": false
+    },
+    {
+      "id": "biomesoplenty:algal_end_stone",
+      "required": false
+    },
+    {
+      "id": "biomesoplenty:anomaly",
+      "required": false
+    },
+    {
+      "id": "biomesoplenty:thermal_calcite",
+      "required": false
+    },
+    {
+      "id": "biomesoplenty:unmapped_end_stone",
+      "required": false
+    },
+    {
+      "id": "biomesoplenty:null_block",
+      "required": false
+    },
+    {
+      "id": "biomesoplenty:null_end_stone",
+      "required": false
+    },
+    {
+      "id": "biomesoplenty:chiseled_black_sandstone",
+      "required": false
+    },
+    {
+      "id": "biomesoplenty:smooth_black_sandstone",
+      "required": false
+    },
+    {
+      "id": "biomeswevegone:black_sandstone",
+      "required": false
+    },
+    {
+      "id": "biomeswevegone:chiseled_black_sandstone",
+      "required": false
+    },
+    {
+      "id": "biomeswevegone:smooth_black_sandstone",
+      "required": false
+    },
+    {
+      "id": "biomeswevegone:cut_black_sandstone",
+      "required": false
+    },
+    {
+      "id": "biomeswevegone:white_sandstone",
+      "required": false
+    },
+    {
+      "id": "biomeswevegone:chiseled_white_sandstone",
+      "required": false
+    },
+    {
+      "id": "biomeswevegone:smooth_white_sandstone",
+      "required": false
+    },
+    {
+      "id": "biomeswevegone:cut_white_sandstone",
+      "required": false
+    },
+    {
+      "id": "biomeswevegone:blue_sandstone",
+      "required": false
+    },
+    {
+      "id": "biomeswevegone:chiseled_blue_sandstone",
+      "required": false
+    },
+    {
+      "id": "biomeswevegone:smooth_blue_sandstone",
+      "required": false
+    },
+    {
+      "id": "biomeswevegone:cut_blue_sandstone",
+      "required": false
+    },
+    {
+      "id": "biomeswevegone:purple_sandstone",
+      "required": false
+    },
+    {
+      "id": "biomeswevegone:chiseled_purple_sandstone",
+      "required": false
+    },
+    {
+      "id": "biomeswevegone:smooth_purple_sandstone",
+      "required": false
+    },
+    {
+      "id": "biomeswevegone:cut_purple_sandstone",
+      "required": false
+    },
+    {
+      "id": "biomeswevegone:pink_sandstone",
+      "required": false
+    },
+    {
+      "id": "biomeswevegone:chiseled_pink_sandstone",
+      "required": false
+    },
+    {
+      "id": "biomeswevegone:smooth_pink_sandstone",
+      "required": false
+    },
+    {
+      "id": "biomeswevegone:cut_pink_sandstone",
+      "required": false
+    },
+    {
+      "id": "biomeswevegone:windswept_sandstone",
+      "required": false
+    },
+    {
+      "id": "biomeswevegone:chiseled_windswept_sandstone",
+      "required": false
+    },
+    {
+      "id": "biomeswevegone:smooth_windswept_sandstone",
+      "required": false
+    },
+    {
+      "id": "biomeswevegone:cut_windswept_sandstone",
+      "required": false
+    },
+    {
+      "id": "biomeswevegone:windswept_sandstone_pillar",
+      "required": false
+    },
+    {
+      "id": "biomeswevegone:dacite",
+      "required": false
+    },
+    {
+      "id": "biomeswevegone:dacite_bricks",
+      "required": false
+    },
+    {
+      "id": "biomeswevegone:cracked_dacite_bricks",
+      "required": false
+    },
+    {
+      "id": "biomeswevegone:mossy_dacite_bricks",
+      "required": false
+    },
+    {
+      "id": "biomeswevegone:chiseled_dacite_bricks",
+      "required": false
+    },
+    {
+      "id": "biomeswevegone:dacite_cobblestone",
+      "required": false
+    },
+    {
+      "id": "biomeswevegone:dacite_pillar",
+      "required": false
+    },
+    {
+      "id": "biomeswevegone:dacite_tiles",
+      "required": false
+    },
+    {
+      "id": "biomeswevegone:podzol_dacite",
+      "required": false
+    },
+    {
+      "id": "biomeswevegone:overgrown_dacite",
+      "required": false
+    },
+    {
+      "id": "biomeswevegone:white_dacite",
+      "required": false
+    },
+    {
+      "id": "biomeswevegone:white_dacite_bricks",
+      "required": false
+    },
+    {
+      "id": "biomeswevegone:cracked_white_dacite_bricks",
+      "required": false
+    },
+    {
+      "id": "biomeswevegone:mossy_white_dacite_bricks",
+      "required": false
+    },
+    {
+      "id": "biomeswevegone:chiseled_white_dacite_bricks",
+      "required": false
+    },
+    {
+      "id": "biomeswevegone:white_dacite_cobblestone",
+      "required": false
+    },
+    {
+      "id": "biomeswevegone:white_dacite_tiles",
+      "required": false
+    },
+    {
+      "id": "biomeswevegone:white_podzol_dacite",
+      "required": false
+    },
+    {
+      "id": "biomeswevegone:white_dacite_pillar",
+      "required": false
+    },
+    {
+      "id": "biomeswevegone:white_overgrown_dacite",
+      "required": false
+    },
+    {
+      "id": "biomeswevegone:overgrown_stone",
+      "required": false
+    },
+    {
+      "id": "biomeswevegone:red_rock",
+      "required": false
+    },
+    {
+      "id": "biomeswevegone:cracked_red_rock_bricks",
+      "required": false
+    },
+    {
+      "id": "biomeswevegone:red_rock_bricks",
+      "required": false
+    },
+    {
+      "id": "biomeswevegone:chiseled_red_rock_bricks",
+      "required": false
+    },
+    {
+      "id": "biomeswevegone:mossy_red_rock_bricks",
+      "required": false
+    },
+    {
+      "id": "biomeswevegone:polished_red_rock",
+      "required": false
+    },
+    {
+      "id": "biomeswevegone:red_rock_tiles",
+      "required": false
+    },
+    {
+      "id": "biomeswevegone:mossy_stone",
+      "required": false
+    },
+    {
+      "id": "biomeswevegone:rocky_stone",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:deepslate_prismoss",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:prismoss",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:stone_grass_block",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:deepslate_grass_block",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:viridescent_nylium",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:deepslate_viridescent_nylium",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:chalk_grass_block",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:chalk",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:chalk_bricks",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:chalk_pillar",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:polished_chalk",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:argillite_grass_block",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:argillite",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:mossy_stone",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:brimsprout_nylium",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:cobalt_nylium",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:glistering_nylium",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:mycotoxic_moss",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:cobalt_obsidian",
+      "required": false
+    },
+    {
+      "id": "ecologics:seashell_block",
+      "required": false
+    },
+    {
+      "id": "ecologics:seashell_tiles",
+      "required": false
+    },
+    {
+      "id": "aether:holystone",
+      "required": false
+    },
+    {
+      "id": "aether:mossy_holystone",
+      "required": false
+    },
+    {
+      "id": "aether:icestone",
+      "required": false
+    },
+    {
+      "id": "aether:ambrosium_ore",
+      "required": false
+    },
+    {
+      "id": "aether:zanite_ore",
+      "required": false
+    },
+    {
+      "id": "aether:gravitite_ore",
+      "required": false
+    },
+    {
+      "id": "aether:holystone_bricks",
+      "required": false
+    },
+    {
+      "id": "aether:carved_stone",
+      "required": false
+    },
+    {
+      "id": "aether:angelic_stone",
+      "required": false
+    },
+    {
+      "id": "aether:light_angelic_stone",
+      "required": false
+    },
+    {
+      "id": "aether:pillar",
+      "required": false
+    },
+    {
+      "id": "aether:pillar_top",
+      "required": false
+    },
+    {
+      "id": "aether:hellfire_stone",
+      "required": false
+    },
+    {
+      "id": "aether:light_hellfire_stone",
+      "required": false
+    },
+    {
+      "id": "upgrade_aquatic:prismarine_rod_bundle",
+      "required": false
+    },
+    {
+      "id": "upgrade_aquatic:luminous_prismarine",
+      "required": false
+    },
+    {
+      "id": "upgrade_aquatic:prismarine_coralstone",
+      "required": false
+    },
+    {
+      "id": "upgrade_aquatic:chiseled_prismarine_coralstone",
+      "required": false
+    },
+    {
+      "id": "upgrade_aquatic:elder_prismarine_coralstone",
+      "required": false
+    },
+    {
+      "id": "upgrade_aquatic:chiseled_elder_prismarine_coralstone",
+      "required": false
+    },
+    {
+      "id": "upgrade_aquatic:tube_coralstone",
+      "required": false
+    },
+    {
+      "id": "upgrade_aquatic:chiseled_tube_coralstone",
+      "required": false
+    },
+    {
+      "id": "upgrade_aquatic:brain_coralstone",
+      "required": false
+    },
+    {
+      "id": "upgrade_aquatic:chiseled_brain_coralstone",
+      "required": false
+    },
+    {
+      "id": "upgrade_aquatic:bubble_coralstone",
+      "required": false
+    },
+    {
+      "id": "upgrade_aquatic:chiseled_bubble_coralstone",
+      "required": false
+    },
+    {
+      "id": "upgrade_aquatic:fire_coralstone",
+      "required": false
+    },
+    {
+      "id": "upgrade_aquatic:chiseled_fire_coralstone",
+      "required": false
+    },
+    {
+      "id": "upgrade_aquatic:horn_coralstone",
+      "required": false
+    },
+    {
+      "id": "upgrade_aquatic:chiseled_horn_coralstone",
+      "required": false
+    },
+    {
+      "id": "upgrade_aquatic:acan_coralstone",
+      "required": false
+    },
+    {
+      "id": "upgrade_aquatic:chiseled_acan_coralstone",
+      "required": false
+    },
+    {
+      "id": "upgrade_aquatic:finger_coralstone",
+      "required": false
+    },
+    {
+      "id": "upgrade_aquatic:chiseled_finger_coralstone",
+      "required": false
+    },
+    {
+      "id": "upgrade_aquatic:star_coralstone",
+      "required": false
+    },
+    {
+      "id": "upgrade_aquatic:chiseled_star_coralstone",
+      "required": false
+    },
+    {
+      "id": "upgrade_aquatic:moss_coralstone",
+      "required": false
+    },
+    {
+      "id": "upgrade_aquatic:chiseled_moss_coralstone",
+      "required": false
+    },
+    {
+      "id": "upgrade_aquatic:petal_coralstone",
+      "required": false
+    },
+    {
+      "id": "upgrade_aquatic:chiseled_petal_coralstone",
+      "required": false
+    },
+    {
+      "id": "upgrade_aquatic:rock_coralstone",
+      "required": false
+    },
+    {
+      "id": "upgrade_aquatic:chiseled_rock_coralstone",
+      "required": false
+    },
+    {
+      "id": "upgrade_aquatic:pillow_coralstone",
+      "required": false
+    },
+    {
+      "id": "upgrade_aquatic:chiseled_pillow_coralstone",
+      "required": false
+    },
+    {
+      "id": "upgrade_aquatic:silk_coralstone",
+      "required": false
+    },
+    {
+      "id": "upgrade_aquatic:chiseled_silk_coralstone",
+      "required": false
+    },
+    {
+      "id": "upgrade_aquatic:chrome_coralstone",
+      "required": false
+    },
+    {
+      "id": "upgrade_aquatic:chiseled_chrome_coralstone",
+      "required": false
+    },
+    {
+      "id": "upgrade_aquatic:embedded_ammonite",
+      "required": false
+    },
+    {
+      "id": "environmental:waxed_pinecone",
+      "required": false
+    },
+    {
+      "id": "environmental:pinecone",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:cobblestone_bricks",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:cobblestone_tiles",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:mossy_cobblestone_bricks",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:mossy_cobblestone_tiles",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:cobbled_deepslate_bricks",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:cobbled_deepslate_tiles",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:chiseled_polished_granite",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:granite_bricks",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:granite_pillar",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:granite_tiles",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:chiseled_polished_diorite",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:diorite_bricks",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:diorite_pillar",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:diorite_tiles",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:chiseled_polished_andesite",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:andesite_bricks",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:andesite_tiles",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:andesite_pillar",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:chiseled_calcite",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:calcite_pillar",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:calcite_bricks",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:chiseled_calcite_bricks",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:smooth_tuff",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:polished_tuff",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:tuff_bricks",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:chiseled_tuff_bricks",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:tuff_pillar",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:tuff_pillar",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:smooth_dripstone",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:polished_dripstone",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:dripstone_bricks",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:cracked_dripstone_bricks",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:chiseled_dripstone_bricks",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:dripstone_shingles",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:flooded_dripstone_shingles",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:chiseled_dripstone_shingles",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:sugilite",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:polished_sugilite",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:sugilite_bricks",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:chiseled_sugilite_bricks",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:sugilite_pillar",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:cylindrite",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:smooth_cylindrite",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:polished_cylindrite",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:cylindrite_bricks",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:chiseled_cylindrite_bricks",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:cylindrite_pillar",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:cylindrite_tin_ore",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:emerald_lamp",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:cassiterite",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:smooth_cassiterite",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:polished_cassiterite",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:cassiterite_bricks",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:chiseled_cassiterite_bricks",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:cassiterite_pillar",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:cassiterite_tin_ore",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:rhyolite",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:polished_rhyolite",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:rhyolite_bricks",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:chiseled_rhyolite_bricks",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:magmatic_rhyolite",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:polished_magmatic_rhyolite",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:magmatic_rhyolite_bricks",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:chiseled_magmatic_rhyolite_bricks",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:sanguine_block",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:sanguine_bricks",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:fortified_sanguine_tiles",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:basalt_bricks",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:chiseled_basalt_bricks",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:basalt_tiles",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:iron_bricks",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:chiseled_iron_bricks",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:tin_block",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:tin_bricks",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:chiseled_tin_bricks",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:tin_bulb",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:tinplate_block",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:tin_ore",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:deepslate_tin_ore",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:silver_block",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:silver_bricks",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:chiseled_silver_bricks",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:silver_ore",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:deepslate_silver_ore",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:lapis_bricks",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:lapis_pillar",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:lapis_lamp",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:spinel_block",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:spinel_bricks",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:spinel_pillar",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:spinel_lamp",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:spinel_ore",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:deepslate_spinel_ore",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:turquoise_block",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:turquoise_tiles",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:turquoise_pillar",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:turquoise_lamp",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:turquoise_ore",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:deepslate_turquoise_ore",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:zirconia_block",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:zirconia_lamp",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:amethyst_block",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:cut_amethyst",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:cut_amethyst_bricks",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:amethyst_lamp",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:diamond_lamp",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:quartz_lamp",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:copper_bricks",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:chiseled_copper_bricks",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:exposed_cooper_bricks",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:exposed_chiseled_copper_bricks",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:weathered_copper_bricks",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:weathered_chiseled_copper_bricks",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:oxidized_copper_bricks",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:oxidized_chiseled_copper_bricks",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:waxed_copper_bricks",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:waxed_chiseled_copper_bricks",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:waxed_exposed_cooper_bricks",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:waxed_exposed_chiseled_copper_bricks",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:waxed_weathered_copper_bricks",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:waxed_weathered_chiseled_copper_bricks",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:waxed_oxidized_copper_bricks",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:waxed_oxidized_chiseled_copper_bricks",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:rocky_dirt",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:flint_block",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:fragile_stone",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:fragile_deepslate_stone",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:echo_block",
+      "required": false
+    },
+    {
+      "id": "atmospheric:ivory_travertine",
+      "required": false
+    },
+    {
+      "id": "atmospheric:chiseled_ivory_travertine",
+      "required": false
+    },
+    {
+      "id": "atmospheric:cut_ivory_travertine",
+      "required": false
+    },
+    {
+      "id": "atmospheric:peach_travertine",
+      "required": false
+    },
+    {
+      "id": "atmospheric:chiseled_peach_travertine",
+      "required": false
+    },
+    {
+      "id": "atmospheric:cut_peach_travertine",
+      "required": false
+    },
+    {
+      "id": "atmospheric:persimmon_travertine",
+      "required": false
+    },
+    {
+      "id": "atmospheric:chiseled_persimmon_travertine",
+      "required": false
+    },
+    {
+      "id": "atmospheric:cut_persimmon_travertine",
+      "required": false
+    },
+    {
+      "id": "atmospheric:dolerite",
+      "required": false
+    },
+    {
+      "id": "atmospheric:polished_dolerite",
+      "required": false
+    },
+    {
+      "id": "atmospheric:arid_sandstone",
+      "required": false
+    },
+    {
+      "id": "atmospheric:chiseled_arid_sandstone",
+      "required": false
+    },
+    {
+      "id": "atmospheric:smooth_arid_sandstone",
+      "required": false
+    },
+    {
+      "id": "atmospheric:cut_arid_sandstone",
+      "required": false
+    },
+    {
+      "id": "atmospheric:red_arid_sandstone",
+      "required": false
+    },
+    {
+      "id": "atmospheric:chiseled_red_arid_sandstone",
+      "required": false
+    },
+    {
+      "id": "atmospheric:smooth_red_arid_sandstone",
+      "required": false
+    },
+    {
+      "id": "atmospheric:cut_red_arid_sandstone",
+      "required": false
+    },
+    {
+      "id": "atmospheric:carmine_block",
+      "required": false
+    },
+    {
+      "id": "atmospheric:carmine_shingles",
+      "required": false
+    },
+    {
+      "id": "atmospheric:chiseled_carmine_shingles",
+      "required": false
+    },
+    {
+      "id": "atmospheric:carmine_pavement",
+      "required": false
+    },
+    {
+      "id": "autumnity:snail_shell_block",
+      "required": false
+    },
+    {
+      "id": "autumnity:snail_shell_bricks",
+      "required": false
+    },
+    {
+      "id": "autumnity:chiseled_snail_shell_bricks",
+      "required": false
+    },
+    {
+      "id": "autumnity:snail_shell_tiles",
+      "required": false
+    },
+    {
+      "id": "twilightforest:etched_nagastone",
+      "required": false
+    },
+    {
+      "id": "twilightforest:cracked_etched_nagastone",
+      "required": false
+    },
+    {
+      "id": "twilightforest:mossy_etched_nagastone",
+      "required": false
+    },
+    {
+      "id": "twilightforest:nagastone_pillar",
+      "required": false
+    },
+    {
+      "id": "twilightforest:cracked_nagastone_pillar",
+      "required": false
+    },
+    {
+      "id": "twilightforest:mossy_nagastone_pillar",
+      "required": false
+    },
+    {
+      "id": "twilightforest:nagastone_head",
+      "required": false
+    },
+    {
+      "id": "twilightforest:nagastone",
+      "required": false
+    },
+    {
+      "id": "twilightforest:bold_stone_pillar",
+      "required": false
+    },
+    {
+      "id": "twilightforest:twisted_stone",
+      "required": false
+    },
+    {
+      "id": "twilightforest:terrorcotta_lines",
+      "required": false
+    },
+    {
+      "id": "twilightforest:terrorcotta_curves",
+      "required": false
+    },
+    {
+      "id": "twilightforest:terrorcotta_arcs",
+      "required": false
+    },
+    {
+      "id": "twilightforest:mazestone",
+      "required": false
+    },
+    {
+      "id": "twilightforest:mazestone_bricks",
+      "required": false
+    },
+    {
+      "id": "twilightforest:cracked_mazestone",
+      "required": false
+    },
+    {
+      "id": "twilightforest:mossy_mazestone",
+      "required": false
+    },
+    {
+      "id": "twilightforest:decorative_mazestone",
+      "required": false
+    },
+    {
+      "id": "twilightforest:underbrick",
+      "required": false
+    },
+    {
+      "id": "twilightforest:cracked_underbrick",
+      "required": false
+    },
+    {
+      "id": "twilightforest:mossy_underbrick",
+      "required": false
+    },
+    {
+      "id": "twilightforest:underbrick_floor",
+      "required": false
+    },
+    {
+      "id": "twilightforest:stronghold_shield",
+      "required": false
+    },
+    {
+      "id": "twilightforest:aurora_block",
+      "required": false
+    },
+    {
+      "id": "twilightforest:aurora_pillar",
+      "required": false
+    },
+    {
+      "id": "twilightforest:deadrock",
+      "required": false
+    },
+    {
+      "id": "twilightforest:cracked_deadrock",
+      "required": false
+    },
+    {
+      "id": "twilightforest:weathered_deadrock",
+      "required": false
+    },
+    {
+      "id": "twilightforest:castle_brick",
+      "required": false
+    },
+    {
+      "id": "twilightforest:worn_castle_brick",
+      "required": false
+    },
+    {
+      "id": "twilightforest:mossy_castle_brick",
+      "required": false
+    },
+    {
+      "id": "twilightforest:cracked_castle_brick",
+      "required": false
+    },
+    {
+      "id": "twilightforest:thick_castle_brick",
+      "required": false
+    },
+    {
+      "id": "twilightforest:castle_roof_tile",
+      "required": false
+    },
+    {
+      "id": "twilightforest:encased_castle_brick_pillar",
+      "required": false
+    },
+    {
+      "id": "twilightforest:encased_castle_brick_tile",
+      "required": false
+    },
+    {
+      "id": "twilightforest:bold_castle_brick_pillar",
+      "required": false
+    },
+    {
+      "id": "twilightforest:bold_castle_brick_tile",
+      "required": false
+    },
+    {
+      "id": "twilightforest:pink_castle_rune_brick",
+      "required": false
+    },
+    {
+      "id": "twilightforest:yellow_castle_rune_brick",
+      "required": false
+    },
+    {
+      "id": "twilightforest:blue_castle_rune_brick",
+      "required": false
+    },
+    {
+      "id": "twilightforest:violet_castle_rune_brick",
+      "required": false
+    },
+    {
+      "id": "twilightforest:carminite_block",
+      "required": false
+    },
+    {
+      "id": "twilightforest:trollstein",
+      "required": false
+    }
+  ]
+}

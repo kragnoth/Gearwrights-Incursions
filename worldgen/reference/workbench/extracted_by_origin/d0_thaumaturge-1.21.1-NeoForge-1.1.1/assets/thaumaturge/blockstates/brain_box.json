@@ -1,0 +1,30 @@
+{
+  "variants": {
+    "facing=down": {
+      "model": "thaumaturge:block/brain_box"
+    },
+    "facing=east": {
+      "model": "thaumaturge:block/brain_box",
+      "x": 90,
+      "y": 270
+    },
+    "facing=north": {
+      "model": "thaumaturge:block/brain_box",
+      "x": 90,
+      "y": 180
+    },
+    "facing=south": {
+      "model": "thaumaturge:block/brain_box",
+      "x": 90
+    },
+    "facing=up": {
+      "model": "thaumaturge:block/brain_box",
+      "x": 180
+    },
+    "facing=west": {
+      "model": "thaumaturge:block/brain_box",
+      "x": 90,
+      "y": 90
+    }
+  }
+}

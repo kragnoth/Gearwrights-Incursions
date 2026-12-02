@@ -1,0 +1,16 @@
+{
+  "values": [
+    "thaumaturge:stairs_ancient_tile",
+    "thaumaturge:stairs_ancient_rock",
+    "thaumaturge:stairs_eldritch_tile",
+    "thaumaturge:stairs_eldritch_rock",
+    "thaumaturge:stairs_eldritch_tile",
+    "thaumaturge:stairs_eldritch_rock",
+    "thaumaturge:stairs_greatwood",
+    "thaumaturge:stairs_silverwood",
+    "thaumaturge:stairs_arcane",
+    "thaumaturge:stairs_arcane_brick",
+    "thaumaturge:stairs_ancient",
+    "thaumaturge:stairs_eldritch"
+  ]
+}

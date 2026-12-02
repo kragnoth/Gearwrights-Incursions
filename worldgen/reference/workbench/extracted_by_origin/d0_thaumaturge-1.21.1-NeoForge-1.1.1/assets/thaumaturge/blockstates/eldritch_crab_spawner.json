@@ -1,0 +1,30 @@
+{
+  "variants": {
+    "facing=down": {
+      "model": "thaumaturge:block/eldritch_crab_spawner",
+      "x": 180
+    },
+    "facing=east": {
+      "model": "thaumaturge:block/eldritch_crab_spawner",
+      "x": 90,
+      "y": 90
+    },
+    "facing=north": {
+      "model": "thaumaturge:block/eldritch_crab_spawner",
+      "x": 90
+    },
+    "facing=south": {
+      "model": "thaumaturge:block/eldritch_crab_spawner",
+      "x": 90,
+      "y": 180
+    },
+    "facing=up": {
+      "model": "thaumaturge:block/eldritch_crab_spawner"
+    },
+    "facing=west": {
+      "model": "thaumaturge:block/eldritch_crab_spawner",
+      "x": 90,
+      "y": 270
+    }
+  }
+}

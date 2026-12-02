@@ -1,0 +1,63 @@
+{
+  "type": "create:sequenced_assembly",
+  "ingredient": {
+    "item": "creativeengineering:casing"
+  },
+  "loops": 1,
+  "results": [
+    {
+      "id": "creativeengineering:magnum_round",
+      "count": 2
+    }
+  ],
+  "sequence": [
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "creativeengineering:incomplete_cartridge"
+        },
+        {
+          "tag": "c:nuggets/copper"
+        }
+      ],
+      "results": [
+        {
+          "id": "creativeengineering:incomplete_cartridge"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "creativeengineering:incomplete_cartridge"
+        },
+        {
+          "item": "minecraft:gunpowder"
+        }
+      ],
+      "results": [
+        {
+          "id": "creativeengineering:incomplete_cartridge"
+        }
+      ]
+    },
+    {
+      "type": "create:pressing",
+      "ingredients": [
+        {
+          "item": "creativeengineering:incomplete_cartridge"
+        }
+      ],
+      "results": [
+        {
+          "id": "creativeengineering:incomplete_cartridge"
+        }
+      ]
+    }
+  ],
+  "transitional_item": {
+    "id": "creativeengineering:incomplete_cartridge"
+  }
+}

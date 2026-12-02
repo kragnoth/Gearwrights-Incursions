@@ -1,0 +1,124 @@
+{
+  "variants": {
+    "age=0,dynamic_tree_lift=0": {
+      "model": "thaumaturge:block/mana_pod_stage0"
+    },
+    "age=0,dynamic_tree_lift=1": {
+      "model": "thaumaturge:block/mana_pod_stage0_dynamic_tree_4"
+    },
+    "age=0,dynamic_tree_lift=2": {
+      "model": "thaumaturge:block/mana_pod_stage0_dynamic_tree_5"
+    },
+    "age=0,dynamic_tree_lift=3": {
+      "model": "thaumaturge:block/mana_pod_stage0_dynamic_tree_6"
+    },
+    "age=0,dynamic_tree_lift=4": {
+      "model": "thaumaturge:block/mana_pod_stage0_dynamic_tree_8"
+    },
+    "age=1,dynamic_tree_lift=0": {
+      "model": "thaumaturge:block/mana_pod_stage1"
+    },
+    "age=1,dynamic_tree_lift=1": {
+      "model": "thaumaturge:block/mana_pod_stage1_dynamic_tree_4"
+    },
+    "age=1,dynamic_tree_lift=2": {
+      "model": "thaumaturge:block/mana_pod_stage1_dynamic_tree_5"
+    },
+    "age=1,dynamic_tree_lift=3": {
+      "model": "thaumaturge:block/mana_pod_stage1_dynamic_tree_6"
+    },
+    "age=1,dynamic_tree_lift=4": {
+      "model": "thaumaturge:block/mana_pod_stage1_dynamic_tree_8"
+    },
+    "age=2,dynamic_tree_lift=0": {
+      "model": "thaumaturge:block/mana_pod_stage2"
+    },
+    "age=2,dynamic_tree_lift=1": {
+      "model": "thaumaturge:block/mana_pod_stage2_dynamic_tree_4"
+    },
+    "age=2,dynamic_tree_lift=2": {
+      "model": "thaumaturge:block/mana_pod_stage2_dynamic_tree_5"
+    },
+    "age=2,dynamic_tree_lift=3": {
+      "model": "thaumaturge:block/mana_pod_stage2_dynamic_tree_6"
+    },
+    "age=2,dynamic_tree_lift=4": {
+      "model": "thaumaturge:block/mana_pod_stage2_dynamic_tree_8"
+    },
+    "age=3,dynamic_tree_lift=0": {
+      "model": "thaumaturge:block/mana_pod_stage2"
+    },
+    "age=3,dynamic_tree_lift=1": {
+      "model": "thaumaturge:block/mana_pod_stage2_dynamic_tree_4"
+    },
+    "age=3,dynamic_tree_lift=2": {
+      "model": "thaumaturge:block/mana_pod_stage2_dynamic_tree_5"
+    },
+    "age=3,dynamic_tree_lift=3": {
+      "model": "thaumaturge:block/mana_pod_stage2_dynamic_tree_6"
+    },
+    "age=3,dynamic_tree_lift=4": {
+      "model": "thaumaturge:block/mana_pod_stage2_dynamic_tree_8"
+    },
+    "age=4,dynamic_tree_lift=0": {
+      "model": "thaumaturge:block/mana_pod_stage2"
+    },
+    "age=4,dynamic_tree_lift=1": {
+      "model": "thaumaturge:block/mana_pod_stage2_dynamic_tree_4"
+    },
+    "age=4,dynamic_tree_lift=2": {
+      "model": "thaumaturge:block/mana_pod_stage2_dynamic_tree_5"
+    },
+    "age=4,dynamic_tree_lift=3": {
+      "model": "thaumaturge:block/mana_pod_stage2_dynamic_tree_6"
+    },
+    "age=4,dynamic_tree_lift=4": {
+      "model": "thaumaturge:block/mana_pod_stage2_dynamic_tree_8"
+    },
+    "age=5,dynamic_tree_lift=0": {
+      "model": "thaumaturge:block/mana_pod_stage2"
+    },
+    "age=5,dynamic_tree_lift=1": {
+      "model": "thaumaturge:block/mana_pod_stage2_dynamic_tree_4"
+    },
+    "age=5,dynamic_tree_lift=2": {
+      "model": "thaumaturge:block/mana_pod_stage2_dynamic_tree_5"
+    },
+    "age=5,dynamic_tree_lift=3": {
+      "model": "thaumaturge:block/mana_pod_stage2_dynamic_tree_6"
+    },
+    "age=5,dynamic_tree_lift=4": {
+      "model": "thaumaturge:block/mana_pod_stage2_dynamic_tree_8"
+    },
+    "age=6,dynamic_tree_lift=0": {
+      "model": "thaumaturge:block/mana_pod_stage2"
+    },
+    "age=6,dynamic_tree_lift=1": {
+      "model": "thaumaturge:block/mana_pod_stage2_dynamic_tree_4"
+    },
+    "age=6,dynamic_tree_lift=2": {
+      "model": "thaumaturge:block/mana_pod_stage2_dynamic_tree_5"
+    },
+    "age=6,dynamic_tree_lift=3": {
+      "model": "thaumaturge:block/mana_pod_stage2_dynamic_tree_6"
+    },
+    "age=6,dynamic_tree_lift=4": {
+      "model": "thaumaturge:block/mana_pod_stage2_dynamic_tree_8"
+    },
+    "age=7,dynamic_tree_lift=0": {
+      "model": "thaumaturge:block/mana_pod_stage2"
+    },
+    "age=7,dynamic_tree_lift=1": {
+      "model": "thaumaturge:block/mana_pod_stage2_dynamic_tree_4"
+    },
+    "age=7,dynamic_tree_lift=2": {
+      "model": "thaumaturge:block/mana_pod_stage2_dynamic_tree_5"
+    },
+    "age=7,dynamic_tree_lift=3": {
+      "model": "thaumaturge:block/mana_pod_stage2_dynamic_tree_6"
+    },
+    "age=7,dynamic_tree_lift=4": {
+      "model": "thaumaturge:block/mana_pod_stage2_dynamic_tree_8"
+    }
+  }
+}

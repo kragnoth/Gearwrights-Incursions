@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "enabled=false": {
+      "model": "thaumaturge:block/condenser_off"
+    },
+    "enabled=true": {
+      "model": "thaumaturge:block/condenser"
+    }
+  }
+}

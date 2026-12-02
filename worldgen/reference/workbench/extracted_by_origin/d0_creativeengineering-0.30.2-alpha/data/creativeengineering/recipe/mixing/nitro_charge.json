@@ -1,0 +1,26 @@
+{
+  "type": "create:mixing",
+  "heat_requirement": "superheated",
+  "ingredients": [
+    {
+      "item": "minecraft:gunpowder"
+    },
+    {
+      "item": "minecraft:gunpowder"
+    },
+    {
+      "tag": "c:dusts/saltpeter"
+    },
+    {
+      "type": "neoforge:tag",
+      "tag": "c:kerosene",
+      "amount": 100
+    }
+  ],
+  "results": [
+    {
+      "id": "creativeengineering:nitro_charge",
+      "count": 2
+    }
+  ]
+}

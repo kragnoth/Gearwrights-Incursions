@@ -1,0 +1,706 @@
+{
+  "multipart": [
+    {
+      "apply": {
+        "model": "atmospheric:block/dragon_roots_top"
+      },
+      "when": {
+        "facing": "north",
+        "top": "roots"
+      }
+    },
+    {
+      "apply": {
+        "model": "atmospheric:block/dragon_roots_bottom"
+      },
+      "when": {
+        "bottom": "roots",
+        "facing": "north"
+      }
+    },
+    {
+      "apply": {
+        "model": "atmospheric:block/dragon_roots_top"
+      },
+      "when": {
+        "facing": "north",
+        "top": "fruit"
+      }
+    },
+    {
+      "apply": {
+        "model": "atmospheric:block/dragon_roots_bottom"
+      },
+      "when": {
+        "bottom": "fruit",
+        "facing": "north"
+      }
+    },
+    {
+      "apply": {
+        "model": "atmospheric:block/dragon_fruit_top"
+      },
+      "when": {
+        "facing": "north",
+        "top": "fruit"
+      }
+    },
+    {
+      "apply": {
+        "model": "atmospheric:block/dragon_fruit_bottom"
+      },
+      "when": {
+        "bottom": "fruit",
+        "facing": "north"
+      }
+    },
+    {
+      "apply": {
+        "model": "atmospheric:block/dragon_roots_top"
+      },
+      "when": {
+        "facing": "north",
+        "top": "flowering"
+      }
+    },
+    {
+      "apply": {
+        "model": "atmospheric:block/dragon_roots_bottom"
+      },
+      "when": {
+        "bottom": "flowering",
+        "facing": "north"
+      }
+    },
+    {
+      "apply": {
+        "model": "atmospheric:block/flowering_dragon_fruit_top"
+      },
+      "when": {
+        "facing": "north",
+        "top": "flowering"
+      }
+    },
+    {
+      "apply": {
+        "model": "atmospheric:block/flowering_dragon_fruit_bottom"
+      },
+      "when": {
+        "bottom": "flowering",
+        "facing": "north"
+      }
+    },
+    {
+      "apply": {
+        "model": "atmospheric:block/dragon_roots_top"
+      },
+      "when": {
+        "facing": "north",
+        "top": "ender"
+      }
+    },
+    {
+      "apply": {
+        "model": "atmospheric:block/dragon_roots_bottom"
+      },
+      "when": {
+        "bottom": "ender",
+        "facing": "north"
+      }
+    },
+    {
+      "apply": {
+        "model": "atmospheric:block/ender_dragon_fruit_top"
+      },
+      "when": {
+        "facing": "north",
+        "top": "ender"
+      }
+    },
+    {
+      "apply": {
+        "model": "atmospheric:block/ender_dragon_fruit_bottom"
+      },
+      "when": {
+        "bottom": "ender",
+        "facing": "north"
+      }
+    },
+    {
+      "apply": {
+        "model": "atmospheric:block/dragon_roots_top"
+      },
+      "when": {
+        "facing": "north",
+        "top": "flowering_ender"
+      }
+    },
+    {
+      "apply": {
+        "model": "atmospheric:block/dragon_roots_bottom"
+      },
+      "when": {
+        "bottom": "flowering_ender",
+        "facing": "north"
+      }
+    },
+    {
+      "apply": {
+        "model": "atmospheric:block/flowering_ender_dragon_fruit_top"
+      },
+      "when": {
+        "facing": "north",
+        "top": "flowering_ender"
+      }
+    },
+    {
+      "apply": {
+        "model": "atmospheric:block/flowering_ender_dragon_fruit_bottom"
+      },
+      "when": {
+        "bottom": "flowering_ender",
+        "facing": "north"
+      }
+    },
+    {
+      "apply": {
+        "model": "atmospheric:block/dragon_roots_top",
+        "y": 180
+      },
+      "when": {
+        "facing": "south",
+        "top": "roots"
+      }
+    },
+    {
+      "apply": {
+        "model": "atmospheric:block/dragon_roots_bottom",
+        "y": 180
+      },
+      "when": {
+        "bottom": "roots",
+        "facing": "south"
+      }
+    },
+    {
+      "apply": {
+        "model": "atmospheric:block/dragon_roots_top",
+        "y": 180
+      },
+      "when": {
+        "facing": "south",
+        "top": "fruit"
+      }
+    },
+    {
+      "apply": {
+        "model": "atmospheric:block/dragon_roots_bottom",
+        "y": 180
+      },
+      "when": {
+        "bottom": "fruit",
+        "facing": "south"
+      }
+    },
+    {
+      "apply": {
+        "model": "atmospheric:block/dragon_fruit_top",
+        "y": 180
+      },
+      "when": {
+        "facing": "south",
+        "top": "fruit"
+      }
+    },
+    {
+      "apply": {
+        "model": "atmospheric:block/dragon_fruit_bottom",
+        "y": 180
+      },
+      "when": {
+        "bottom": "fruit",
+        "facing": "south"
+      }
+    },
+    {
+      "apply": {
+        "model": "atmospheric:block/dragon_roots_top",
+        "y": 180
+      },
+      "when": {
+        "facing": "south",
+        "top": "flowering"
+      }
+    },
+    {
+      "apply": {
+        "model": "atmospheric:block/dragon_roots_bottom",
+        "y": 180
+      },
+      "when": {
+        "bottom": "flowering",
+        "facing": "south"
+      }
+    },
+    {
+      "apply": {
+        "model": "atmospheric:block/flowering_dragon_fruit_top",
+        "y": 180
+      },
+      "when": {
+        "facing": "south",
+        "top": "flowering"
+      }
+    },
+    {
+      "apply": {
+        "model": "atmospheric:block/flowering_dragon_fruit_bottom",
+        "y": 180
+      },
+      "when": {
+        "bottom": "flowering",
+        "facing": "south"
+      }
+    },
+    {
+      "apply": {
+        "model": "atmospheric:block/dragon_roots_top",
+        "y": 180
+      },
+      "when": {
+        "facing": "south",
+        "top": "ender"
+      }
+    },
+    {
+      "apply": {
+        "model": "atmospheric:block/dragon_roots_bottom",
+        "y": 180
+      },
+      "when": {
+        "bottom": "ender",
+        "facing": "south"
+      }
+    },
+    {
+      "apply": {
+        "model": "atmospheric:block/ender_dragon_fruit_top",
+        "y": 180
+      },
+      "when": {
+        "facing": "south",
+        "top": "ender"
+      }
+    },
+    {
+      "apply": {
+        "model": "atmospheric:block/ender_dragon_fruit_bottom",
+        "y": 180
+      },
+      "when": {
+        "bottom": "ender",
+        "facing": "south"
+      }
+    },
+    {
+      "apply": {
+        "model": "atmospheric:block/dragon_roots_top",
+        "y": 180
+      },
+      "when": {
+        "facing": "south",
+        "top": "flowering_ender"
+      }
+    },
+    {
+      "apply": {
+        "model": "atmospheric:block/dragon_roots_bottom",
+        "y": 180
+      },
+      "when": {
+        "bottom": "flowering_ender",
+        "facing": "south"
+      }
+    },
+    {
+      "apply": {
+        "model": "atmospheric:block/flowering_ender_dragon_fruit_top",
+        "y": 180
+      },
+      "when": {
+        "facing": "south",
+        "top": "flowering_ender"
+      }
+    },
+    {
+      "apply": {
+        "model": "atmospheric:block/flowering_ender_dragon_fruit_bottom",
+        "y": 180
+      },
+      "when": {
+        "bottom": "flowering_ender",
+        "facing": "south"
+      }
+    },
+    {
+      "apply": {
+        "model": "atmospheric:block/dragon_roots_top",
+        "y": 270
+      },
+      "when": {
+        "facing": "west",
+        "top": "roots"
+      }
+    },
+    {
+      "apply": {
+        "model": "atmospheric:block/dragon_roots_bottom",
+        "y": 270
+      },
+      "when": {
+        "bottom": "roots",
+        "facing": "west"
+      }
+    },
+    {
+      "apply": {
+        "model": "atmospheric:block/dragon_roots_top",
+        "y": 270
+      },
+      "when": {
+        "facing": "west",
+        "top": "fruit"
+      }
+    },
+    {
+      "apply": {
+        "model": "atmospheric:block/dragon_roots_bottom",
+        "y": 270
+      },
+      "when": {
+        "bottom": "fruit",
+        "facing": "west"
+      }
+    },
+    {
+      "apply": {
+        "model": "atmospheric:block/dragon_fruit_top",
+        "y": 270
+      },
+      "when": {
+        "facing": "west",
+        "top": "fruit"
+      }
+    },
+    {
+      "apply": {
+        "model": "atmospheric:block/dragon_fruit_bottom",
+        "y": 270
+      },
+      "when": {
+        "bottom": "fruit",
+        "facing": "west"
+      }
+    },
+    {
+      "apply": {
+        "model": "atmospheric:block/dragon_roots_top",
+        "y": 270
+      },
+      "when": {
+        "facing": "west",
+        "top": "flowering"
+      }
+    },
+    {
+      "apply": {
+        "model": "atmospheric:block/dragon_roots_bottom",
+        "y": 270
+      },
+      "when": {
+        "bottom": "flowering",
+        "facing": "west"
+      }
+    },
+    {
+      "apply": {
+        "model": "atmospheric:block/flowering_dragon_fruit_top",
+        "y": 270
+      },
+      "when": {
+        "facing": "west",
+        "top": "flowering"
+      }
+    },
+    {
+      "apply": {
+        "model": "atmospheric:block/flowering_dragon_fruit_bottom",
+        "y": 270
+      },
+      "when": {
+        "bottom": "flowering",
+        "facing": "west"
+      }
+    },
+    {
+      "apply": {
+        "model": "atmospheric:block/dragon_roots_top",
+        "y": 270
+      },
+      "when": {
+        "facing": "west",
+        "top": "ender"
+      }
+    },
+    {
+      "apply": {
+        "model": "atmospheric:block/dragon_roots_bottom",
+        "y": 270
+      },
+      "when": {
+        "bottom": "ender",
+        "facing": "west"
+      }
+    },
+    {
+      "apply": {
+        "model": "atmospheric:block/ender_dragon_fruit_top",
+        "y": 270
+      },
+      "when": {
+        "facing": "west",
+        "top": "ender"
+      }
+    },
+    {
+      "apply": {
+        "model": "atmospheric:block/ender_dragon_fruit_bottom",
+        "y": 270
+      },
+      "when": {
+        "bottom": "ender",
+        "facing": "west"
+      }
+    },
+    {
+      "apply": {
+        "model": "atmospheric:block/dragon_roots_top",
+        "y": 270
+      },
+      "when": {
+        "facing": "west",
+        "top": "flowering_ender"
+      }
+    },
+    {
+      "apply": {
+        "model": "atmospheric:block/dragon_roots_bottom",
+        "y": 270
+      },
+      "when": {
+        "bottom": "flowering_ender",
+        "facing": "west"
+      }
+    },
+    {
+      "apply": {
+        "model": "atmospheric:block/flowering_ender_dragon_fruit_top",
+        "y": 270
+      },
+      "when": {
+        "facing": "west",
+        "top": "flowering_ender"
+      }
+    },
+    {
+      "apply": {
+        "model": "atmospheric:block/flowering_ender_dragon_fruit_bottom",
+        "y": 270
+      },
+      "when": {
+        "bottom": "flowering_ender",
+        "facing": "west"
+      }
+    },
+    {
+      "apply": {
+        "model": "atmospheric:block/dragon_roots_top",
+        "y": 90
+      },
+      "when": {
+        "facing": "east",
+        "top": "roots"
+      }
+    },
+    {
+      "apply": {
+        "model": "atmospheric:block/dragon_roots_bottom",
+        "y": 90
+      },
+      "when": {
+        "bottom": "roots",
+        "facing": "east"
+      }
+    },
+    {
+      "apply": {
+        "model": "atmospheric:block/dragon_roots_top",
+        "y": 90
+      },
+      "when": {
+        "facing": "east",
+        "top": "fruit"
+      }
+    },
+    {
+      "apply": {
+        "model": "atmospheric:block/dragon_roots_bottom",
+        "y": 90
+      },
+      "when": {
+        "bottom": "fruit",
+        "facing": "east"
+      }
+    },
+    {
+      "apply": {
+        "model": "atmospheric:block/dragon_fruit_top",
+        "y": 90
+      },
+      "when": {
+        "facing": "east",
+        "top": "fruit"
+      }
+    },
+    {
+      "apply": {
+        "model": "atmospheric:block/dragon_fruit_bottom",
+        "y": 90
+      },
+      "when": {
+        "bottom": "fruit",
+        "facing": "east"
+      }
+    },
+    {
+      "apply": {
+        "model": "atmospheric:block/dragon_roots_top",
+        "y": 90
+      },
+      "when": {
+        "facing": "east",
+        "top": "flowering"
+      }
+    },
+    {
+      "apply": {
+        "model": "atmospheric:block/dragon_roots_bottom",
+        "y": 90
+      },
+      "when": {
+        "bottom": "flowering",
+        "facing": "east"
+      }
+    },
+    {
+      "apply": {
+        "model": "atmospheric:block/flowering_dragon_fruit_top",
+        "y": 90
+      },
+      "when": {
+        "facing": "east",
+        "top": "flowering"
+      }
+    },
+    {
+      "apply": {
+        "model": "atmospheric:block/flowering_dragon_fruit_bottom",
+        "y": 90
+      },
+      "when": {
+        "bottom": "flowering",
+        "facing": "east"
+      }
+    },
+    {
+      "apply": {
+        "model": "atmospheric:block/dragon_roots_top",
+        "y": 90
+      },
+      "when": {
+        "facing": "east",
+        "top": "ender"
+      }
+    },
+    {
+      "apply": {
+        "model": "atmospheric:block/dragon_roots_bottom",
+        "y": 90
+      },
+      "when": {
+        "bottom": "ender",
+        "facing": "east"
+      }
+    },
+    {
+      "apply": {
+        "model": "atmospheric:block/ender_dragon_fruit_top",
+        "y": 90
+      },
+      "when": {
+        "facing": "east",
+        "top": "ender"
+      }
+    },
+    {
+      "apply": {
+        "model": "atmospheric:block/ender_dragon_fruit_bottom",
+        "y": 90
+      },
+      "when": {
+        "bottom": "ender",
+        "facing": "east"
+      }
+    },
+    {
+      "apply": {
+        "model": "atmospheric:block/dragon_roots_top",
+        "y": 90
+      },
+      "when": {
+        "facing": "east",
+        "top": "flowering_ender"
+      }
+    },
+    {
+      "apply": {
+        "model": "atmospheric:block/dragon_roots_bottom",
+        "y": 90
+      },
+      "when": {
+        "bottom": "flowering_ender",
+        "facing": "east"
+      }
+    },
+    {
+      "apply": {
+        "model": "atmospheric:block/flowering_ender_dragon_fruit_top",
+        "y": 90
+      },
+      "when": {
+        "facing": "east",
+        "top": "flowering_ender"
+      }
+    },
+    {
+      "apply": {
+        "model": "atmospheric:block/flowering_ender_dragon_fruit_bottom",
+        "y": 90
+      },
+      "when": {
+        "bottom": "flowering_ender",
+        "facing": "east"
+      }
+    }
+  ]
+}

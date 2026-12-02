@@ -1,0 +1,8 @@
+{
+  "asset_id": "thaumaturge:arcane",
+  "decal": false,
+  "description": {
+    "translate": "trim_pattern.thaumaturge.arcane"
+  },
+  "template_item": "thaumaturge:arcane_armor_trim_smithing_template"
+}

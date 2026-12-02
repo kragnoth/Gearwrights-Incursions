@@ -1,0 +1,11 @@
+{
+  "type": "thaumaturge:dust_trigger_multiblock",
+  "blueprint": "thaumaturge:infernal_furnace",
+  "research": {
+    "entry": "thaumaturge:infernal_furnace"
+  },
+  "result": {
+    "count": 1,
+    "id": "thaumaturge:infernal_furnace"
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "type": "minecraft:tree",
+  "config": {
+    "decorators": [
+      {
+        "type": "thaumaturge:detached_leaf_pruner"
+      },
+      {
+        "type": "thaumaturge:scattered_flowers",
+        "flower": "thaumaturge:shimmerleaf"
+      }
+    ],
+    "dirt_provider": {
+      "type": "minecraft:simple_state_provider",
+      "state": {
+        "Name": "minecraft:dirt"
+      }
+    },
+    "foliage_placer": {
+      "type": "thaumaturge:leaf_cell_foliage_placer",
+      "offset": 0,
+      "radius": 0
+    },
+    "foliage_provider": {
+      "type": "minecraft:simple_state_provider",
+      "state": {
+        "Name": "thaumaturge:leaves_silverwood",
+        "Properties": {
+          "distance": "7",
+          "persistent": "false",
+          "waterlogged": "false"
+        }
+      }
+    },
+    "force_dirt": false,
+    "ignore_vines": true,
+    "minimum_size": {
+      "type": "minecraft:two_layers_feature_size",
+      "limit": 1,
+      "lower_size": 0,
+      "upper_size": 0
+    },
+    "trunk_placer": {
+      "type": "thaumaturge:silverwood_trunk_placer",
+      "base_height": 6,
+      "grow_nodes": false,
+      "height_rand_a": 2,
+      "height_rand_b": 0,
+      "keep_apart": false
+    },
+    "trunk_provider": {
+      "type": "minecraft:simple_state_provider",
+      "state": {
+        "Name": "thaumaturge:log_silverwood",
+        "Properties": {
+          "axis": "y"
+        }
+      }
+    }
+  }
+}

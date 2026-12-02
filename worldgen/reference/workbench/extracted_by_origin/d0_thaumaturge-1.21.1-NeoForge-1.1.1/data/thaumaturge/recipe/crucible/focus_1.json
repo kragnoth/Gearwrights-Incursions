@@ -1,0 +1,33 @@
+{
+  "type": "thaumaturge:crucible",
+  "aspects": [
+    {
+      "amount": 20,
+      "aspect": "thaumaturge:vitreus"
+    },
+    {
+      "amount": 10,
+      "aspect": "thaumaturge:praecantatio"
+    },
+    {
+      "amount": 5,
+      "aspect": "thaumaturge:auram"
+    }
+  ],
+  "catalyst": {
+    "type": "neoforge:components",
+    "components": {
+      "thaumaturge:crystal_aspect": {
+        "aspect": "thaumaturge:ordo"
+      }
+    },
+    "items": "thaumaturge:essentia_crystal"
+  },
+  "research": {
+    "entry": "thaumaturge:unlock_auromancy"
+  },
+  "result": {
+    "count": 1,
+    "id": "thaumaturge:focus_1"
+  }
+}

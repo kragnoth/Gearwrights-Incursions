@@ -1,0 +1,46 @@
+{
+  "type": "thaumaturge:infusion",
+  "aspects": [
+    {
+      "amount": 18,
+      "aspect": "thaumaturge:potentia"
+    },
+    {
+      "amount": 18,
+      "aspect": "thaumaturge:vacuos"
+    },
+    {
+      "amount": 18,
+      "aspect": "thaumaturge:alienis"
+    },
+    {
+      "amount": 18,
+      "aspect": "thaumaturge:auram"
+    }
+  ],
+  "catalyst": {
+    "item": "thaumaturge:wand_cap_void_inert"
+  },
+  "components": [
+    {
+      "item": "thaumaturge:salis_mundus"
+    },
+    {
+      "item": "thaumaturge:salis_mundus"
+    },
+    {
+      "item": "thaumaturge:salis_mundus"
+    },
+    {
+      "item": "thaumaturge:salis_mundus"
+    }
+  ],
+  "instability": 8,
+  "research": {
+    "entry": "thaumaturge:cap_void"
+  },
+  "result": {
+    "count": 1,
+    "id": "thaumaturge:wand_cap_void"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "#c:biodiesel",
+      "required": false
+    },
+    {
+      "id": "createdieselgenerators:biodiesel",
+      "required": false
+    },
+    {
+      "id": "immersiveengineering:biodiesel",
+      "required": false
+    },
+    {
+      "id": "tarbound:tar",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:vodka",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:brandy",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:whiskey",
+      "required": false
+    },
+    {
+      "id": "creativeengineering:applejack",
+      "required": false
+    }
+  ]
+}

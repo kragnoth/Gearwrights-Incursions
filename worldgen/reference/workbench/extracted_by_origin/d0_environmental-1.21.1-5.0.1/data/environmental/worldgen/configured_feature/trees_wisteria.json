@@ -1,0 +1,13 @@
+{
+  "type": "environmental:best_noises_selector",
+  "config": {
+    "blending": 0.6,
+    "features": [
+      "environmental:pink_wisteria_bees_002",
+      "environmental:blue_wisteria_bees_002",
+      "environmental:purple_wisteria_bees_002",
+      "environmental:white_wisteria_bees_002"
+    ],
+    "noise": "environmental:wisteria_color"
+  }
+}

@@ -1,0 +1,250 @@
+{
+  "values": {
+    "minecraft:badlands": [
+      "thaumaturge:ignis",
+      "thaumaturge:perditio"
+    ],
+    "minecraft:bamboo_jungle": [
+      "thaumaturge:terra",
+      "thaumaturge:aqua"
+    ],
+    "minecraft:basalt_deltas": [
+      "thaumaturge:ignis"
+    ],
+    "minecraft:beach": [
+      "thaumaturge:terra",
+      "thaumaturge:aqua"
+    ],
+    "minecraft:birch_forest": [
+      "thaumaturge:terra"
+    ],
+    "minecraft:cherry_grove": [
+      "thaumaturge:terra"
+    ],
+    "minecraft:cold_ocean": [
+      "thaumaturge:aqua",
+      "thaumaturge:ordo"
+    ],
+    "minecraft:crimson_forest": [
+      "thaumaturge:ignis"
+    ],
+    "minecraft:dark_forest": [
+      "thaumaturge:terra"
+    ],
+    "minecraft:deep_cold_ocean": [
+      "thaumaturge:aqua",
+      "thaumaturge:ordo"
+    ],
+    "minecraft:deep_dark": [
+      "thaumaturge:perditio"
+    ],
+    "minecraft:deep_frozen_ocean": [
+      "thaumaturge:aqua",
+      "thaumaturge:ordo"
+    ],
+    "minecraft:deep_lukewarm_ocean": [
+      "thaumaturge:aqua"
+    ],
+    "minecraft:deep_ocean": [
+      "thaumaturge:aqua"
+    ],
+    "minecraft:desert": [
+      "thaumaturge:ignis",
+      "thaumaturge:terra",
+      "thaumaturge:perditio"
+    ],
+    "minecraft:dripstone_caves": [
+      "thaumaturge:terra"
+    ],
+    "minecraft:end_barrens": [
+      "thaumaturge:aer",
+      "thaumaturge:perditio"
+    ],
+    "minecraft:end_highlands": [
+      "thaumaturge:aer",
+      "thaumaturge:perditio"
+    ],
+    "minecraft:end_midlands": [
+      "thaumaturge:aer",
+      "thaumaturge:perditio"
+    ],
+    "minecraft:eroded_badlands": [
+      "thaumaturge:ignis",
+      "thaumaturge:perditio"
+    ],
+    "minecraft:flower_forest": [
+      "thaumaturge:terra"
+    ],
+    "minecraft:forest": [
+      "thaumaturge:terra"
+    ],
+    "minecraft:frozen_ocean": [
+      "thaumaturge:aqua",
+      "thaumaturge:ordo"
+    ],
+    "minecraft:frozen_peaks": [
+      "thaumaturge:ordo"
+    ],
+    "minecraft:frozen_river": [
+      "thaumaturge:aqua",
+      "thaumaturge:ordo"
+    ],
+    "minecraft:grove": [
+      "thaumaturge:ordo"
+    ],
+    "minecraft:ice_spikes": [
+      "thaumaturge:ordo"
+    ],
+    "minecraft:jagged_peaks": [
+      "thaumaturge:aer"
+    ],
+    "minecraft:jungle": [
+      "thaumaturge:terra",
+      "thaumaturge:aqua"
+    ],
+    "minecraft:lukewarm_ocean": [
+      "thaumaturge:aqua"
+    ],
+    "minecraft:lush_caves": [
+      "thaumaturge:aqua",
+      "thaumaturge:terra"
+    ],
+    "minecraft:mangrove_swamp": [
+      "thaumaturge:perditio",
+      "thaumaturge:aqua"
+    ],
+    "minecraft:meadow": [
+      "thaumaturge:aer"
+    ],
+    "minecraft:mushroom_fields": [
+      "thaumaturge:ordo"
+    ],
+    "minecraft:nether_wastes": [
+      "thaumaturge:ignis"
+    ],
+    "minecraft:ocean": [
+      "thaumaturge:aqua"
+    ],
+    "minecraft:old_growth_birch_forest": [
+      "thaumaturge:terra"
+    ],
+    "minecraft:old_growth_pine_taiga": [
+      "thaumaturge:terra",
+      "thaumaturge:ordo"
+    ],
+    "minecraft:old_growth_spruce_taiga": [
+      "thaumaturge:terra",
+      "thaumaturge:ordo"
+    ],
+    "minecraft:plains": [
+      "thaumaturge:aer"
+    ],
+    "minecraft:river": [
+      "thaumaturge:aqua"
+    ],
+    "minecraft:savanna": [
+      "thaumaturge:aer",
+      "thaumaturge:ignis"
+    ],
+    "minecraft:savanna_plateau": [
+      "thaumaturge:aer",
+      "thaumaturge:ignis"
+    ],
+    "minecraft:small_end_islands": [
+      "thaumaturge:aer",
+      "thaumaturge:perditio"
+    ],
+    "minecraft:snowy_beach": [
+      "thaumaturge:ordo",
+      "thaumaturge:aqua"
+    ],
+    "minecraft:snowy_plains": [
+      "thaumaturge:ordo"
+    ],
+    "minecraft:snowy_slopes": [
+      "thaumaturge:ordo"
+    ],
+    "minecraft:snowy_taiga": [
+      "thaumaturge:terra",
+      "thaumaturge:ordo"
+    ],
+    "minecraft:soul_sand_valley": [
+      "thaumaturge:ignis",
+      "thaumaturge:perditio"
+    ],
+    "minecraft:sparse_jungle": [
+      "thaumaturge:terra",
+      "thaumaturge:perditio"
+    ],
+    "minecraft:stony_peaks": [
+      "thaumaturge:aer"
+    ],
+    "minecraft:stony_shore": [
+      "thaumaturge:terra",
+      "thaumaturge:aqua"
+    ],
+    "minecraft:sunflower_plains": [
+      "thaumaturge:aer"
+    ],
+    "minecraft:swamp": [
+      "thaumaturge:perditio",
+      "thaumaturge:aqua"
+    ],
+    "minecraft:taiga": [
+      "thaumaturge:terra",
+      "thaumaturge:ordo"
+    ],
+    "minecraft:the_end": [
+      "thaumaturge:aer",
+      "thaumaturge:perditio"
+    ],
+    "minecraft:the_void": [
+      "thaumaturge:perditio"
+    ],
+    "minecraft:warm_ocean": [
+      "thaumaturge:aqua"
+    ],
+    "minecraft:warped_forest": [
+      "thaumaturge:ignis",
+      "thaumaturge:perditio"
+    ],
+    "minecraft:windswept_forest": [
+      "thaumaturge:aer",
+      "thaumaturge:terra"
+    ],
+    "minecraft:windswept_gravelly_hills": [
+      "thaumaturge:aer"
+    ],
+    "minecraft:windswept_hills": [
+      "thaumaturge:aer"
+    ],
+    "minecraft:windswept_savanna": [
+      "thaumaturge:aer",
+      "thaumaturge:ignis"
+    ],
+    "minecraft:wooded_badlands": [
+      "thaumaturge:ignis",
+      "thaumaturge:terra"
+    ],
+    "thaumaturge:eerie": [
+      "thaumaturge:ordo",
+      "thaumaturge:ignis"
+    ],
+    "thaumaturge:eldritch": [
+      "thaumaturge:ordo",
+      "thaumaturge:ignis",
+      "thaumaturge:aer"
+    ],
+    "thaumaturge:magical_forest": [
+      "thaumaturge:ordo",
+      "thaumaturge:terra"
+    ],
+    "thaumaturge:magical_forest_caves": [
+      "thaumaturge:ordo",
+      "thaumaturge:terra"
+    ],
+    "thaumaturge:tainted_lands": [
+      "thaumaturge:perditio"
+    ]
+  }
+}

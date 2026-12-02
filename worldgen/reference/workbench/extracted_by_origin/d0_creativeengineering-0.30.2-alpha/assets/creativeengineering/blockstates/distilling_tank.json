@@ -1,0 +1,9 @@
+{
+  "multipart": [
+    {
+      "apply": {
+        "model": "creativeengineering:block/distilling_tank_body"
+      }
+    }
+  ]
+}

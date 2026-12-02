@@ -1,0 +1,23 @@
+{
+  "anvil_cost": 8,
+  "description": {
+    "translate": "enchantment.caverns_and_chasms.sky_set"
+  },
+  "effects": {
+    "caverns_and_chasms:can_place_midair": {}
+  },
+  "max_cost": {
+    "base": 50,
+    "per_level_above_first": 0
+  },
+  "max_level": 1,
+  "min_cost": {
+    "base": 25,
+    "per_level_above_first": 0
+  },
+  "slots": [
+    "legs"
+  ],
+  "supported_items": "#caverns_and_chasms:enchantable/toolbelt",
+  "weight": 1
+}

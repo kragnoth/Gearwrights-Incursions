@@ -1,0 +1,37 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "rusticdelight:config_boolean",
+      "settingId": "enable_bell_peppers"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "minecraft:bowl"
+    },
+    {
+      "tag": "c:foods/bell_pepper"
+    },
+    {
+      "tag": "c:foods/bell_pepper"
+    },
+    {
+      "tag": "c:foods/bell_pepper"
+    },
+    {
+      "tag": "c:foods/bell_pepper"
+    },
+    {
+      "tag": "c:foods/bell_pepper"
+    },
+    {
+      "tag": "c:foods/bell_pepper"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "rusticdelight:bell_pepper_soup"
+  }
+}

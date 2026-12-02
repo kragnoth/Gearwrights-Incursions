@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/block",
+  "children": {
+    "housing": {
+      "parent": "thaumaturge:block/centrifuge"
+    },
+    "spinner": {
+      "parent": "thaumaturge:block/centrifuge_spinner"
+    }
+  },
+  "loader": "neoforge:composite"
+}

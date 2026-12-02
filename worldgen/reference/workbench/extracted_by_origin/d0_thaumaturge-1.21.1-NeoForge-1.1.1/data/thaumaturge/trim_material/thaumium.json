@@ -1,0 +1,9 @@
+{
+  "asset_name": "thaumaturge_thaumium",
+  "description": {
+    "color": "#8A72C8",
+    "translate": "trim_material.thaumaturge.thaumium"
+  },
+  "ingredient": "thaumaturge:ingot_thaumium",
+  "item_model_index": 0.032
+}

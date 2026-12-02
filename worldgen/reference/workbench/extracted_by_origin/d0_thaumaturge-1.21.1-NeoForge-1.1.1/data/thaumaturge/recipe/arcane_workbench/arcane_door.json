@@ -1,0 +1,45 @@
+{
+  "type": "thaumaturge:arcane_workbench_shaped",
+  "crystals": [
+    {
+      "amount": 20,
+      "aspect": "thaumaturge:aqua"
+    },
+    {
+      "amount": 10,
+      "aspect": "thaumaturge:ordo"
+    },
+    {
+      "amount": 10,
+      "aspect": "thaumaturge:terra"
+    },
+    {
+      "amount": 5,
+      "aspect": "thaumaturge:ignis"
+    }
+  ],
+  "key": {
+    "B": {
+      "item": "thaumaturge:brain"
+    },
+    "D": {
+      "item": "thaumaturge:plank_greatwood"
+    },
+    "T": {
+      "item": "thaumaturge:ingot_thaumium"
+    }
+  },
+  "pattern": [
+    "TDT",
+    "DBD",
+    "TDT"
+  ],
+  "research": {
+    "entry": "thaumaturge:warded_arcana"
+  },
+  "result": {
+    "count": 1,
+    "id": "thaumaturge:arcane_door"
+  },
+  "vis": 45
+}

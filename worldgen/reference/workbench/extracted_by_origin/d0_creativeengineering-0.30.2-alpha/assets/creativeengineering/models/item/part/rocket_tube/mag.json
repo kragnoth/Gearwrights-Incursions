@@ -1,0 +1,154 @@
+{
+  "credit": "Kitbashed from Scorched Guns 2 parts by Ribs498 (GPL-3.0-or-later), modified by Kragnoth 2026-11",
+  "textures": {
+    "atlas": "creativeengineering:item/gun/rocket_tube",
+    "particle": "creativeengineering:item/gun/rocket_tube"
+  },
+  "elements": [
+    {
+      "from": [
+        3.75,
+        3.8226700000000005,
+        9.85233
+      ],
+      "to": [
+        7.75,
+        5.57267,
+        13.35233
+      ],
+      "rotation": {
+        "angle": 0,
+        "axis": "y",
+        "origin": [
+          8.0,
+          8.4,
+          9.05
+        ]
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            4.625,
+            3.75,
+            5.625,
+            4.1875
+          ],
+          "texture": "#atlas"
+        },
+        "east": {
+          "uv": [
+            5.6875,
+            3.75,
+            6.5625,
+            4.1875
+          ],
+          "texture": "#atlas"
+        },
+        "south": {
+          "uv": [
+            6.625,
+            3.75,
+            7.625,
+            4.1875
+          ],
+          "texture": "#atlas"
+        },
+        "west": {
+          "uv": [
+            7.6875,
+            3.75,
+            8.5625,
+            4.1875
+          ],
+          "texture": "#atlas"
+        },
+        "up": {
+          "uv": [
+            8.375,
+            0.875,
+            7.375,
+            0.0
+          ],
+          "texture": "#atlas"
+        },
+        "down": {
+          "uv": [
+            9.4375,
+            0.0,
+            8.4375,
+            0.875
+          ],
+          "texture": "#atlas"
+        }
+      }
+    },
+    {
+      "from": [
+        2.25,
+        4.69767,
+        9.85233
+      ],
+      "to": [
+        3.75,
+        4.69767,
+        13.35233
+      ],
+      "rotation": {
+        "angle": 0,
+        "axis": "y",
+        "origin": [
+          8.0,
+          8.4,
+          9.05
+        ]
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            6.875,
+            5.25,
+            7.25,
+            5.3125
+          ],
+          "texture": "#atlas"
+        },
+        "east": {
+          "uv": [
+            7.3125,
+            5.25,
+            8.1875,
+            5.3125
+          ],
+          "texture": "#atlas"
+        },
+        "south": {
+          "uv": [
+            8.25,
+            5.25,
+            8.625,
+            5.3125
+          ],
+          "texture": "#atlas"
+        },
+        "west": {
+          "uv": [
+            8.6875,
+            5.25,
+            9.5625,
+            5.3125
+          ],
+          "texture": "#atlas"
+        },
+        "up": {
+          "uv": [
+            9.875,
+            0.875,
+            9.5,
+            0.0
+          ],
+          "texture": "#atlas"
+        }
+      }
+    }
+  ]
+}

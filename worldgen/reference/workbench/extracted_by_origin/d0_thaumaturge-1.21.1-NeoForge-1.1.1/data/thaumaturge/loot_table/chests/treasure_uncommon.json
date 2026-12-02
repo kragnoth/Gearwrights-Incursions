@@ -1,0 +1,42 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "bonus_rolls": 0.0,
+      "entries": [
+        {
+          "type": "minecraft:empty",
+          "weight": 12
+        },
+        {
+          "type": "minecraft:item",
+          "name": "thaumaturge:loot_bag_uncommon",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "thaumaturge:amulet_mundane"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "thaumaturge:ring_mundane"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "thaumaturge:girdle_mundane"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "thaumaturge:curio_arcane",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "thaumaturge:curio_preserved"
+        }
+      ],
+      "rolls": 1.0
+    }
+  ],
+  "random_sequence": "thaumaturge:chests/treasure_uncommon"
+}
