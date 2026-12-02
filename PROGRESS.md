@@ -69,6 +69,10 @@ repo's data dir), `gen_i3` (needs the Windswept jar), `gen_i5` (Incision scrub),
 1. DONE (I-51): quests for new content - Thin Places (sites, researchers, the Convergence choice) and Salt and Vis
    (Thaumaturge). The "Thank you for playing Gearwright's Hollow" quest was already gone with the Hollow chapters.
 2. DONE (I-60): test checklist - the 'Incursions Playtest Checklist' Sheet (claude.ai artifact, 33 rows, P1-P3).
+**NEXT WIP (Kragnoth, 2026-12-02): integration processing + harder recipe chains.** Proper cross-mod processing
+   (ore/material lines that route through Create, CE, Thaumaturge, Neo Vitae, Tarbound, EnderIO instead of parallel
+   shortcuts) and longer, harder recipe chains for the key components. Builds on I-62's progression switches
+   (startup gh_progression_config.js, server_scripts/progression/). Kragnoth is working on it himself; stages 3-5 wait.
 3. Cleanup + branding: the I-48 leftover list, remaining Hollow texts, logo script title, CurseForge page draft,
    player-facing changelog, version scheme past 0.1.x Dev.
 4. Loose mechanics: Thaumaturge cultists replace the wither-skeleton stand-in, a Sanguine Rot trigger, uniques
