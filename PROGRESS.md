@@ -1246,3 +1246,20 @@ approval sheet first. Approved all but Thaumaturge brass (unified to Create's).
   lift .3). Same rank-mapping recolour as restyle.py. Script kept as worldgen/tools/textures/sweep_i74.py.
 - Skipped: titanium library textures, experience nuggets, neovitae corrupted_tiny_dust (tiny on purpose),
   cultivar:sulfur_dust (its own excalibur_style pack loads above kubejs), Thaumaturge brass ingot/nugget (unified).
+
+## Pass I-75 (2026-12-02) - modded ores sit on the pack's stone; client 0.2.11 Dev
+Quick asset sweep (Kragnoth: blocks/mobs heavily used in normal play that look jarring). Found only the ores out of
+place: Thaumaturge amber/cinnabar/quartz (stone), createpropulsion platinum and EnderIO Evolution silver (stone +
+deepslate) were flat textures on vanilla stone/deepslate. Building blocks (54 sampled: RU, Windswept, Environmental,
+Autumnity, Thaumaturge, Tarbound, CE, Rust & Rebar) and natural-spawn mobs (C&C, Windswept frostbiter, Thaumaturge
+pechs/taint crawler) are fine; V&V Murk/Verdant mildly cleaner-vanilla (no skeleton style to match); Thaumaturge firebat
+bright red (Nether, judgement call). Caveat: Excalibur packs not in the repo, compared against mod textures.
+- Fix (no Excalibur texture needed): the ores become layered models - base minecraft:block/stone|deepslate (so whatever
+  stone the resource packs give, Excalibur here) + a cutout overlay of the ore spots. Thaumaturge's deepslate ores were
+  already built that way; its stone ores now reuse its own ore_*_overlay textures. Platinum/silver overlays cut out
+  against vanilla stone/deepslate (1.21.1 client jar) at a colour-distance threshold of 12.
+- NEW kubejs/assets: thaumaturge/models/block/ore_{amber,cinnabar,quartz}.json; createpropulsion/models/block/
+  {,deepslate_}platinum_ore.json + textures/block/*_overlay.png; enderio_evolution/models/block/{,deepslate_}silver_ore
+  .json + textures/block/*_overlay.png. Block items inherit the models.
+- Note: the Caverns & Chasms ore overrides in kubejs/assets don't share one stone background (per-pixel mode agreed on
+  only 83/256), so Excalibur stone can't be rebuilt from them.
