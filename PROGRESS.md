@@ -1020,3 +1020,25 @@ don't connect to the slab under them -> full block under each wall.
 - Open: verify in game - `/place structure dying_world:nether_foundry` (columns reach netherrack/lava, kiln cage holds
   blazes, staff stay put), hold battlements connect, a hold no longer generates beside a foundry (new chunks only).
 
+
+## Pass I-62 (2026-12-02) - instance dump merged: Create-side progression for Thaumaturge / Neo Vitae / Tarbound, shared XP fluid; client 0.1.38 Dev
+Kragnoth sent an instance export (his private script work + a fresh extract_datapack_ref.py run). Modlist identical; config
+and kubejs/data identical to the repo. Taken:
+- NEW kubejs/server_scripts/progression/60_thaumaturge_create.js (Thaumaturge plates only from Create's press - thaumium
+  and void metal pressing added; Complex Mechanism takes a precision mechanism instead of the piston; iron/copper/gold/
+  lead/silver/tin clusters crush to 2 Create crushed raw ore), 61_neovitae_create.js (Sanguine Casing: brass plates for
+  iron ingots; Hellfire Forge: precision mechanisms for iron ingots), 62_tarbound_create.js (heated compacting 4 weakened
+  souls -> 1000 mB tar), unification/xp_fluids.js (CEI experience in #c:experience; EnderIO XP Juice <-> CEI 250:10 in
+  a mixer).
+- FIXED on the way in: the copied Complex Mechanism pattern ['M','TQT','M'] -> [' M ','TQT',' M '] and the Hellfire
+  Forge top row 'ii' -> 'i i' (rows must be the same width; the originals are 3 wide).
+- startup gh_progression_config.js: his three switches (sharedXpFluids, neoVitaeCasingNeedsBrass,
+  neoVitaeForgeNeedsPrecision) + the four the new scripts read but the config lacked (thaumPlatesNeedPress,
+  thaumComplexNeedsPrecision, thaumClustersCrushable, tarCompactedFromSouls), all true (his choice).
+- neovitae-server.toml [liquified_experience]: preferred_fluid = create_enchantment_industry:experience, mb_per_point 1
+  (his choice); also written to defaultconfigs/ (it is a SERVER config, seeded per world from there).
+- Not taken: the export lacks config/wastelandvision/.installed_examples (dotfile); kept, it stops Wasteland Vision
+  reinstalling the deleted occult_foundry vision.
+- worldgen/reference/datapack_workbench.zip replaced with his 2026-12-02 run (not in git; same mods).
+- Open: verify in game - JEI shows the new recipes (press: thaumium/void plates; arcane workbench complex mechanism;
+  crushing clusters; compacting tar; mixer XP conversions; casing/forge), Neo Vitae's experience array fills a CEI tank.

@@ -24,4 +24,15 @@ global.GH_PROGRESSION = {
     // --- Incursion alloys: Create's discontinued chromatic compound / shadow steel / refined radiance ----------
     incursionAlloys:         true,    // craftable (tar + superheated mixing, End and Nether steps) and used (seal, casings)
 
+    // --- Thaumaturge / Tarbound after Create --------------------------------------------------------------------
+    thaumPlatesNeedPress:        true,   // Thaumaturge plates: table recipes removed, Create presses them (thaumium + void metal added)
+    thaumComplexNeedsPrecision:  true,   // Complex Mechanism: precision mechanism instead of the piston
+    thaumClustersCrushable:      true,   // ore clusters crush into 2 Create crushed raw ore (iron/copper/gold/lead/silver/tin)
+    tarCompactedFromSouls:       true,   // heated compacting: 4 weakened souls -> 1000 mB tar
+
+    // --- Shared XP fluid / Neo Vitae ---------------------------------------------------------------------------
+    sharedXpFluids:              true,   // CEI experience joins #c:experience; EnderIO Juice <-> CEI conversion in a Create basin
+    neoVitaeCasingNeedsBrass:    true,   // Sanguine Casing: 3 brass plates instead of 3 iron ingots
+    neoVitaeForgeNeedsPrecision: true,   // Hellfire Forge: 2 Create precision mechanisms instead of 2 iron ingots
+
 }

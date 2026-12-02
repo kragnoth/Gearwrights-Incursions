@@ -177,12 +177,12 @@ evolution_upgrade_points = 300
 	#Leave empty to use Neo Vitae's own Liquified Experience.
 	#Set this if another mod in your pack provides the experience fluid you would rather use,
 	#for example 'industrialforegoing:essence'. Unknown ids fall back to Neo Vitae's fluid.
-	preferred_fluid = ""
+	preferred_fluid = "create_enchantment_industry:experience"
 	#Millibuckets of experience fluid produced per point of stored experience.
 	#Set this to match whichever mod provides the #c:experience fluid.
 	# Default: 20
 	# Range: 1 ~ 10000
-	mb_per_point = 20
+	mb_per_point = 1
 
 [sigil_of_necromancy]
 	#Maximum summons a single player may have alive at once. 0 removes the per-player limit.
