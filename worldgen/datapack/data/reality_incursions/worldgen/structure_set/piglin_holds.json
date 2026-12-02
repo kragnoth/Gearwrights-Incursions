@@ -9,6 +9,10 @@
     "type": "minecraft:random_spread",
     "spacing": 27,
     "separation": 6,
-    "salt": 1452089877
+    "salt": 1452089877,
+    "exclusion_zone": {
+      "other_set": "dying_world:nether_foundries",
+      "chunk_count": 10
+    }
   }
 }

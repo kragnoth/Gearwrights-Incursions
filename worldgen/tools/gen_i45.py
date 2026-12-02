@@ -89,8 +89,9 @@ def bastion():
         for z in range(S):
             if not (x < 2 or x > S - 3 or z < 2 or z > S - 3): continue
             for y in range(F + 1, F + 12): t.put(x, y, z, bb(r))
-            slab(t, x, F + 12, z, M("polished_blackstone_brick_slab"))
-            if (x in (0, S - 1) or z in (0, S - 1)) and (x + z) % 2 == 0: t.put(x, F + 13, z, M("polished_blackstone_brick_wall"))
+            if (x in (0, S - 1) or z in (0, S - 1)) and (x + z) % 2 == 0:   # battlement: full block under the wall (I-61)
+                t.put(x, F + 12, z, M("polished_blackstone_bricks")); t.put(x, F + 13, z, M("polished_blackstone_brick_wall"))
+            else: slab(t, x, F + 12, z, M("polished_blackstone_brick_slab"))
     for x in range(2, S - 2):
         for z in range(2, S - 2):
             for y in range(F + 1, F + 26): t.put(x, y, z, M("air"))
@@ -331,7 +332,8 @@ def main():
         "start_height": {"type": "minecraft:uniform", "min_inclusive": {"absolute": 14}, "max_inclusive": {"absolute": 30}},
         "max_distance_from_center": 112, "use_expansion_hack": False})
     w(RI / "worldgen/structure_set/piglin_holds.json", {"structures": [{"structure": f"{NSP}", "weight": 1}],
-        "placement": {"type": "minecraft:random_spread", "spacing": 27, "separation": 6, "salt": 1452089877}})
+        "placement": {"type": "minecraft:random_spread", "spacing": 27, "separation": 6, "salt": 1452089877,
+                      "exclusion_zone": {"other_set": "dying_world:nether_foundries", "chunk_count": 10}}})   # I-61: not beside a foundry
     w(RI / "loot_table/chests/piglin_hold_vault.json", {"type": "minecraft:chest", "pools": [
         {"rolls": 1, "entries": [it(M("netherite_upgrade_smithing_template"), 1)]},
         {"rolls": 1, "entries": [it(M("snout_armor_trim_smithing_template"), 3), it(M("rib_armor_trim_smithing_template"), 3),

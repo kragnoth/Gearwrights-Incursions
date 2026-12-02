@@ -63,7 +63,7 @@ PROGRESS_hollow.md for superseded scripts and the independent ones):
 9_14, 9_20, 9_19, 9_22, 9_16, 9_33, 9_76, 9_78, 9_82, 9_83, 9_91, 9_92, 9_93, 9_95, 8_9
 ```
 (`N` = `tools/gen_passN.py`; 9_96 retired in I-5), then the Incursions generators: `gen_i2` (needs the cog-and-cultivar
-repo's data dir), `gen_i3` (needs the Windswept jar), `gen_i5` (Incision scrub), `gen_i10` (pre-corruption settlements), `gen_i13` (living hamlets), `gen_i14` (active stations, no lore), `gen_i36` (Hollow system out), `gen_i37` (pre-Incursion landmarks), `gen_i39` (researchers + notes), `gen_i41` (chapel), `gen_i42` (minehead), `gen_i43` (place notes), `gen_i44` (living leftovers + id renames; generators after it must use the new ids), `gen_i45` (piglin hold), `gen_i49` (skill trees + ledger; gen_i40 retired - it edited the old skill_tree category), `gen_i51` (Thin Places + Salt and Vis quest chapters, faction advancements, structure tags), `gen_i52` (Relearning the Old Ways: Thaumaturgy chapter), `gen_i53` (Relearning the Old Ways: Vitaemancy chapter), `gen_i56` (placed villagers get their Offers), `gen_i59` (LAST: chest loot quality for Luck), then `python3 build.py data` from the root.
+repo's data dir), `gen_i3` (needs the Windswept jar), `gen_i5` (Incision scrub), `gen_i10` (pre-corruption settlements), `gen_i13` (living hamlets), `gen_i14` (active stations, no lore), `gen_i36` (Hollow system out), `gen_i37` (pre-Incursion landmarks), `gen_i39` (researchers + notes), `gen_i41` (chapel), `gen_i42` (minehead), `gen_i43` (place notes), `gen_i44` (living leftovers + id renames; generators after it must use the new ids), `gen_i45` (piglin hold), `gen_i49` (skill trees + ledger; gen_i40 retired - it edited the old skill_tree category), `gen_i51` (Thin Places + Salt and Vis quest chapters, faction advancements, structure tags), `gen_i52` (Relearning the Old Ways: Thaumaturgy chapter), `gen_i53` (Relearning the Old Ways: Vitaemancy chapter), `gen_i56` (placed villagers get their Offers), `gen_i61` (foundry raised to the ground + caged kiln; once - it skips raised pieces), `gen_i59` (LAST: chest loot quality for Luck), then `python3 build.py data` from the root.
 
 ## Roadmap (pencilled in 2026-12-01, Kragnoth away from his PC; passes that need no in-game testing)
 1. DONE (I-51): quests for new content - Thin Places (sites, researchers, the Convergence choice) and Salt and Vis
@@ -1006,3 +1006,17 @@ a chest rolls with the opener's Luck; none of ours had any).
   what to check, how to test (commands), notes. 33 rows; P1 = stability, trees, quest book, piglin hold.
 - Tar and Spirits: Votive Skull quest says any one mob head + a candle (the recipe takes one; it read as all six).
 - config/hallmarked-common.toml LuckFactor 0.15 -> 0.3 (each grade's weight x (1 + luck * 0.3 * luck_scaling)).
+
+## Pass I-61 (2026-12-01) - Nether foundry grounded, kiln caged, hold battlements; client 0.1.37 Dev
+Kragnoth (0.1.36 playtest): foundry spawns floating, fix it like the piglin hold; a free-range blaze spawner at the
+foundry (intentional: 9-18's Blaze Kiln) -> contain it; a piglin hold generated beside the foundry; hold battlement walls
+don't connect to the slab under them -> full block under each wall.
+- NEW `worldgen/tools/gen_i61.py` (regen order: after gen_i56, before gen_i59). Every dying_world:foundry/* template
+  raised 28: each support column continues 28 blocks down with its own base block (rest = structure void); start height
+  y 36-60 -> 8-30, so column feet are at or below the lava sea; decks y 48-70 (was 48-72). Kiln: iron-bar cage round
+  the 5x5 plinth (3 high, connections set), air inside, nether-brick lid; spawner kept.
+- gen_i45: battlement walls (68) stand on polished blackstone bricks instead of the slab walk; set piglin_holds gets
+  exclusion_zone dying_world:nether_foundries, 10 chunks (separate structures, they could overlap before).
+- Open: verify in game - `/place structure dying_world:nether_foundry` (columns reach netherrack/lava, kiln cage holds
+  blazes, staff stay put), hold battlements connect, a hold no longer generates beside a foundry (new chunks only).
+
