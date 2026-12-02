@@ -472,7 +472,7 @@
 	quest.679E22B36236EB13.quest_desc: ["Reach the pool from further away."]
 	quest.1EB49F9792831E37.title: "Votive Skull"
 	quest.1EB49F9792831E37.quest_subtitle: "Every head"
-	quest.1EB49F9792831E37.quest_desc: ["Skeleton, wither skeleton, zombie, creeper, piglin and dragon. An offering worth making."]
+	quest.1EB49F9792831E37.quest_desc: ["Any one mob head (skeleton, wither skeleton, zombie, creeper, piglin or dragon) and a candle. An offering worth making."]
 	chapter.1596DA5CED2F4715.title: "Ender Engineering"
 	chapter.1596DA5CED2F4715.chapter_subtitle: ["EnderIO and EnderIO Evolution"]
 	quest.6820D6A44DE1E5E0.title: "Grains of Infinity"

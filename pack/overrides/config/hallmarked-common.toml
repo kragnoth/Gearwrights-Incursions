@@ -20,7 +20,7 @@
 	#(1 + luck * LuckFactor * luck_scaling); luck_scaling is set per grade (negative for Shoddy).
 	# Default: 0.15
 	# Range: 0.0 ~ 10.0
-	LuckFactor = 0.15
+	LuckFactor = 0.3
 	#If true, equipment mobs spawn with is graded (and may get a quality) when they enter the world,
 	#using the grades' "mob" weights. Mobs fight with those stats, and drop graded gear.
 	MobEquipment = true

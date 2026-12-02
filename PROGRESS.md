@@ -68,7 +68,7 @@ repo's data dir), `gen_i3` (needs the Windswept jar), `gen_i5` (Incision scrub),
 ## Roadmap (pencilled in 2026-12-01, Kragnoth away from his PC; passes that need no in-game testing)
 1. DONE (I-51): quests for new content - Thin Places (sites, researchers, the Convergence choice) and Salt and Vis
    (Thaumaturge). The "Thank you for playing Gearwright's Hollow" quest was already gone with the Hollow chapters.
-2. Test checklist: every open "verify in game" item here as a Pass/Fail Sheet for Kragnoth's next session.
+2. DONE (I-60): test checklist - the 'Incursions Playtest Checklist' Sheet (claude.ai artifact, 33 rows, P1-P3).
 3. Cleanup + branding: the I-48 leftover list, remaining Hollow texts, logo script title, CurseForge page draft,
    player-facing changelog, version scheme past 0.1.x Dev.
 4. Loose mechanics: Thaumaturge cultists replace the wither-skeleton stand-in, a Sanguine Rot trigger, uniques
@@ -999,3 +999,10 @@ a chest rolls with the opener's Luck; none of ours had any).
   sticks, dirt, gravel, paper, coal, ...) and empty entries -> -1; existing qualities untouched.
   114 tables, 105 changed, 1446 entries.
 - Not touched: notes/archaeology/entity tables, other mods' chests (NeoVitae's dungeons already use quality).
+
+## Pass I-60 (2026-12-01) - playtest checklist; Votive Skull text; Hallmarked LuckFactor 0.3; client 0.1.36 Dev
+- Roadmap stage 2: every open "verify in game" item (I-2 to I-59, still relevant after the Hollow removal) is a row in
+  the 'Incursions Playtest Checklist' Sheet: Result dropdown (Not tested/Pass/Fail/Partly), priority P1-P3, area, pass,
+  what to check, how to test (commands), notes. 33 rows; P1 = stability, trees, quest book, piglin hold.
+- Tar and Spirits: Votive Skull quest says any one mob head + a candle (the recipe takes one; it read as all six).
+- config/hallmarked-common.toml LuckFactor 0.15 -> 0.3 (each grade's weight x (1 + luck * 0.3 * luck_scaling)).
