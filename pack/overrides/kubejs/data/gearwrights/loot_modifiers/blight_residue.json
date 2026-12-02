@@ -1,0 +1,26 @@
+{
+  "type": "neoforge:add_table",
+  "conditions": [
+    {
+      "condition": "minecraft:damage_source_properties",
+      "predicate": {
+        "tags": [
+          {
+            "id": "gearwrights:blight_grinder",
+            "expected": true
+          }
+        ]
+      }
+    },
+    {
+      "condition": "minecraft:entity_properties",
+      "entity": "this",
+      "predicate": {
+        "effects": {
+          "blightworks:blighted": {}
+        }
+      }
+    }
+  ],
+  "table": "gearwrights:blight/residue"
+}

@@ -38,5 +38,6 @@ global.GH_PROGRESSION = {
     // --- Cross-mod processing (additive: no recipe removed) -----------------------------------------------------
     cropFuels:                   true,   // carrots/rice/melon ferment to fuel, Cultivar seed meal -> plant oil, Neo Vitae plant oil, FD compost
     tinSilverUses:               true,   // tin solder electron tubes, tin circuit boards, silver contact connectors
+    blightResidue:               true,   // Blightworks grinder kills of blighted mobs -> Blight Residue: tar souls / Spiritus / EnderIO SAG
 
 }

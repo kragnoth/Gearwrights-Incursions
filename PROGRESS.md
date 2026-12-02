@@ -63,7 +63,7 @@ PROGRESS_hollow.md for superseded scripts and the independent ones):
 9_14, 9_20, 9_19, 9_22, 9_16, 9_33, 9_76, 9_78, 9_82, 9_83, 9_91, 9_92, 9_93, 9_95, 8_9
 ```
 (`N` = `tools/gen_passN.py`; 9_96 retired in I-5), then the Incursions generators: `gen_i2` (needs the cog-and-cultivar
-repo's data dir), `gen_i3` (needs the Windswept jar), `gen_i5` (Incision scrub), `gen_i10` (pre-corruption settlements), `gen_i13` (living hamlets), `gen_i14` (active stations, no lore), `gen_i36` (Hollow system out), `gen_i37` (pre-Incursion landmarks), `gen_i39` (researchers + notes), `gen_i41` (chapel), `gen_i42` (minehead), `gen_i43` (place notes), `gen_i44` (living leftovers + id renames; generators after it must use the new ids), `gen_i45` (piglin hold), `gen_i49` (skill trees + ledger; gen_i40 retired - it edited the old skill_tree category), `gen_i51` (Thin Places + Salt and Vis quest chapters, faction advancements, structure tags), `gen_i52` (Relearning the Old Ways: Thaumaturgy chapter), `gen_i53` (Relearning the Old Ways: Vitaemancy chapter), `gen_i56` (placed villagers get their Offers), `gen_i61` (foundry raised to the ground + caged kiln; once - it skips raised pieces), `gen_i59` (LAST: chest loot quality for Luck), then `python3 build.py data` from the root.
+repo's data dir), `gen_i3` (needs the Windswept jar), `gen_i5` (Incision scrub), `gen_i10` (pre-corruption settlements), `gen_i13` (living hamlets), `gen_i14` (active stations, no lore), `gen_i36` (Hollow system out), `gen_i37` (pre-Incursion landmarks), `gen_i39` (researchers + notes), `gen_i41` (chapel), `gen_i42` (minehead), `gen_i43` (place notes), `gen_i44` (living leftovers + id renames; generators after it must use the new ids), `gen_i45` (piglin hold), `gen_i49` (skill trees + ledger; gen_i40 retired - it edited the old skill_tree category), `gen_i51` (Thin Places + Salt and Vis quest chapters, faction advancements, structure tags), `gen_i52` (Relearning the Old Ways: Thaumaturgy chapter), `gen_i53` (Relearning the Old Ways: Vitaemancy chapter), `gen_i56` (placed villagers get their Offers), `gen_i61` (foundry raised to the ground + caged kiln; once - it skips raised pieces), `gen_i66` (Blight Residue loot modifier entry), `gen_i59` (LAST: chest loot quality for Luck), then `python3 build.py data` from the root.
 
 ## Roadmap (pencilled in 2026-12-01, Kragnoth away from his PC; passes that need no in-game testing)
 1. DONE (I-51): quests for new content - Thin Places (sites, researchers, the Convergence choice) and Salt and Vis
@@ -1089,3 +1089,23 @@ Kragnoth picked suggestions #9 and #11 (additive, can't hurt). All ids checked a
 - gh_progression_config.js: cropFuels, tinSilverUses (true).
 - Open: verify in JEI (CE fermenter carrots/rice/melon; compacting seed meal; washing crushed tin/silver; the three
   tin/silver crafts).
+
+## Pass I-66 (2026-12-02) - Blight Residue: one Blightworks farm, three sides; client 0.2.2 Dev
+Kragnoth picked suggestion #10 with my recommendation: a new item, blighted mobs only, low Spiritus yield, heads as a bonus.
+- Hooks checked in the jars: Grinder Head kills use damage type blightworks:grinder; Grave Loam mobs carry the
+  blightworks:blighted mob effect; NeoForge 21.1.262 has neoforge:add_table; Neo Vitae will lives in the
+  neovitae:spiritus_amount component (double).
+- NEW item gearwrights:blight_residue (startup_scripts/registry.js; texture kubejs/assets/gearwrights/textures/item/
+  blight_residue.png = the pack's concrete_pile shape recoloured ash/sickly green with violet specks - placeholder until an
+  Excalibur pass; tooltip line in client_scripts/incursion_alloys_tooltips.js).
+- kubejs_base: gearwrights:tags/damage_type/blight_grinder (blightworks:grinder, required false),
+  gearwrights:loot_modifiers/blight_residue (neoforge:add_table, conditions: damage tag + blighted effect),
+  gearwrights:loot_table/blight/residue (60% 1 residue; 4% head: zombie/husk -> zombie head, skeleton/stray/bogged ->
+  skeleton skull, creeper -> creeper head). NEW worldgen/tools/gen_i66.py appends the modifier to the generated
+  neoforge global_loot_modifiers.json (generators own that list).
+- NEW server_scripts/unification/blight_residue.js (switch blightResidue): haunting residue -> 75% tarbound:weakened_soul;
+  Neo Vitae Alchemy Table 6 residue, 500 LP, orb tier 2 -> Spiritus Essence (5 will); EnderIO SAG Mill -> 2 bone meal,
+  4% zombie head, 4% skeleton skull.
+- Open: verify in game - a Grave Loam mob ground up drops residue into the Grinder Head (and an ordinary or hand-killed
+  mob doesn't); the three recipes show in JEI; the Spiritus Essence carries its 5 will (gauge/gem fill).
+
