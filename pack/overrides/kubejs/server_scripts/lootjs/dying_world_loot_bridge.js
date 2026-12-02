@@ -109,7 +109,7 @@ LootJS.modifiers(event => {
         p.addEntry(LootEntry.of("create:netherite_diving_boots").withWeight(1));
     });
 
-    // from structure_tiers.js: gearwrights:chests/abandoned/workshop, gearwrights:chests/abandoned/study, gearwrights:chests/abandoned/larder, abandoned_cabins:chests/abandonedcabinloot, abandoned_cabins:chests/freshcabinloot, environmental:chests/log_cabin, minecraft:chests/abandoned_camp_common_chest, minecraft:chests/abandoned_camp_secret_chest, watchtower_building:chests/towerloot, watchtower_building:chests/fresh_towerloot
+    // from structure_tiers.js: gearwrights:chests/abandoned/workshop, gearwrights:chests/abandoned/study, gearwrights:chests/abandoned/larder, environmental:chests/log_cabin, minecraft:chests/abandoned_camp_common_chest, minecraft:chests/abandoned_camp_secret_chest
     event.addTableModifier(["dying_world:chests/smithy", "dying_world:chests/cabin", "dying_world:chests/digsite_camp", "dying_world:chests/scavenger_scraps"])
     .name("gearwrights_tier_a_remnants_dw")
     .pool(p => {

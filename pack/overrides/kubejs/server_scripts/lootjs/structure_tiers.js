@@ -28,13 +28,9 @@ LootJS.modifiers(event => {
         "gearwrights:chests/abandoned/workshop",
         "gearwrights:chests/abandoned/study",
         "gearwrights:chests/abandoned/larder",
-        "abandoned_cabins:chests/abandonedcabinloot",
-        "abandoned_cabins:chests/freshcabinloot",
         "environmental:chests/log_cabin",
         "minecraft:chests/abandoned_camp_common_chest",
-        "minecraft:chests/abandoned_camp_secret_chest",
-        "watchtower_building:chests/towerloot",
-        "watchtower_building:chests/fresh_towerloot"
+        "minecraft:chests/abandoned_camp_secret_chest"
     ])
     .name("gearwrights_tier_a_remnants")
     .pool(p => {

@@ -73,8 +73,8 @@ repo's data dir), `gen_i3` (needs the Windswept jar), `gen_i5` (Incision scrub),
    (ore/material lines that route through Create, CE, Thaumaturge, Neo Vitae, Tarbound, EnderIO instead of parallel
    shortcuts) and longer, harder recipe chains for the key components. Builds on I-62's progression switches
    (startup gh_progression_config.js, server_scripts/progression/). Kragnoth is working on it himself; stages 3-5 wait.
-3. Cleanup + branding: the I-48 leftover list, remaining Hollow texts, logo script title, CurseForge page draft,
-   player-facing changelog, version scheme past 0.1.x Dev.
+3. Cleanup + branding: DONE (I-64) leftover list, changelog catch-up, version scheme (0.2.0 Alpha). Left: logo.py
+   title + icon re-render (drop the Occult Foundry haze), CurseForge page draft.
 4. Loose mechanics: Thaumaturge cultists replace the wither-skeleton stand-in, a Sanguine Rot trigger, uniques
    re-granted after a respec.
 5. Endgame (Kragnoth, 2026-12-01): an Incursion event. Late game the gates break open: an incursion site or boss per
@@ -1055,3 +1055,20 @@ Kragnoth: unzip the workbench data into a working folder in git (sections approv
 - Left out (rebuildable or duplicates of pack/): _index.json, _llm_manifest.jsonl, config_snapshot/, kubejs_snapshot/,
   non-English lang. The full zip stays local at worldgen/reference/datapack_workbench.zip (build.py still reads it).
 - CLAUDE.md notes the folder. To refresh after mod changes: rerun the scraper, replace the folder with the same filter.
+
+## Pass I-64 (2026-12-02) - cleanup: dead files out, changelog caught up, version 0.2.0 Alpha
+Kragnoth picked cleanup items 1-4, 6, 7 (logo and CurseForge page later).
+- DELETED pack/overrides/config: immersiveengineering-client/-server/-startup.toml, immersivepetroleum-client/-server.toml
+  (IE/IP not installed; only createpropulsion lists IE as an optional dep), serilum/biomespawnpoint/spawnbiomes_old.txt.
+- structure_tiers.js tier A: abandoned_cabins:chests/abandonedcabinloot/freshcabinloot and watchtower_building:chests/
+  towerloot/fresh_towerloot out (mods not installed; every other table id checked against the workbench + our data);
+  the matching comment in dying_world_loot_bridge.js too.
+- user_overrides/removed.txt += 74 generated files nothing references (checked against every template_pool and
+  Lithostitched "location", kubejs scripts and functions; loot table also against structure NBTs): 62 dying_world
+  *_base house templates (desert/plains/savanna/snowy/taiga), 5 single-piece wells (dying_world:wells/arid, cold,
+  temperate, washhouse, wild - the wells use the _top/_shaft pieces), 5 gearwrights *_burnt mills, processor_list
+  dying_world:village_worn, loot_table dying_world:chests/watchtower. kubejs/data 2774 -> 2700 files.
+- pack/manifest.json version 1.0.7 Alpha (Hollow leftover) -> 0.2.0 Alpha; Dev builds from here are 0.2.x Dev.
+- CHANGELOG.md: player-facing "0.2.0 Alpha (unreleased)" section for I-19 to I-64; the stale Incision line (Hollow summons
+  / foundry haunting) fixed.
+
