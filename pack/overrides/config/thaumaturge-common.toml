@@ -6,7 +6,7 @@
 	#Generate Magical Forest Caves biomes. Takes effect when world data is loaded; existing chunks are unchanged.
 	generateMagicalForestCaves = true
 	#Generate natural Tainted Lands biomes. Does not disable taint spread. Takes effect when world data is loaded; existing chunks are unchanged.
-	generateTaintedLands = true
+	generateTaintedLands = false
 	#The % chance of taint fibres spreading on a block tick. Setting this to 0 will effectively stop taint fibre spread.
 	# Default: 100.0
 	# Range: 0.0 ~ 100.0

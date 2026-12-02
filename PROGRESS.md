@@ -1148,3 +1148,12 @@ kskills_perks - Create 6 on 1.21.1 won't change again).
   flux; cluster crushing keeps its 10% Tainted Goo.
 - Open: verify in game - flux rises in the chunk (thaumometer / Jade) while a crushing wheel grinds clusters or a basin
   mixes chromatic compound; nothing happens for unlisted recipes; game loads fine (mixins apply, no errors in log).
+
+## Pass I-69 (2026-12-02) - Thaumaturge biomes fitted to the lore; client 0.2.5 Dev
+Kragnoth: no Tainted Lands (year 0 is before the Incursion: taint should only come from flux the world or the player
+makes); keep Magical Forest + caves but rarer; leave the Outer Lands (Eldritch) alone. Eerie has no placement in the jar.
+- config/thaumaturge-common.toml generateTaintedLands = false (its region + biome injector are conditioned on it; taint
+  from flux goo, tainted nodes and seeds still works).
+- NEW worldgen/kubejs_base/data/thaumaturge/lithostitched/region/magical_forest.json: the mod's region with weight 60 -> 30
+  (other Lithostitched regions in the pack are 100; caves share the region).
+- New chunks only.
