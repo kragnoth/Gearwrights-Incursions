@@ -1130,3 +1130,21 @@ Kragnoth picked suggestions #5, #6, #7.
 - Open: verify in game - coke/steel/slag show aspects with a thaumometer and dissolve in the crucible (if not, delete
   config/thaumaturge/aspect_index.json once to force a rebuild); goo/flux recipes in JEI; spout fills steel with
   Essentia Vitae; Hellfire Forge recipe shows the ingot.
+
+## Pass I-68 (2026-12-02) - Create machines release Thaumaturge flux (kskills_perks 1.8.0); client 0.2.4 Dev
+Kragnoth: Create machines processing thaumic material should dump flux like Thaumaturge's machines (option 3: a hook in
+kskills_perks - Create 6 on 1.21.1 won't change again).
+- kskills_perks 1.8.0 (kskills-perks cba0d25): [create_flux] enabled + recipes ("recipe_id=flux", trailing * = prefix).
+  Mixins (own non-required config kskills_perks.create.mixins.json + plugin that applies them only if Create is loaded):
+  SmartBlockEntityTicker.tick HEAD/RETURN = which Create machine is ticking (level, pos; nested-safe ThreadLocal);
+  ProcessingRecipe.rollResults(List, RandomSource) = one craft for every processing machine (RecipeApplier covers press
+  on belt/depot/ground, fans, deployer); BasinRecipe.apply(basin, recipe) counts basins once on success (their simulated
+  pass rolls too, so rolls inside apply are ignored). Recipe id by identity lookup in the server RecipeManager (rebuilt
+  after /reload). Flux via reflection AuraHelper.addFlux(Level, BlockPos, float). Hand application (no machine) counts
+  nothing. Create 6.0.10 jar is compileOnly in kskills-perks/libs (gitignored).
+- Pack: kskills_perks-1.8.0.jar in pack/overrides/mods (1.7.0 jar DELETED). kskills_perks-common.toml [create_flux]:
+  cluster crushing 0.5, thaumium plate pressing 1.0, void plate 2.0, chromatic compound 2.0, shadow steel 1.0, refined
+  radiance 1.0 per craft. The chromatic compound's 100 mB Flux Goo byproduct (I-67) is gone - replaced by the machine
+  flux; cluster crushing keeps its 10% Tainted Goo.
+- Open: verify in game - flux rises in the chunk (thaumometer / Jade) while a crushing wheel grinds clusters or a basin
+  mixes chromatic compound; nothing happens for unlisted recipes; game loads fine (mixins apply, no errors in log).

@@ -20,9 +20,7 @@ ServerEvents.recipes(event => {
             { item: 'create:polished_rose_quartz' }, { item: 'minecraft:glowstone_dust' },
             { type: 'neoforge:single', amount: 250, fluid: 'tarbound:tar' }
         ],
-        results: (global.GH_PROGRESSION.fluxWaste && Fluid.exists('thaumaturge:flux_goo'))
-            ? [{ id: 'create:chromatic_compound' }, { id: 'thaumaturge:flux_goo', amount: 100 }]   // fluxWaste: 100 mB flux goo to deal with
-            : [{ id: 'create:chromatic_compound' }],
+        results: [{ id: 'create:chromatic_compound' }],   // releases 2 flux into the chunk (kskills_perks create_flux)
         heat_requirement: 'superheated'
     }).id('gearwrights:incursion/chromatic_compound')
 

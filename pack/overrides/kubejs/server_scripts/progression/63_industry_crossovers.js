@@ -7,9 +7,10 @@
 //                 the blast furnace or Create machines had none, nor did what's crafted from it. Here: coal coke is an
 //                 Alumentum catalyst that makes 2 (a cleaner fuel than the coal/charcoal of the original recipe).
 //  fluxWaste      Industry that handles thaumic matter makes flux. Crushing thaumic clusters (60_thaumaturge_create.js)
-//                 leaves 10% Tainted Goo; chromatic compound mixing (50_incursion_alloys.js) leaves 100 mB Flux Goo.
-//                 Here: mixing Tainted Goo -> 250 mB Flux Goo, so goo can be pooled in a tank, piped to a Flux Scrubber or
-//                 dumped (spilt Flux Goo evaporates into the chunk's flux). Tainted Goo is also crucible fodder (vitium).
+//                 leaves 10% Tainted Goo. Here: mixing Tainted Goo -> 250 mB Flux Goo, so goo can be pooled in a tank,
+//                 piped to a Flux Scrubber or dumped (spilt Flux Goo evaporates into the chunk's flux); it is also
+//                 crucible fodder (vitium). The machines themselves release flux into the chunk as they work:
+//                 kskills_perks [create_flux] (config/kskills_perks-common.toml) lists the recipes and amounts.
 //  sanguineSteel  The Penitent's answer: Guild steel quenched in what the altar gives back. Create filling: CE steel ingot +
 //                 250 mB Essentia Vitae (Ara Vitae fills a bucket for 1000 LP) -> Sanguine Steel Ingot; or by hand on the
 //                 Ara Vitae, tier 1, 500 LP. The Hellfire Forge takes one in place of its iron block (61_neovitae_create.js).

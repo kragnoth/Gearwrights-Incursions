@@ -39,7 +39,7 @@ global.GH_PROGRESSION = {
     cropFuels:                   true,   // carrots/rice/melon ferment to fuel, Cultivar seed meal -> plant oil, Neo Vitae plant oil, FD compost
     tinSilverUses:               true,   // tin solder electron tubes, tin circuit boards, silver contact connectors
     cokeVis:                     true,   // coke is an Alumentum catalyst (2 per craft); CE materials get Thaumaturge aspects (data)
-    fluxWaste:                   true,   // crushing thaumic clusters leaves Tainted Goo, chromatic compound leaves Flux Goo
+    fluxWaste:                   true,   // crushing thaumic clusters leaves Tainted Goo (machine flux itself: kskills_perks [create_flux])
     sanguineSteel:               true,   // CE steel quenched in Essentia Vitae; Hellfire Forge takes it in place of the iron block
     blightResidue:               true,   // Blightworks grinder kills of blighted mobs -> Blight Residue: tar souls / Spiritus / EnderIO SAG
 

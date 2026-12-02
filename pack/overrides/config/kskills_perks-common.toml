@@ -244,3 +244,14 @@
 	vitae_on = 50000.0
 	#LP below which it switches off again
 	vitae_off = 30000.0
+
+#Create machines release Thaumaturge flux into the chunk when they process listed recipes, the way
+#Thaumaturge's own machines do. Counted once per craft (per item for in-world/belt processing) at the machine.
+#Covers every Create processing machine: mixer/press in a basin, press on belt/depot/ground, crushing wheels,
+#millstone, saw, fans (washing/haunting/smoking/blasting), deployer, spout. Needs Create and Thaumaturge.
+[create_flux]
+	#Turn the feature on
+	enabled = true
+	#"recipe_id=flux" pairs. A trailing * matches any recipe id starting with what's before it,
+	#e.g. "mypack:thaumic/crush_*=0.5". The first matching entry wins. Empty = nothing releases flux.
+	recipes = ["gearwrights:progression/thaumaturge_crush_cluster_*=0.5", "gearwrights:progression/thaumaturge_press_thaumium=1.0", "gearwrights:progression/thaumaturge_press_void=2.0", "gearwrights:incursion/chromatic_compound=2.0", "gearwrights:incursion/shadow_steel=1.0", "gearwrights:incursion/refined_radiance=1.0"]
