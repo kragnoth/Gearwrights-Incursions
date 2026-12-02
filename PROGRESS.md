@@ -1232,3 +1232,17 @@ proper Human Era render in Easy Villagers blocks.
 - Resource pack renamed: Gearwrights_Thaumic_Zombies.zip DELETED -> Gearwrights_Mob_Skins.zip (options.txt updated).
 - Open: verify in game - Ashen look right (no scrambled UVs, eyes on the face); Chilled; Mountebank in the world and
   inside an Easy Villagers trader block.
+
+## Pass I-74 (2026-12-02) - Excalibur-shape sweep: ingots, nuggets, dusts; client 0.2.10 Dev
+Kragnoth: sweep ingots/nuggets/dusts for textures that don't take an Excalibur shape; override in kubejs/assets;
+approval sheet first. Approved all but Thaumaturge brass (unified to Create's).
+- collect.py + analyze.py over /tmp/srv/mods + kubejs/assets (the Excalibur packs aren't in the repo; they only cover
+  Create / Vanilla Backport / vanilla, so those were treated as styled). Also checked 'powder' names (collect.py misses
+  them): EnderIO's powders already have overrides. Off-shape and uncovered: Thaumaturge ingots/nuggets (vanilla 16x12
+  ingots), Create Aquatic Ambitions calcium_rich_powder.
+- NEW kubejs/assets: thaumaturge ingot_thaumium, ingot_void, nugget_thaumium, nugget_void, nugget_quicksilver,
+  nugget_quartz (Excalibur ingot/nugget shapes; templates = the 9-38 restyles with the most shades, caverns_and_chasms
+  exposed_copper_ingot / necromium_nugget), create_aquatic_ambitions calcium_rich_powder (Neo Vitae copper_dust pile,
+  lift .3). Same rank-mapping recolour as restyle.py. Script kept as worldgen/tools/textures/sweep_i74.py.
+- Skipped: titanium library textures, experience nuggets, neovitae corrupted_tiny_dust (tiny on purpose),
+  cultivar:sulfur_dust (its own excalibur_style pack loads above kubejs), Thaumaturge brass ingot/nugget (unified).
