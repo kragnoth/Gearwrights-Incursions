@@ -1214,3 +1214,21 @@ taint, curated subsets; Variants & Ventures zombies too where valid.
   (highest; it only touches thaumaturge: and variantsandventures: textures). Marauders_Thaumaturge.zip stays below it.
 - Open: verify in game (ETF/EMF): brainy zombies/husks/drowned and inhabited zombies show our skins with brains, UVs
   right on the 128 models; Gelid/Thicket look right with their overlays; baby brainy zombies.
+
+## Pass I-73 (2026-12-02) - hidden zombies (Ashen, Chilled) and the Mountebank fixed; client 0.2.9 Dev
+Kragnoth: any other zombie variants without a proper texture/model? Do both; also the Mountebank (Hallmarked) needs a
+proper Human Era render in Easy Villagers blocks.
+- Audit (lang names + every mod/jar-in-jar renderer using vanilla zombie layers or extending the zombie renderers):
+  covered already - vanilla, Neo Vitae servants (vanilla renderer + textures -> HollowDead), Thaumaturge (I-72, giant
+  reuses brainy_zombie), V&V Gelid/Thicket (I-72); Easy Villagers blocks draw vanilla zombies. Found: Regions
+  Unexplored Ashen (extends vanilla ZombieRenderer -> HollowDead's 128 model over its 64x64 skin + eyes layer: broken
+  UVs; spawns in Ashen Woodland, enabled) and Windswept Chilled (own layer; correct but off-style).
+- worldgen/tools/textures/thaumic_zombies.py now takes <HollowDead.zip> <HumanEra.zip> <hallmarked.jar>
+  <regions_unexplored.jar> <out.zip>: Ashen 6 (our zombies charred ash-grey with glowing cinder cracks, _e emissive;
+  ashen_eyes re-laid onto the 128 canvas), Chilled 6 (cropped to 64x64, frost tint), Mountebank = Human Era's
+  non_wandering_trader traveller2 coat recoloured (blue coat -> crimson, hat rows -> charcoal, green waistcoat ->
+  charcoal, gold kept) as hallmarked:textures/entity/{villager,zombie_villager}/profession/mountebank.png (128x128; Easy
+  Villagers blocks get no ETF pick, so the base texture must be the Human Era one).
+- Resource pack renamed: Gearwrights_Thaumic_Zombies.zip DELETED -> Gearwrights_Mob_Skins.zip (options.txt updated).
+- Open: verify in game - Ashen look right (no scrambled UVs, eyes on the face); Chilled; Mountebank in the world and
+  inside an Easy Villagers trader block.
