@@ -1,0 +1,6 @@
+{
+  "type": "thaumaturge:mound",
+  "biomes": "#reality_incursions:has_structure/mound",
+  "spawn_overrides": {},
+  "step": "surface_structures"
+}

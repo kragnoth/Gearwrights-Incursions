@@ -1,0 +1,14 @@
+{
+  "structures": [
+    {
+      "structure": "reality_incursions:mound",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "salt": 707013317,
+    "spacing": 36,
+    "separation": 12
+  }
+}

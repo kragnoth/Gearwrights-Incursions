@@ -63,7 +63,7 @@ PROGRESS_hollow.md for superseded scripts and the independent ones):
 9_14, 9_20, 9_19, 9_22, 9_16, 9_33, 9_76, 9_78, 9_82, 9_83, 9_91, 9_92, 9_93, 9_95, 8_9
 ```
 (`N` = `tools/gen_passN.py`; 9_96 retired in I-5), then the Incursions generators: `gen_i2` (needs the cog-and-cultivar
-repo's data dir), `gen_i3` (needs the Windswept jar), `gen_i5` (Incision scrub), `gen_i10` (pre-corruption settlements), `gen_i13` (living hamlets), `gen_i14` (active stations, no lore), `gen_i36` (Hollow system out), `gen_i37` (pre-Incursion landmarks), `gen_i39` (researchers + notes), `gen_i41` (chapel), `gen_i42` (minehead), `gen_i43` (place notes), `gen_i44` (living leftovers + id renames; generators after it must use the new ids), `gen_i45` (piglin hold), `gen_i49` (skill trees + ledger; gen_i40 retired - it edited the old skill_tree category), `gen_i51` (Thin Places + Salt and Vis quest chapters, faction advancements, structure tags), `gen_i52` (Relearning the Old Ways: Thaumaturgy chapter), `gen_i53` (Relearning the Old Ways: Vitaemancy chapter), `gen_i56` (placed villagers get their Offers), `gen_i61` (foundry raised to the ground + caged kiln; once - it skips raised pieces), `gen_i66` (Blight Residue loot modifier entry), `gen_i59` (LAST: chest loot quality for Luck), then `python3 build.py data` from the root.
+repo's data dir), `gen_i3` (needs the Windswept jar), `gen_i5` (Incision scrub), `gen_i10` (pre-corruption settlements), `gen_i13` (living hamlets), `gen_i14` (active stations, no lore), `gen_i36` (Hollow system out), `gen_i37` (pre-Incursion landmarks), `gen_i39` (researchers + notes), `gen_i41` (chapel), `gen_i42` (minehead), `gen_i43` (place notes), `gen_i44` (living leftovers + id renames; generators after it must use the new ids), `gen_i45` (piglin hold), `gen_i49` (skill trees + ledger; gen_i40 retired - it edited the old skill_tree category), `gen_i51` (Thin Places + Salt and Vis quest chapters, faction advancements, structure tags), `gen_i52` (Relearning the Old Ways: Thaumaturgy chapter), `gen_i53` (Relearning the Old Ways: Vitaemancy chapter), `gen_i56` (placed villagers get their Offers), `gen_i61` (foundry raised to the ground + caged kiln; once - it skips raised pieces), `gen_i66` (Blight Residue loot modifier entry), `gen_i70` (Thaumaturge obelisks/mounds off, reality_incursions:mound), `gen_i59` (LAST: chest loot quality for Luck), then `python3 build.py data` from the root.
 
 ## Roadmap (pencilled in 2026-12-01, Kragnoth away from his PC; passes that need no in-game testing)
 1. DONE (I-51): quests for new content - Thin Places (sites, researchers, the Convergence choice) and Salt and Vis
@@ -1157,3 +1157,16 @@ makes); keep Magical Forest + caves but rarer; leave the Outer Lands (Eldritch) 
 - NEW worldgen/kubejs_base/data/thaumaturge/lithostitched/region/magical_forest.json: the mod's region with weight 60 -> 30
   (other Lithostitched regions in the pack are 100; caves share the region).
 - New chunks only.
+
+## Pass I-70 (2026-12-02) - Thaumaturge structures: obelisks off, mounds ours; client 0.2.6 Dev
+Kragnoth: drop the free-standing Eldritch Obelisks (the minehead's thaumic dig-site find already has one, I-42); pull
+the mounds into reality_incursions. Audit of the Incursions-era mods: Tarbound's 4 structures and Cultivar's conservatory
+were already emptied (ours replace them); Creative Engineering, Blightworks, Neo Vitae place none in the overworld.
+- NEW worldgen/tools/gen_i70.py: thaumaturge:eldritch_obelisks + thaumaturge:mounds sets emptied;
+  reality_incursions:mound = type thaumaturge:mound (code-built barrow: 2 spawners, Thaumaturge loot crates/urns, a chest,
+  a Lesser Cultist Portal), biome tag reality_incursions:has_structure/mound (the mod's list minus Eerie), set
+  reality_incursions:mounds spacing 36 / separation 12 (mod: 20/10).
+- Loot stays Thaumaturge's own (crates/urns pick their tables in code), outside our Luck quality and tiering.
+- Open: verify in game - /locate structure reality_incursions:mound finds one and it builds whole; /locate
+  thaumaturge:eldritch_obelisk and thaumaturge:mound find nothing in new chunks. Cultist portals: tie into roadmap item 4.
+
