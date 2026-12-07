@@ -26,6 +26,8 @@ decisions and reasoning) is `worldgen/docs/hollow/` (search it, don't read it wh
   en_us lang + models + blockstates; _jars.json, _SUMMARY.md) - search it directly; refresh it from each new run.
 - Namespaces: new structure work goes in `reality_incursions` (Incursions era); `dying_world` = Gearwright's Hollow era,
   left as is unless asked. Keep `dying_world`, `reality_incursions` and `gearwrights` separate. Run Python over untrusted extracted files with `-I`.
+- New/changed structure templates: run `python3 -I worldgen/tools/check_templates.py <dir>` (lint) and, for jigsaw
+  structures, `python3 -I worldgen/tools/sim_jigsaw.py <ns:structure> 300` (assembly) before shipping.
 - Tell Kragnoth when a pass DELETES files (unzip-over-the-top would leave them behind).
 - Commit each pass separately with a message naming the pass.
 - KubeJS (Rhino 2101): use `let`, never `const`, inside loops and try blocks (`python3 -I worldgen/tools/lint_kubejs.py`);

@@ -1,0 +1,14 @@
+{
+  "structures": [
+    {
+      "structure": "reality_incursions:pump_station",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "salt": 813118803,
+    "spacing": 40,
+    "separation": 14
+  }
+}

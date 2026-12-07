@@ -63,7 +63,7 @@ PROGRESS_hollow.md for superseded scripts and the independent ones):
 9_14, 9_20, 9_19, 9_22, 9_16, 9_33, 9_76, 9_78, 9_82, 9_83, 9_91, 9_92, 9_93, 9_95, 8_9
 ```
 (`N` = `tools/gen_passN.py`; 9_96 retired in I-5), then the Incursions generators: `gen_i2` (needs the cog-and-cultivar
-repo's data dir), `gen_i3` (needs the Windswept jar), `gen_i5` (Incision scrub), `gen_i10` (pre-corruption settlements), `gen_i13` (living hamlets), `gen_i14` (active stations, no lore), `gen_i36` (Hollow system out), `gen_i37` (pre-Incursion landmarks), `gen_i39` (researchers + notes), `gen_i41` (chapel), `gen_i42` (minehead), `gen_i43` (place notes), `gen_i44` (living leftovers + id renames; generators after it must use the new ids), `gen_i45` (piglin hold), `gen_i49` (skill trees + ledger; gen_i40 retired - it edited the old skill_tree category), `gen_i51` (Thin Places + Salt and Vis quest chapters, faction advancements, structure tags), `gen_i52` (Relearning the Old Ways: Thaumaturgy chapter), `gen_i53` (Relearning the Old Ways: Vitaemancy chapter), `gen_i56` (placed villagers get their Offers), `gen_i61` (foundry raised to the ground + caged kiln; once - it skips raised pieces), `gen_i66` (Blight Residue loot modifier entry), `gen_i70` (Thaumaturge obelisks/mounds off, reality_incursions:mound), `gen_i71` (Thaumaturge crates/urns roll our tables; reads worldgen/reference/thaumaturge_loot), `gen_i77` (Crimson dig site), `gen_i80` (underground spawner rooms), `gen_i59` (LAST: chest loot quality for Luck), then `python3 build.py data` from the root.
+repo's data dir), `gen_i3` (needs the Windswept jar), `gen_i5` (Incision scrub), `gen_i10` (pre-corruption settlements), `gen_i13` (living hamlets), `gen_i14` (active stations, no lore), `gen_i36` (Hollow system out), `gen_i37` (pre-Incursion landmarks), `gen_i39` (researchers + notes), `gen_i41` (chapel), `gen_i42` (minehead), `gen_i43` (place notes), `gen_i44` (living leftovers + id renames; generators after it must use the new ids), `gen_i45` (piglin hold), `gen_i49` (skill trees + ledger; gen_i40 retired - it edited the old skill_tree category), `gen_i51` (Thin Places + Salt and Vis quest chapters, faction advancements, structure tags), `gen_i52` (Relearning the Old Ways: Thaumaturgy chapter), `gen_i53` (Relearning the Old Ways: Vitaemancy chapter), `gen_i56` (placed villagers get their Offers), `gen_i61` (foundry raised to the ground + caged kiln; once - it skips raised pieces), `gen_i66` (Blight Residue loot modifier entry), `gen_i70` (Thaumaturge obelisks/mounds off, reality_incursions:mound), `gen_i71` (Thaumaturge crates/urns roll our tables; reads worldgen/reference/thaumaturge_loot), `gen_i77` (Crimson dig site), `gen_i80` (underground spawner rooms), `gen_i81` (themed spawner sites), `gen_i59` (LAST: chest loot quality for Luck), then `python3 build.py data` from the root.
 
 ## Roadmap (pencilled in 2026-12-01, Kragnoth away from his PC; passes that need no in-game testing)
 1. DONE (I-51): quests for new content - Thin Places (sites, researchers, the Convergence choice) and Salt and Vis
@@ -1341,4 +1341,36 @@ pack mods' blocks.
 - Open: verify in game - /locate structure reality_incursions:ossuary (gallery, pump_room, survey_cache, specimen_lab,
   flux_pocket, brood_warren, slag_sump); spawners run (incl. slime/drowned); density feels right (tune spacing in the
   generator); rooms open into caves often enough. If Blightworks ever leaves the pack, drop the _blightworks elements.
+
+## Pass I-81 (2026-12-07) - themed spawner sites; structure lint + jigsaw simulator; client 0.2.16 Dev
+Kragnoth: make the spawner sites bigger with their own feel (lab gone awry, skeleton hermitage, castle with zombies and
+strays, drowned pumping station); pull in Create / Rust & Rebar blocks wherever possible; mixed placement; castle
+60-80 across; keep the I-80 rooms as filler; learn from earlier structure mistakes.
+- NEW worldgen/tools/gen_i81.py (reality_incursions; 31 templates):
+  research_lab (underground y -30..5, set research_labs 40/14): lobby (dead lift, reception, nixie tubes) -> halls ->
+  containment (witch, zombie villager, a breached cell), flooded server room (drowned), flux wing (2 brainy zombies),
+  director's office (best chest), generator hall (Create shaft/large cogs/tanks/steam engine, zombie), infirmary
+  (husk); blast-door caps. pump_station (underground y -20..15, set pump_stations 40/14): turbine hall (water wheels,
+  large cogs, catwalks, tanks, pumps, crane, drowned) -> flooded tunnels -> valve chamber, sump, maintenance (murk),
+  control room (best chest). hermitage (surface, set hermitages 30/10, forest/taiga/meadow/snowy/windswept): patched
+  cottage over a root cellar (skeleton) over an ossuary (skeleton + stray). castle_keep (surface sunk 3, set
+  castle_keeps 56/20, plains/meadow/savanna/forest/taiga): great hall (collapsed roof, 2 zombies) + curtain walls +
+  watch / ruined towers + gatehouse (portcullis, scavenger barricade) + crypt (zombies, strays, best chest).
+  Loot: chests/research_lab, _director, pump_station, _control, hermitage, hermitage_ossuary, castle_keep, _armory,
+  _crypt (Luck quality via gen_i59). Surface sets keep 8 chunks from dying_world:settlements.
+- Lessons applied (from I-42/I-45/I-61 and the Hollow log): wall/tower/gate pieces carry a 10-deep foundation (no
+  floating); connection states written into the NBT; every ladder backed, doors whole on a floor; no real light near
+  vanilla-rule spawners, hanging lights >= floor + 3; ignore_waterlogging; underground walls keep cave-opening gaps;
+  crypt kept clear of the curtain wall's foundation (the simulator caught that overlap).
+- NEW worldgen/tools/check_templates.py: lints templates (ids, block props, unbacked ladders, half doors, light near
+  spawners, low hanging lights, jigsaw connectors on the boundary + pools exist). All I-80/I-81 templates pass.
+- NEW worldgen/tools/sim_jigsaw.py: assembles a jigsaw structure like vanilla over N seeds (rotation, connector match,
+  overlap, inside-parent rule, max distance): pieces, span, unfilled connectors, spawners per run. 300 runs each:
+  lab 7-23 pieces (avg 11), pump station 6-11, keep 8-11 / span 83-92 / ~9 spawners; no unfilled connectors.
+- I-80 fix: Collapsed Gallery's Gloom Lantern raised to floor + 3.
+- Lint findings in older templates (not changed here): minehead/head ladder at 12,1,11 backed by a fence gate;
+  piglin_hold/bastion 4 soul lanterns at floor + 2 and a ladder with air behind (12,41-42,18); piglin_hold/tower ladders
+  backed by nether brick fence (4,45,1 / 4,50,1).
+- Open: verify in game - /locate structure reality_incursions:research_lab (pump_station, hermitage, castle_keep);
+  spawners work (hermitage cellar = block-light-only rule); keep pieces sit on their foundations on slopes; crypt stair.
 

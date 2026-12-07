@@ -1,0 +1,28 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "minecraft:plains",
+      "required": false
+    },
+    {
+      "id": "minecraft:sunflower_plains",
+      "required": false
+    },
+    {
+      "id": "minecraft:meadow",
+      "required": false
+    },
+    {
+      "id": "minecraft:snowy_plains",
+      "required": false
+    },
+    "#minecraft:is_savanna",
+    "#minecraft:is_forest",
+    "#minecraft:is_taiga",
+    {
+      "id": "minecraft:windswept_hills",
+      "required": false
+    }
+  ]
+}

@@ -137,7 +137,7 @@ def gallery(bw, seed=8002):
     spawner(t, 6, 1, 8, M("cave_spider"))
     for z in (7, 9): t.put(6, 1, z, M("cobweb"))
     chest(t, 1, 1, 10, "east", ROOM)
-    if bw: t.put(3, 4, 6, RR("caged_lamp"), {"facing": "down", "lit": "false"}); gloom(t, 3, 3, 10)
+    if bw: t.put(3, 4, 6, RR("caged_lamp"), {"facing": "down", "lit": "false"}); gloom(t, 3, 4, 10)
     else: t.put(3, 4, 6, RR("hanging_bulb"), {"lit": "false"})
     t.put(4, 1, 12, M("barrel"), {"facing": "up", "open": "false"})
     finalize(t); return t
