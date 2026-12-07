@@ -90,7 +90,8 @@ repo's data dir), `gen_i3` (needs the Windswept jar), `gen_i5` (Incision scrub),
 
 ## Open items
 **Before the release candidate**
-- I-78: remove the Thaumaturge Research Assistant (thaumaturge_solver jar, its two configs, Jade entries, options.txt keybinds).
+- I-78: thaumaturge_solver is becoming Demiurge's Cradle (kragnoth/Demiurges-Cradle, essentia-to-item-clone matrix);
+  Kragnoth plans to keep it in the pack as a full addon - swap in the release jar and balance it, rather than remove.
 **Verify in game**
 - I-2/I-3: `/locate structure reality_incursions:derelict_conservatory` (plains/forest/savanna/taiga/swamp/meadow),
   `reality_incursions:chestnut_weathered_house` (chestnut forests), `reality_incursions:grove_weathered_house` (grove,
