@@ -1,0 +1,159 @@
+{
+  "level_limit": 40,
+  "experience_per_level": {
+    "type": "expression",
+    "data": {
+      "expression": "60 + level * 3"
+    }
+  },
+  "sources": [
+    {
+      "type": "puffish_skills:increase_stat",
+      "data": {
+        "variables": {
+          "ok": {
+            "operations": [
+              {
+                "type": "get_stat"
+              },
+              {
+                "type": "puffish_skills:test",
+                "data": {
+                  "stat": "minecraft.custom:minecraft.walk_one_cm"
+                }
+              }
+            ]
+          },
+          "amt": {
+            "operations": [
+              {
+                "type": "get_increase_amount"
+              }
+            ]
+          }
+        },
+        "experience": [
+          {
+            "condition": "ok",
+            "expression": "amt * 0.0001"
+          }
+        ]
+      }
+    },
+    {
+      "type": "puffish_skills:increase_stat",
+      "data": {
+        "variables": {
+          "ok": {
+            "operations": [
+              {
+                "type": "get_stat"
+              },
+              {
+                "type": "puffish_skills:test",
+                "data": {
+                  "stat": "minecraft.custom:minecraft.sprint_one_cm"
+                }
+              }
+            ]
+          },
+          "amt": {
+            "operations": [
+              {
+                "type": "get_increase_amount"
+              }
+            ]
+          }
+        },
+        "experience": [
+          {
+            "condition": "ok",
+            "expression": "amt * 0.00015"
+          }
+        ]
+      }
+    },
+    {
+      "type": "puffish_skills:increase_stat",
+      "data": {
+        "variables": {
+          "ok": {
+            "operations": [
+              {
+                "type": "get_stat"
+              },
+              {
+                "type": "puffish_skills:test",
+                "data": {
+                  "stat": "minecraft.custom:minecraft.swim_one_cm"
+                }
+              }
+            ]
+          },
+          "amt": {
+            "operations": [
+              {
+                "type": "get_increase_amount"
+              }
+            ]
+          }
+        },
+        "experience": [
+          {
+            "condition": "ok",
+            "expression": "amt * 0.00025"
+          }
+        ]
+      }
+    },
+    {
+      "type": "puffish_skills:increase_stat",
+      "data": {
+        "variables": {
+          "ok": {
+            "operations": [
+              {
+                "type": "get_stat"
+              },
+              {
+                "type": "puffish_skills:test",
+                "data": {
+                  "stat": "minecraft.custom:minecraft.aviate_one_cm"
+                }
+              }
+            ]
+          },
+          "amt": {
+            "operations": [
+              {
+                "type": "get_increase_amount"
+              }
+            ]
+          }
+        },
+        "experience": [
+          {
+            "condition": "ok",
+            "expression": "amt * 0.00005"
+          }
+        ]
+      }
+    },
+    {
+      "type": "kskills_bridge:thaumaturge",
+      "data": {
+        "event": "research_completed",
+        "research": "thaumaturge:enter_outer_lands",
+        "experience": "40"
+      }
+    },
+    {
+      "type": "kskills_bridge:thaumaturge",
+      "data": {
+        "event": "research_completed",
+        "research_category": "thaumaturge:eldritch",
+        "experience": "15"
+      }
+    }
+  ]
+}

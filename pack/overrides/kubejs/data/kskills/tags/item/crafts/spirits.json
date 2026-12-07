@@ -108,6 +108,38 @@
     {
       "id": "tarbound:weeping_seep",
       "required": false
+    },
+    {
+      "id": "blightworks:blackout_glass",
+      "required": false
+    },
+    {
+      "id": "blightworks:grinder_head",
+      "required": false
+    },
+    {
+      "id": "blightworks:inverted_lapis_lamp",
+      "required": false
+    },
+    {
+      "id": "blightworks:lapis_lamp",
+      "required": false
+    },
+    {
+      "id": "blightworks:lapis_light",
+      "required": false
+    },
+    {
+      "id": "blightworks:low_belt_connector",
+      "required": false
+    },
+    {
+      "id": "blightworks:low_gear",
+      "required": false
+    },
+    {
+      "id": "blightworks:low_shaft",
+      "required": false
     }
   ]
 }

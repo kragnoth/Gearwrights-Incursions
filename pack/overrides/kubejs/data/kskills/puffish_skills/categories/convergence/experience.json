@@ -138,6 +138,22 @@
           }
         ]
       }
+    },
+    {
+      "type": "kskills_bridge:thaumaturge",
+      "data": {
+        "event": "research_completed",
+        "research": "thaumaturge:enter_outer_lands",
+        "experience": "40"
+      }
+    },
+    {
+      "type": "kskills_bridge:thaumaturge",
+      "data": {
+        "event": "research_completed",
+        "research_category": "thaumaturge:eldritch",
+        "experience": "15"
+      }
     }
   ]
 }

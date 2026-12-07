@@ -1,0 +1,593 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "caverns_and_chasms:blunt_arrow",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:copper_axe",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:copper_boots",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:copper_chestplate",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:copper_helmet",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:copper_leggings",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:copper_sword",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:exposed_copper_axe",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:exposed_copper_boots",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:exposed_copper_chestplate",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:exposed_copper_helmet",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:exposed_copper_leggings",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:exposed_copper_sword",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:large_arrow",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:oxidized_copper_axe",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:oxidized_copper_boots",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:oxidized_copper_chestplate",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:oxidized_copper_helmet",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:oxidized_copper_leggings",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:oxidized_copper_sword",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:ricochet_arrow",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:sanguine_boots",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:sanguine_chestplate",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:sanguine_helmet",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:sanguine_leggings",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:silver_axe",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:silver_boots",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:silver_chestplate",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:silver_helmet",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:silver_leggings",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:silver_sword",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:waxed_copper_axe",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:waxed_copper_boots",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:waxed_copper_chestplate",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:waxed_copper_helmet",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:waxed_copper_leggings",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:waxed_copper_sword",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:waxed_exposed_copper_axe",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:waxed_exposed_copper_boots",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:waxed_exposed_copper_chestplate",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:waxed_exposed_copper_helmet",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:waxed_exposed_copper_leggings",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:waxed_exposed_copper_sword",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:waxed_oxidized_copper_axe",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:waxed_oxidized_copper_boots",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:waxed_oxidized_copper_chestplate",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:waxed_oxidized_copper_helmet",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:waxed_oxidized_copper_leggings",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:waxed_oxidized_copper_sword",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:waxed_weathered_copper_axe",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:waxed_weathered_copper_boots",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:waxed_weathered_copper_chestplate",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:waxed_weathered_copper_helmet",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:waxed_weathered_copper_leggings",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:waxed_weathered_copper_sword",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:weathered_copper_axe",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:weathered_copper_boots",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:weathered_copper_chestplate",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:weathered_copper_helmet",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:weathered_copper_leggings",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:weathered_copper_sword",
+      "required": false
+    },
+    {
+      "id": "minecraft:arrow",
+      "required": false
+    },
+    {
+      "id": "minecraft:bow",
+      "required": false
+    },
+    {
+      "id": "minecraft:crossbow",
+      "required": false
+    },
+    {
+      "id": "minecraft:diamond_axe",
+      "required": false
+    },
+    {
+      "id": "minecraft:diamond_boots",
+      "required": false
+    },
+    {
+      "id": "minecraft:diamond_chestplate",
+      "required": false
+    },
+    {
+      "id": "minecraft:diamond_helmet",
+      "required": false
+    },
+    {
+      "id": "minecraft:diamond_leggings",
+      "required": false
+    },
+    {
+      "id": "minecraft:diamond_sword",
+      "required": false
+    },
+    {
+      "id": "minecraft:golden_axe",
+      "required": false
+    },
+    {
+      "id": "minecraft:golden_boots",
+      "required": false
+    },
+    {
+      "id": "minecraft:golden_chestplate",
+      "required": false
+    },
+    {
+      "id": "minecraft:golden_helmet",
+      "required": false
+    },
+    {
+      "id": "minecraft:golden_leggings",
+      "required": false
+    },
+    {
+      "id": "minecraft:golden_sword",
+      "required": false
+    },
+    {
+      "id": "minecraft:iron_axe",
+      "required": false
+    },
+    {
+      "id": "minecraft:iron_boots",
+      "required": false
+    },
+    {
+      "id": "minecraft:iron_chestplate",
+      "required": false
+    },
+    {
+      "id": "minecraft:iron_helmet",
+      "required": false
+    },
+    {
+      "id": "minecraft:iron_leggings",
+      "required": false
+    },
+    {
+      "id": "minecraft:iron_sword",
+      "required": false
+    },
+    {
+      "id": "minecraft:leather_boots",
+      "required": false
+    },
+    {
+      "id": "minecraft:leather_chestplate",
+      "required": false
+    },
+    {
+      "id": "minecraft:leather_helmet",
+      "required": false
+    },
+    {
+      "id": "minecraft:leather_leggings",
+      "required": false
+    },
+    {
+      "id": "minecraft:mace",
+      "required": false
+    },
+    {
+      "id": "minecraft:shield",
+      "required": false
+    },
+    {
+      "id": "minecraft:spectral_arrow",
+      "required": false
+    },
+    {
+      "id": "minecraft:stone_axe",
+      "required": false
+    },
+    {
+      "id": "minecraft:stone_sword",
+      "required": false
+    },
+    {
+      "id": "minecraft:trident",
+      "required": false
+    },
+    {
+      "id": "minecraft:turtle_helmet",
+      "required": false
+    },
+    {
+      "id": "minecraft:wooden_axe",
+      "required": false
+    },
+    {
+      "id": "minecraft:wooden_sword",
+      "required": false
+    },
+    {
+      "id": "waystones:black_portstone",
+      "required": false
+    },
+    {
+      "id": "waystones:black_sharestone",
+      "required": false
+    },
+    {
+      "id": "waystones:blackstone_waystone",
+      "required": false
+    },
+    {
+      "id": "waystones:blank_scroll",
+      "required": false
+    },
+    {
+      "id": "waystones:blue_portstone",
+      "required": false
+    },
+    {
+      "id": "waystones:blue_sharestone",
+      "required": false
+    },
+    {
+      "id": "waystones:brown_portstone",
+      "required": false
+    },
+    {
+      "id": "waystones:brown_sharestone",
+      "required": false
+    },
+    {
+      "id": "waystones:cyan_portstone",
+      "required": false
+    },
+    {
+      "id": "waystones:cyan_sharestone",
+      "required": false
+    },
+    {
+      "id": "waystones:deepslate_shard",
+      "required": false
+    },
+    {
+      "id": "waystones:deepslate_waystone",
+      "required": false
+    },
+    {
+      "id": "waystones:dormant_shard",
+      "required": false
+    },
+    {
+      "id": "waystones:end_stone_waystone",
+      "required": false
+    },
+    {
+      "id": "waystones:epitaph",
+      "required": false
+    },
+    {
+      "id": "waystones:gray_portstone",
+      "required": false
+    },
+    {
+      "id": "waystones:gray_sharestone",
+      "required": false
+    },
+    {
+      "id": "waystones:green_portstone",
+      "required": false
+    },
+    {
+      "id": "waystones:green_sharestone",
+      "required": false
+    },
+    {
+      "id": "waystones:light_blue_portstone",
+      "required": false
+    },
+    {
+      "id": "waystones:light_blue_sharestone",
+      "required": false
+    },
+    {
+      "id": "waystones:light_gray_portstone",
+      "required": false
+    },
+    {
+      "id": "waystones:light_gray_sharestone",
+      "required": false
+    },
+    {
+      "id": "waystones:lime_portstone",
+      "required": false
+    },
+    {
+      "id": "waystones:lime_sharestone",
+      "required": false
+    },
+    {
+      "id": "waystones:magenta_portstone",
+      "required": false
+    },
+    {
+      "id": "waystones:magenta_sharestone",
+      "required": false
+    },
+    {
+      "id": "waystones:mossy_waystone",
+      "required": false
+    },
+    {
+      "id": "waystones:mud_bricks_waystone",
+      "required": false
+    },
+    {
+      "id": "waystones:orange_portstone",
+      "required": false
+    },
+    {
+      "id": "waystones:orange_sharestone",
+      "required": false
+    },
+    {
+      "id": "waystones:pink_portstone",
+      "required": false
+    },
+    {
+      "id": "waystones:pink_sharestone",
+      "required": false
+    },
+    {
+      "id": "waystones:portal_scroll",
+      "required": false
+    },
+    {
+      "id": "waystones:prismarine_waystone",
+      "required": false
+    },
+    {
+      "id": "waystones:purple_portstone",
+      "required": false
+    },
+    {
+      "id": "waystones:purple_sharestone",
+      "required": false
+    },
+    {
+      "id": "waystones:purpur_waystone",
+      "required": false
+    },
+    {
+      "id": "waystones:red_nether_bricks_waystone",
+      "required": false
+    },
+    {
+      "id": "waystones:red_portstone",
+      "required": false
+    },
+    {
+      "id": "waystones:red_sharestone",
+      "required": false
+    },
+    {
+      "id": "waystones:return_scroll",
+      "required": false
+    },
+    {
+      "id": "waystones:sandy_waystone",
+      "required": false
+    },
+    {
+      "id": "waystones:twinbound_feather",
+      "required": false
+    },
+    {
+      "id": "waystones:warp_dust",
+      "required": false
+    },
+    {
+      "id": "waystones:warp_plate",
+      "required": false
+    },
+    {
+      "id": "waystones:warp_scroll",
+      "required": false
+    },
+    {
+      "id": "waystones:warp_stone",
+      "required": false
+    },
+    {
+      "id": "waystones:waystone",
+      "required": false
+    },
+    {
+      "id": "waystones:white_portstone",
+      "required": false
+    },
+    {
+      "id": "waystones:yellow_portstone",
+      "required": false
+    },
+    {
+      "id": "waystones:yellow_sharestone",
+      "required": false
+    }
+  ]
+}

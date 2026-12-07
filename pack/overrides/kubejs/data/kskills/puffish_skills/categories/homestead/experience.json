@@ -1,9 +1,9 @@
 {
-  "level_limit": 60,
+  "level_limit": 67,
   "experience_per_level": {
     "type": "expression",
     "data": {
-      "expression": "20 + level * 0.8"
+      "expression": "28 + level * 1.15"
     }
   },
   "sources": [
@@ -63,15 +63,15 @@
         "experience": [
           {
             "condition": "hard > 0",
-            "expression": "min(hard, 5) * 0.12"
+            "expression": "min(hard, 5) * 0.08"
           },
           {
             "condition": "ore",
-            "expression": "2.5"
+            "expression": "1.5"
           },
           {
             "condition": "crop",
-            "expression": "0.6"
+            "expression": "0.35"
           }
         ]
       }
@@ -80,50 +80,90 @@
       "type": "puffish_skills:smelt_item",
       "data": {
         "variables": {
-          "n": {
+          "t0": {
             "operations": [
               {
                 "type": "get_smelted_item_stack"
               },
               {
-                "type": "get_count"
+                "type": "get_item"
+              },
+              {
+                "type": "puffish_skills:test",
+                "data": {
+                  "item": "#kskills:smelts/t0"
+                }
               }
-            ]
+            ],
+            "fallback": 0
+          },
+          "t1": {
+            "operations": [
+              {
+                "type": "get_smelted_item_stack"
+              },
+              {
+                "type": "get_item"
+              },
+              {
+                "type": "puffish_skills:test",
+                "data": {
+                  "item": "#kskills:smelts/t1"
+                }
+              }
+            ],
+            "fallback": 0
+          },
+          "t2": {
+            "operations": [
+              {
+                "type": "get_smelted_item_stack"
+              },
+              {
+                "type": "get_item"
+              },
+              {
+                "type": "puffish_skills:test",
+                "data": {
+                  "item": "#kskills:smelts/t2"
+                }
+              }
+            ],
+            "fallback": 0
+          },
+          "t3": {
+            "operations": [
+              {
+                "type": "get_smelted_item_stack"
+              },
+              {
+                "type": "get_item"
+              },
+              {
+                "type": "puffish_skills:test",
+                "data": {
+                  "item": "#kskills:smelts/t3"
+                }
+              }
+            ],
+            "fallback": 0
           }
         },
-        "experience": "n * 0.25"
+        "experience": "0.1 * t0 + 0.25 * t1 + 0.5 * t2 + 1.5 * t3 + 0.15 * (1 - min(1, t0 + t1 + t2 + t3))"
       }
     },
     {
       "type": "puffish_skills:fish_item",
       "data": {
         "variables": {},
-        "experience": "4"
+        "experience": "2"
       }
     },
     {
       "type": "puffish_skills:eat_food",
       "data": {
         "variables": {},
-        "experience": "1"
-      }
-    },
-    {
-      "type": "puffish_skills:craft_item",
-      "data": {
-        "variables": {
-          "n": {
-            "operations": [
-              {
-                "type": "get_crafted_item_stack"
-              },
-              {
-                "type": "get_count"
-              }
-            ]
-          }
-        },
-        "experience": "min(n, 16) * 0.05"
+        "experience": "0.5"
       }
     },
     {
@@ -141,7 +181,8 @@
                   "stat": "minecraft.custom:minecraft.animals_bred"
                 }
               }
-            ]
+            ],
+            "fallback": 0
           },
           "amt": {
             "operations": [
@@ -154,7 +195,167 @@
         "experience": [
           {
             "condition": "ok",
-            "expression": "amt * 3"
+            "expression": "amt * 2"
+          }
+        ]
+      }
+    },
+    {
+      "type": "puffish_skills:craft_item",
+      "data": {
+        "variables": {
+          "ok": {
+            "operations": [
+              {
+                "type": "get_crafted_item_stack"
+              },
+              {
+                "type": "get_item"
+              },
+              {
+                "type": "puffish_skills:test",
+                "data": {
+                  "item": "#kskills:crafts/homestead"
+                }
+              }
+            ],
+            "fallback": 0
+          },
+          "ing": {
+            "operations": [
+              {
+                "type": "get_crafted_item_stack"
+              },
+              {
+                "type": "get_item"
+              },
+              {
+                "type": "puffish_skills:test",
+                "data": {
+                  "item": "#c:ingots"
+                }
+              }
+            ],
+            "fallback": 0
+          },
+          "nug": {
+            "operations": [
+              {
+                "type": "get_crafted_item_stack"
+              },
+              {
+                "type": "get_item"
+              },
+              {
+                "type": "puffish_skills:test",
+                "data": {
+                  "item": "#c:nuggets"
+                }
+              }
+            ],
+            "fallback": 0
+          },
+          "blk": {
+            "operations": [
+              {
+                "type": "get_crafted_item_stack"
+              },
+              {
+                "type": "get_item"
+              },
+              {
+                "type": "puffish_skills:test",
+                "data": {
+                  "item": "#c:storage_blocks"
+                }
+              }
+            ],
+            "fallback": 0
+          },
+          "raw": {
+            "operations": [
+              {
+                "type": "get_crafted_item_stack"
+              },
+              {
+                "type": "get_item"
+              },
+              {
+                "type": "puffish_skills:test",
+                "data": {
+                  "item": "#c:raw_materials"
+                }
+              }
+            ],
+            "fallback": 0
+          },
+          "gem": {
+            "operations": [
+              {
+                "type": "get_crafted_item_stack"
+              },
+              {
+                "type": "get_item"
+              },
+              {
+                "type": "puffish_skills:test",
+                "data": {
+                  "item": "#c:gems"
+                }
+              }
+            ],
+            "fallback": 0
+          },
+          "n": {
+            "operations": [
+              {
+                "type": "get_crafted_item_stack"
+              },
+              {
+                "type": "get_count"
+              }
+            ],
+            "fallback": 1
+          }
+        },
+        "experience": [
+          {
+            "condition": "ok",
+            "expression": "(1 - min(1, ing + nug + blk + raw + gem)) * 1 / max(n, 1)"
+          }
+        ]
+      }
+    },
+    {
+      "type": "puffish_skills:increase_stat",
+      "data": {
+        "variables": {
+          "ok": {
+            "operations": [
+              {
+                "type": "get_stat"
+              },
+              {
+                "type": "puffish_skills:test",
+                "data": {
+                  "stat": "minecraft.custom:minecraft.sleep_in_bed"
+                }
+              }
+            ],
+            "fallback": 0
+          },
+          "amt": {
+            "operations": [
+              {
+                "type": "get_increase_amount"
+              }
+            ]
+          }
+        },
+        "experience": [
+          {
+            "condition": "ok",
+            "expression": "amt * 6"
           }
         ]
       }

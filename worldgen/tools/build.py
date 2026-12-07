@@ -6,6 +6,7 @@ ROOT = Path(__file__).resolve().parent.parent
 # 9-30: the user's hand edits (user_overrides/data) always win over generator output -> copied into datapack/ before validation
 import shutil
 _uo = ROOT / "user_overrides/data"
+USER = {f.relative_to(_uo).as_posix() for f in _uo.rglob("*") if f.is_file()} if _uo.is_dir() else set()   # I-76
 if _uo.is_dir():
     for f in sorted(_uo.rglob("*")):
         if f.is_file():
@@ -40,6 +41,7 @@ if base.is_dir() and sz.exists():
             if f.is_file():
                 n = "data/" + f.relative_to(base).as_posix()
                 if n[5:] in REMOVED: continue
+                if n in seen and n[5:] in USER: continue   # I-76: a hand edit also beats generator output that lives in kubejs_base (gen_i49's skill trees)
                 if n in seen: sys.exit(f"conflict between kubejs_base and structures: {n}")
                 z.write(f, n)
         z.writestr("PROVENANCE.md", s.read("PROVENANCE.md"))

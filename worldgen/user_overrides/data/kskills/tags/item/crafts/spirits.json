@@ -1,0 +1,145 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "tarbound:blank_contract",
+      "required": false
+    },
+    {
+      "id": "tarbound:bottomless_seep",
+      "required": false
+    },
+    {
+      "id": "tarbound:essence_of_the_void",
+      "required": false
+    },
+    {
+      "id": "tarbound:essence_of_the_void_bucket",
+      "required": false
+    },
+    {
+      "id": "tarbound:ossuary",
+      "required": false
+    },
+    {
+      "id": "tarbound:pitch_cask",
+      "required": false
+    },
+    {
+      "id": "tarbound:plant_wax",
+      "required": false
+    },
+    {
+      "id": "tarbound:reliquary",
+      "required": false
+    },
+    {
+      "id": "tarbound:scribing_lectern",
+      "required": false
+    },
+    {
+      "id": "tarbound:scrying_font",
+      "required": false
+    },
+    {
+      "id": "tarbound:shade",
+      "required": false
+    },
+    {
+      "id": "tarbound:spirit_board",
+      "required": false
+    },
+    {
+      "id": "tarbound:spirit_contract",
+      "required": false
+    },
+    {
+      "id": "tarbound:steward",
+      "required": false
+    },
+    {
+      "id": "tarbound:tallow",
+      "required": false
+    },
+    {
+      "id": "tarbound:tar",
+      "required": false
+    },
+    {
+      "id": "tarbound:tar_antenna",
+      "required": false
+    },
+    {
+      "id": "tarbound:tar_bucket",
+      "required": false
+    },
+    {
+      "id": "tarbound:tar_soaked_log",
+      "required": false
+    },
+    {
+      "id": "tarbound:tar_soaked_planks",
+      "required": false
+    },
+    {
+      "id": "tarbound:transient_antenna",
+      "required": false
+    },
+    {
+      "id": "tarbound:votive_rack",
+      "required": false
+    },
+    {
+      "id": "tarbound:votive_skull",
+      "required": false
+    },
+    {
+      "id": "tarbound:votive_wall_skull",
+      "required": false
+    },
+    {
+      "id": "tarbound:weakened_blaze_spawn_egg",
+      "required": false
+    },
+    {
+      "id": "tarbound:weakened_soul",
+      "required": false
+    },
+    {
+      "id": "tarbound:weeping_seep",
+      "required": false
+    },
+    {
+      "id": "blightworks:blackout_glass",
+      "required": false
+    },
+    {
+      "id": "blightworks:grinder_head",
+      "required": false
+    },
+    {
+      "id": "blightworks:inverted_lapis_lamp",
+      "required": false
+    },
+    {
+      "id": "blightworks:lapis_lamp",
+      "required": false
+    },
+    {
+      "id": "blightworks:lapis_light",
+      "required": false
+    },
+    {
+      "id": "blightworks:low_belt_connector",
+      "required": false
+    },
+    {
+      "id": "blightworks:low_gear",
+      "required": false
+    },
+    {
+      "id": "blightworks:low_shaft",
+      "required": false
+    }
+  ]
+}

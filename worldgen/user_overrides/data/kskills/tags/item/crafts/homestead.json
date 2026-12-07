@@ -1,0 +1,3441 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "abnormals_delight:aspen_cabinet",
+      "required": false
+    },
+    {
+      "id": "abnormals_delight:azalea_cabinet",
+      "required": false
+    },
+    {
+      "id": "abnormals_delight:cherry_cookie",
+      "required": false
+    },
+    {
+      "id": "abnormals_delight:driftwood_cabinet",
+      "required": false
+    },
+    {
+      "id": "abnormals_delight:dune_platter",
+      "required": false
+    },
+    {
+      "id": "abnormals_delight:grimwood_cabinet",
+      "required": false
+    },
+    {
+      "id": "abnormals_delight:kousa_cabinet",
+      "required": false
+    },
+    {
+      "id": "abnormals_delight:laurel_cabinet",
+      "required": false
+    },
+    {
+      "id": "abnormals_delight:maple_cabinet",
+      "required": false
+    },
+    {
+      "id": "abnormals_delight:maple_cookie",
+      "required": false
+    },
+    {
+      "id": "abnormals_delight:maple_glazed_bacon",
+      "required": false
+    },
+    {
+      "id": "abnormals_delight:morado_cabinet",
+      "required": false
+    },
+    {
+      "id": "abnormals_delight:mulberry_cookie",
+      "required": false
+    },
+    {
+      "id": "abnormals_delight:passion_fruit_glazed_duck",
+      "required": false
+    },
+    {
+      "id": "abnormals_delight:pine_cabinet",
+      "required": false
+    },
+    {
+      "id": "abnormals_delight:plum_cabinet",
+      "required": false
+    },
+    {
+      "id": "abnormals_delight:river_cabinet",
+      "required": false
+    },
+    {
+      "id": "abnormals_delight:rosewood_cabinet",
+      "required": false
+    },
+    {
+      "id": "abnormals_delight:seared_venison",
+      "required": false
+    },
+    {
+      "id": "abnormals_delight:willow_cabinet",
+      "required": false
+    },
+    {
+      "id": "abnormals_delight:wisteria_cabinet",
+      "required": false
+    },
+    {
+      "id": "abnormals_delight:yucca_cabinet",
+      "required": false
+    },
+    {
+      "id": "buildinggadgets2:gadget_building",
+      "required": false
+    },
+    {
+      "id": "buildinggadgets2:gadget_copy_paste",
+      "required": false
+    },
+    {
+      "id": "buildinggadgets2:gadget_cut_paste",
+      "required": false
+    },
+    {
+      "id": "buildinggadgets2:gadget_destruction",
+      "required": false
+    },
+    {
+      "id": "buildinggadgets2:gadget_exchanging",
+      "required": false
+    },
+    {
+      "id": "buildinggadgets2:template_manager",
+      "required": false
+    },
+    {
+      "id": "comforts:hammock_black",
+      "required": false
+    },
+    {
+      "id": "comforts:hammock_blue",
+      "required": false
+    },
+    {
+      "id": "comforts:hammock_brown",
+      "required": false
+    },
+    {
+      "id": "comforts:hammock_cyan",
+      "required": false
+    },
+    {
+      "id": "comforts:hammock_gray",
+      "required": false
+    },
+    {
+      "id": "comforts:hammock_green",
+      "required": false
+    },
+    {
+      "id": "comforts:hammock_light_blue",
+      "required": false
+    },
+    {
+      "id": "comforts:hammock_light_gray",
+      "required": false
+    },
+    {
+      "id": "comforts:hammock_lime",
+      "required": false
+    },
+    {
+      "id": "comforts:hammock_magenta",
+      "required": false
+    },
+    {
+      "id": "comforts:hammock_orange",
+      "required": false
+    },
+    {
+      "id": "comforts:hammock_pink",
+      "required": false
+    },
+    {
+      "id": "comforts:hammock_purple",
+      "required": false
+    },
+    {
+      "id": "comforts:hammock_red",
+      "required": false
+    },
+    {
+      "id": "comforts:hammock_white",
+      "required": false
+    },
+    {
+      "id": "comforts:hammock_yellow",
+      "required": false
+    },
+    {
+      "id": "comforts:rope_and_nail",
+      "required": false
+    },
+    {
+      "id": "comforts:sleeping_bag_black",
+      "required": false
+    },
+    {
+      "id": "comforts:sleeping_bag_blue",
+      "required": false
+    },
+    {
+      "id": "comforts:sleeping_bag_brown",
+      "required": false
+    },
+    {
+      "id": "comforts:sleeping_bag_cyan",
+      "required": false
+    },
+    {
+      "id": "comforts:sleeping_bag_gray",
+      "required": false
+    },
+    {
+      "id": "comforts:sleeping_bag_green",
+      "required": false
+    },
+    {
+      "id": "comforts:sleeping_bag_light_blue",
+      "required": false
+    },
+    {
+      "id": "comforts:sleeping_bag_light_gray",
+      "required": false
+    },
+    {
+      "id": "comforts:sleeping_bag_lime",
+      "required": false
+    },
+    {
+      "id": "comforts:sleeping_bag_magenta",
+      "required": false
+    },
+    {
+      "id": "comforts:sleeping_bag_orange",
+      "required": false
+    },
+    {
+      "id": "comforts:sleeping_bag_pink",
+      "required": false
+    },
+    {
+      "id": "comforts:sleeping_bag_purple",
+      "required": false
+    },
+    {
+      "id": "comforts:sleeping_bag_red",
+      "required": false
+    },
+    {
+      "id": "comforts:sleeping_bag_white",
+      "required": false
+    },
+    {
+      "id": "comforts:sleeping_bag_yellow",
+      "required": false
+    },
+    {
+      "id": "constructionstick:template_angel",
+      "required": false
+    },
+    {
+      "id": "constructionstick:template_battery",
+      "required": false
+    },
+    {
+      "id": "constructionstick:template_destruction",
+      "required": false
+    },
+    {
+      "id": "constructionstick:template_replacement",
+      "required": false
+    },
+    {
+      "id": "constructionstick:template_unbreakable",
+      "required": false
+    },
+    {
+      "id": "crafting_on_a_stick:anvil",
+      "required": false
+    },
+    {
+      "id": "crafting_on_a_stick:cartography_table",
+      "required": false
+    },
+    {
+      "id": "crafting_on_a_stick:chipped_anvil",
+      "required": false
+    },
+    {
+      "id": "crafting_on_a_stick:crafting_table",
+      "required": false
+    },
+    {
+      "id": "crafting_on_a_stick:damaged_anvil",
+      "required": false
+    },
+    {
+      "id": "crafting_on_a_stick:grindstone",
+      "required": false
+    },
+    {
+      "id": "crafting_on_a_stick:loom",
+      "required": false
+    },
+    {
+      "id": "crafting_on_a_stick:smithing_table",
+      "required": false
+    },
+    {
+      "id": "crafting_on_a_stick:stonecutter",
+      "required": false
+    },
+    {
+      "id": "dye_depot:aqua_dye",
+      "required": false
+    },
+    {
+      "id": "dye_depot:ginger_dye",
+      "required": false
+    },
+    {
+      "id": "dye_depot:rose_dye",
+      "required": false
+    },
+    {
+      "id": "easy_piglins:barterer",
+      "required": false
+    },
+    {
+      "id": "easy_villagers:auto_trader",
+      "required": false
+    },
+    {
+      "id": "easy_villagers:breeder",
+      "required": false
+    },
+    {
+      "id": "easy_villagers:converter",
+      "required": false
+    },
+    {
+      "id": "easy_villagers:farmer",
+      "required": false
+    },
+    {
+      "id": "easy_villagers:incubator",
+      "required": false
+    },
+    {
+      "id": "easy_villagers:iron_farm",
+      "required": false
+    },
+    {
+      "id": "easy_villagers:trader",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:acacia_cabinet",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:apple_pie",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:bacon_and_eggs",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:bacon_sandwich",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:bamboo_basket",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:bamboo_cabinet",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:beetroot_crate",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:birch_cabinet",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:cabbage",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:cabbage_crate",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:canvas",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:canvas_rug",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:carrot_crate",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:cherry_cabinet",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:chicken_sandwich",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:chocolate_pie",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:cod_roll",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:cooking_pot",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:crimson_cabinet",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:cutting_board",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:dark_oak_cabinet",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:egg_sandwich",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:fruit_salad",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:full_tatami_mat",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:gleaming_salad_block",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:grilled_salmon",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:half_tatami_mat",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:hamburger",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:honey_cookie",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:honey_glazed_ham_block",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:horse_feed",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:jungle_cabinet",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:kelp_roll",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:mangrove_cabinet",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:melon_juice",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:melon_popsicle",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:milk_bottle",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:mixed_salad",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:mutton_wrap",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:nether_salad",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:oak_cabinet",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:onion",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:onion_crate",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:organic_compost",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:pie_crust",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:potato_crate",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:rice",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:rice_bag",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:rice_bale",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:rice_panicle",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:rice_roll_medley_block",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:roast_chicken_block",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:roasted_mutton_chops",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:rope",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:safety_net",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:salmon_roll",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:shepherds_pie_block",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:skillet",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:spruce_cabinet",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:steak_and_potatoes",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:stove",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:straw",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:straw_bale",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:stuffed_potato",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:sweet_berry_cheesecake",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:sweet_berry_cookie",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:tatami",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:tomato",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:tomato_crate",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:tomato_seeds",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:warped_cabinet",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:wheat_dough",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:wooden_basket",
+      "required": false
+    },
+    {
+      "id": "farmingforblockheads:chicken_nest",
+      "required": false
+    },
+    {
+      "id": "farmingforblockheads:feeding_trough",
+      "required": false
+    },
+    {
+      "id": "farmingforblockheads:green_fertilizer",
+      "required": false
+    },
+    {
+      "id": "farmingforblockheads:market",
+      "required": false
+    },
+    {
+      "id": "farmingforblockheads:red_fertilizer",
+      "required": false
+    },
+    {
+      "id": "farmingforblockheads:yellow_fertilizer",
+      "required": false
+    },
+    {
+      "id": "hallmarked:ashen_altar",
+      "required": false
+    },
+    {
+      "id": "hallmarked:assay_anvil",
+      "required": false
+    },
+    {
+      "id": "hallmarked:emerald_amulet",
+      "required": false
+    },
+    {
+      "id": "hallmarked:emerald_ring",
+      "required": false
+    },
+    {
+      "id": "hallmarked:gearwrights_seal",
+      "required": false
+    },
+    {
+      "id": "hallmarked:mountebank_coffer",
+      "required": false
+    },
+    {
+      "id": "hallmarked:smiths_stamp",
+      "required": false
+    },
+    {
+      "id": "hooked:diamond_hook",
+      "required": false
+    },
+    {
+      "id": "hooked:ender_hook",
+      "required": false
+    },
+    {
+      "id": "hooked:iron_hook",
+      "required": false
+    },
+    {
+      "id": "hooked:redstone_hook",
+      "required": false
+    },
+    {
+      "id": "hooked:wood_hook",
+      "required": false
+    },
+    {
+      "id": "itemcollectors:advanced_collector",
+      "required": false
+    },
+    {
+      "id": "itemcollectors:basic_collector",
+      "required": false
+    },
+    {
+      "id": "justhammers:destructor_core",
+      "required": false
+    },
+    {
+      "id": "justhammers:diamond_destructor_hammer",
+      "required": false
+    },
+    {
+      "id": "justhammers:diamond_hammer",
+      "required": false
+    },
+    {
+      "id": "justhammers:diamond_impact_hammer",
+      "required": false
+    },
+    {
+      "id": "justhammers:diamond_reinforced_hammer",
+      "required": false
+    },
+    {
+      "id": "justhammers:diamond_reinforced_impact_hammer",
+      "required": false
+    },
+    {
+      "id": "justhammers:gold_destructor_hammer",
+      "required": false
+    },
+    {
+      "id": "justhammers:gold_hammer",
+      "required": false
+    },
+    {
+      "id": "justhammers:gold_impact_hammer",
+      "required": false
+    },
+    {
+      "id": "justhammers:gold_reinforced_hammer",
+      "required": false
+    },
+    {
+      "id": "justhammers:gold_reinforced_impact_hammer",
+      "required": false
+    },
+    {
+      "id": "justhammers:impact_core",
+      "required": false
+    },
+    {
+      "id": "justhammers:iron_destructor_hammer",
+      "required": false
+    },
+    {
+      "id": "justhammers:iron_hammer",
+      "required": false
+    },
+    {
+      "id": "justhammers:iron_impact_hammer",
+      "required": false
+    },
+    {
+      "id": "justhammers:iron_reinforced_hammer",
+      "required": false
+    },
+    {
+      "id": "justhammers:iron_reinforced_impact_hammer",
+      "required": false
+    },
+    {
+      "id": "justhammers:netherite_destructor_hammer",
+      "required": false
+    },
+    {
+      "id": "justhammers:netherite_hammer",
+      "required": false
+    },
+    {
+      "id": "justhammers:netherite_impact_hammer",
+      "required": false
+    },
+    {
+      "id": "justhammers:netherite_reinforced_hammer",
+      "required": false
+    },
+    {
+      "id": "justhammers:netherite_reinforced_impact_hammer",
+      "required": false
+    },
+    {
+      "id": "justhammers:reinforced_core",
+      "required": false
+    },
+    {
+      "id": "justhammers:reinforced_impact_core",
+      "required": false
+    },
+    {
+      "id": "justhammers:stone_destructor_hammer",
+      "required": false
+    },
+    {
+      "id": "justhammers:stone_hammer",
+      "required": false
+    },
+    {
+      "id": "justhammers:stone_impact_hammer",
+      "required": false
+    },
+    {
+      "id": "justhammers:stone_reinforced_hammer",
+      "required": false
+    },
+    {
+      "id": "justhammers:stone_reinforced_impact_hammer",
+      "required": false
+    },
+    {
+      "id": "minecraft:barrel",
+      "required": false
+    },
+    {
+      "id": "minecraft:beetroot_soup",
+      "required": false
+    },
+    {
+      "id": "minecraft:black_bed",
+      "required": false
+    },
+    {
+      "id": "minecraft:blast_furnace",
+      "required": false
+    },
+    {
+      "id": "minecraft:blue_bed",
+      "required": false
+    },
+    {
+      "id": "minecraft:bookshelf",
+      "required": false
+    },
+    {
+      "id": "minecraft:bread",
+      "required": false
+    },
+    {
+      "id": "minecraft:brewing_stand",
+      "required": false
+    },
+    {
+      "id": "minecraft:brown_bed",
+      "required": false
+    },
+    {
+      "id": "minecraft:cake",
+      "required": false
+    },
+    {
+      "id": "minecraft:campfire",
+      "required": false
+    },
+    {
+      "id": "minecraft:cartography_table",
+      "required": false
+    },
+    {
+      "id": "minecraft:cauldron",
+      "required": false
+    },
+    {
+      "id": "minecraft:chest",
+      "required": false
+    },
+    {
+      "id": "minecraft:composter",
+      "required": false
+    },
+    {
+      "id": "minecraft:cookie",
+      "required": false
+    },
+    {
+      "id": "minecraft:cyan_bed",
+      "required": false
+    },
+    {
+      "id": "minecraft:diamond_hoe",
+      "required": false
+    },
+    {
+      "id": "minecraft:diamond_pickaxe",
+      "required": false
+    },
+    {
+      "id": "minecraft:diamond_shovel",
+      "required": false
+    },
+    {
+      "id": "minecraft:fishing_rod",
+      "required": false
+    },
+    {
+      "id": "minecraft:fletching_table",
+      "required": false
+    },
+    {
+      "id": "minecraft:flint_and_steel",
+      "required": false
+    },
+    {
+      "id": "minecraft:furnace",
+      "required": false
+    },
+    {
+      "id": "minecraft:golden_apple",
+      "required": false
+    },
+    {
+      "id": "minecraft:golden_carrot",
+      "required": false
+    },
+    {
+      "id": "minecraft:golden_hoe",
+      "required": false
+    },
+    {
+      "id": "minecraft:golden_pickaxe",
+      "required": false
+    },
+    {
+      "id": "minecraft:golden_shovel",
+      "required": false
+    },
+    {
+      "id": "minecraft:gray_bed",
+      "required": false
+    },
+    {
+      "id": "minecraft:green_bed",
+      "required": false
+    },
+    {
+      "id": "minecraft:grindstone",
+      "required": false
+    },
+    {
+      "id": "minecraft:honey_bottle",
+      "required": false
+    },
+    {
+      "id": "minecraft:iron_hoe",
+      "required": false
+    },
+    {
+      "id": "minecraft:iron_pickaxe",
+      "required": false
+    },
+    {
+      "id": "minecraft:iron_shovel",
+      "required": false
+    },
+    {
+      "id": "minecraft:jukebox",
+      "required": false
+    },
+    {
+      "id": "minecraft:lantern",
+      "required": false
+    },
+    {
+      "id": "minecraft:lectern",
+      "required": false
+    },
+    {
+      "id": "minecraft:light_blue_bed",
+      "required": false
+    },
+    {
+      "id": "minecraft:light_gray_bed",
+      "required": false
+    },
+    {
+      "id": "minecraft:lime_bed",
+      "required": false
+    },
+    {
+      "id": "minecraft:loom",
+      "required": false
+    },
+    {
+      "id": "minecraft:magenta_bed",
+      "required": false
+    },
+    {
+      "id": "minecraft:mushroom_stew",
+      "required": false
+    },
+    {
+      "id": "minecraft:orange_bed",
+      "required": false
+    },
+    {
+      "id": "minecraft:pink_bed",
+      "required": false
+    },
+    {
+      "id": "minecraft:pumpkin_pie",
+      "required": false
+    },
+    {
+      "id": "minecraft:purple_bed",
+      "required": false
+    },
+    {
+      "id": "minecraft:rabbit_stew",
+      "required": false
+    },
+    {
+      "id": "minecraft:red_bed",
+      "required": false
+    },
+    {
+      "id": "minecraft:shears",
+      "required": false
+    },
+    {
+      "id": "minecraft:smithing_table",
+      "required": false
+    },
+    {
+      "id": "minecraft:smoker",
+      "required": false
+    },
+    {
+      "id": "minecraft:soul_campfire",
+      "required": false
+    },
+    {
+      "id": "minecraft:soul_lantern",
+      "required": false
+    },
+    {
+      "id": "minecraft:soul_torch",
+      "required": false
+    },
+    {
+      "id": "minecraft:stone_hoe",
+      "required": false
+    },
+    {
+      "id": "minecraft:stone_pickaxe",
+      "required": false
+    },
+    {
+      "id": "minecraft:stone_shovel",
+      "required": false
+    },
+    {
+      "id": "minecraft:stonecutter",
+      "required": false
+    },
+    {
+      "id": "minecraft:straw_bed",
+      "required": false
+    },
+    {
+      "id": "minecraft:torch",
+      "required": false
+    },
+    {
+      "id": "minecraft:trapped_chest",
+      "required": false
+    },
+    {
+      "id": "minecraft:white_bed",
+      "required": false
+    },
+    {
+      "id": "minecraft:wooden_hoe",
+      "required": false
+    },
+    {
+      "id": "minecraft:wooden_pickaxe",
+      "required": false
+    },
+    {
+      "id": "minecraft:wooden_shovel",
+      "required": false
+    },
+    {
+      "id": "minecraft:yellow_bed",
+      "required": false
+    },
+    {
+      "id": "minersdelight:bat_cookie",
+      "required": false
+    },
+    {
+      "id": "minersdelight:cave_carrot",
+      "required": false
+    },
+    {
+      "id": "minersdelight:cave_carrot_crate",
+      "required": false
+    },
+    {
+      "id": "minersdelight:cave_hamburger",
+      "required": false
+    },
+    {
+      "id": "minersdelight:copper_carrot",
+      "required": false
+    },
+    {
+      "id": "minersdelight:copper_cup",
+      "required": false
+    },
+    {
+      "id": "minersdelight:copper_pot",
+      "required": false
+    },
+    {
+      "id": "minersdelight:crunchy_bar",
+      "required": false
+    },
+    {
+      "id": "minersdelight:glazed_arachnid_limbs",
+      "required": false
+    },
+    {
+      "id": "minersdelight:golden_nutritional_bar",
+      "required": false
+    },
+    {
+      "id": "minersdelight:insect_sandwich",
+      "required": false
+    },
+    {
+      "id": "minersdelight:insect_wrap",
+      "required": false
+    },
+    {
+      "id": "minersdelight:nutritional_bar",
+      "required": false
+    },
+    {
+      "id": "minersdelight:seasoned_arthropods",
+      "required": false
+    },
+    {
+      "id": "minersdelight:squid_sandwich",
+      "required": false
+    },
+    {
+      "id": "minersdelight:sticky_basket",
+      "required": false
+    },
+    {
+      "id": "minersdelight:vegan_hamburger",
+      "required": false
+    },
+    {
+      "id": "minersdelight:vegan_steak_and_potatoes",
+      "required": false
+    },
+    {
+      "id": "minersdelight:vegan_wrap",
+      "required": false
+    },
+    {
+      "id": "minersdelight:weird_caviar",
+      "required": false
+    },
+    {
+      "id": "mynethersdelight:blazier",
+      "required": false
+    },
+    {
+      "id": "mynethersdelight:bleeding_tartar",
+      "required": false
+    },
+    {
+      "id": "mynethersdelight:blue_tenderloin_steak",
+      "required": false
+    },
+    {
+      "id": "mynethersdelight:breakfast_sampler",
+      "required": false
+    },
+    {
+      "id": "mynethersdelight:bullet_pepper",
+      "required": false
+    },
+    {
+      "id": "mynethersdelight:bullet_pepper_crate",
+      "required": false
+    },
+    {
+      "id": "mynethersdelight:burnt_roll",
+      "required": false
+    },
+    {
+      "id": "mynethersdelight:chilidog",
+      "required": false
+    },
+    {
+      "id": "mynethersdelight:dried_ghast_with_milk",
+      "required": false
+    },
+    {
+      "id": "mynethersdelight:ghast_dough",
+      "required": false
+    },
+    {
+      "id": "mynethersdelight:ghast_salad",
+      "required": false
+    },
+    {
+      "id": "mynethersdelight:ghast_sourdough",
+      "required": false
+    },
+    {
+      "id": "mynethersdelight:ghasta_with_cream",
+      "required": false
+    },
+    {
+      "id": "mynethersdelight:golden_egg",
+      "required": false
+    },
+    {
+      "id": "mynethersdelight:golden_trophy",
+      "required": false
+    },
+    {
+      "id": "mynethersdelight:hoglin_trophy",
+      "required": false
+    },
+    {
+      "id": "mynethersdelight:hot_cream",
+      "required": false
+    },
+    {
+      "id": "mynethersdelight:hot_cream_cone",
+      "required": false
+    },
+    {
+      "id": "mynethersdelight:hot_wings",
+      "required": false
+    },
+    {
+      "id": "mynethersdelight:hot_wings_bucket",
+      "required": false
+    },
+    {
+      "id": "mynethersdelight:hotdog",
+      "required": false
+    },
+    {
+      "id": "mynethersdelight:hotdog_with_mixed_salad",
+      "required": false
+    },
+    {
+      "id": "mynethersdelight:hotdog_with_nether_salad",
+      "required": false
+    },
+    {
+      "id": "mynethersdelight:letios_compost",
+      "required": false
+    },
+    {
+      "id": "mynethersdelight:magma_cake_block",
+      "required": false
+    },
+    {
+      "id": "mynethersdelight:nether_bricks_soul_stove",
+      "required": false
+    },
+    {
+      "id": "mynethersdelight:nether_bricks_stove",
+      "required": false
+    },
+    {
+      "id": "mynethersdelight:nether_burger",
+      "required": false
+    },
+    {
+      "id": "mynethersdelight:powdery_block",
+      "required": false
+    },
+    {
+      "id": "mynethersdelight:powdery_cabinet",
+      "required": false
+    },
+    {
+      "id": "mynethersdelight:powdery_mosaic",
+      "required": false
+    },
+    {
+      "id": "mynethersdelight:powdery_torch",
+      "required": false
+    },
+    {
+      "id": "mynethersdelight:raw_stuffed_hoglin",
+      "required": false
+    },
+    {
+      "id": "mynethersdelight:rock_soup",
+      "required": false
+    },
+    {
+      "id": "mynethersdelight:sizzling_pudding",
+      "required": false
+    },
+    {
+      "id": "mynethersdelight:spicy_cotton",
+      "required": false
+    },
+    {
+      "id": "mynethersdelight:spicy_skewer",
+      "required": false
+    },
+    {
+      "id": "mynethersdelight:striderloaf",
+      "required": false
+    },
+    {
+      "id": "mynethersdelight:stuffed_pepper",
+      "required": false
+    },
+    {
+      "id": "mynethersdelight:tear_popsicle",
+      "required": false
+    },
+    {
+      "id": "mynethersdelight:waxed_hoglin_trophy",
+      "required": false
+    },
+    {
+      "id": "mynethersdelight:zoglin_trophy",
+      "required": false
+    },
+    {
+      "id": "naturalist:capture_net",
+      "required": false
+    },
+    {
+      "id": "naturalist:cut_shellstone",
+      "required": false
+    },
+    {
+      "id": "naturalist:knapsack",
+      "required": false
+    },
+    {
+      "id": "naturalist:plush_bear",
+      "required": false
+    },
+    {
+      "id": "naturalist:shellstone",
+      "required": false
+    },
+    {
+      "id": "naturalist:shellstone_bricks",
+      "required": false
+    },
+    {
+      "id": "naturalist:snail_shell",
+      "required": false
+    },
+    {
+      "id": "naturalist:whistle",
+      "required": false
+    },
+    {
+      "id": "neapolitan:adzuki_cake",
+      "required": false
+    },
+    {
+      "id": "neapolitan:adzuki_curry",
+      "required": false
+    },
+    {
+      "id": "neapolitan:banana_cake",
+      "required": false
+    },
+    {
+      "id": "neapolitan:chocolate_cake",
+      "required": false
+    },
+    {
+      "id": "neapolitan:mint_cake",
+      "required": false
+    },
+    {
+      "id": "neapolitan:strawberry_cake",
+      "required": false
+    },
+    {
+      "id": "neapolitan:vanilla_cake",
+      "required": false
+    },
+    {
+      "id": "paxels:diamond_paxel",
+      "required": false
+    },
+    {
+      "id": "paxels:golden_paxel",
+      "required": false
+    },
+    {
+      "id": "paxels:iron_paxel",
+      "required": false
+    },
+    {
+      "id": "paxels:stone_paxel",
+      "required": false
+    },
+    {
+      "id": "paxels:wooden_paxel",
+      "required": false
+    },
+    {
+      "id": "rusticdelight:bell_pepper_black",
+      "required": false
+    },
+    {
+      "id": "rusticdelight:bell_pepper_black_block",
+      "required": false
+    },
+    {
+      "id": "rusticdelight:bell_pepper_black_crate",
+      "required": false
+    },
+    {
+      "id": "rusticdelight:bell_pepper_blue",
+      "required": false
+    },
+    {
+      "id": "rusticdelight:bell_pepper_blue_block",
+      "required": false
+    },
+    {
+      "id": "rusticdelight:bell_pepper_blue_crate",
+      "required": false
+    },
+    {
+      "id": "rusticdelight:bell_pepper_green",
+      "required": false
+    },
+    {
+      "id": "rusticdelight:bell_pepper_green_block",
+      "required": false
+    },
+    {
+      "id": "rusticdelight:bell_pepper_green_crate",
+      "required": false
+    },
+    {
+      "id": "rusticdelight:bell_pepper_medley",
+      "required": false
+    },
+    {
+      "id": "rusticdelight:bell_pepper_orange",
+      "required": false
+    },
+    {
+      "id": "rusticdelight:bell_pepper_orange_block",
+      "required": false
+    },
+    {
+      "id": "rusticdelight:bell_pepper_orange_crate",
+      "required": false
+    },
+    {
+      "id": "rusticdelight:bell_pepper_pink",
+      "required": false
+    },
+    {
+      "id": "rusticdelight:bell_pepper_pink_block",
+      "required": false
+    },
+    {
+      "id": "rusticdelight:bell_pepper_pink_crate",
+      "required": false
+    },
+    {
+      "id": "rusticdelight:bell_pepper_purple",
+      "required": false
+    },
+    {
+      "id": "rusticdelight:bell_pepper_purple_block",
+      "required": false
+    },
+    {
+      "id": "rusticdelight:bell_pepper_purple_crate",
+      "required": false
+    },
+    {
+      "id": "rusticdelight:bell_pepper_red",
+      "required": false
+    },
+    {
+      "id": "rusticdelight:bell_pepper_red_block",
+      "required": false
+    },
+    {
+      "id": "rusticdelight:bell_pepper_red_crate",
+      "required": false
+    },
+    {
+      "id": "rusticdelight:bell_pepper_roll_black",
+      "required": false
+    },
+    {
+      "id": "rusticdelight:bell_pepper_roll_blue",
+      "required": false
+    },
+    {
+      "id": "rusticdelight:bell_pepper_roll_green",
+      "required": false
+    },
+    {
+      "id": "rusticdelight:bell_pepper_roll_orange",
+      "required": false
+    },
+    {
+      "id": "rusticdelight:bell_pepper_roll_pink",
+      "required": false
+    },
+    {
+      "id": "rusticdelight:bell_pepper_roll_purple",
+      "required": false
+    },
+    {
+      "id": "rusticdelight:bell_pepper_roll_red",
+      "required": false
+    },
+    {
+      "id": "rusticdelight:bell_pepper_roll_white",
+      "required": false
+    },
+    {
+      "id": "rusticdelight:bell_pepper_roll_yellow",
+      "required": false
+    },
+    {
+      "id": "rusticdelight:bell_pepper_seeds",
+      "required": false
+    },
+    {
+      "id": "rusticdelight:bell_pepper_seeds_bag",
+      "required": false
+    },
+    {
+      "id": "rusticdelight:bell_pepper_soup",
+      "required": false
+    },
+    {
+      "id": "rusticdelight:bell_pepper_white",
+      "required": false
+    },
+    {
+      "id": "rusticdelight:bell_pepper_white_block",
+      "required": false
+    },
+    {
+      "id": "rusticdelight:bell_pepper_white_crate",
+      "required": false
+    },
+    {
+      "id": "rusticdelight:bell_pepper_yellow",
+      "required": false
+    },
+    {
+      "id": "rusticdelight:bell_pepper_yellow_block",
+      "required": false
+    },
+    {
+      "id": "rusticdelight:bell_pepper_yellow_crate",
+      "required": false
+    },
+    {
+      "id": "rusticdelight:calamari",
+      "required": false
+    },
+    {
+      "id": "rusticdelight:calamari_crate",
+      "required": false
+    },
+    {
+      "id": "rusticdelight:calamari_roll",
+      "required": false
+    },
+    {
+      "id": "rusticdelight:cherry_blossom_cheesecake",
+      "required": false
+    },
+    {
+      "id": "rusticdelight:cherry_blossom_coffee",
+      "required": false
+    },
+    {
+      "id": "rusticdelight:cherry_blossom_cookie",
+      "required": false
+    },
+    {
+      "id": "rusticdelight:cherry_blossom_pancake",
+      "required": false
+    },
+    {
+      "id": "rusticdelight:cherry_blossom_pancakes",
+      "required": false
+    },
+    {
+      "id": "rusticdelight:cherry_blossom_roll",
+      "required": false
+    },
+    {
+      "id": "rusticdelight:chocolate_coffee",
+      "required": false
+    },
+    {
+      "id": "rusticdelight:chocolate_pancake",
+      "required": false
+    },
+    {
+      "id": "rusticdelight:chocolate_pancakes",
+      "required": false
+    },
+    {
+      "id": "rusticdelight:coffee_beans",
+      "required": false
+    },
+    {
+      "id": "rusticdelight:coffee_beans_bag",
+      "required": false
+    },
+    {
+      "id": "rusticdelight:coffee_cheesecake",
+      "required": false
+    },
+    {
+      "id": "rusticdelight:coffee_cookie",
+      "required": false
+    },
+    {
+      "id": "rusticdelight:coffee_pancake",
+      "required": false
+    },
+    {
+      "id": "rusticdelight:coffee_pancakes",
+      "required": false
+    },
+    {
+      "id": "rusticdelight:cotton_boll",
+      "required": false
+    },
+    {
+      "id": "rusticdelight:cotton_boll_crate",
+      "required": false
+    },
+    {
+      "id": "rusticdelight:cotton_seeds",
+      "required": false
+    },
+    {
+      "id": "rusticdelight:cotton_seeds_bag",
+      "required": false
+    },
+    {
+      "id": "rusticdelight:dark_bell_pepper_medley",
+      "required": false
+    },
+    {
+      "id": "rusticdelight:dark_bell_pepper_seeds",
+      "required": false
+    },
+    {
+      "id": "rusticdelight:dark_bell_pepper_seeds_bag",
+      "required": false
+    },
+    {
+      "id": "rusticdelight:golden_coffee_beans",
+      "required": false
+    },
+    {
+      "id": "rusticdelight:honey_coffee",
+      "required": false
+    },
+    {
+      "id": "rusticdelight:honey_pancake",
+      "required": false
+    },
+    {
+      "id": "rusticdelight:honey_pancakes",
+      "required": false
+    },
+    {
+      "id": "rusticdelight:milk_coffee",
+      "required": false
+    },
+    {
+      "id": "rusticdelight:pale_bell_pepper_medley",
+      "required": false
+    },
+    {
+      "id": "rusticdelight:pale_bell_pepper_seeds",
+      "required": false
+    },
+    {
+      "id": "rusticdelight:pale_bell_pepper_seeds_bag",
+      "required": false
+    },
+    {
+      "id": "rusticdelight:pancake",
+      "required": false
+    },
+    {
+      "id": "rusticdelight:pancakes",
+      "required": false
+    },
+    {
+      "id": "rusticdelight:potato_salad",
+      "required": false
+    },
+    {
+      "id": "rusticdelight:pumpkin_coffee",
+      "required": false
+    },
+    {
+      "id": "rusticdelight:pumpkin_pancake",
+      "required": false
+    },
+    {
+      "id": "rusticdelight:pumpkin_pancakes",
+      "required": false
+    },
+    {
+      "id": "rusticdelight:rice_roll_royale",
+      "required": false
+    },
+    {
+      "id": "rusticdelight:roasted_coffee_beans",
+      "required": false
+    },
+    {
+      "id": "rusticdelight:roasted_coffee_beans_bag",
+      "required": false
+    },
+    {
+      "id": "rusticdelight:sweet_salad",
+      "required": false
+    },
+    {
+      "id": "rusticdelight:syrup_cheesecake",
+      "required": false
+    },
+    {
+      "id": "rusticdelight:syrup_coffee",
+      "required": false
+    },
+    {
+      "id": "rusticdelight:syrup_cookie",
+      "required": false
+    },
+    {
+      "id": "rusticdelight:syrup_sandwich",
+      "required": false
+    },
+    {
+      "id": "rusticdelight:vegetable_pancake",
+      "required": false
+    },
+    {
+      "id": "rusticdelight:vegetable_pancakes",
+      "required": false
+    },
+    {
+      "id": "scarecrowsterritory:black_scarecrow",
+      "required": false
+    },
+    {
+      "id": "scarecrowsterritory:blue_scarecrow",
+      "required": false
+    },
+    {
+      "id": "scarecrowsterritory:brown_scarecrow",
+      "required": false
+    },
+    {
+      "id": "scarecrowsterritory:cyan_scarecrow",
+      "required": false
+    },
+    {
+      "id": "scarecrowsterritory:gray_scarecrow",
+      "required": false
+    },
+    {
+      "id": "scarecrowsterritory:green_scarecrow",
+      "required": false
+    },
+    {
+      "id": "scarecrowsterritory:light_blue_scarecrow",
+      "required": false
+    },
+    {
+      "id": "scarecrowsterritory:light_gray_scarecrow",
+      "required": false
+    },
+    {
+      "id": "scarecrowsterritory:lime_scarecrow",
+      "required": false
+    },
+    {
+      "id": "scarecrowsterritory:magenta_scarecrow",
+      "required": false
+    },
+    {
+      "id": "scarecrowsterritory:orange_scarecrow",
+      "required": false
+    },
+    {
+      "id": "scarecrowsterritory:pink_scarecrow",
+      "required": false
+    },
+    {
+      "id": "scarecrowsterritory:primitive_scarecrow",
+      "required": false
+    },
+    {
+      "id": "scarecrowsterritory:red_scarecrow",
+      "required": false
+    },
+    {
+      "id": "scarecrowsterritory:white_scarecrow",
+      "required": false
+    },
+    {
+      "id": "scarecrowsterritory:yellow_scarecrow",
+      "required": false
+    },
+    {
+      "id": "solcarrot:food_book",
+      "required": false
+    },
+    {
+      "id": "sophisticatedbackpacks:advanced_alchemy_upgrade",
+      "required": false
+    },
+    {
+      "id": "sophisticatedbackpacks:advanced_compacting_upgrade",
+      "required": false
+    },
+    {
+      "id": "sophisticatedbackpacks:advanced_feeding_upgrade",
+      "required": false
+    },
+    {
+      "id": "sophisticatedbackpacks:advanced_filter_upgrade",
+      "required": false
+    },
+    {
+      "id": "sophisticatedbackpacks:advanced_jukebox_upgrade",
+      "required": false
+    },
+    {
+      "id": "sophisticatedbackpacks:advanced_magnet_upgrade",
+      "required": false
+    },
+    {
+      "id": "sophisticatedbackpacks:advanced_pickup_upgrade",
+      "required": false
+    },
+    {
+      "id": "sophisticatedbackpacks:advanced_void_upgrade",
+      "required": false
+    },
+    {
+      "id": "sophisticatedbackpacks:alchemy_upgrade",
+      "required": false
+    },
+    {
+      "id": "sophisticatedbackpacks:anvil_upgrade",
+      "required": false
+    },
+    {
+      "id": "sophisticatedbackpacks:auto_blasting_upgrade",
+      "required": false
+    },
+    {
+      "id": "sophisticatedbackpacks:auto_smelting_upgrade",
+      "required": false
+    },
+    {
+      "id": "sophisticatedbackpacks:auto_smoking_upgrade",
+      "required": false
+    },
+    {
+      "id": "sophisticatedbackpacks:blasting_upgrade",
+      "required": false
+    },
+    {
+      "id": "sophisticatedbackpacks:chipped/alchemy_bench_upgrade",
+      "required": false
+    },
+    {
+      "id": "sophisticatedbackpacks:chipped/botanist_workbench_upgrade",
+      "required": false
+    },
+    {
+      "id": "sophisticatedbackpacks:chipped/carpenters_table_upgrade",
+      "required": false
+    },
+    {
+      "id": "sophisticatedbackpacks:chipped/glassblower_upgrade",
+      "required": false
+    },
+    {
+      "id": "sophisticatedbackpacks:chipped/loom_table_upgrade",
+      "required": false
+    },
+    {
+      "id": "sophisticatedbackpacks:chipped/mason_table_upgrade",
+      "required": false
+    },
+    {
+      "id": "sophisticatedbackpacks:chipped/tinkering_table_upgrade",
+      "required": false
+    },
+    {
+      "id": "sophisticatedbackpacks:compacting_upgrade",
+      "required": false
+    },
+    {
+      "id": "sophisticatedbackpacks:crafting_upgrade",
+      "required": false
+    },
+    {
+      "id": "sophisticatedbackpacks:deposit_upgrade",
+      "required": false
+    },
+    {
+      "id": "sophisticatedbackpacks:everlasting_upgrade",
+      "required": false
+    },
+    {
+      "id": "sophisticatedbackpacks:feeding_upgrade",
+      "required": false
+    },
+    {
+      "id": "sophisticatedbackpacks:filter_upgrade",
+      "required": false
+    },
+    {
+      "id": "sophisticatedbackpacks:inception_upgrade",
+      "required": false
+    },
+    {
+      "id": "sophisticatedbackpacks:jukebox_upgrade",
+      "required": false
+    },
+    {
+      "id": "sophisticatedbackpacks:magnet_upgrade",
+      "required": false
+    },
+    {
+      "id": "sophisticatedbackpacks:mob_catcher_upgrade",
+      "required": false
+    },
+    {
+      "id": "sophisticatedbackpacks:pickup_upgrade",
+      "required": false
+    },
+    {
+      "id": "sophisticatedbackpacks:refill_upgrade",
+      "required": false
+    },
+    {
+      "id": "sophisticatedbackpacks:restock_upgrade",
+      "required": false
+    },
+    {
+      "id": "sophisticatedbackpacks:sawmill/sawmill_upgrade",
+      "required": false
+    },
+    {
+      "id": "sophisticatedbackpacks:smelting_upgrade",
+      "required": false
+    },
+    {
+      "id": "sophisticatedbackpacks:smithing_upgrade",
+      "required": false
+    },
+    {
+      "id": "sophisticatedbackpacks:smoking_upgrade",
+      "required": false
+    },
+    {
+      "id": "sophisticatedbackpacks:stack_downgrade_tier_1",
+      "required": false
+    },
+    {
+      "id": "sophisticatedbackpacks:stack_downgrade_tier_2",
+      "required": false
+    },
+    {
+      "id": "sophisticatedbackpacks:stack_downgrade_tier_3",
+      "required": false
+    },
+    {
+      "id": "sophisticatedbackpacks:stack_upgrade_omega_tier",
+      "required": false
+    },
+    {
+      "id": "sophisticatedbackpacks:stack_upgrade_starter_tier",
+      "required": false
+    },
+    {
+      "id": "sophisticatedbackpacks:stack_upgrade_starter_tier_to_tier_1_conversion",
+      "required": false
+    },
+    {
+      "id": "sophisticatedbackpacks:stack_upgrade_starter_tier_to_tier_2_conversion",
+      "required": false
+    },
+    {
+      "id": "sophisticatedbackpacks:stack_upgrade_starter_tier_to_tier_3_conversion",
+      "required": false
+    },
+    {
+      "id": "sophisticatedbackpacks:stack_upgrade_starter_tier_to_tier_4_conversion",
+      "required": false
+    },
+    {
+      "id": "sophisticatedbackpacks:stack_upgrade_tier_1",
+      "required": false
+    },
+    {
+      "id": "sophisticatedbackpacks:stack_upgrade_tier_1_to_tier_2_conversion",
+      "required": false
+    },
+    {
+      "id": "sophisticatedbackpacks:stack_upgrade_tier_1_to_tier_3_conversion",
+      "required": false
+    },
+    {
+      "id": "sophisticatedbackpacks:stack_upgrade_tier_1_to_tier_4_conversion",
+      "required": false
+    },
+    {
+      "id": "sophisticatedbackpacks:stack_upgrade_tier_2",
+      "required": false
+    },
+    {
+      "id": "sophisticatedbackpacks:stack_upgrade_tier_2_to_tier_3_conversion",
+      "required": false
+    },
+    {
+      "id": "sophisticatedbackpacks:stack_upgrade_tier_2_to_tier_4_conversion",
+      "required": false
+    },
+    {
+      "id": "sophisticatedbackpacks:stack_upgrade_tier_3",
+      "required": false
+    },
+    {
+      "id": "sophisticatedbackpacks:stack_upgrade_tier_3_to_tier_4_conversion",
+      "required": false
+    },
+    {
+      "id": "sophisticatedbackpacks:stack_upgrade_tier_4",
+      "required": false
+    },
+    {
+      "id": "sophisticatedbackpacks:stonecutter_upgrade",
+      "required": false
+    },
+    {
+      "id": "sophisticatedbackpacks:tool_swapper_upgrade",
+      "required": false
+    },
+    {
+      "id": "sophisticatedbackpacks:upgrade_base",
+      "required": false
+    },
+    {
+      "id": "sophisticatedbackpacks:void_upgrade",
+      "required": false
+    },
+    {
+      "id": "sophisticatedbackpacks:xp_pump_upgrade",
+      "required": false
+    },
+    {
+      "id": "sophisticatedcore:ender_linker",
+      "required": false
+    },
+    {
+      "id": "sophisticatedstorage:acacia_storage_connector",
+      "required": false
+    },
+    {
+      "id": "sophisticatedstorage:advanced_alchemy_upgrade",
+      "required": false
+    },
+    {
+      "id": "sophisticatedstorage:advanced_compacting_upgrade",
+      "required": false
+    },
+    {
+      "id": "sophisticatedstorage:advanced_feeding_upgrade",
+      "required": false
+    },
+    {
+      "id": "sophisticatedstorage:advanced_filter_upgrade",
+      "required": false
+    },
+    {
+      "id": "sophisticatedstorage:advanced_jukebox_upgrade",
+      "required": false
+    },
+    {
+      "id": "sophisticatedstorage:advanced_magnet_upgrade",
+      "required": false
+    },
+    {
+      "id": "sophisticatedstorage:advanced_pickup_upgrade",
+      "required": false
+    },
+    {
+      "id": "sophisticatedstorage:advanced_void_upgrade",
+      "required": false
+    },
+    {
+      "id": "sophisticatedstorage:alchemy_upgrade",
+      "required": false
+    },
+    {
+      "id": "sophisticatedstorage:auto_blasting_upgrade",
+      "required": false
+    },
+    {
+      "id": "sophisticatedstorage:auto_smelting_upgrade",
+      "required": false
+    },
+    {
+      "id": "sophisticatedstorage:auto_smoking_upgrade",
+      "required": false
+    },
+    {
+      "id": "sophisticatedstorage:bamboo_storage_connector",
+      "required": false
+    },
+    {
+      "id": "sophisticatedstorage:barrel",
+      "required": false
+    },
+    {
+      "id": "sophisticatedstorage:basic_tier_upgrade",
+      "required": false
+    },
+    {
+      "id": "sophisticatedstorage:basic_to_copper_tier_upgrade",
+      "required": false
+    },
+    {
+      "id": "sophisticatedstorage:basic_to_diamond_tier_upgrade",
+      "required": false
+    },
+    {
+      "id": "sophisticatedstorage:basic_to_gold_tier_upgrade",
+      "required": false
+    },
+    {
+      "id": "sophisticatedstorage:basic_to_iron_tier_upgrade",
+      "required": false
+    },
+    {
+      "id": "sophisticatedstorage:basic_to_netherite_tier_upgrade",
+      "required": false
+    },
+    {
+      "id": "sophisticatedstorage:birch_storage_connector",
+      "required": false
+    },
+    {
+      "id": "sophisticatedstorage:blasting_upgrade",
+      "required": false
+    },
+    {
+      "id": "sophisticatedstorage:cherry_storage_connector",
+      "required": false
+    },
+    {
+      "id": "sophisticatedstorage:chest",
+      "required": false
+    },
+    {
+      "id": "sophisticatedstorage:chipped/alchemy_bench_upgrade",
+      "required": false
+    },
+    {
+      "id": "sophisticatedstorage:chipped/botanist_workbench_upgrade",
+      "required": false
+    },
+    {
+      "id": "sophisticatedstorage:chipped/carpenters_table_upgrade",
+      "required": false
+    },
+    {
+      "id": "sophisticatedstorage:chipped/glassblower_upgrade",
+      "required": false
+    },
+    {
+      "id": "sophisticatedstorage:chipped/loom_table_upgrade",
+      "required": false
+    },
+    {
+      "id": "sophisticatedstorage:chipped/mason_table_upgrade",
+      "required": false
+    },
+    {
+      "id": "sophisticatedstorage:chipped/tinkering_table_upgrade",
+      "required": false
+    },
+    {
+      "id": "sophisticatedstorage:compacting_upgrade",
+      "required": false
+    },
+    {
+      "id": "sophisticatedstorage:compression_upgrade",
+      "required": false
+    },
+    {
+      "id": "sophisticatedstorage:controller",
+      "required": false
+    },
+    {
+      "id": "sophisticatedstorage:copper_to_diamond_tier_upgrade",
+      "required": false
+    },
+    {
+      "id": "sophisticatedstorage:copper_to_gold_tier_upgrade",
+      "required": false
+    },
+    {
+      "id": "sophisticatedstorage:copper_to_iron_tier_upgrade",
+      "required": false
+    },
+    {
+      "id": "sophisticatedstorage:copper_to_netherite_tier_upgrade",
+      "required": false
+    },
+    {
+      "id": "sophisticatedstorage:crafting_upgrade",
+      "required": false
+    },
+    {
+      "id": "sophisticatedstorage:crimson_storage_connector",
+      "required": false
+    },
+    {
+      "id": "sophisticatedstorage:dark_oak_storage_connector",
+      "required": false
+    },
+    {
+      "id": "sophisticatedstorage:decoration_table",
+      "required": false
+    },
+    {
+      "id": "sophisticatedstorage:diamond_to_netherite_tier_upgrade",
+      "required": false
+    },
+    {
+      "id": "sophisticatedstorage:feeding_upgrade",
+      "required": false
+    },
+    {
+      "id": "sophisticatedstorage:filter_upgrade",
+      "required": false
+    },
+    {
+      "id": "sophisticatedstorage:gold_to_diamond_tier_upgrade",
+      "required": false
+    },
+    {
+      "id": "sophisticatedstorage:gold_to_netherite_tier_upgrade",
+      "required": false
+    },
+    {
+      "id": "sophisticatedstorage:hopper_upgrade",
+      "required": false
+    },
+    {
+      "id": "sophisticatedstorage:iron_to_diamond_tier_upgrade",
+      "required": false
+    },
+    {
+      "id": "sophisticatedstorage:iron_to_gold_tier_upgrade",
+      "required": false
+    },
+    {
+      "id": "sophisticatedstorage:iron_to_netherite_tier_upgrade",
+      "required": false
+    },
+    {
+      "id": "sophisticatedstorage:jukebox_upgrade",
+      "required": false
+    },
+    {
+      "id": "sophisticatedstorage:jungle_storage_connector",
+      "required": false
+    },
+    {
+      "id": "sophisticatedstorage:limited_barrel_1",
+      "required": false
+    },
+    {
+      "id": "sophisticatedstorage:limited_barrel_2",
+      "required": false
+    },
+    {
+      "id": "sophisticatedstorage:limited_barrel_3",
+      "required": false
+    },
+    {
+      "id": "sophisticatedstorage:limited_barrel_4",
+      "required": false
+    },
+    {
+      "id": "sophisticatedstorage:magnet_upgrade",
+      "required": false
+    },
+    {
+      "id": "sophisticatedstorage:mangrove_storage_connector",
+      "required": false
+    },
+    {
+      "id": "sophisticatedstorage:oak_storage_connector",
+      "required": false
+    },
+    {
+      "id": "sophisticatedstorage:packing_tape",
+      "required": false
+    },
+    {
+      "id": "sophisticatedstorage:paintbrush",
+      "required": false
+    },
+    {
+      "id": "sophisticatedstorage:pickup_upgrade",
+      "required": false
+    },
+    {
+      "id": "sophisticatedstorage:pump_upgrade",
+      "required": false
+    },
+    {
+      "id": "sophisticatedstorage:sawmill/sawmill_upgrade",
+      "required": false
+    },
+    {
+      "id": "sophisticatedstorage:shulker_box",
+      "required": false
+    },
+    {
+      "id": "sophisticatedstorage:smelting_upgrade",
+      "required": false
+    },
+    {
+      "id": "sophisticatedstorage:smoking_upgrade",
+      "required": false
+    },
+    {
+      "id": "sophisticatedstorage:spruce_storage_connector",
+      "required": false
+    },
+    {
+      "id": "sophisticatedstorage:stack_downgrade_tier_1",
+      "required": false
+    },
+    {
+      "id": "sophisticatedstorage:stack_downgrade_tier_2",
+      "required": false
+    },
+    {
+      "id": "sophisticatedstorage:stack_downgrade_tier_3",
+      "required": false
+    },
+    {
+      "id": "sophisticatedstorage:stack_upgrade_omega_tier",
+      "required": false
+    },
+    {
+      "id": "sophisticatedstorage:stack_upgrade_tier_1",
+      "required": false
+    },
+    {
+      "id": "sophisticatedstorage:stack_upgrade_tier_1_plus",
+      "required": false
+    },
+    {
+      "id": "sophisticatedstorage:stack_upgrade_tier_1_plus_to_tier_2_conversion",
+      "required": false
+    },
+    {
+      "id": "sophisticatedstorage:stack_upgrade_tier_1_plus_to_tier_3_conversion",
+      "required": false
+    },
+    {
+      "id": "sophisticatedstorage:stack_upgrade_tier_1_plus_to_tier_4_conversion",
+      "required": false
+    },
+    {
+      "id": "sophisticatedstorage:stack_upgrade_tier_1_plus_to_tier_5_conversion",
+      "required": false
+    },
+    {
+      "id": "sophisticatedstorage:stack_upgrade_tier_1_to_tier_1_plus_conversion",
+      "required": false
+    },
+    {
+      "id": "sophisticatedstorage:stack_upgrade_tier_1_to_tier_2_conversion",
+      "required": false
+    },
+    {
+      "id": "sophisticatedstorage:stack_upgrade_tier_1_to_tier_3_conversion",
+      "required": false
+    },
+    {
+      "id": "sophisticatedstorage:stack_upgrade_tier_1_to_tier_4_conversion",
+      "required": false
+    },
+    {
+      "id": "sophisticatedstorage:stack_upgrade_tier_1_to_tier_5_conversion",
+      "required": false
+    },
+    {
+      "id": "sophisticatedstorage:stack_upgrade_tier_2",
+      "required": false
+    },
+    {
+      "id": "sophisticatedstorage:stack_upgrade_tier_2_to_tier_3_conversion",
+      "required": false
+    },
+    {
+      "id": "sophisticatedstorage:stack_upgrade_tier_2_to_tier_4_conversion",
+      "required": false
+    },
+    {
+      "id": "sophisticatedstorage:stack_upgrade_tier_2_to_tier_5_conversion",
+      "required": false
+    },
+    {
+      "id": "sophisticatedstorage:stack_upgrade_tier_3",
+      "required": false
+    },
+    {
+      "id": "sophisticatedstorage:stack_upgrade_tier_3_to_tier_4_conversion",
+      "required": false
+    },
+    {
+      "id": "sophisticatedstorage:stack_upgrade_tier_3_to_tier_5_conversion",
+      "required": false
+    },
+    {
+      "id": "sophisticatedstorage:stack_upgrade_tier_4",
+      "required": false
+    },
+    {
+      "id": "sophisticatedstorage:stack_upgrade_tier_4_to_tier_5_conversion",
+      "required": false
+    },
+    {
+      "id": "sophisticatedstorage:stack_upgrade_tier_5",
+      "required": false
+    },
+    {
+      "id": "sophisticatedstorage:stonecutter_upgrade",
+      "required": false
+    },
+    {
+      "id": "sophisticatedstorage:storage_input",
+      "required": false
+    },
+    {
+      "id": "sophisticatedstorage:storage_io",
+      "required": false
+    },
+    {
+      "id": "sophisticatedstorage:storage_link",
+      "required": false
+    },
+    {
+      "id": "sophisticatedstorage:storage_output",
+      "required": false
+    },
+    {
+      "id": "sophisticatedstorage:storage_tool",
+      "required": false
+    },
+    {
+      "id": "sophisticatedstorage:super_packing_tape",
+      "required": false
+    },
+    {
+      "id": "sophisticatedstorage:tank",
+      "required": false
+    },
+    {
+      "id": "sophisticatedstorage:upgrade_base",
+      "required": false
+    },
+    {
+      "id": "sophisticatedstorage:void_upgrade",
+      "required": false
+    },
+    {
+      "id": "sophisticatedstorage:warped_storage_connector",
+      "required": false
+    },
+    {
+      "id": "supplementaries:altimeter",
+      "required": false
+    },
+    {
+      "id": "supplementaries:ash",
+      "required": false
+    },
+    {
+      "id": "supplementaries:ash_bricks",
+      "required": false
+    },
+    {
+      "id": "supplementaries:awning",
+      "required": false
+    },
+    {
+      "id": "supplementaries:awning_black",
+      "required": false
+    },
+    {
+      "id": "supplementaries:awning_blue",
+      "required": false
+    },
+    {
+      "id": "supplementaries:awning_brown",
+      "required": false
+    },
+    {
+      "id": "supplementaries:awning_cyan",
+      "required": false
+    },
+    {
+      "id": "supplementaries:awning_gray",
+      "required": false
+    },
+    {
+      "id": "supplementaries:awning_green",
+      "required": false
+    },
+    {
+      "id": "supplementaries:awning_light_blue",
+      "required": false
+    },
+    {
+      "id": "supplementaries:awning_light_gray",
+      "required": false
+    },
+    {
+      "id": "supplementaries:awning_lime",
+      "required": false
+    },
+    {
+      "id": "supplementaries:awning_magenta",
+      "required": false
+    },
+    {
+      "id": "supplementaries:awning_orange",
+      "required": false
+    },
+    {
+      "id": "supplementaries:awning_pink",
+      "required": false
+    },
+    {
+      "id": "supplementaries:awning_purple",
+      "required": false
+    },
+    {
+      "id": "supplementaries:awning_red",
+      "required": false
+    },
+    {
+      "id": "supplementaries:awning_white",
+      "required": false
+    },
+    {
+      "id": "supplementaries:awning_yellow",
+      "required": false
+    },
+    {
+      "id": "supplementaries:bamboo_spikes",
+      "required": false
+    },
+    {
+      "id": "supplementaries:bellows",
+      "required": false
+    },
+    {
+      "id": "supplementaries:blackboard",
+      "required": false
+    },
+    {
+      "id": "supplementaries:blackstone_lamp",
+      "required": false
+    },
+    {
+      "id": "supplementaries:blackstone_tile",
+      "required": false
+    },
+    {
+      "id": "supplementaries:blast_armor_trim_smithing_template",
+      "required": false
+    },
+    {
+      "id": "supplementaries:bomb",
+      "required": false
+    },
+    {
+      "id": "supplementaries:bubble_blower",
+      "required": false
+    },
+    {
+      "id": "supplementaries:bunting_black",
+      "required": false
+    },
+    {
+      "id": "supplementaries:bunting_blue",
+      "required": false
+    },
+    {
+      "id": "supplementaries:bunting_brown",
+      "required": false
+    },
+    {
+      "id": "supplementaries:bunting_cyan",
+      "required": false
+    },
+    {
+      "id": "supplementaries:bunting_gray",
+      "required": false
+    },
+    {
+      "id": "supplementaries:bunting_green",
+      "required": false
+    },
+    {
+      "id": "supplementaries:bunting_light_blue",
+      "required": false
+    },
+    {
+      "id": "supplementaries:bunting_light_gray",
+      "required": false
+    },
+    {
+      "id": "supplementaries:bunting_lime",
+      "required": false
+    },
+    {
+      "id": "supplementaries:bunting_magenta",
+      "required": false
+    },
+    {
+      "id": "supplementaries:bunting_orange",
+      "required": false
+    },
+    {
+      "id": "supplementaries:bunting_pink",
+      "required": false
+    },
+    {
+      "id": "supplementaries:bunting_purple",
+      "required": false
+    },
+    {
+      "id": "supplementaries:bunting_red",
+      "required": false
+    },
+    {
+      "id": "supplementaries:bunting_white",
+      "required": false
+    },
+    {
+      "id": "supplementaries:bunting_yellow",
+      "required": false
+    },
+    {
+      "id": "supplementaries:cage",
+      "required": false
+    },
+    {
+      "id": "supplementaries:candle_holder",
+      "required": false
+    },
+    {
+      "id": "supplementaries:candle_holder_black",
+      "required": false
+    },
+    {
+      "id": "supplementaries:candle_holder_blue",
+      "required": false
+    },
+    {
+      "id": "supplementaries:candle_holder_brown",
+      "required": false
+    },
+    {
+      "id": "supplementaries:candle_holder_cupric",
+      "required": false
+    },
+    {
+      "id": "supplementaries:candle_holder_cyan",
+      "required": false
+    },
+    {
+      "id": "supplementaries:candle_holder_ender",
+      "required": false
+    },
+    {
+      "id": "supplementaries:candle_holder_gray",
+      "required": false
+    },
+    {
+      "id": "supplementaries:candle_holder_green",
+      "required": false
+    },
+    {
+      "id": "supplementaries:candle_holder_light_blue",
+      "required": false
+    },
+    {
+      "id": "supplementaries:candle_holder_light_gray",
+      "required": false
+    },
+    {
+      "id": "supplementaries:candle_holder_lime",
+      "required": false
+    },
+    {
+      "id": "supplementaries:candle_holder_magenta",
+      "required": false
+    },
+    {
+      "id": "supplementaries:candle_holder_orange",
+      "required": false
+    },
+    {
+      "id": "supplementaries:candle_holder_pink",
+      "required": false
+    },
+    {
+      "id": "supplementaries:candle_holder_purple",
+      "required": false
+    },
+    {
+      "id": "supplementaries:candle_holder_red",
+      "required": false
+    },
+    {
+      "id": "supplementaries:candle_holder_soul",
+      "required": false
+    },
+    {
+      "id": "supplementaries:candle_holder_spectacle",
+      "required": false
+    },
+    {
+      "id": "supplementaries:candle_holder_white",
+      "required": false
+    },
+    {
+      "id": "supplementaries:candle_holder_yellow",
+      "required": false
+    },
+    {
+      "id": "supplementaries:candy",
+      "required": false
+    },
+    {
+      "id": "supplementaries:cannon",
+      "required": false
+    },
+    {
+      "id": "supplementaries:cannon_boat_oak",
+      "required": false
+    },
+    {
+      "id": "supplementaries:cannon_raft_bamboo",
+      "required": false
+    },
+    {
+      "id": "supplementaries:cannonball",
+      "required": false
+    },
+    {
+      "id": "supplementaries:checker_block",
+      "required": false
+    },
+    {
+      "id": "supplementaries:clock_block",
+      "required": false
+    },
+    {
+      "id": "supplementaries:cog_block",
+      "required": false
+    },
+    {
+      "id": "supplementaries:confetti_popper",
+      "required": false
+    },
+    {
+      "id": "supplementaries:copper_sconce",
+      "required": false
+    },
+    {
+      "id": "supplementaries:crank",
+      "required": false
+    },
+    {
+      "id": "supplementaries:crystal_display",
+      "required": false
+    },
+    {
+      "id": "supplementaries:daub",
+      "required": false
+    },
+    {
+      "id": "supplementaries:daub_brace",
+      "required": false
+    },
+    {
+      "id": "supplementaries:daub_cross_brace",
+      "required": false
+    },
+    {
+      "id": "supplementaries:daub_frame",
+      "required": false
+    },
+    {
+      "id": "supplementaries:deepslate_lamp",
+      "required": false
+    },
+    {
+      "id": "supplementaries:dispenser_minecart",
+      "required": false
+    },
+    {
+      "id": "supplementaries:doormat",
+      "required": false
+    },
+    {
+      "id": "supplementaries:dragon_banner_pattern",
+      "required": false
+    },
+    {
+      "id": "supplementaries:end_stone_lamp",
+      "required": false
+    },
+    {
+      "id": "supplementaries:faucet",
+      "required": false
+    },
+    {
+      "id": "supplementaries:feather_block",
+      "required": false
+    },
+    {
+      "id": "supplementaries:fine_wood",
+      "required": false
+    },
+    {
+      "id": "supplementaries:fire_pit",
+      "required": false
+    },
+    {
+      "id": "supplementaries:flag_black",
+      "required": false
+    },
+    {
+      "id": "supplementaries:flag_blue",
+      "required": false
+    },
+    {
+      "id": "supplementaries:flag_brown",
+      "required": false
+    },
+    {
+      "id": "supplementaries:flag_cyan",
+      "required": false
+    },
+    {
+      "id": "supplementaries:flag_gray",
+      "required": false
+    },
+    {
+      "id": "supplementaries:flag_green",
+      "required": false
+    },
+    {
+      "id": "supplementaries:flag_light_blue",
+      "required": false
+    },
+    {
+      "id": "supplementaries:flag_light_gray",
+      "required": false
+    },
+    {
+      "id": "supplementaries:flag_lime",
+      "required": false
+    },
+    {
+      "id": "supplementaries:flag_magenta",
+      "required": false
+    },
+    {
+      "id": "supplementaries:flag_orange",
+      "required": false
+    },
+    {
+      "id": "supplementaries:flag_pink",
+      "required": false
+    },
+    {
+      "id": "supplementaries:flag_purple",
+      "required": false
+    },
+    {
+      "id": "supplementaries:flag_red",
+      "required": false
+    },
+    {
+      "id": "supplementaries:flag_white",
+      "required": false
+    },
+    {
+      "id": "supplementaries:flag_yellow",
+      "required": false
+    },
+    {
+      "id": "supplementaries:flax",
+      "required": false
+    },
+    {
+      "id": "supplementaries:flax_block",
+      "required": false
+    },
+    {
+      "id": "supplementaries:flint_block",
+      "required": false
+    },
+    {
+      "id": "supplementaries:flower_box",
+      "required": false
+    },
+    {
+      "id": "supplementaries:flute",
+      "required": false
+    },
+    {
+      "id": "supplementaries:fodder",
+      "required": false
+    },
+    {
+      "id": "supplementaries:globe",
+      "required": false
+    },
+    {
+      "id": "supplementaries:globe_sepia",
+      "required": false
+    },
+    {
+      "id": "supplementaries:goblet",
+      "required": false
+    },
+    {
+      "id": "supplementaries:gold_bars",
+      "required": false
+    },
+    {
+      "id": "supplementaries:gold_gate",
+      "required": false
+    },
+    {
+      "id": "supplementaries:gravel_bricks",
+      "required": false
+    },
+    {
+      "id": "supplementaries:grouper",
+      "required": false
+    },
+    {
+      "id": "supplementaries:hat_stand",
+      "required": false
+    },
+    {
+      "id": "supplementaries:hourglass",
+      "required": false
+    },
+    {
+      "id": "supplementaries:iron_gate",
+      "required": false
+    },
+    {
+      "id": "supplementaries:item_shelf",
+      "required": false
+    },
+    {
+      "id": "supplementaries:jar",
+      "required": false
+    },
+    {
+      "id": "supplementaries:key",
+      "required": false
+    },
+    {
+      "id": "supplementaries:lapis_bricks",
+      "required": false
+    },
+    {
+      "id": "supplementaries:lock_block",
+      "required": false
+    },
+    {
+      "id": "supplementaries:lumisene_bottle",
+      "required": false
+    },
+    {
+      "id": "supplementaries:lumisene_bucket",
+      "required": false
+    },
+    {
+      "id": "supplementaries:lunch_basket",
+      "required": false
+    },
+    {
+      "id": "supplementaries:notice_board",
+      "required": false
+    },
+    {
+      "id": "supplementaries:pancake",
+      "required": false
+    },
+    {
+      "id": "supplementaries:pedestal",
+      "required": false
+    },
+    {
+      "id": "supplementaries:pignata",
+      "required": false
+    },
+    {
+      "id": "supplementaries:planter",
+      "required": false
+    },
+    {
+      "id": "supplementaries:present",
+      "required": false
+    },
+    {
+      "id": "supplementaries:pulley_block",
+      "required": false
+    },
+    {
+      "id": "supplementaries:redstone_illuminator",
+      "required": false
+    },
+    {
+      "id": "supplementaries:redstone_lantern",
+      "required": false
+    },
+    {
+      "id": "supplementaries:relayer",
+      "required": false
+    },
+    {
+      "id": "supplementaries:rope",
+      "required": false
+    },
+    {
+      "id": "supplementaries:sack",
+      "required": false
+    },
+    {
+      "id": "supplementaries:sconce",
+      "required": false
+    },
+    {
+      "id": "supplementaries:sconce_ender",
+      "required": false
+    },
+    {
+      "id": "supplementaries:sconce_glow",
+      "required": false
+    },
+    {
+      "id": "supplementaries:sconce_green",
+      "required": false
+    },
+    {
+      "id": "supplementaries:sconce_lever",
+      "required": false
+    },
+    {
+      "id": "supplementaries:sconce_nether_brass",
+      "required": false
+    },
+    {
+      "id": "supplementaries:sconce_soul",
+      "required": false
+    },
+    {
+      "id": "supplementaries:slice_map",
+      "required": false
+    },
+    {
+      "id": "supplementaries:slidy_block",
+      "required": false
+    },
+    {
+      "id": "supplementaries:slingshot",
+      "required": false
+    },
+    {
+      "id": "supplementaries:soap",
+      "required": false
+    },
+    {
+      "id": "supplementaries:soap_block",
+      "required": false
+    },
+    {
+      "id": "supplementaries:speaker_block",
+      "required": false
+    },
+    {
+      "id": "supplementaries:spring_launcher",
+      "required": false
+    },
+    {
+      "id": "supplementaries:statue",
+      "required": false
+    },
+    {
+      "id": "supplementaries:stone_lamp",
+      "required": false
+    },
+    {
+      "id": "supplementaries:stone_tile",
+      "required": false
+    },
+    {
+      "id": "supplementaries:sugar_cube",
+      "required": false
+    },
+    {
+      "id": "supplementaries:timber_brace",
+      "required": false
+    },
+    {
+      "id": "supplementaries:timber_cross_brace",
+      "required": false
+    },
+    {
+      "id": "supplementaries:timber_frame",
+      "required": false
+    },
+    {
+      "id": "supplementaries:trapped_present",
+      "required": false
+    },
+    {
+      "id": "supplementaries:turn_table",
+      "required": false
+    },
+    {
+      "id": "supplementaries:waxed_copper_sconce",
+      "required": false
+    },
+    {
+      "id": "supplementaries:waxed_exposed_copper_sconce",
+      "required": false
+    },
+    {
+      "id": "supplementaries:waxed_oxidized_copper_sconce",
+      "required": false
+    },
+    {
+      "id": "supplementaries:waxed_weathered_copper_sconce",
+      "required": false
+    },
+    {
+      "id": "supplementaries:way_sign_oak",
+      "required": false
+    },
+    {
+      "id": "supplementaries:wind_vane",
+      "required": false
+    },
+    {
+      "id": "supplementaries:wrench",
+      "required": false
+    },
+    {
+      "id": "toms_storage:basic_inventory_hopper",
+      "required": false
+    },
+    {
+      "id": "toms_storage:crafting_terminal",
+      "required": false
+    },
+    {
+      "id": "toms_storage:filing_cabinet",
+      "required": false
+    },
+    {
+      "id": "toms_storage:inventory_cable",
+      "required": false
+    },
+    {
+      "id": "toms_storage:inventory_cable_connector",
+      "required": false
+    },
+    {
+      "id": "toms_storage:inventory_cable_connector_framed",
+      "required": false
+    },
+    {
+      "id": "toms_storage:inventory_cable_framed",
+      "required": false
+    },
+    {
+      "id": "toms_storage:inventory_configurator",
+      "required": false
+    },
+    {
+      "id": "toms_storage:inventory_connector",
+      "required": false
+    },
+    {
+      "id": "toms_storage:inventory_interface",
+      "required": false
+    },
+    {
+      "id": "toms_storage:inventory_proxy",
+      "required": false
+    },
+    {
+      "id": "toms_storage:item_filter",
+      "required": false
+    },
+    {
+      "id": "toms_storage:level_emitter",
+      "required": false
+    },
+    {
+      "id": "toms_storage:open_crate",
+      "required": false
+    },
+    {
+      "id": "toms_storage:paint_kit",
+      "required": false
+    },
+    {
+      "id": "toms_storage:polymorphic_item_filter",
+      "required": false
+    },
+    {
+      "id": "toms_storage:storage_terminal",
+      "required": false
+    },
+    {
+      "id": "toms_storage:tag_item_filter",
+      "required": false
+    },
+    {
+      "id": "toms_storage:trim",
+      "required": false
+    },
+    {
+      "id": "toms_storage:wireless_terminal",
+      "required": false
+    },
+    {
+      "id": "torchmaster:dreadlamp",
+      "required": false
+    },
+    {
+      "id": "torchmaster:feral_flare_lantern",
+      "required": false
+    },
+    {
+      "id": "torchmaster:frozen_pearl",
+      "required": false
+    },
+    {
+      "id": "torchmaster:megatorch",
+      "required": false
+    },
+    {
+      "id": "trading_floor:trading_depot",
+      "required": false
+    },
+    {
+      "id": "trashcans:energy_trash_can",
+      "required": false
+    },
+    {
+      "id": "trashcans:item_trash_can",
+      "required": false
+    },
+    {
+      "id": "trashcans:liquid_trash_can",
+      "required": false
+    },
+    {
+      "id": "trashcans:ultimate_trash_can",
+      "required": false
+    },
+    {
+      "id": "utilitarian:angel_block",
+      "required": false
+    },
+    {
+      "id": "utilitarian:drit",
+      "required": false
+    },
+    {
+      "id": "utilitarian:fluid_hopper",
+      "required": false
+    },
+    {
+      "id": "utilitarian:inverted_lapis_lamp",
+      "required": false
+    },
+    {
+      "id": "utilitarian:inverted_redstone_lamp",
+      "required": false
+    },
+    {
+      "id": "utilitarian:lapis_lamp",
+      "required": false
+    },
+    {
+      "id": "utilitarian:magnet",
+      "required": false
+    },
+    {
+      "id": "utilitarian:no_raider_block",
+      "required": false
+    },
+    {
+      "id": "utilitarian:no_soliciting_banner",
+      "required": false
+    },
+    {
+      "id": "utilitarian:red_snad",
+      "required": false
+    },
+    {
+      "id": "utilitarian:redstone_clock",
+      "required": false
+    },
+    {
+      "id": "utilitarian:restraining_order",
+      "required": false
+    },
+    {
+      "id": "utilitarian:snad",
+      "required": false
+    },
+    {
+      "id": "utilitarian:soul_snad",
+      "required": false
+    },
+    {
+      "id": "utilitarian:sound_muffler",
+      "required": false
+    },
+    {
+      "id": "utilitarian:tiny_charcoal",
+      "required": false
+    },
+    {
+      "id": "utilitarian:tiny_coal",
+      "required": false
+    },
+    {
+      "id": "utilitarian:tps_meter",
+      "required": false
+    },
+    {
+      "id": "utilitarian:trowel",
+      "required": false
+    },
+    {
+      "id": "utilitarian:unname_tag",
+      "required": false
+    },
+    {
+      "id": "utilitarian:well_behaved_dropper",
+      "required": false
+    },
+    {
+      "id": "woodenshears:wooden_shears",
+      "required": false
+    },
+    {
+      "id": "workbenchwisdom:reforging_bench",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "caverns_and_chasms:silver_ingot",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:tin_ingot",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:turquoise",
+      "required": false
+    },
+    {
+      "id": "create:zinc_ingot",
+      "required": false
+    },
+    {
+      "id": "createpropulsion:platinum_ingot",
+      "required": false
+    },
+    {
+      "id": "enderio_evolution:silver_ingot",
+      "required": false
+    },
+    {
+      "id": "minecraft:copper_ingot",
+      "required": false
+    },
+    {
+      "id": "minecraft:cyan_dye",
+      "required": false
+    },
+    {
+      "id": "minecraft:diamond",
+      "required": false
+    },
+    {
+      "id": "minecraft:emerald",
+      "required": false
+    },
+    {
+      "id": "minecraft:gold_ingot",
+      "required": false
+    },
+    {
+      "id": "minecraft:green_dye",
+      "required": false
+    },
+    {
+      "id": "minecraft:iron_ingot",
+      "required": false
+    },
+    {
+      "id": "minecraft:quartz",
+      "required": false
+    },
+    {
+      "id": "minecraft:redstone",
+      "required": false
+    },
+    {
+      "id": "neovitae:ingot_hellforged",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:amber",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:quicksilver",
+      "required": false
+    }
+  ]
+}

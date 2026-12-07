@@ -1,0 +1,381 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "atmospheric:arid_glass",
+      "required": false
+    },
+    {
+      "id": "atmospheric:smooth_arid_sandstone",
+      "required": false
+    },
+    {
+      "id": "atmospheric:smooth_red_arid_sandstone",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:cracked_dripstone_bricks",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:exposed_copper_ingot",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:oxidized_copper_ingot",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:silver_nugget",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:smooth_cassiterite",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:smooth_cylindrite",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:smooth_dripstone",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:smooth_schist",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:smooth_tuff",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:waxed_copper_ingot",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:waxed_exposed_copper_ingot",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:waxed_oxidized_copper_ingot",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:waxed_weathered_copper_ingot",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:weathered_copper_ingot",
+      "required": false
+    },
+    {
+      "id": "create:scoria",
+      "required": false
+    },
+    {
+      "id": "create:veridium",
+      "required": false
+    },
+    {
+      "id": "createdeco:cracked_blue_bricks",
+      "required": false
+    },
+    {
+      "id": "createdeco:cracked_dean_bricks",
+      "required": false
+    },
+    {
+      "id": "createdeco:cracked_dusk_bricks",
+      "required": false
+    },
+    {
+      "id": "createdeco:cracked_pearl_bricks",
+      "required": false
+    },
+    {
+      "id": "createdeco:cracked_red_bricks",
+      "required": false
+    },
+    {
+      "id": "createdeco:cracked_scarlet_bricks",
+      "required": false
+    },
+    {
+      "id": "createdeco:cracked_umber_bricks",
+      "required": false
+    },
+    {
+      "id": "createdeco:cracked_verdant_bricks",
+      "required": false
+    },
+    {
+      "id": "createpropulsion:tempered_wing",
+      "required": false
+    },
+    {
+      "id": "enderio:conduit_binder",
+      "required": false
+    },
+    {
+      "id": "environmental:smooth_mud",
+      "required": false
+    },
+    {
+      "id": "galosphere:silver_ingot",
+      "required": false
+    },
+    {
+      "id": "ic2:ingot_aluminium",
+      "required": false
+    },
+    {
+      "id": "ic2:ingot_silver",
+      "required": false
+    },
+    {
+      "id": "ic2:ingot_tin",
+      "required": false
+    },
+    {
+      "id": "ic2:ingot_uranium",
+      "required": false
+    },
+    {
+      "id": "iceandfire:silver_ingot",
+      "required": false
+    },
+    {
+      "id": "immersiveengineering:ingot_aluminum",
+      "required": false
+    },
+    {
+      "id": "immersiveengineering:ingot_lead",
+      "required": false
+    },
+    {
+      "id": "immersiveengineering:ingot_nickel",
+      "required": false
+    },
+    {
+      "id": "immersiveengineering:ingot_silver",
+      "required": false
+    },
+    {
+      "id": "immersiveengineering:ingot_uranium",
+      "required": false
+    },
+    {
+      "id": "mekanism:ingot_lead",
+      "required": false
+    },
+    {
+      "id": "mekanism:ingot_osmium",
+      "required": false
+    },
+    {
+      "id": "mekanism:ingot_tin",
+      "required": false
+    },
+    {
+      "id": "mekanism:ingot_uranium",
+      "required": false
+    },
+    {
+      "id": "minecraft:black_glazed_terracotta",
+      "required": false
+    },
+    {
+      "id": "minecraft:blue_glazed_terracotta",
+      "required": false
+    },
+    {
+      "id": "minecraft:brown_glazed_terracotta",
+      "required": false
+    },
+    {
+      "id": "minecraft:coal",
+      "required": false
+    },
+    {
+      "id": "minecraft:cracked_deepslate_bricks",
+      "required": false
+    },
+    {
+      "id": "minecraft:cracked_deepslate_tiles",
+      "required": false
+    },
+    {
+      "id": "minecraft:cracked_nether_bricks",
+      "required": false
+    },
+    {
+      "id": "minecraft:cracked_polished_blackstone_bricks",
+      "required": false
+    },
+    {
+      "id": "minecraft:cracked_stone_bricks",
+      "required": false
+    },
+    {
+      "id": "minecraft:cyan_glazed_terracotta",
+      "required": false
+    },
+    {
+      "id": "minecraft:deepslate",
+      "required": false
+    },
+    {
+      "id": "minecraft:dried_kelp",
+      "required": false
+    },
+    {
+      "id": "minecraft:glass",
+      "required": false
+    },
+    {
+      "id": "minecraft:glass_pane",
+      "required": false
+    },
+    {
+      "id": "minecraft:gold_nugget",
+      "required": false
+    },
+    {
+      "id": "minecraft:gray_glazed_terracotta",
+      "required": false
+    },
+    {
+      "id": "minecraft:green_glazed_terracotta",
+      "required": false
+    },
+    {
+      "id": "minecraft:iron_nugget",
+      "required": false
+    },
+    {
+      "id": "minecraft:leaf_litter",
+      "required": false
+    },
+    {
+      "id": "minecraft:light_blue_glazed_terracotta",
+      "required": false
+    },
+    {
+      "id": "minecraft:light_gray_glazed_terracotta",
+      "required": false
+    },
+    {
+      "id": "minecraft:lime_dye",
+      "required": false
+    },
+    {
+      "id": "minecraft:lime_glazed_terracotta",
+      "required": false
+    },
+    {
+      "id": "minecraft:magenta_glazed_terracotta",
+      "required": false
+    },
+    {
+      "id": "minecraft:nether_brick",
+      "required": false
+    },
+    {
+      "id": "minecraft:orange_glazed_terracotta",
+      "required": false
+    },
+    {
+      "id": "minecraft:pink_glazed_terracotta",
+      "required": false
+    },
+    {
+      "id": "minecraft:popped_chorus_fruit",
+      "required": false
+    },
+    {
+      "id": "minecraft:purple_glazed_terracotta",
+      "required": false
+    },
+    {
+      "id": "minecraft:red_glazed_terracotta",
+      "required": false
+    },
+    {
+      "id": "minecraft:resin_brick",
+      "required": false
+    },
+    {
+      "id": "minecraft:smooth_basalt",
+      "required": false
+    },
+    {
+      "id": "minecraft:smooth_quartz",
+      "required": false
+    },
+    {
+      "id": "minecraft:smooth_red_sandstone",
+      "required": false
+    },
+    {
+      "id": "minecraft:smooth_sandstone",
+      "required": false
+    },
+    {
+      "id": "minecraft:smooth_stone",
+      "required": false
+    },
+    {
+      "id": "minecraft:stone",
+      "required": false
+    },
+    {
+      "id": "minecraft:white_glazed_terracotta",
+      "required": false
+    },
+    {
+      "id": "minecraft:yellow_glazed_terracotta",
+      "required": false
+    },
+    {
+      "id": "naturalist:smooth_shellstone",
+      "required": false
+    },
+    {
+      "id": "neovitae:blood_stained_glass",
+      "required": false
+    },
+    {
+      "id": "oreganized:lead_ingot",
+      "required": false
+    },
+    {
+      "id": "oreganized:silver_ingot",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:mossy_stone",
+      "required": false
+    },
+    {
+      "id": "thermal:lead_ingot",
+      "required": false
+    },
+    {
+      "id": "thermal:nickel_ingot",
+      "required": false
+    },
+    {
+      "id": "thermal:silver_ingot",
+      "required": false
+    },
+    {
+      "id": "thermal:tin_ingot",
+      "required": false
+    },
+    {
+      "id": "windswept:smooth_lunalite",
+      "required": false
+    }
+  ]
+}

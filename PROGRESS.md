@@ -1263,3 +1263,26 @@ bright red (Nether, judgement call). Caveat: Excalibur packs not in the repo, co
   .json + textures/block/*_overlay.png. Block items inherit the models.
 - Note: the Caverns & Chasms ore overrides in kubejs/assets don't share one stone background (per-pixel mode agreed on
   only 83/256), so Excalibur stone can't be rebuilt from them.
+
+## Pass I-76 (2026-12-06) - playtest instance merged (0.2.11 export): Excalibur redraws, skill-tree retune, Thaumaturge XP bridge; client 0.2.12 Dev
+Kragnoth's playtest export. Modlist identical. Taken:
+- kubejs/assets: 1240 new + 2915 changed textures/models - his Excalibur redraw work (Regions Unexplored, Caverns &
+  Chasms, Atmospheric, EnderIO + Evolution, Create Deco, Create Casing, Bits n Bobs, Rustic Delight, Autumnity,
+  Environmental, Windswept, Fluid Logistics, Create Connected, Aeronautics, Miner's Delight, Toms Storage GUI...).
+- Skill trees (his hand edits, now in worldgen/user_overrides/data/kskills): all seven experience.json retuned (steeper
+  curves, caps 64-67 where raised, homestead XP by smelting tier, crafting XP for ingots/nuggets/blocks), arcana
+  category text (research XP), NEW tags kskills:smelts/t0-t3, crafts/frontier + homestead (crafts/spirits + workshop
+  changed).
+- NEW mods/kskills_bridge-1.0.0.jar (kskills Thaumaturge Bridge: Puffish XP for Thaumaturge research - aspects,
+  scanning, stages, theories, infusion and crucible crafts).
+- config/thaumaturge/aspect_index.json: his freshly rebuilt cache (includes I-67's base aspects).
+- DELETED worldgen/kubejs_base/data/immersiveengineering/kubejs/recipe_schema/turn_and_copy.json (gone from his
+  instance; IE isn't installed) -> kubejs/data/immersiveengineering/ removed from the pack.
+- build.py (worldgen/tools): user_overrides now also beat generator output that lives in kubejs_base (gen_i49 writes the
+  skill trees there; a hand edit used to stop the build with "conflict between kubejs_base and structures").
+Not taken: Thaumaturge Research Assistant (thaumaturge_solver, kept personal) and its Jade/JEI/Sophisticated Sorter/
+keybind entries; quest chapters (FTB re-saved them, no real changes); Workbench Wisdom rules (regenerated, reordered);
+personal client state (brightness, iris, ftbchunks minimap, JEI per-world bookmarks, master volume, .bak files);
+Wasteland Vision's .generated folder (the mod writes it; .installed_examples kept as I-62); kubejs/data/kskills.zip (a
+backup zip inside the datapack folder).
+- Open: verify in game - skill XP from Thaumaturge research (bridge) and the new smelting tiers; the redrawn textures.
