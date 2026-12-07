@@ -21,7 +21,6 @@ bacbc8c86671663e9998b141c5732250c1f4d4fb https://edge.forgecdn.net/files/8430/18
 f94952c7c720e95a4316f4490c05f19be0b68f6c https://edge.forgecdn.net/files/8269/912/biomereplacer-3.1-hippo-neo.jar
 95d0d3df6501cdc7e8ebb72d2322939b41accf8e https://edge.forgecdn.net/files/9490/618/biomespawnpoint-1.21.1-4.1.jar
 50119ba6849f2b165ab692ab312dbe4867444ac0 https://edge.forgecdn.net/files/8886/545/bits_n_bobs-2.3.5.jar
-984a29906c89a69e042e11dca382b62a2aeb3c70 https://edge.forgecdn.net/files/9915/330/blightworks-1.0.0.1.jar
 b947d5faef872a3f4c856a814c994d70f2065666 https://edge.forgecdn.net/files/8819/375/blueprint-1.21.1-8.2.0.jar
 efc4cda6da4dd879f24d057ed0a6413764c9ba40 https://edge.forgecdn.net/files/7606/240/bookshelf-neoforge-1.21.1-21.1.81.jar
 18c4fdadf7d1b4632ae0e0914e4075847306b52f https://edge.forgecdn.net/files/6269/728/BridgingMod-2.6.2%2B1.21.1.neoforge-release.jar

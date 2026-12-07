@@ -1317,3 +1317,9 @@ Kragnoth: package the thaumaturge helper mod until we push a final release candi
 - **RC TODO: remove before the release candidate** - delete the jar, both configs, the Jade entries and the three
   options.txt keybinds (tell Kragnoth: that pass deletes files). Worlds that placed its blocks will lose them.
 
+## Pass I-79 (2026-12-07) - Blightworks 1.3.0 bundled
+Kragnoth: pull in Blightworks; build 1.3.0 from kragnoth/blightworks and bundle it (CurseForge has 1.0.0.1).
+- mods/blightworks-1.3.0.3.jar (built from 8a7c19d; Registrate/Flywheel/Ponder from Create 6.0.10's jarjar). CurseForge
+  entry (project 1840406, 1.0.0.1) removed from manifest, modlist and server-mods.txt; the server zip carries the jar.
+- Open: swap back to the CurseForge file (`build.py add-mod` + manifest) once 1.3.0 is live there.
+
