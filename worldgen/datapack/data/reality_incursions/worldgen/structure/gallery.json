@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:jigsaw",
+  "biomes": "#minecraft:is_overworld",
+  "step": "underground_structures",
+  "terrain_adaptation": "none",
+  "start_pool": "reality_incursions:spawner_room/gallery",
+  "size": 1,
+  "max_distance_from_center": 16,
+  "use_expansion_hack": false,
+  "spawn_overrides": {},
+  "start_height": {
+    "type": "minecraft:uniform",
+    "min_inclusive": {
+      "absolute": -30
+    },
+    "max_inclusive": {
+      "absolute": 50
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "structures": [
+    {
+      "structure": "reality_incursions:specimen_lab",
+      "weight": 1
+    },
+    {
+      "structure": "reality_incursions:flux_pocket",
+      "weight": 1
+    },
+    {
+      "structure": "reality_incursions:brood_warren",
+      "weight": 1
+    },
+    {
+      "structure": "reality_incursions:slag_sump",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "salt": 801177203,
+    "spacing": 24,
+    "separation": 8
+  }
+}

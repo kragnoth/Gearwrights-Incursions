@@ -63,7 +63,7 @@ PROGRESS_hollow.md for superseded scripts and the independent ones):
 9_14, 9_20, 9_19, 9_22, 9_16, 9_33, 9_76, 9_78, 9_82, 9_83, 9_91, 9_92, 9_93, 9_95, 8_9
 ```
 (`N` = `tools/gen_passN.py`; 9_96 retired in I-5), then the Incursions generators: `gen_i2` (needs the cog-and-cultivar
-repo's data dir), `gen_i3` (needs the Windswept jar), `gen_i5` (Incision scrub), `gen_i10` (pre-corruption settlements), `gen_i13` (living hamlets), `gen_i14` (active stations, no lore), `gen_i36` (Hollow system out), `gen_i37` (pre-Incursion landmarks), `gen_i39` (researchers + notes), `gen_i41` (chapel), `gen_i42` (minehead), `gen_i43` (place notes), `gen_i44` (living leftovers + id renames; generators after it must use the new ids), `gen_i45` (piglin hold), `gen_i49` (skill trees + ledger; gen_i40 retired - it edited the old skill_tree category), `gen_i51` (Thin Places + Salt and Vis quest chapters, faction advancements, structure tags), `gen_i52` (Relearning the Old Ways: Thaumaturgy chapter), `gen_i53` (Relearning the Old Ways: Vitaemancy chapter), `gen_i56` (placed villagers get their Offers), `gen_i61` (foundry raised to the ground + caged kiln; once - it skips raised pieces), `gen_i66` (Blight Residue loot modifier entry), `gen_i70` (Thaumaturge obelisks/mounds off, reality_incursions:mound), `gen_i71` (Thaumaturge crates/urns roll our tables; reads worldgen/reference/thaumaturge_loot), `gen_i77` (Crimson dig site), `gen_i59` (LAST: chest loot quality for Luck), then `python3 build.py data` from the root.
+repo's data dir), `gen_i3` (needs the Windswept jar), `gen_i5` (Incision scrub), `gen_i10` (pre-corruption settlements), `gen_i13` (living hamlets), `gen_i14` (active stations, no lore), `gen_i36` (Hollow system out), `gen_i37` (pre-Incursion landmarks), `gen_i39` (researchers + notes), `gen_i41` (chapel), `gen_i42` (minehead), `gen_i43` (place notes), `gen_i44` (living leftovers + id renames; generators after it must use the new ids), `gen_i45` (piglin hold), `gen_i49` (skill trees + ledger; gen_i40 retired - it edited the old skill_tree category), `gen_i51` (Thin Places + Salt and Vis quest chapters, faction advancements, structure tags), `gen_i52` (Relearning the Old Ways: Thaumaturgy chapter), `gen_i53` (Relearning the Old Ways: Vitaemancy chapter), `gen_i56` (placed villagers get their Offers), `gen_i61` (foundry raised to the ground + caged kiln; once - it skips raised pieces), `gen_i66` (Blight Residue loot modifier entry), `gen_i70` (Thaumaturge obelisks/mounds off, reality_incursions:mound), `gen_i71` (Thaumaturge crates/urns roll our tables; reads worldgen/reference/thaumaturge_loot), `gen_i77` (Crimson dig site), `gen_i80` (underground spawner rooms), `gen_i59` (LAST: chest loot quality for Luck), then `python3 build.py data` from the root.
 
 ## Roadmap (pencilled in 2026-12-01, Kragnoth away from his PC; passes that need no in-game testing)
 1. DONE (I-51): quests for new content - Thin Places (sites, researchers, the Convergence choice) and Salt and Vis
@@ -1322,4 +1322,23 @@ Kragnoth: pull in Blightworks; build 1.3.0 from kragnoth/blightworks and bundle 
 - mods/blightworks-1.3.0.3.jar (built from 8a7c19d; Registrate/Flywheel/Ponder from Create 6.0.10's jarjar). CurseForge
   entry (project 1840406, 1.0.0.1) removed from manifest, modlist and server-mods.txt; the server zip carries the jar.
 - Open: swap back to the CurseForge file (`build.py add-mod` + manifest) once 1.3.0 is live there.
+
+## Pass I-80 (2026-12-07) - underground spawner rooms and lairs; client 0.2.15 Dev
+Kragnoth: replacements for the underground spawners we removed (dungeons, mineshaft cave spiders, stronghold silverfish,
+trial chambers, Realm RPG skeleton chambers); he picked all eight, plus Blightworks variants dressed with loam and other
+pack mods' blocks.
+- NEW worldgen/tools/gen_i80.py (reality_incursions):
+  small rooms, set spawner_rooms (spacing 5 / separation 2): ossuary (skeleton), gallery (cave spider, collapsed timber
+  stub), pump_room (drowned, flooded concrete cistern), survey_cache (zombie behind KEEP-OUT bars);
+  lairs, set spawner_lairs (24 / 8): specimen_lab (witch, zombie villager, husk in cells, one broken open),
+  flux_pocket (2 brainy zombies, flux crystals, Thaumaturge urns), brood_warren (spider, cave spider, silverfish,
+  infested bricks), slag_sump (slime, magma cube, lava sump, y -56..-24).
+  Each pool: plain template (3) + _blightworks template (2: grave/drowned/slime/magma loam, Gloom Lanterns, lapis
+  lamps, blackout glass, Rust & Rebar girders/crates, tar drum). Overworld biomes, underground_structures step,
+  terrain_adaptation none; walls have structure-void gaps so passing caves open into them. No real light near the
+  spawners (bulbs/battens unlit). Slime, drowned and the flux-pocket zombies use light-only custom_spawn_rules.
+  Chest tables chests/spawner_room, specimen_lab, flux_pocket, brood_warren, slag_sump (gen_i59 adds Luck quality).
+- Open: verify in game - /locate structure reality_incursions:ossuary (gallery, pump_room, survey_cache, specimen_lab,
+  flux_pocket, brood_warren, slag_sump); spawners run (incl. slime/drowned); density feels right (tune spacing in the
+  generator); rooms open into caves often enough. If Blightworks ever leaves the pack, drop the _blightworks elements.
 

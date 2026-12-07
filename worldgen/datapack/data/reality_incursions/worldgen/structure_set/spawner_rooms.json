@@ -1,0 +1,26 @@
+{
+  "structures": [
+    {
+      "structure": "reality_incursions:ossuary",
+      "weight": 1
+    },
+    {
+      "structure": "reality_incursions:gallery",
+      "weight": 1
+    },
+    {
+      "structure": "reality_incursions:pump_room",
+      "weight": 1
+    },
+    {
+      "structure": "reality_incursions:survey_cache",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "salt": 803340117,
+    "spacing": 5,
+    "separation": 2
+  }
+}
