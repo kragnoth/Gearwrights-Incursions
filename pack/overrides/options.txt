@@ -401,6 +401,9 @@ key_key.thaumaturge.thaumonomicon:key.keyboard.n
 key_key.thaumaturge.change_focus:key.keyboard.f
 key_key.thaumaturge.toggle_hover:key.keyboard.h
 key_key.thaumaturge.misc_toggle:key.keyboard.g
+key_key.thaumaturge_solver.toggle:key.keyboard.v
+key_key.thaumaturge_solver.variant:key.keyboard.unknown
+key_key.thaumaturge_solver.place_all:key.keyboard.unknown
 key_key.creativeengineering.reload:key.keyboard.r
 key_key.kskills_perks.magnet:key.keyboard.n
 key_key.kskills_perks.dash:key.keyboard.v

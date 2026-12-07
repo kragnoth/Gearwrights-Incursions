@@ -1,0 +1,24 @@
+#Show the research assistant on the research table.
+enabled = true
+#Re-solve automatically whenever the note or your aspect stock changes.
+autoSolve = true
+#Allow clicking a suggested aspect (or the Place all button) to write it onto the note.
+#Turn off for hints only: the overlay then never sends anything to the server.
+allowPlacing = true
+#Opacity of suggested aspects drawn on the note.
+# Default: 0.6
+# Range: 0.2 ~ 1.0
+ghostOpacity = 0.6
+#Which side of the table the assistant panel sits on. AUTO uses the right if it fits.
+#Switch to LEFT if the panel collides with JEI's ingredient list.
+#Allowed Values: AUTO, LEFT, RIGHT
+panelSide = "AUTO"
+#Add 'combines with' hints to aspect tooltips on the research table, and discovery
+#hints on the Thaumonomicon aspect page.
+hoverHints = true
+#Show the real names of undiscovered aspects in hints. Off keeps them as ??? so
+#discovering them stays a surprise; the how-to-combine steps are shown either way.
+revealUndiscoveredNames = false
+#On shulker boxes, bundles and backpack-style items, add a second aspect row showing the
+#combined aspects of everything inside. Uses Thaumaturge's own shift/always-show setting.
+containerContentsTooltip = true

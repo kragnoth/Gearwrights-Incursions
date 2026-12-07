@@ -1,0 +1,44 @@
+[deconstructionTable]
+	#Let hoppers, pipes and other automation insert items into the Deconstruction Table.
+	#They can only put items in; nothing can be pulled back out. Restart to apply changes.
+	hopperInput = true
+	#Automatically collect each finished result into the aspect pool of the player who placed
+	#the table, so it never stalls waiting for a click. Only works for tables placed after
+	#this addon was installed, and only while that player is online.
+	autoCollect = true
+	#How often (in ticks) to check tables for a finished result. 20 ticks = 1 second.
+	# Default: 10
+	# Range: 1 ~ 200
+	pollTicks = 10
+
+[demiurgicMatrix]
+	#Let the Demiurgic Matrix duplicate items. Off leaves it inert.
+	enabled = true
+	#Multiplier on every essentia price, on top of the altar's own discount. 1.0 matches infusion.
+	# Default: 1.0
+	# Range: 0.1 ~ 100.0
+	costMultiplier = 1.0
+	#How strongly big copies destabilise the altar while they run, like infusion does.
+	#0 turns instability and flawed copies off entirely.
+	# Default: 0.5
+	# Range: 0.0 ~ 10.0
+	instability = 1.0
+	#When the altar goes unstable mid-copy, the copy comes out as a random different item from
+	#one of the archetype's smallest item tags (or nothing if it has none). Off keeps the normal
+	#copy and only fires Thaumaturge's instability effects (warp, flux and so on).
+	flawedOutputs = true
+	#What an instability event does to people within 10 blocks.
+	#WARP_ONLY adds a little warp and nothing else (default, safe to stand next to semi-AFK).
+	#NON_LETHAL uses Thaumaturge's outcomes minus zaps, harm and explosions.
+	#FULL is exactly Thaumaturge's infusion outcomes (zaps can hurt, explosions can kill).
+	#Allowed Values: WARP_ONLY, NON_LETHAL, FULL
+	eventMode = "WARP_ONLY"
+	#Minimum seconds between instability side effects from one matrix. Flawed copies are not limited.
+	#0 removes the limit.
+	# Default: 300
+	# Range: 0 ~ 3600
+	eventCooldownSeconds = 300
+	#In WARP_ONLY mode, the chance that a warp event is 1 permanent warp instead of 2 to 5 temporary.
+	# Default: 0.1
+	# Range: 0.0 ~ 1.0
+	permanentWarpChance = 0.1

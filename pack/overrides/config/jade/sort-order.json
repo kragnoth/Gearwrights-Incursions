@@ -166,6 +166,8 @@
   "thaumaturge:golem": null,
   "thaumaturge:machine_icon": null,
   "thaumaturge:node": null,
+  "thaumaturge_solver:demiurgic_matrix": null,
+  "thaumaturge_solver:demiurgic_matrix_data": null,
   "toms_storage:inventory_config": null,
   "toms_storage:inventory_connector": null,
   "toms_storage:inventory_hopper": null,

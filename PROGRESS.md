@@ -89,6 +89,8 @@ repo's data dir), `gen_i3` (needs the Windswept jar), `gen_i5` (Incision scrub),
    faction path, ending in the chosen researcher's ending. Design pass first, then build.
 
 ## Open items
+**Before the release candidate**
+- I-78: remove the Thaumaturge Research Assistant (thaumaturge_solver jar, its two configs, Jade entries, options.txt keybinds).
 **Verify in game**
 - I-2/I-3: `/locate structure reality_incursions:derelict_conservatory` (plains/forest/savanna/taiga/swamp/meadow),
   `reality_incursions:chestnut_weathered_house` (chestnut forests), `reality_incursions:grove_weathered_house` (grove,
@@ -1305,4 +1307,12 @@ and its conditions can't read player state.
 - Open: verify in game - /locate structure reality_incursions:cult_dig; empty before Infusion; at night after Infusion
   cultists spawn at the site and nowhere else; no KubeJS errors (Java.loadClass of the research API). Later options:
   passive stage (target filter), Mob Rules cultist gear + ignore_players_wearing crimson robes.
+
+## Pass I-78 (2026-12-06) - Thaumaturge Research Assistant packaged for Dev builds; client 0.2.14 Dev
+Kragnoth: package the thaumaturge helper mod until we push a final release candidate (reverses I-76's "kept personal").
+- mods/thaumaturge_solver-1.0.0.jar (from his 0.2.11 export; side BOTH - registers blocks, so the server zip carries it
+  like the other override jars), config/thaumaturge_solver-client.toml + -common.toml, Jade plugin/sort-order entries
+  (demiurgic_matrix), options.txt keybinds (toggle V, variant/place_all unbound).
+- **RC TODO: remove before the release candidate** - delete the jar, both configs, the Jade entries and the three
+  options.txt keybinds (tell Kragnoth: that pass deletes files). Worlds that placed its blocks will lose them.
 
