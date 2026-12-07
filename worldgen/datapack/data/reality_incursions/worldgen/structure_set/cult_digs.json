@@ -1,0 +1,14 @@
+{
+  "structures": [
+    {
+      "structure": "reality_incursions:cult_dig",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "salt": 771240913,
+    "spacing": 52,
+    "separation": 20
+  }
+}

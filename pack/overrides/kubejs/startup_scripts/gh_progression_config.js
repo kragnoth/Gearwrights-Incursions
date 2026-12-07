@@ -41,6 +41,7 @@ global.GH_PROGRESSION = {
     cokeVis:                     true,   // coke is an Alumentum catalyst (2 per craft); CE materials get Thaumaturge aspects (data)
     fluxWaste:                   true,   // crushing thaumic clusters leaves Tainted Goo (machine flux itself: kskills_perks [create_flux])
     sanguineSteel:               true,   // CE steel quenched in Essentia Vitae; Hellfire Forge takes it in place of the iron block
-    blightResidue:               true,   // Blightworks grinder kills of blighted mobs -> Blight Residue: tar souls / Spiritus / EnderIO SAG
+    blightResidue:               true,
+    cultDigs:                    true,   // Crimson dig sites: cultists only there, after Infusion research, in darkness (64_cult_digs.js)   // Blightworks grinder kills of blighted mobs -> Blight Residue: tar souls / Spiritus / EnderIO SAG
 
 }

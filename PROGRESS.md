@@ -63,7 +63,7 @@ PROGRESS_hollow.md for superseded scripts and the independent ones):
 9_14, 9_20, 9_19, 9_22, 9_16, 9_33, 9_76, 9_78, 9_82, 9_83, 9_91, 9_92, 9_93, 9_95, 8_9
 ```
 (`N` = `tools/gen_passN.py`; 9_96 retired in I-5), then the Incursions generators: `gen_i2` (needs the cog-and-cultivar
-repo's data dir), `gen_i3` (needs the Windswept jar), `gen_i5` (Incision scrub), `gen_i10` (pre-corruption settlements), `gen_i13` (living hamlets), `gen_i14` (active stations, no lore), `gen_i36` (Hollow system out), `gen_i37` (pre-Incursion landmarks), `gen_i39` (researchers + notes), `gen_i41` (chapel), `gen_i42` (minehead), `gen_i43` (place notes), `gen_i44` (living leftovers + id renames; generators after it must use the new ids), `gen_i45` (piglin hold), `gen_i49` (skill trees + ledger; gen_i40 retired - it edited the old skill_tree category), `gen_i51` (Thin Places + Salt and Vis quest chapters, faction advancements, structure tags), `gen_i52` (Relearning the Old Ways: Thaumaturgy chapter), `gen_i53` (Relearning the Old Ways: Vitaemancy chapter), `gen_i56` (placed villagers get their Offers), `gen_i61` (foundry raised to the ground + caged kiln; once - it skips raised pieces), `gen_i66` (Blight Residue loot modifier entry), `gen_i70` (Thaumaturge obelisks/mounds off, reality_incursions:mound), `gen_i71` (Thaumaturge crates/urns roll our tables; reads worldgen/reference/thaumaturge_loot), `gen_i59` (LAST: chest loot quality for Luck), then `python3 build.py data` from the root.
+repo's data dir), `gen_i3` (needs the Windswept jar), `gen_i5` (Incision scrub), `gen_i10` (pre-corruption settlements), `gen_i13` (living hamlets), `gen_i14` (active stations, no lore), `gen_i36` (Hollow system out), `gen_i37` (pre-Incursion landmarks), `gen_i39` (researchers + notes), `gen_i41` (chapel), `gen_i42` (minehead), `gen_i43` (place notes), `gen_i44` (living leftovers + id renames; generators after it must use the new ids), `gen_i45` (piglin hold), `gen_i49` (skill trees + ledger; gen_i40 retired - it edited the old skill_tree category), `gen_i51` (Thin Places + Salt and Vis quest chapters, faction advancements, structure tags), `gen_i52` (Relearning the Old Ways: Thaumaturgy chapter), `gen_i53` (Relearning the Old Ways: Vitaemancy chapter), `gen_i56` (placed villagers get their Offers), `gen_i61` (foundry raised to the ground + caged kiln; once - it skips raised pieces), `gen_i66` (Blight Residue loot modifier entry), `gen_i70` (Thaumaturge obelisks/mounds off, reality_incursions:mound), `gen_i71` (Thaumaturge crates/urns roll our tables; reads worldgen/reference/thaumaturge_loot), `gen_i77` (Crimson dig site), `gen_i59` (LAST: chest loot quality for Luck), then `python3 build.py data` from the root.
 
 ## Roadmap (pencilled in 2026-12-01, Kragnoth away from his PC; passes that need no in-game testing)
 1. DONE (I-51): quests for new content - Thin Places (sites, researchers, the Convergence choice) and Salt and Vis
@@ -1286,3 +1286,23 @@ personal client state (brightness, iris, ftbchunks minimap, JEI per-world bookma
 Wasteland Vision's .generated folder (the mod writes it; .installed_examples kept as I-62); kubejs/data/kskills.zip (a
 backup zip inside the datapack folder).
 - Open: verify in game - skill XP from Thaumaturge research (bridge) and the new smelting tiers; the redrawn textures.
+
+## Pass I-77 (2026-12-06) - Crimson dig sites: cultists appear after Infusion; client 0.2.13 Dev
+Kragnoth: cultists only at special dig sites cloned from the obelisk dig, flagged to start spawning once the player has
+unlocked Infusion (my choice: thaumaturge:infusion completed - mid-game; Unlock Infusion was the earlier option).
+Background checked in the jars: Thaumaturge cultists are plain hostile monsters (no neutral mode, no natural spawns -
+only cult portals); research fires NeoForge events but no advancements; Mob Rules' never_target also blocks retaliation
+and its conditions can't read player state.
+- NEW worldgen/tools/gen_i77.py -> reality_incursions:cult_dig: one 21x12x21 surface piece - terraced open-cut pit around
+  an Eldritch Obelisk on glyphed ancient stone (the I-42 thaumic find), red tallow candle ring, 4 red banners, red wool
+  A-frame tent with chest (reality_incursions:chests/cult_dig: Crimson Rites book 60%, candles, paper, salis, amber,
+  fabric, rare crimson robe pieces...) and lectern, dead soul campfire, skulls, ladder down. spawn_overrides monster
+  (full box): cultist_knight 6, cultist_cleric 4, cultist_ranger 1. Set reality_incursions:cult_digs 52/20, biomes =
+  the mound list. beard_box, start projected to the surface at -4.
+- NEW server_scripts/progression/64_cult_digs.js (switch cultDigs): EntityEvents.checkSpawn for the three cultists -
+  NATURAL/CHUNK_GENERATION spawns cancelled unless light <= 7 and a player within 48 blocks has completed
+  thaumaturge:infusion (PlayerResearchAccess.of(p).hasCompleted via Java.loadClass). Portal-summoned cultists untouched.
+- Open: verify in game - /locate structure reality_incursions:cult_dig; empty before Infusion; at night after Infusion
+  cultists spawn at the site and nowhere else; no KubeJS errors (Java.loadClass of the research API). Later options:
+  passive stage (target filter), Mob Rules cultist gear + ignore_players_wearing crimson robes.
+
