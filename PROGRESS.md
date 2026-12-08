@@ -1432,3 +1432,21 @@ that best fits Gearwright's Incursions. Hallmarked already had AC's structure (w
   table), durability; swap back to the CurseForge Hallmarked once 1.21.0 is uploaded there. Gear graded before 1.21
   has no workmanship.
 
+## Pass I-84 (2026-12-08) - Hallmarked 1.22.0: workmanship rolls real base stats, feeds salvage/tempering; client 0.2.19 Dev
+Kragnoth: make the changes (wider, noticeable rolls; workmanship as an economy input like AC), noting that damage can be
+modified through components, so a sword can be 1 or 20 base damage with enchantments etc. on top.
+- kragnoth/Hallmarked 3a31fea: workmanship "operation": "base" rescales the item's own default attribute modifiers
+  (base_attack_damage / base_attack_speed / armor.* / a modded item's) through NeoForge's ItemAttributeModifierEvent -
+  i.e. the stack's effective attribute_modifiers - so the green tooltip number is the rolled base and Sharpness,
+  affixes, qualities, inlays and charms stack on top. Computed, not written to the stack, so netherite upgrades re-base
+  and data edits rebalance existing gear. Ranges: edge x0.8-1.3 (iron sword 4.8-7.8, a modded 20 -> 16-26), balance
+  x0.9-1.12, plating x0.8-1.25, temper x0.75-1.35 (only on armor that has toughness), bite -15..+20 %, draw
+  -12..+18 %, boss -0.5..+1.5. Salvage: Workmanship 1-3 -1 scrap, 7-9 +1, 10 +2. Ashen Altar: Workmanship 1 = 35 %
+  good / 44 % marred, 10 = 63 % / 18 %. Inlays unchanged (deterministic).
+- Offline roll simulation (1000 per scenario, same formulas, real data + pack config): every stat covers 97-99 % of
+  its range; bands, charms, caps as designed (details in the I-84 chat).
+- Pack: mods/hallmarked-neoforge-1.21.1-1.22.0.jar replaces 1.21.0 (DELETED: mods/hallmarked-neoforge-1.21.1-1.21.0.jar);
+  hallmarked-common.toml + WorkmanshipSalvage / WorkmanshipTempering.
+- Open: verify in game - green base damage/armor lines vary per item and Sharpness stacks on top; netherite upgrade
+  re-bases; scrap amounts; swap to the CurseForge Hallmarked once uploaded.
+
