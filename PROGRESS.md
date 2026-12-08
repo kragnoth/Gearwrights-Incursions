@@ -63,7 +63,7 @@ PROGRESS_hollow.md for superseded scripts and the independent ones):
 9_14, 9_20, 9_19, 9_22, 9_16, 9_33, 9_76, 9_78, 9_82, 9_83, 9_91, 9_92, 9_93, 9_95, 8_9
 ```
 (`N` = `tools/gen_passN.py`; 9_96 retired in I-5), then the Incursions generators: `gen_i2` (needs the cog-and-cultivar
-repo's data dir), `gen_i3` (needs the Windswept jar), `gen_i5` (Incision scrub), `gen_i10` (pre-corruption settlements), `gen_i13` (living hamlets), `gen_i14` (active stations, no lore), `gen_i36` (Hollow system out), `gen_i37` (pre-Incursion landmarks), `gen_i39` (researchers + notes), `gen_i41` (chapel), `gen_i42` (minehead), `gen_i43` (place notes), `gen_i44` (living leftovers + id renames; generators after it must use the new ids), `gen_i45` (piglin hold), `gen_i49` (skill trees + ledger; gen_i40 retired - it edited the old skill_tree category), `gen_i51` (Thin Places + Salt and Vis quest chapters, faction advancements, structure tags), `gen_i52` (Relearning the Old Ways: Thaumaturgy chapter), `gen_i53` (Relearning the Old Ways: Vitaemancy chapter), `gen_i56` (placed villagers get their Offers), `gen_i61` (foundry raised to the ground + caged kiln; once - it skips raised pieces), `gen_i66` (Blight Residue loot modifier entry), `gen_i70` (Thaumaturge obelisks/mounds off, reality_incursions:mound), `gen_i71` (Thaumaturge crates/urns roll our tables; reads worldgen/reference/thaumaturge_loot), `gen_i77` (Crimson dig site), `gen_i80` (underground spawner rooms), `gen_i81` (themed spawner sites), `gen_i82` (template fix-ups; after every structure generator), `gen_i83` (Hallmarked wealth bands), `gen_i59` (LAST: chest loot quality for Luck), then `python3 build.py data` from the root.
+repo's data dir), `gen_i3` (needs the Windswept jar), `gen_i5` (Incision scrub), `gen_i10` (pre-corruption settlements), `gen_i13` (living hamlets), `gen_i14` (active stations, no lore), `gen_i36` (Hollow system out), `gen_i37` (pre-Incursion landmarks), `gen_i39` (researchers + notes), `gen_i41` (chapel), `gen_i42` (minehead), `gen_i43` (place notes), `gen_i44` (living leftovers + id renames; generators after it must use the new ids), `gen_i45` (piglin hold), `gen_i49` (skill trees + ledger; gen_i40 retired - it edited the old skill_tree category), `gen_i51` (Thin Places + Salt and Vis quest chapters, faction advancements, structure tags), `gen_i52` (Relearning the Old Ways: Thaumaturgy chapter), `gen_i53` (Relearning the Old Ways: Vitaemancy chapter), `gen_i56` (placed villagers get their Offers), `gen_i61` (foundry raised to the ground + caged kiln; once - it skips raised pieces), `gen_i66` (Blight Residue loot modifier entry), `gen_i70` (Thaumaturge obelisks/mounds off, reality_incursions:mound), `gen_i71` (Thaumaturge crates/urns roll our tables; reads worldgen/reference/thaumaturge_loot), `gen_i77` (Crimson dig site), `gen_i80` (underground spawner rooms), `gen_i81` (themed spawner sites), `gen_i82` (template fix-ups; after every structure generator), `gen_i83` (Hallmarked wealth bands), `gen_i85` (Hallmarked provenance materials), `gen_i59` (LAST: chest loot quality for Luck), then `python3 build.py data` from the root.
 
 ## Roadmap (pencilled in 2026-12-01, Kragnoth away from his PC; passes that need no in-game testing)
 1. DONE (I-51): quests for new content - Thin Places (sites, researchers, the Convergence choice) and Salt and Vis
@@ -1450,3 +1450,25 @@ modified through components, so a sword can be 1 or 20 base damage with enchantm
 - Open: verify in game - green base damage/armor lines vary per item and Sharpness stacks on top; netherite upgrade
   re-bases; scrap amounts; swap to the CurseForge Hallmarked once uploaded.
 
+
+## Pass I-85 (2026-12-08) - Hallmarked 1.23.0: cantrips, workmanship names, cosmetic materials; client 0.2.20 Dev
+Kragnoth: #1-#3 of the AC follow-ups (cantrip tiers, workmanship words, name-only materials); no wield requirements
+unless he asks for them.
+- kragnoth/Hallmarked 4e18c2d:
+  - Wielder cantrips Minor/Major/Epic/Legendary (15: fortune, vitality, warding, fleetness, delving, ferocity, alacrity,
+    marksmanship, reach, long arm, sure footing, deep breath, steadfast, learning [apothic_attributes], arcana
+    [irons_spellbooks]). Strongest per group across held/worn gear and Curios counts, as player modifier
+    hallmarked:cantrip/<group>. Journeyman 1 slot Minor 12 %; Masterwork 1 slot Minor 35 / Major 12 %; Gearwrought 2 slots
+    Minor 40 / Major 30 / Epic 12 % (luck >= 1, hoards up) / Legendary 4 % (luck >= 1.5, vaults).
+  - Workmanship words in the tooltip (Botched ... Priceless) and, for 1-2 and 7-10, in the name ("Flawless Teak Bow").
+  - Cosmetic materials: families (Teak/Yew/Ash bows, Wrought/Hammered iron, Boiled leather, Rose gold, Brilliant diamond,
+    Ancient netherite ...) and vanilla provenances (Drowned, Ashen, Pale, Barrow). Kept through re-rolls.
+- NEW worldgen/tools/gen_i85.py -> reality_incursions/materials (priority 20): Drowned (pump station, sunken stations),
+  Barrow (keep crypt, hermitage ossuary, chapel crypt/tomb, mineshaft dungeon), Brass-bound (research labs, specimen lab,
+  sculk/proving stations), Flux-stained (flux pocket, cult dig, thaumic minehead find, Thaumaturge crates/urns),
+  Scavenged (scavenger sites, concrete pads), Soot-black (foundry, piglin hold vault). Lang in
+  pack/overrides/kubejs/assets/reality_incursions/lang/en_us.json.
+- Pack: mods/hallmarked-neoforge-1.21.1-1.23.0.jar replaces 1.22.0 (DELETED: mods/hallmarked-neoforge-1.21.1-1.22.0.jar);
+  hallmarked-common.toml + Cantrips / Materials.
+- Open: verify in game - cantrip buffs apply/remove on swap (max health clamps), names read right on titled items,
+  provenance words on structure loot.

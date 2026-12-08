@@ -1,0 +1,9 @@
+{
+  "name": "reality_incursions.material.drowned",
+  "tables": [
+    "reality_incursions:chests/pump_station*",
+    "dying_world:chests/research_sunken_*"
+  ],
+  "priority": 20,
+  "chance": 0.7
+}

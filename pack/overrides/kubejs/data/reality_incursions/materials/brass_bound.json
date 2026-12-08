@@ -1,0 +1,11 @@
+{
+  "name": "reality_incursions.material.brass_bound",
+  "tables": [
+    "reality_incursions:chests/research_lab*",
+    "reality_incursions:chests/specimen_lab",
+    "dying_world:chests/research_sculk_*",
+    "dying_world:chests/research_proving_*"
+  ],
+  "priority": 20,
+  "chance": 0.5
+}

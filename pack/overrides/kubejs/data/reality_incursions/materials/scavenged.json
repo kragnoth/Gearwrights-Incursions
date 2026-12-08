@@ -1,0 +1,9 @@
+{
+  "name": "reality_incursions.material.scavenged",
+  "tables": [
+    "dying_world:chests/scavenger_*",
+    "dying_world:chests/concrete_pad*"
+  ],
+  "priority": 20,
+  "chance": 0.6
+}

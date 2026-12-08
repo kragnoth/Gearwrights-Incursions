@@ -1,0 +1,12 @@
+{
+  "name": "reality_incursions.material.barrow",
+  "tables": [
+    "reality_incursions:chests/castle_keep_crypt",
+    "reality_incursions:chests/hermitage_ossuary",
+    "reality_incursions:chests/chapel_crypt",
+    "reality_incursions:chests/chapel_tomb",
+    "dying_world:chests/mineshaft_dungeon"
+  ],
+  "priority": 20,
+  "chance": 0.7
+}

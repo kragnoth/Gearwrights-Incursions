@@ -1,0 +1,11 @@
+{
+  "name": "reality_incursions.material.flux_stained",
+  "tables": [
+    "reality_incursions:chests/flux_pocket",
+    "reality_incursions:chests/cult_dig",
+    "reality_incursions:chests/minehead_find_thaumic",
+    "reality_incursions:chests/thaumaturge/*"
+  ],
+  "priority": 20,
+  "chance": 0.7
+}

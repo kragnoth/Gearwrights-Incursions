@@ -1,0 +1,9 @@
+{
+  "name": "reality_incursions.material.soot_black",
+  "tables": [
+    "dying_world:chests/foundry",
+    "reality_incursions:chests/piglin_hold_vault"
+  ],
+  "priority": 20,
+  "chance": 0.7
+}
