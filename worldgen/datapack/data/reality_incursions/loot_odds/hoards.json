@@ -1,0 +1,14 @@
+{
+  "name": "reality_incursions:hoards",
+  "tables": [
+    "reality_incursions:chests/hermitage_ossuary",
+    "reality_incursions:chests/castle_keep_armory",
+    "reality_incursions:chests/piglin_hold_vault",
+    "dying_world:chests/scavenger_stronghold_treasure",
+    "dying_world:chests/foundry",
+    "dying_world:chests/research_sculk_lab",
+    "dying_world:chests/research_sculk_archive"
+  ],
+  "luck": 1.0,
+  "cap_shift": 0
+}

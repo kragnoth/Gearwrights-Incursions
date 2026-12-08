@@ -63,7 +63,7 @@ PROGRESS_hollow.md for superseded scripts and the independent ones):
 9_14, 9_20, 9_19, 9_22, 9_16, 9_33, 9_76, 9_78, 9_82, 9_83, 9_91, 9_92, 9_93, 9_95, 8_9
 ```
 (`N` = `tools/gen_passN.py`; 9_96 retired in I-5), then the Incursions generators: `gen_i2` (needs the cog-and-cultivar
-repo's data dir), `gen_i3` (needs the Windswept jar), `gen_i5` (Incision scrub), `gen_i10` (pre-corruption settlements), `gen_i13` (living hamlets), `gen_i14` (active stations, no lore), `gen_i36` (Hollow system out), `gen_i37` (pre-Incursion landmarks), `gen_i39` (researchers + notes), `gen_i41` (chapel), `gen_i42` (minehead), `gen_i43` (place notes), `gen_i44` (living leftovers + id renames; generators after it must use the new ids), `gen_i45` (piglin hold), `gen_i49` (skill trees + ledger; gen_i40 retired - it edited the old skill_tree category), `gen_i51` (Thin Places + Salt and Vis quest chapters, faction advancements, structure tags), `gen_i52` (Relearning the Old Ways: Thaumaturgy chapter), `gen_i53` (Relearning the Old Ways: Vitaemancy chapter), `gen_i56` (placed villagers get their Offers), `gen_i61` (foundry raised to the ground + caged kiln; once - it skips raised pieces), `gen_i66` (Blight Residue loot modifier entry), `gen_i70` (Thaumaturge obelisks/mounds off, reality_incursions:mound), `gen_i71` (Thaumaturge crates/urns roll our tables; reads worldgen/reference/thaumaturge_loot), `gen_i77` (Crimson dig site), `gen_i80` (underground spawner rooms), `gen_i81` (themed spawner sites), `gen_i82` (template fix-ups; after every structure generator), `gen_i59` (LAST: chest loot quality for Luck), then `python3 build.py data` from the root.
+repo's data dir), `gen_i3` (needs the Windswept jar), `gen_i5` (Incision scrub), `gen_i10` (pre-corruption settlements), `gen_i13` (living hamlets), `gen_i14` (active stations, no lore), `gen_i36` (Hollow system out), `gen_i37` (pre-Incursion landmarks), `gen_i39` (researchers + notes), `gen_i41` (chapel), `gen_i42` (minehead), `gen_i43` (place notes), `gen_i44` (living leftovers + id renames; generators after it must use the new ids), `gen_i45` (piglin hold), `gen_i49` (skill trees + ledger; gen_i40 retired - it edited the old skill_tree category), `gen_i51` (Thin Places + Salt and Vis quest chapters, faction advancements, structure tags), `gen_i52` (Relearning the Old Ways: Thaumaturgy chapter), `gen_i53` (Relearning the Old Ways: Vitaemancy chapter), `gen_i56` (placed villagers get their Offers), `gen_i61` (foundry raised to the ground + caged kiln; once - it skips raised pieces), `gen_i66` (Blight Residue loot modifier entry), `gen_i70` (Thaumaturge obelisks/mounds off, reality_incursions:mound), `gen_i71` (Thaumaturge crates/urns roll our tables; reads worldgen/reference/thaumaturge_loot), `gen_i77` (Crimson dig site), `gen_i80` (underground spawner rooms), `gen_i81` (themed spawner sites), `gen_i82` (template fix-ups; after every structure generator), `gen_i83` (Hallmarked wealth bands), `gen_i59` (LAST: chest loot quality for Luck), then `python3 build.py data` from the root.
 
 ## Roadmap (pencilled in 2026-12-01, Kragnoth away from his PC; passes that need no in-game testing)
 1. DONE (I-51): quests for new content - Thin Places (sites, researchers, the Convergence choice) and Salt and Vis
@@ -1410,4 +1410,25 @@ another axis - WaterWheelBlock.canSurvive).
 - Result: all 1411 templates lint clean; lab / pump station / keep assemble with 0 unfilled connectors over 300 runs.
 - Open: verify in game - pump station (no flowing water, railings, wheel runs, valves), lab server room + generator,
   barns' loft ladders, proving station floors (tuff bricks), mineshaft closets.
+
+## Pass I-83 (2026-12-08) - Hallmarked 1.21.0 (workmanship + charms) bundled; wealth bands for our chests; client 0.2.18 Dev
+Kragnoth: replicate Asheron's Call loot (stats rolled min..max, enchants and minor enchants) in Hallmarked, in the way
+that best fits Gearwright's Incursions. Hallmarked already had AC's structure (wealth = loot odds/regions/tiers, quality
+= luck, mutation = affixes); added the two missing pieces in kragnoth/Hallmarked 1f9583d (docs/WORKMANSHIP.md):
+- Workmanship: every graded piece's own base stats (edge/balance on weapons, bite on diggers, draw on bows, plating/
+  temper on armor, boss on shields) roll inside data ranges, in the grade's band (Shoddy 0-35 % .. Gearwrought
+  70-100 %); luck skews the roll inside the band. Tooltip "Workmanship N/10"; +-15 % max durability.
+- Charms (AC cantrips): lesser +1 / greater +2 virtual enchantment levels; Journeyman 8 %, Masterwork 30 %/5 %,
+  Gearwrought 2 slots 50 %/20 %; only enchantments the item supports, never clashing; dormant while Unappraised.
+- Pack: mods/hallmarked-neoforge-1.21.1-1.21.0.jar replaces CurseForge 1.20.3 (manifest, modlist, server-mods.txt);
+  hallmarked-common.toml gains Workmanship / WorkmanshipLuck 0.25 / WorkmanshipDurability 0.15 / Charms.
+- NEW worldgen/tools/gen_i83.py -> reality_incursions/loot_odds (AC wealth ratings for our chests; entries add, so
+  each table is listed once; Nether/End also get Hallmarked's dimension luck): remnants -1 (abandoned houses/camps,
+  outposts, weathered houses, scraps), landmarks/spawner rooms/mineshaft rooms 0 (no file), delves +0.5 (dig finds,
+  crypts, lairs, cult dig, themed sites, strongholds, research stations), hoards +1 (ossuary, armory, stronghold
+  treasure, piglin vault, foundry, sculk lab), vaults +1.5 cap_shift 1 (lab director, pump control, keep crypt, proving
+  breeze, End elytra).
+- Open: verify in game - workmanship line/stat lines (Shift, F3+H ranges), charms (e.g. /hallmarked test gear in a vault
+  table), durability; swap back to the CurseForge Hallmarked once 1.21.0 is uploaded there. Gear graded before 1.21
+  has no workmanship.
 

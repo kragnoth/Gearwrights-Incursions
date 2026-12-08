@@ -31,6 +31,23 @@
 	#Loot tables never graded or given set pieces. A trailing * matches a prefix, e.g. "somemod:chests/*".
 	#Gear from them is graded on pickup as crafted instead.
 	ExcludedLootTables = []
+	#If true, graded gear rolls its workmanship: its own base stats (damage, swing speed, draw, armor, toughness)
+	#mutate inside min..max ranges from data/<namespace>/workmanship/*.json, within the grade's "workmanship" band.
+	#Shown as Workmanship 1-10. Asheron's Call style: two iron swords are never quite the same.
+	Workmanship = true
+	#How strongly luck (Luck attribute + region + loot-table odds + material tier) skews workmanship rolls
+	#toward the top (or, for bad luck, the bottom) of the grade's band. 0 = flat rolls.
+	# Default: 0.25
+	# Range: 0.0 ~ 5.0
+	WorkmanshipLuck = 0.25
+	#Max durability swing from workmanship: Workmanship 10 lasts this much longer, Workmanship 1 this much
+	#shorter (0.15 = +-15 %), on top of the grade's own durability multiplier.
+	# Default: 0.15
+	# Range: 0.0 ~ 1.0
+	WorkmanshipDurability = 0.15
+	#If true, better grades can roll charms: +1 (lesser) or +2 (greater) virtual levels of an enchantment
+	#that suits the piece (data/<namespace>/charms/*.json; chances per grade under "charms").
+	Charms = true
 
 [Procs]
 	#Master switch for affix procs (bleed, stagger, leech, ignite, cleave, reprisal, reaper, anima).

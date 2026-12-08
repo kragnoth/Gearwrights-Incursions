@@ -1,0 +1,19 @@
+{
+  "name": "reality_incursions:remnants",
+  "tables": [
+    "gearwrights:chests/abandoned/*",
+    "environmental:chests/log_cabin",
+    "minecraft:chests/abandoned_camp_*",
+    "minecraft:chests/pillager_outpost",
+    "kaisyn:outpost/*",
+    "reality_incursions:chests/chestnut_weathered_house",
+    "reality_incursions:chests/grove_weathered_house",
+    "reality_incursions:chests/scholar_house",
+    "reality_incursions:chests/derelict_conservatory",
+    "dying_world:chests/concrete_pad_scraps",
+    "dying_world:chests/scavenger_scraps",
+    "dying_world:chests/cabin"
+  ],
+  "luck": -1.0,
+  "cap_shift": 0
+}

@@ -1,0 +1,12 @@
+{
+  "name": "reality_incursions:vaults",
+  "tables": [
+    "reality_incursions:chests/research_lab_director",
+    "reality_incursions:chests/pump_station_control",
+    "reality_incursions:chests/castle_keep_crypt",
+    "dying_world:chests/research_proving_breeze",
+    "dying_world:chests/research_end_elytra"
+  ],
+  "luck": 1.5,
+  "cap_shift": 1
+}
