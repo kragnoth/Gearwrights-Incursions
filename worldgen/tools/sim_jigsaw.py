@@ -16,6 +16,16 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import nbtrw
 
 DP = Path(__file__).resolve().parents[1] / "datapack/data"
+REF = Path(__file__).resolve().parents[1] / "reference/workbench/extracted_by_origin"
+
+
+def find(ns, rel):
+    """our datapack first (it overrides), then the mod/vanilla originals in the committed workbench reference"""
+    f = DP / ns / rel
+    if f.exists(): return f
+    for c in sorted(REF.glob(f"*/data/{ns}/{rel}"), key=lambda q: "minecraft-1.21.1-client" not in str(q)):
+        return c
+    raise FileNotFoundError(f"{ns}:{rel}")
 DIRS = {"north": (0, 0, -1), "south": (0, 0, 1), "west": (-1, 0, 0), "east": (1, 0, 0), "up": (0, 1, 0), "down": (0, -1, 0)}
 OPP = {"north": "south", "south": "north", "east": "west", "west": "east", "up": "down", "down": "up"}
 CW = {"north": "east", "east": "south", "south": "west", "west": "north", "up": "up", "down": "down"}
@@ -24,7 +34,7 @@ _T = {}
 
 def tpl(loc):
     if loc not in _T:
-        ns, p = loc.split(":"); _, r = nbtrw.read((DP / ns / "structure" / f"{p}.nbt").read_bytes())
+        ns, p = loc.split(":"); _, r = nbtrw.read(find(ns, f"structure/{p}.nbt").read_bytes())
         pal = r["palette"][1][1]; size = tuple(r["size"][1][1]); jigs, mobs = [], []
         for b in r["blocks"][1][1]:
             st = pal[b["state"][1]]; pos = tuple(b["pos"][1][1]); nbt = b.get("nbt", (10, {}))[1]
@@ -39,7 +49,7 @@ def tpl(loc):
 
 
 def pool(loc):
-    ns, p = loc.split(":"); return json.loads((DP / ns / "worldgen/template_pool" / f"{p}.json").read_text())
+    ns, p = loc.split(":"); return json.loads(find(ns, f"worldgen/template_pool/{p}.json").read_text())
 
 
 def rot_dir(d, k):
@@ -64,14 +74,24 @@ def hits(a, b): return not (a[3] < b[0] or b[3] < a[0] or a[4] < b[1] or b[4] < 
 def contains(b, p): return b[0] <= p[0] <= b[3] and b[1] <= p[1] <= b[4] and b[2] <= p[2] <= b[5]
 
 
+def loc_of(el):
+    """single/legacy element -> its template; list element -> its first member (they share connectors in practice);
+    empty/feature elements -> None (an empty pick or a 1-block feature: nothing to attach)"""
+    t = el.get("element_type", "")
+    if "list_pool_element" in t: return loc_of(el["elements"][0])
+    return el.get("location") if isinstance(el.get("location"), str) else None
+
+
 def shuffled_elements(pl, r):
     out = []
-    for e in pl["elements"]: out += [e["element"]["location"]] * e["weight"]
+    for e in pl["elements"]:
+        loc = loc_of(e["element"])
+        if loc: out += [loc] * e["weight"]
     r.shuffle(out); return out
 
 
 def run(struct, r):
-    s = json.loads((DP / struct.split(":")[0] / "worldgen/structure" / f"{struct.split(':')[1]}.json").read_text())
+    s = json.loads(find(struct.split(":")[0], f"worldgen/structure/{struct.split(':')[1]}.json").read_text())
     start = r.choice(shuffled_elements(pool(s["start_pool"]), r)); k0 = r.randrange(4)
     size, _, _ = tpl(start)
     pieces = [{"loc": start, "k": k0, "off": (0, 0, 0), "box": box_of(size, k0, (0, 0, 0)), "depth": 0}]

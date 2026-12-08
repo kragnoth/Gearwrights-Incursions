@@ -63,7 +63,7 @@ PROGRESS_hollow.md for superseded scripts and the independent ones):
 9_14, 9_20, 9_19, 9_22, 9_16, 9_33, 9_76, 9_78, 9_82, 9_83, 9_91, 9_92, 9_93, 9_95, 8_9
 ```
 (`N` = `tools/gen_passN.py`; 9_96 retired in I-5), then the Incursions generators: `gen_i2` (needs the cog-and-cultivar
-repo's data dir), `gen_i3` (needs the Windswept jar), `gen_i5` (Incision scrub), `gen_i10` (pre-corruption settlements), `gen_i13` (living hamlets), `gen_i14` (active stations, no lore), `gen_i36` (Hollow system out), `gen_i37` (pre-Incursion landmarks), `gen_i39` (researchers + notes), `gen_i41` (chapel), `gen_i42` (minehead), `gen_i43` (place notes), `gen_i44` (living leftovers + id renames; generators after it must use the new ids), `gen_i45` (piglin hold), `gen_i49` (skill trees + ledger; gen_i40 retired - it edited the old skill_tree category), `gen_i51` (Thin Places + Salt and Vis quest chapters, faction advancements, structure tags), `gen_i52` (Relearning the Old Ways: Thaumaturgy chapter), `gen_i53` (Relearning the Old Ways: Vitaemancy chapter), `gen_i56` (placed villagers get their Offers), `gen_i61` (foundry raised to the ground + caged kiln; once - it skips raised pieces), `gen_i66` (Blight Residue loot modifier entry), `gen_i70` (Thaumaturge obelisks/mounds off, reality_incursions:mound), `gen_i71` (Thaumaturge crates/urns roll our tables; reads worldgen/reference/thaumaturge_loot), `gen_i77` (Crimson dig site), `gen_i80` (underground spawner rooms), `gen_i81` (themed spawner sites), `gen_i59` (LAST: chest loot quality for Luck), then `python3 build.py data` from the root.
+repo's data dir), `gen_i3` (needs the Windswept jar), `gen_i5` (Incision scrub), `gen_i10` (pre-corruption settlements), `gen_i13` (living hamlets), `gen_i14` (active stations, no lore), `gen_i36` (Hollow system out), `gen_i37` (pre-Incursion landmarks), `gen_i39` (researchers + notes), `gen_i41` (chapel), `gen_i42` (minehead), `gen_i43` (place notes), `gen_i44` (living leftovers + id renames; generators after it must use the new ids), `gen_i45` (piglin hold), `gen_i49` (skill trees + ledger; gen_i40 retired - it edited the old skill_tree category), `gen_i51` (Thin Places + Salt and Vis quest chapters, faction advancements, structure tags), `gen_i52` (Relearning the Old Ways: Thaumaturgy chapter), `gen_i53` (Relearning the Old Ways: Vitaemancy chapter), `gen_i56` (placed villagers get their Offers), `gen_i61` (foundry raised to the ground + caged kiln; once - it skips raised pieces), `gen_i66` (Blight Residue loot modifier entry), `gen_i70` (Thaumaturge obelisks/mounds off, reality_incursions:mound), `gen_i71` (Thaumaturge crates/urns roll our tables; reads worldgen/reference/thaumaturge_loot), `gen_i77` (Crimson dig site), `gen_i80` (underground spawner rooms), `gen_i81` (themed spawner sites), `gen_i82` (template fix-ups; after every structure generator), `gen_i59` (LAST: chest loot quality for Luck), then `python3 build.py data` from the root.
 
 ## Roadmap (pencilled in 2026-12-01, Kragnoth away from his PC; passes that need no in-game testing)
 1. DONE (I-51): quests for new content - Thin Places (sites, researchers, the Convergence choice) and Salt and Vis
@@ -1373,4 +1373,41 @@ strays, drowned pumping station); pull in Create / Rust & Rebar blocks wherever 
   backed by nether brick fence (4,45,1 / 4,50,1).
 - Open: verify in game - /locate structure reality_incursions:research_lab (pump_station, hermitage, castle_keep);
   spawners work (hermitage cellar = block-light-only rule); keep pieces sit on their foundations on slopes; crypt stair.
+
+## Pass I-82 (2026-12-07) - structure deep dive: pump station rebuilt, lint extended, older templates fixed; client 0.2.17 Dev
+Kragnoth (0.2.16 playtest): pump station water exposed and flowing on a tick update, floating catwalk railings,
+unrealistic cog/shaft/water-wheel placement, flow shutoffs in the wrong layout; deep-dive every structure for weirdness.
+Corrections from him: in-line water wheel runs on one axis are normal (Create only rejects wheels side by side or on
+another axis - WaterWheelBlock.canSurvive).
+- Facts checked in the jars: R&R catwalk = 2px plate at the bottom of its block, rusted_railing = a 2px edge panel
+  (so a railing ON a catwalk floats 14px; it belongs level with the catwalk or on a full block); Create fluid_valve
+  facing = handle side, pipe runs across it (axis_along_first picks which); steam engine must sit on a fluid tank
+  (canSurvive) and drives the shaft 2 blocks out; small water wheel is a 1-block wheel.
+- gen_i81 pump_station rebuilt: every piece has a solid base, floor y1, connectors y2; water only in pools/gutters
+  sunk into the floor (solid all round and below). Turbine hall: one channel, two in-line wheel runs on a shaft just
+  above the water, gearbox -> vertical shaft -> large cog into the ceiling; railings on the walkway edges; header tanks
+  linked over the ceiling, intakes on inline pumps. Valve chamber: valves in vertical pipe lines, handles on the side
+  (facing south, axis_along_first false = vertical pipe), header pipe into the walls. Sump: 4-deep pool inside a ledge,
+  railings on the ledge, ladder out. Lab server room: flood sunk into the floor with a dry strip at the door.
+  Generator hall: boiler tank + steam engine on top + the shaft 2 above. Containment/survey signs on solid backing;
+  lamps under the ceiling, not in it; castle wall bulbs under planks; seal() walls up any wall gap beside water or a
+  pipe/shaft end. I-80: Collapsed Gallery chest off the frame post; Pump Room water sealed. I-77: cult dig chest moved
+  under the tent ridge (the wool slope sat on it), skulls only on ground.
+- check_templates.py extended: [leak] [float] (incl. anything on a catwalk plate, railings not level with one) [hang]
+  [wall] [kinetic] (dangling shafts, cog sweep, wheel water/neighbours, steam engine mount, valve axis, pump pipes)
+  [pipe] [chest] [crystal]; exemptions: minehead find_guild (cogwork set in basalt) and the desert watermills (flume pours
+  flowing water on the wheel).
+- NEW worldgen/tools/gen_i82.py fixes older generator output in place (idempotent; run after every structure generator):
+  minecraft:tuff_tiles (doesn't exist -> air) -> tuff_bricks in the proving station (704 blocks, 24 templates); 47
+  ladders on glass panes -> glass behind (barns, stations), ladders on air / fence gate / nether brick fence (minehead,
+  piglin hold); support under 38 floating crates/chests/barrels/barbed wire (mineshaft closets, station stores,
+  fortified hold keeps); chains over 2 minehead stope lanterns; 4 piglin-bastion soul lanterns at head height -> floor;
+  windmill irrigation water at the template edge -> farmland + wheat; minehead sheave slot + spare cog lies flat; a
+  head-height caged lamp removed from the sculk camp shack.
+- sim_jigsaw.py: list/feature/empty pool elements; reads vanilla/mod originals from the workbench reference. Baseline:
+  vanilla plains village leaves ~59 connectors unfilled per build (plots that don't fit), so unfilled counts on village
+  style structures aren't errors; for corridor-style sites (lab, pump station, keep) the target stays 0.
+- Result: all 1411 templates lint clean; lab / pump station / keep assemble with 0 unfilled connectors over 300 runs.
+- Open: verify in game - pump station (no flowing water, railings, wheel runs, valves), lab server room + generator,
+  barns' loft ladders, proving station floors (tuff bricks), mineshaft closets.
 

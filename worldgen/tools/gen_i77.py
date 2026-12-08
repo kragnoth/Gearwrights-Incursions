@@ -68,13 +68,15 @@ def site():
                 if y - G == h: t.put(x, y, z, M("red_wool"))
                 elif y - G < h: t.put(x, y, z, M("air"))
     t.put(tx + 2, G + 2, tz - 1, M("red_wool")); t.put(tx + 2, G + 2, tz + 4, M("red_wool"))
-    t.put(tx + 1, G, tz + 1, M("chest"), {"facing": "south", "type": "single", "waterlogged": "false"},
+    t.put(tx + 2, G, tz + 1, M("chest"), {"facing": "south", "type": "single", "waterlogged": "false"},
           {"id": M("chest"), "LootTable": LOOT})
     t.put(tx + 3, G, tz + 1, M("lectern"), {"facing": "south", "has_book": "false", "powered": "false"})
-    t.put(tx + 2, G, tz + 2, M("red_carpet"))
+    t.put(tx + 2, G, tz + 3, M("red_carpet"))
     # dead soul campfire, skulls, a ladder down the north wall of the pit
     t.put(5, G, 15, M("soul_campfire"), {"facing": "north", "lit": "false", "signal_fire": "false", "waterlogged": "false"})
-    skull(t, 6, G, 16, 6); skull(t, 4, G, 14, 10); skull(t, C + 1, 1, C - 1, 4)
+    for (sx_, sz_, rot) in ((6, 16, 6), (4, 14, 10)):                       # skulls only where there is ground under them
+        if t.name(sx_, G - 1, sz_) not in ("", M("air")): skull(t, sx_, G, sz_, rot)
+    skull(t, C + 1, 1, C - 1, 4)
     for y in range(1, G):
         t.put(C, y, C - 5, M("ladder"), {"facing": "south", "waterlogged": "false"})
         t.put(C, y, C - 6, M("dirt"))

@@ -34,7 +34,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from gen_pass4_2a import w, OUT
 from gen_i41 import P, M, TT, finalize, skull, candle
-from gen_i80 import spawner, chest, box, mix, gloom, lit_lamp, BW, RR, CR, ROOM
+from gen_i80 import spawner, chest, box, mix, gloom, lit_lamp, seal_water, BW, RR, CR, ROOM
 
 DP = OUT.parent
 RI = DP / "reality_incursions"
@@ -90,6 +90,19 @@ def founded(t, F, fill):
             if solid(t.name(x, 0, z)):
                 for y in range(F): n.put(x, y, z, fill(t.r))
     return n
+
+
+def seal(t, wall):
+    """a wall gap (structure void) must not sit where a pipe or shaft ends or beside water: wall it up."""
+    D = {"north": (0, 0, -1), "south": (0, 0, 1), "west": (-1, 0, 0), "east": (1, 0, 0), "up": (0, 1, 0), "down": (0, -1, 0)}
+    A = {"x": ("east", "west"), "y": ("up", "down"), "z": ("north", "south")}
+    for (x, y, z), (n, pr, _) in list(t.b.items()):
+        pr = dict(pr)
+        sides = [d for d in D if (pr or {}).get(d) == "true"] if n.endswith("pipe") else list(A[pr["axis"]]) if n == CR("shaft") else []
+        for d in sides:
+            q = (x + D[d][0], y + D[d][1], z + D[d][2])
+            if 0 <= q[0] < t.sx and 0 <= q[1] < t.sy and 0 <= q[2] < t.sz and q not in t.b: t.put(*q, wall(t.r))
+    seal_water(t, wall)
 
 
 def unlit_bulb(t, x, y, z): t.put(x, y, z, RR("hanging_bulb"), {"lit": "false"})
@@ -181,24 +194,27 @@ def lab_containment():
         elif i == 1: spawner(t, cx, 1, 2, M("zombie_villager"))
         else: t.put(cx, 1, 2, TT("jar_brain")); t.put(cx - 1, 1, 3, M("cobweb"))
         t.put(cx, 5, 3, RR("caged_lamp"), {"facing": "down", "lit": "false"})
-        t.put(cx, 3, 6, RR("sign_no_entry"), {"facing": "south"})
+        t.put(cx + 2, 3, 6, RR("sign_no_entry" if i < 2 else "sign_danger"), {"facing": "south"})   # on the cell pillar
     for x in (2, 14): toolbox(t, x, 1, 10, "north")
     clip(t, 8, 1, 9, "south"); lit_lamp(t, 8, 6, 9)
     return t
 
 
 def lab_server_room():
-    t = lab_room(13, 7, 13, 8212)
+    # solid base y0, floor y1, connector y2: the flood is a pool sunk into the floor with a dry strip at the door
+    t = P(13, 8, 13, 8212); box(t, 0, 0, 0, 12, 7, 12, lab_wall, holes=.02)
     for x in range(1, 12):
-        for z in range(1, 12): water(t, x, 1, z)
+        for z in range(1, 12):
+            if z <= 10: water(t, x, 1, z)
+            else: t.put(x, 1, z, RR("tread_plate"))
+    door(t, "S", 6, y=2); jin(t, LAB, "S", 6, y=2)
     for x in (2, 4, 8, 10):                                                        # cabinet rows standing in the flood
         for z in range(2, 9):
             for y in (1, 2, 3): t.put(x, y, z, CR("brass_casing") if (z + y) % 3 == 0 else CR("andesite_casing"))
         for z in (2, 5, 8): nixie(t, x, 4, z, "east")
     t.put(6, 1, 9, RR("rebar_concrete")); spawner(t, 6, 2, 9, M("drowned"), rules=7)
     for x in (3, 9): t.put(x, 6, 6, RR("caged_lamp"), {"facing": "down", "lit": "false"})
-    t.put(11, 2, 11, RR("rusted_drum"), {"axis": "y"}); t.put(11, 1, 11, RR("rebar_concrete"))
-    t.put(1, 1, 11, RR("rebar_concrete")); t.put(1, 2, 11, RR("rusted_steel_crate"))
+    t.put(11, 2, 11, RR("rusted_drum"), {"axis": "y"}); t.put(1, 2, 11, RR("rusted_steel_crate"))
     return t
 
 
@@ -241,7 +257,9 @@ def lab_generator():
     for x in (4, 8, 12):                                                           # bearing plinths under the cogs
         for y in range(1, 3 if x != 8 else 4): t.put(x, y, 7, CR("andesite_casing"))
     for (x, z) in ((3, 2), (13, 2), (3, 12), (13, 12)): tank(t, x, 1, 4, z)
-    t.put(8, 1, 2, RR("rebar_concrete")); t.put(8, 2, 2, CR("steam_engine"), {"face": "floor", "facing": "north", "waterlogged": "false"})
+    tank(t, 8, 1, 3, 2)                                                            # boiler; the engine sits on it and drives
+    t.put(8, 4, 2, CR("steam_engine"), {"face": "floor", "facing": "north", "waterlogged": "false"})   # the shaft 2 above
+    for x in range(1, 16): shaft(t, x, 6, 2, "x")
     for x in range(1, 16):
         for z in (4, 10): t.put(x, 6, z, RR("rusted_catwalk"))
     for y in range(1, 6): ladder(t, 15, y, 5, "west")                             # wall behind at x=16
@@ -259,7 +277,7 @@ def lab_infirmary():
     for x in (1, 11): t.put(x, 1, 8, M("cauldron"))
     t.put(2, 1, 8, M("brewing_stand")); t.put(10, 1, 8, M("brewing_stand"))
     t.put(6, 0, 6, BW("grave_loam")); spawner(t, 6, 1, 6, M("husk"))
-    t.put(6, 5, 4, RR("caged_lamp"), {"facing": "down", "lit": "false"}); toolbox(t, 3, 1, 7, "north")
+    t.put(6, 4, 4, RR("caged_lamp"), {"facing": "down", "lit": "false"}); toolbox(t, 3, 1, 7, "north")
     chest(t, 11, 1, 5, "west", ROOM)
     return t
 
@@ -274,138 +292,142 @@ def lab_cap():
 
 
 # ------------------------------------------------------------------ pumping station
+# Layout rules (Kragnoth's 0.2.16 review): every piece has a solid base at y0 and its floor at y1 (connectors at y2), so
+# water sits in pools/gutters sunk into the floor with solid on every side and below - nothing flows on a block update.
+# Wheels run in line on one shaft over the channel (that's how Create wheel runs are built); shafts end in walls or
+# gearboxes; railings stand on full blocks at the channel edge; valves sit in their pipe line with the handle on the side.
 PS = "pump_station"
 ps_wall = mix((RR("weathered_concrete"), .45), (RR("sooty_brick"), .7), (RR("rebar_concrete"), .9), (M("mossy_stone_bricks"), 1))
 
 
+def ps_shell(sx, sy, sz, seed, holes=.03):
+    t = P(sx, sy, sz, seed); box(t, 0, 0, 0, sx - 1, sy - 1, sz - 1, ps_wall, holes=holes)
+    for x in range(1, sx - 1):
+        for z in range(1, sz - 1): t.put(x, 1, z, RR("tread_plate") if (x + z) % 3 else M("mud_bricks"))
+    return t
+
+
 def ps_turbine():
-    t = P(25, 13, 19, 8301); box(t, 0, 0, 0, 24, 12, 18, ps_wall, holes=.02)
-    for x in range(1, 24):
-        for z in range(1, 18):
-            if 6 <= z <= 12:                                                       # flooded channel, 2 deep
-                t.put(x, 0, z, M("mud_bricks")); water(t, x, 1, z); water(t, x, 2, z)
-            else:
-                t.put(x, 0, z, RR("tread_plate")); t.put(x, 1, z, RR("weathered_concrete")); t.put(x, 2, z, RR("tread_plate"))   # raised walkways
-    for x in range(1, 24): shaft(t, x, 4, 9, "x")                                 # turbine shaft, wheels dip into the channel
-    for x in (5, 12, 19): t.put(x, 4, 9, CR("water_wheel"), {"facing": "east"})
-    for x in (8, 16): t.put(x, 4, 9, CR("large_cogwheel"), {"axis": "x"})
-    for x in range(1, 24):                                                         # gallery catwalks, railings on the channel side
-        for z in (5, 13): t.put(x, 6, z, RR("rusted_catwalk"))
-        t.put(x, 7, 6, RR("rusted_railing"), {"facing": "south"}); t.put(x, 7, 12, RR("rusted_railing"), {"facing": "north"})
-    for z in range(1, 5): t.put(12, 6, z, RR("rusted_catwalk"))
-    for y in range(3, 6): ladder(t, 1, y, 14, "east")                             # walkway -> catwalk, wall behind at x=0 (clear of the W door)
-    for (x, z) in ((3, 2), (21, 2), (3, 16), (21, 16)): tank(t, x, 3, 7, z)
-    for x in (8, 16):
-        t.put(x, 3, 2, CR("mechanical_pump"), {"facing": "up"})
-        for y in range(4, 9): pipe(t, x, y, 2, "up", "down")
-    for x in range(4, 21):
-        if x in (8, 16): pipe(t, x, 9, 2, "east", "west", "down")
-        else: pipe(t, x, 9, 2, "east", "west")
-    pipe(t, 3, 9, 2, "east", "down"); pipe(t, 21, 9, 2, "west", "down"); pipe(t, 3, 8, 2, "up", "down"); pipe(t, 21, 8, 2, "up", "down")
-    t.put(21, 1, 9, M("mud_bricks")); t.put(21, 2, 9, M("mud_bricks")); spawner(t, 21, 3, 9, M("drowned"), rules=7)
-    t.put(12, 12, 9, RR("pulley_block"), {"facing": "north"})                      # crane over the channel
-    for y in range(8, 12): t.put(12, y, 9, M("chain"), {"axis": "y", "waterlogged": "false"})
-    t.put(12, 7, 9, RR("crane_hook"), {"facing": "north"})
-    for x in (6, 18): flood(t, x, 11, 9)
-    door(t, "W", 3, y=3); jout(t, PS, "W", 3, "tunnels", y=3)
-    door(t, "E", 15, y=3); jout(t, PS, "E", 15, "tunnels", y=3)
-    door(t, "N", 12, y=7); jout(t, PS, "N", 12, "rooms", y=7)
-    chest(t, 22, 3, 4, "west", f"reality_incursions:chests/{PS}")
+    t = ps_shell(25, 13, 19, 8301, holes=.02)
+    for x in range(1, 24):                                                         # channel z7-11, water 1 deep at y1
+        for z in range(7, 12): t.put(x, 0, z, M("mud_bricks")); water(t, x, 1, z)
+    for x in range(1, 24): shaft(t, x, 2, 9, "x")                                 # wheel shaft just over the water
+    for x in list(range(4, 10)) + list(range(15, 21)): t.put(x, 2, 9, CR("water_wheel"), {"facing": "east"})   # two in-line runs
+    t.put(12, 2, 9, CR("gearbox"), {"axis": "x"})                                  # power goes up from the middle
+    for y in range(3, 7): shaft(t, 12, y, 9, "y")
+    t.put(12, 7, 9, CR("large_cogwheel"), {"axis": "y"})
+    for y in range(8, 12): shaft(t, 12, y, 9, "y")                                 # ... into the ceiling (machinery above)
+    for x in range(1, 24):                                                         # railings on the walkway edges
+        t.put(x, 2, 6, RR("rusted_railing"), {"facing": "south"}); t.put(x, 2, 12, RR("rusted_railing"), {"facing": "north"})
+    for (x, z) in ((3, 3), (21, 3), (3, 15), (21, 15)): tank(t, x, 2, 6, z)        # header tanks, linked over the ceiling run
+    for z in (3, 15):
+        pipe(t, 3, 7, z, "down", "east"); pipe(t, 21, 7, z, "down", "west")
+        for x in range(4, 21): pipe(t, x, 7, z, "east", "west")
+    for (x, z, dz) in ((8, 3, 1), (16, 3, 1), (8, 15, -1), (16, 15, -1)):         # intakes: pump on a riser from the channel wall
+        t.put(x, 2, z, RR("rusted_inline_pump"), {"facing": "up", "shaft": "x"})
+        for y in range(3, 7): pipe(t, x, y, z, "up", "down")
+        t.put(x, 7, z, CR("fluid_pipe"), {"north": "false", "south": "false", "east": "true", "west": "true", "up": "false", "down": "true"})
+    t.put(21, 1, 10, M("mud_bricks")); t.put(21, 1, 11, M("mud_bricks")); spawner(t, 21, 2, 11, M("drowned"), rules=7)
+    t.put(6, 12, 9, RR("pulley_block"), {"facing": "north"})                       # crane over the west run
+    for y in range(5, 12): t.put(6, y, 9, M("chain"), {"axis": "y", "waterlogged": "false"})
+    t.put(6, 4, 9, RR("crane_hook"), {"facing": "north"})
+    for x in (6, 18): flood(t, x, 11, 4); flood(t, x, 11, 14)
+    door(t, "W", 3, y=2); jout(t, PS, "W", 3, "tunnels", y=2)
+    door(t, "E", 15, y=2); jout(t, PS, "E", 15, "tunnels", y=2)
+    door(t, "N", 12, y=2); jout(t, PS, "N", 12, "rooms", y=2)
+    chest(t, 22, 2, 4, "west", f"reality_incursions:chests/{PS}")
     gloom(t, 12, 11, 4)
     return t
 
 
 def ps_tunnel(kind, seed):
-    t = P(7, 7, 15, seed); box(t, 0, 0, 0, 6, 6, 14, ps_wall, holes=.05)
-    for x in range(1, 6):
-        for z in range(1, 14):
-            t.put(x, 0, z, BW("drowned_loam") if t.r.random() < .15 else M("mud_bricks")); water(t, x, 1, z)
-    door(t, "S", 3); jin(t, PS, "S", 3)
-    door(t, "N", 3); jout(t, PS, "N", 3, "rooms")
-    if kind == "t": door(t, "E", 7); jout(t, PS, "E", 7, "rooms")
-    for z in range(1, 14):
-        if not (kind == "t" and 6 <= z <= 8): pipe(t, 5, 5, z, "north", "south")
-        pipe(t, 1, 4, z, "north", "south")
-    for z in range(2, 14, 4): t.put(3, 5, z, RR("caged_lamp"), {"facing": "down", "lit": "false"})
-    for z in (4, 10): t.put(5, 1, z, RR("weathered_concrete")); t.put(5, 2, z, RR("rusted_drum"), {"axis": "y"})
+    t = ps_shell(7, 8, 15, seed, holes=.05)
+    for z in range(2, 13):                                                         # sunk gutter, solid all round
+        for x in range(2, 5): t.put(x, 0, z, BW("drowned_loam") if t.r.random() < .2 else M("mud_bricks")); water(t, x, 1, z)
+    door(t, "S", 3, y=2); jin(t, PS, "S", 3, y=2)
+    door(t, "N", 3, y=2); jout(t, PS, "N", 3, "rooms", y=2)
+    if kind == "t": door(t, "E", 7, y=2); jout(t, PS, "E", 7, "rooms", y=2)
+    for z in range(1, 14):                                                         # pipe runs under the ceiling (y7)
+        pipe(t, 1, 6, z, "north", "south")
+        if kind == "t" and 6 <= z <= 8: continue
+        pipe(t, 5, 6, z, "north", "south")
+    if kind == "t": pipe(t, 5, 6, 5, "north", "up"); pipe(t, 5, 6, 9, "south", "up")   # dives into the ceiling round the side door
+    for z in range(3, 14, 4): t.put(3, 6, z, RR("caged_lamp"), {"facing": "down", "lit": "false"})
+    for z in (4, 10): t.put(5, 2, z, RR("rusted_drum"), {"axis": "y"})
     return t
 
 
-def ps_room(sx, sy, sz, seed, wet=True):
-    t = P(sx, sy, sz, seed); box(t, 0, 0, 0, sx - 1, sy - 1, sz - 1, ps_wall, holes=.03)
-    for x in range(1, sx - 1):
-        for z in range(1, sz - 1):
-            t.put(x, 0, z, M("mud_bricks"))
-            if wet: water(t, x, 1, z)
-    door(t, "S", sx // 2); jin(t, PS, "S", sx // 2); return t
+def ps_room(sx, sy, sz, seed):
+    t = ps_shell(sx, sy, sz, seed); door(t, "S", sx // 2, y=2); jin(t, PS, "S", sx // 2, y=2); return t
 
 
 def ps_valves():
-    t = ps_room(13, 8, 11, 8311)
-    for x in range(2, 11, 2):
+    t = ps_room(13, 9, 11, 8311)
+    for x in range(3, 10):                                                         # sunk settling pool
+        for z in range(4, 9): t.put(x, 0, z, M("mud")); water(t, x, 1, z)
+    t.put(6, 1, 6, M("mud_bricks")); spawner(t, 6, 2, 6, M("drowned"), rules=7)
+    for x in (2, 4, 6, 8, 10):                                                     # valve bank on the north wall
         for y in range(2, 7):
-            if y == 4: t.put(x, y, 2, CR("fluid_valve"), {"axis_along_first": "false", "enabled": "false", "facing": "up", "waterlogged": "false"})
-            else: pipe(t, x, y, 2, "up", "down")
-        t.put(x, 1, 2, RR("weathered_concrete"))
-        t.put(x, 4, 3, CR("copper_valve_handle"), {"facing": "south", "waterlogged": "false"})
-    for x in range(1, 12):
-        pipe(t, x, 7, 2, "east", "west", "down") if x % 2 == 0 and 2 <= x <= 10 else pipe(t, x, 7, 2, "east", "west")
-    t.put(6, 1, 6, RR("rebar_concrete")); spawner(t, 6, 2, 6, M("drowned"), rules=7)
-    t.put(10, 1, 8, RR("rebar_concrete")); t.put(10, 2, 8, RR("rusted_steel_crate")); unlit_bulb(t, 6, 6, 5)
+            if y == 4: t.put(x, y, 1, CR("fluid_valve"), {"axis_along_first": "false", "enabled": "false", "facing": "south", "waterlogged": "false"})
+            else: pipe(t, x, y, 1, "up", "down")
+        t.put(x, 4, 2, CR("copper_valve_handle"), {"facing": "south", "waterlogged": "false"})
+    for x in range(1, 12):                                                         # header under the ceiling (y8)
+        pipe(t, x, 7, 1, *(("east", "west", "down") if x in (2, 4, 6, 8, 10) else ("east", "west")))
+    t.put(10, 2, 9, RR("rusted_steel_crate")); unlit_bulb(t, 6, 7, 5)
     return t
 
 
 def ps_sump():
-    t = ps_room(13, 9, 13, 8312, wet=False)
-    for x in range(2, 11):                                                         # deep sump, walkway ledge round it
-        for z in range(2, 11):
-            t.put(x, 0, z, BW("drowned_loam") if t.r.random() < .3 else M("mud"))
-            for y in range(1, 4): water(t, x, y, z)
-    for x in range(1, 12):
+    t = ps_shell(13, 10, 13, 8312, holes=.02)
+    for x in range(1, 12):                                                         # ledge y1-4 round a 4-deep sump
         for z in range(1, 12):
-            if not (2 <= x <= 10 and 2 <= z <= 10):
-                for y in (1, 2, 3): t.put(x, y, z, RR("weathered_concrete"))
-                t.put(x, 4, z, RR("rusted_catwalk"))
-    for y in range(1, 4): t.put(6, y, 11, M("air"))
-    for y in range(1, 5): t.put(7, y, 10, M("ladder"), {"facing": "north", "waterlogged": "true" if y < 4 else "false"})   # out of the sump, ledge behind
+            pit = 2 <= x <= 10 and 2 <= z <= 10
+            for y in range(1, 5):
+                if pit: water(t, x, y, z)
+                else: t.put(x, y, z, RR("weathered_concrete") if y < 4 else RR("tread_plate"))
+            if pit: t.put(x, 0, z, BW("drowned_loam") if t.r.random() < .3 else M("mud"))
+    for x in range(2, 11):                                                         # railings on the ledge, facing the pit
+        t.put(x, 5, 1, RR("rusted_railing"), {"facing": "south"})
+        if x not in (5, 6, 7): t.put(x, 5, 11, RR("rusted_railing"), {"facing": "north"})
+    for z in range(2, 11): t.put(1, 5, z, RR("rusted_railing"), {"facing": "east"}); t.put(11, 5, z, RR("rusted_railing"), {"facing": "west"})
+    for y in range(1, 5): t.put(6, y, 10, M("ladder"), {"facing": "north", "waterlogged": "true"})   # ledge behind at z=11
     for (x, z) in ((4, 6), (8, 6)): spawner(t, x, 1, z, M("drowned"), rules=7)
-    t.put(6, 8, 6, RR("pulley_block"), {"facing": "north"})
-    for y in range(5, 8): t.put(6, y, 6, M("chain"), {"axis": "y", "waterlogged": "false"})
-    t.put(6, 4, 6, RR("crane_hook"), {"facing": "north"})
+    t.put(6, 9, 6, RR("pulley_block"), {"facing": "north"})
+    for y in range(6, 9): t.put(6, y, 6, M("chain"), {"axis": "y", "waterlogged": "false"})
+    t.put(6, 5, 6, RR("crane_hook"), {"facing": "north"})
+    door(t, "S", 6, y=5); jin(t, PS, "S", 6, y=5)
     chest(t, 11, 5, 11, "west", ROOM)
     return t
 
 
 def ps_maintenance():
-    t = ps_room(13, 7, 11, 8313, wet=False)
-    for x in range(1, 12):
-        for z in range(1, 10): t.put(x, 0, z, RR("tread_plate"))
-    for x in range(2, 11, 3): t.put(x, 1, 8, RR("salvaged_steel_planks")); toolbox(t, x, 2, 8, "south")
-    t.put(1, 1, 2, RR("gas_cylinders"), {"count": "3", "facing": "east"})
-    t.put(11, 1, 2, RR("wooden_pallet"), {"count": "3", "facing": "north", "turned": "false", "upright": "false"})
-    t.put(6, 1, 5, M("anvil"), {"facing": "east"}); t.put(9, 1, 5, M("grindstone"), {"face": "floor", "facing": "north"})
-    t.put(3, 0, 5, BW("drowned_loam")); spawner(t, 3, 1, 5, "variantsandventures:murk")
-    barrel(t, 10, 1, 1); unlit_bulb(t, 6, 6, 5)
+    t = ps_room(13, 8, 11, 8313)
+    for x in range(2, 11, 3): t.put(x, 2, 8, RR("salvaged_steel_planks")); toolbox(t, x, 3, 8, "south")
+    t.put(1, 2, 2, RR("gas_cylinders"), {"count": "3", "facing": "east"})
+    t.put(11, 2, 2, RR("wooden_pallet"), {"count": "3", "facing": "north", "turned": "false", "upright": "false"})
+    t.put(6, 2, 5, M("anvil"), {"facing": "east"}); t.put(9, 2, 5, M("grindstone"), {"face": "floor", "facing": "north"})
+    t.put(3, 1, 5, BW("drowned_loam")); spawner(t, 3, 2, 5, "variantsandventures:murk")
+    barrel(t, 10, 2, 1); unlit_bulb(t, 6, 6, 5)
     return t
 
 
 def ps_control():
-    t = ps_room(11, 7, 9, 8314, wet=False)
+    t = ps_room(11, 8, 9, 8314)
     for x in range(1, 10):
-        for z in range(1, 8): t.put(x, 0, z, CR("copper_casing") if (x + z) % 2 else RR("tread_plate"))
+        for z in range(1, 8): t.put(x, 1, z, CR("copper_casing") if (x + z) % 2 else RR("tread_plate"))
     for x in range(2, 9):
-        t.put(x, 1, 6, CR("brass_casing")); nixie(t, x, 2, 6, "south"); board(t, x, 4, 7, "south")
-    t.put(5, 1, 3, M("lectern"), {"facing": "north", "has_book": "false", "powered": "false"})
-    chest(t, 1, 1, 3, "east", f"reality_incursions:chests/{PS}_control"); skull(t, 4, 1, 2, 0)
+        t.put(x, 2, 6, CR("brass_casing")); nixie(t, x, 3, 6, "south"); board(t, x, 5, 7, "south")
+    t.put(5, 2, 3, M("lectern"), {"facing": "north", "has_book": "false", "powered": "false"})
+    chest(t, 1, 2, 3, "east", f"reality_incursions:chests/{PS}_control"); skull(t, 4, 2, 2, 0)
     lit_lamp(t, 5, 6, 4)
     return t
 
 
 def ps_cap():
-    t = P(7, 7, 3, 8319); box(t, 0, 0, 0, 6, 6, 2, ps_wall, holes=0)
-    door(t, "S", 3); jin(t, PS, "S", 3)
+    t = ps_shell(7, 8, 3, 8319, holes=0)
+    door(t, "S", 3, y=2); jin(t, PS, "S", 3, y=2)
     for x in range(1, 6):
-        for y in range(1, 6): t.put(x, y, 1, M("gravel") if y < 4 else RR("rusted_grate"))
+        for y in range(2, 7): t.put(x, y, 1, M("gravel") if y < 5 else RR("rusted_grate"))
     return t
 
 
@@ -549,7 +571,7 @@ def keep_wall_section(seed, spawn):
     t.put(1, 9, 2, M("air"))
     door(t, "W", 4, 3, 4); jin(t, KEEP, "W", 4)
     door(t, "E", 4, 3, 4); jout(t, KEEP, "E", 4, "towers")
-    for x in (4, 12): unlit_bulb(t, x, 8, 4)
+    for x in (4, 12): t.put(x, 9, 4, M("spruce_planks")); unlit_bulb(t, x, 8, 4)
     t.put(8, 1, 3, RR("wooden_pallet"), {"count": "2", "facing": "east", "turned": "false", "upright": "false"}); t.put(9, 1, 5, RR("rusted_drum"), {"axis": "y"})
     if spawn: spawner(t, 8, 1, 5, M("zombie"))
     finalize(t); return founded(t, F, kfound)
@@ -724,15 +746,20 @@ def structure(name, pool, size, heights=None, surface=False, biomes="#minecraft:
     w(RI / f"worldgen/structure/{name}.json", s)
 
 
+WALLS = {}
+
+
 def write(site, pieces, pools):
     d = RI / "structure" / site; d.mkdir(parents=True, exist_ok=True)
     for n, t in pieces.items():
+        seal(t, WALLS[site])
         (d / f"{n}.nbt").write_bytes(t.bytes())
     for p, (els, fb) in pools.items():
         w(RI / f"worldgen/template_pool/{site}/{p}.json", {"fallback": f"reality_incursions:{site}/{fb}" if fb else "minecraft:empty", "elements": elems(els, site)})
 
 
 def main():
+    WALLS.update({LAB: lab_wall, PS: ps_wall, "hermitage": mix((M("stone"), 1),), KEEP: kwall})
     lab = {"lobby": lab_lobby(), "hall_s": lab_hall("s", 8202), "hall_t": lab_hall("t", 8203), "hall_x": lab_hall("x", 8204),
            "containment": lab_containment(), "server_room": lab_server_room(), "flux_wing": lab_flux_wing(),
            "director": lab_director(), "generator": lab_generator(), "infirmary": lab_infirmary(), "cap": lab_cap()}

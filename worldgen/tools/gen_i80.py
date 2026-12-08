@@ -82,6 +82,16 @@ def cave(t, cx, cy, cz, rx, ry, rz, rock, floor_y=None):
                 elif d < 1.35 and (y <= (floor_y or 0) + 1 or t.r.random() < .8): t.put(x, y, z, rock(t.r))   # gaps open into caves
 
 
+def seal_water(t, wall):
+    """water must not touch a structure-void gap (the wall holes) or the template edge sideways/below: fill those with
+    wall so nothing flows on the first block update (Kragnoth, 0.2.16 review)."""
+    for (x, y, z), v in list(t.b.items()):
+        if v[0] != M("water"): continue
+        for dx, dy, dz in ((1, 0, 0), (-1, 0, 0), (0, 0, 1), (0, 0, -1), (0, -1, 0)):
+            q = (x + dx, y + dy, z + dz)
+            if 0 <= q[0] < t.sx and 0 <= q[1] < t.sy and 0 <= q[2] < t.sz and q not in t.b: t.put(*q, wall(t.r))
+
+
 def lit_lamp(t, x, y, z): t.put(x, y, z, BW("lapis_lamp"), {"lit": "true"})
 def gloom(t, x, y, z, hanging=True): t.put(x, y, z, BW("gloom_lantern"), {"hanging": "true" if hanging else "false"})
 
@@ -136,7 +146,7 @@ def gallery(bw, seed=8002):
     t.put(6, 0, 8, BW("grave_loam") if bw else M("stone"))
     spawner(t, 6, 1, 8, M("cave_spider"))
     for z in (7, 9): t.put(6, 1, z, M("cobweb"))
-    chest(t, 1, 1, 10, "east", ROOM)
+    chest(t, 1, 1, 11, "east", ROOM)                           # clear of the z=10 frame post
     if bw: t.put(3, 4, 6, RR("caged_lamp"), {"facing": "down", "lit": "false"}); gloom(t, 3, 4, 10)
     else: t.put(3, 4, 6, RR("hanging_bulb"), {"lit": "false"})
     t.put(4, 1, 12, M("barrel"), {"facing": "up", "open": "false"})
@@ -162,6 +172,7 @@ def pump_room(bw, seed=8003):
     chest(t, 9, 2, 1, "south", ROOM); t.put(1, 2, 1, RR("rusted_steel_crate") if bw else M("barrel"), None if bw else {"facing": "up", "open": "false"})
     if bw: lit_lamp(t, 5, 6, 3); gloom(t, 2, 5, 2)
     else: t.put(5, 5, 2, RR("hanging_bulb"), {"lit": "false"})
+    seal_water(t, mix((RR("rebar_concrete"), 1),))
     finalize(t); return t
 
 
@@ -173,7 +184,7 @@ def survey_cache(bw, seed=8004):
     for x in range(1, 8):                                       # KEEP OUT bars across z=5, pried gap at x=4
         for y in range(1, 5):
             if not (x == 4 and y <= 2): t.put(x, y, 5, BW("blackout_glass_pane") if bw and y >= 3 else M("iron_bars"))
-    t.put(3, 3, 4, RR("sign_no_entry"), {"facing": "north"})
+    t.put(3, 3, 5, RR("rusted_plating")); t.put(3, 3, 4, RR("sign_no_entry"), {"facing": "north"})   # sign on a plate welded to the bars
     spawner(t, 4, 1, 7, M("zombie"))
     t.put(4, 0, 7, BW("grave_loam") if bw else RR("tread_plate"))
     chest(t, 1, 1, 1, "south", ROOM)
