@@ -1480,3 +1480,11 @@ Attributes renderer) still showed the vanilla green base, since it reads the ite
   (hallmarked:work/<attribute>/<n>), shown as a blue +X / red -X line under the green base by any renderer. Same totals.
 - Pack: mods/hallmarked-neoforge-1.21.1-1.23.1.jar replaces 1.23.0 (DELETED: mods/hallmarked-neoforge-1.21.1-1.23.0.jar).
 - Open: confirm the +/- lines in game (Apothic may merge them into the base line on Shift).
+
+## Pass I-87 (2026-12-08) - Hallmarked 1.23.2: one final-value attribute line; client 0.2.22 Dev
+Kragnoth: only one line - the final modified damage - with the original and the modifier on demand.
+- kragnoth/Hallmarked a543c0c: turns on NeoForge's merged attribute tooltips (NeoForgeMod.enableMergedAttributeTooltips): the
+  base line shows the final value in gold with every modifier for that stat folded in; Shift lists the raw base and
+  each modifier (workmanship +/-, affixes, quality). Pack-wide: any item with base + extra modifiers shows this way.
+  Workmanship now scales from the player's base value (1 for Attack Damage), not the attribute default (2).
+- Pack: mods/hallmarked-neoforge-1.21.1-1.23.2.jar replaces 1.23.1 (DELETED: mods/hallmarked-neoforge-1.21.1-1.23.1.jar).
