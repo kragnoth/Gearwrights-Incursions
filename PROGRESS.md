@@ -1472,3 +1472,11 @@ unless he asks for them.
   hallmarked-common.toml + Cantrips / Materials.
 - Open: verify in game - cantrip buffs apply/remove on swap (max health clamps), names read right on titled items,
   provenance words on structure loot.
+
+## Pass I-86 (2026-12-08) - Hallmarked 1.23.1: visible workmanship base rolls; client 0.2.21 Dev
+Kragnoth's test: the real Attack Damage rolled (Shoddy iron swords 5.0 / 5.7 vs 6 unrolled) but the tooltip (Apothic
+Attributes renderer) still showed the vanilla green base, since it reads the item's defaults.
+- kragnoth/Hallmarked 627e3a4: the base modifier is left alone; the workmanship difference is its own signed addition
+  (hallmarked:work/<attribute>/<n>), shown as a blue +X / red -X line under the green base by any renderer. Same totals.
+- Pack: mods/hallmarked-neoforge-1.21.1-1.23.1.jar replaces 1.23.0 (DELETED: mods/hallmarked-neoforge-1.21.1-1.23.0.jar).
+- Open: confirm the +/- lines in game (Apothic may merge them into the base line on Shift).
