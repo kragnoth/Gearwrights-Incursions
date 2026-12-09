@@ -1488,3 +1488,11 @@ Kragnoth: only one line - the final modified damage - with the original and the 
   each modifier (workmanship +/-, affixes, quality). Pack-wide: any item with base + extra modifiers shows this way.
   Workmanship now scales from the player's base value (1 for Attack Damage), not the attribute default (2).
 - Pack: mods/hallmarked-neoforge-1.21.1-1.23.2.jar replaces 1.23.1 (DELETED: mods/hallmarked-neoforge-1.21.1-1.23.1.jar).
+
+## Pass I-88 (2026-12-08) - Hallmarked 1.23.3: base-stat workmanship actually rolls; client 0.2.23 Dev
+Kragnoth's starter-chest dump: a Journeyman stone sword had no "work" at all; stone tools only "bite".
+- kragnoth/Hallmarked 779957e: vanilla 1.21.1 items keep damage/speed/armor in the item's default attribute_modifiers
+  component; Item.getDefaultAttributeModifiers(stack) is EMPTY for them, so edge / balance / plating / temper were never
+  rolled or applied (the earlier 5.0 / 5.7 readings were Thin quality + flaw affixes). Marks.ownModifiers reads the
+  component first, the method second (modded items). Items already rolled keep their (missing) work; new rolls get it.
+- Pack: mods/hallmarked-neoforge-1.21.1-1.23.3.jar replaces 1.23.2 (DELETED: mods/hallmarked-neoforge-1.21.1-1.23.2.jar).
