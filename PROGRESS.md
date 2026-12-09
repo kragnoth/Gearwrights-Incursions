@@ -1496,3 +1496,16 @@ Kragnoth's starter-chest dump: a Journeyman stone sword had no "work" at all; st
   rolled or applied (the earlier 5.0 / 5.7 readings were Thin quality + flaw affixes). Marks.ownModifiers reads the
   component first, the method second (modded items). Items already rolled keep their (missing) work; new rolls get it.
 - Pack: mods/hallmarked-neoforge-1.21.1-1.23.3.jar replaces 1.23.2 (DELETED: mods/hallmarked-neoforge-1.21.1-1.23.2.jar).
+
+## Pass I-89 (2026-12-08) - Hallmarked 1.23.4: headless QA of 1.23; command fixes; client 0.2.24 Dev
+Kragnoth: headless test with useful mods (chose Apothic Attributes + Placebo, Farmer's Delight, our loot data; Curios
+always). QA server = Hallmarked's runQaServer (dev NeoForge bumped 21.1.176 -> 21.1.262 to match the pack) + those jars
++ a world datapack of reality_incursions/dying_world loot tables, materials and loot_odds.
+- Results: workmanship moves base stats as designed (iron sword 6 -> Shoddy 4.8-5.8 / Common 5.3-6.9 / Gearwrought
+  6.9-7.8; armor and Farmer's Delight knives likewise); merged tooltip = one gold line, Shift = base + each modifier;
+  cantrip tiers obey min_luck (no Epic below luck 1, Legendary only at 1.5+), best-per-group, removal and health clamp
+  correct; provenance materials win ~70 % in their places (Barrow 62/85 real keep-crypt rolls), families otherwise.
+- kragnoth/Hallmarked f9c47af: /hallmarked generate|lootbarrel with grade= now use luck= and location (Epic/Legendary and
+  provenance materials were impossible from the command) and apply grade durability; grade set likewise; NaN/infinite
+  luck or roll rejected. QA suite gains the 1.23 checks.
+- Pack: mods/hallmarked-neoforge-1.21.1-1.23.4.jar replaces 1.23.3 (DELETED: mods/hallmarked-neoforge-1.21.1-1.23.3.jar).
